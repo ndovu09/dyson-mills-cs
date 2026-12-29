@@ -10,6 +10,14 @@ LANGS = ["en", "fr", "de", "lb"]
 
 # ---------- shared prose (4 languages) ----------
 T = {
+ "s_src": ["7. Source code and building your own site", "7. Code source et créer votre propre site", "7. Quellcode und eine eigene Website erstellen", "7. Quellcode an eng eege Websäit maachen"],
+ "src": ["Every lesson, the teacher planning, the curriculum map and our own tools are kept on GitHub. Other schools may copy and adapt them, including on their own WordPress site, as long as they acknowledge the source: lesson content under CC BY 4.0, code under MIT. The guide explains how to build the pages for another site and import them into WordPress. GitHub is only for teachers and IT: pupils never need it, and nothing about pupils is stored there.",
+         "Toutes les leçons, la planification, la carte du programme et nos propres outils sont conservés sur GitHub. D'autres écoles peuvent les copier et les adapter, y compris sur leur propre site WordPress, à condition d'en citer la source : contenu des leçons sous CC BY 4.0, code sous MIT. Le guide explique comment générer les pages pour un autre site et les importer dans WordPress. GitHub est réservé aux enseignants et à l'informatique : les élèves n'en ont jamais besoin, et rien sur les élèves n'y est stocké.",
+         "Alle Stunden, die Unterrichtsplanung, die Lehrplanübersicht und unsere eigenen Werkzeuge liegen auf GitHub. Andere Schulen dürfen sie kopieren und anpassen, auch auf ihrer eigenen WordPress-Website, solange sie die Quelle nennen: Inhalte der Stunden unter CC BY 4.0, Code unter MIT. Die Anleitung erklärt, wie man die Seiten für eine andere Website erstellt und in WordPress importiert. GitHub ist nur für Lehrkräfte und die IT: Kinder brauchen es nie, und dort ist nichts über Kinder gespeichert.",
+         "All d'Lektiounen, d'Planung, d'Curriculumskaart an eis eegen Tools sinn op GitHub. Aner Schoule däerfen se kopéieren an upassen, och op hirer eegener WordPress-Websäit, soulaang se d'Quell nennen: Inhalt vun de Lektiounen ënner CC BY 4.0, Code ënner MIT. D'Uleedung erkläert, wéi een d'Säite fir eng aner Websäit mécht an an WordPress importéiert. GitHub ass nëmme fir Enseignanten an d'IT: d'Kanner brauchen et ni, an do ass näischt iwwer Kanner gespäichert."],
+ "srcGuide": ["Guide: build your own site", "Guide : créer votre propre site", "Anleitung: eine eigene Website erstellen", "Uleedung: eng eege Websäit maachen"],
+ "srcLic": ["Licence and how to credit us", "Licence et comment nous citer", "Lizenz und Quellenangabe", "Lizenz a Quellenugab"],
+
  "resTitle": ["Running the course: resources for staff and IT", "Faire fonctionner le cours : ressources pour le personnel et l'informatique", "Den Kurs durchführen: Ressourcen für Lehrkräfte und IT", "De Cours duerchféieren: Ressourcen fir d'Personal an d'IT"],
  "resIntro": ["Everything a school needs to teach this computing course from Year 2 to Year 6: the websites to allow, the software to install, the equipment, and what to use instead if something is not possible in your school.",
               "Tout ce dont une école a besoin pour enseigner ce cours d'informatique de Year 2 à Year 6 : les sites à autoriser, les logiciels à installer, le matériel, et quoi utiliser à la place si quelque chose n'est pas possible dans votre école.",
@@ -172,7 +180,10 @@ TEACH = [
  ("Arduino, Autodesk Fusion", "https://www.arduino.cc/", "STEM Racing club software"),
  ("Kubii, Gotronic", "https://www.kubii.fr/", "Suppliers for STEM Racing parts"),
  ("STEM Racing Luxembourg", "https://stemracing.lu/", "Club competition"),
+ ("GitHub: source code of this site", "https://github.com/ndovu09/dyson-mills-cs", "Lessons, planning and tools, free to reuse with credit (CC BY 4.0, MIT). Teachers and IT only: pupils do not use it.", "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"),
 ]
+GITHUB = "https://github.com/ndovu09/dyson-mills-cs"
+GH_PRIV = "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
 OWN = [
  ("ndovu.org.uk/type", "https://ndovu.org.uk/type/", "Typing app"),
  ("World factbook", "https://worldfactbook.ovh/", "Country data copy for Year 4 spreadsheets"),
@@ -209,6 +220,7 @@ def res_page():
     o += [H2("s_year")]
     for y, units in YEARS:
         o.append(f"<h3>{e(y)}</h3>" + table(["Unit", "Software, sites and equipment"], [(e(a), e(b)) for a, b in units]))
+    o += [H2("s_src"), L("src"), "<ul>" + "".join(f'<li data-l="{l}">' + link(GITHUB, "github.com/ndovu09/dyson-mills-cs") + " · " + link(GITHUB + "/blob/main/docs/REUSE.md", T["srcGuide"][i]) + " · " + link(GITHUB + "/blob/main/CONTENT-LICENSE.md", T["srcLic"][i]) + "</li>" for i, l in enumerate(LANGS)) + "</ul>"]
     o += ["<p>" + "".join(f'<a data-l="{l}" href="{EXT_URL}">{e(T["seeExt"][i])} →</a>' for i, l in enumerate(LANGS)) + "</p>", JS, "</div>"]
     return CSS + "".join(o)
 
@@ -219,7 +231,7 @@ def ext_page():
     o += [H2("s_pupil"), table(hd, [row(r) for r in PUPIL]), table(hd, [(link(r[1], r[0]) + ' <span class="tag">teacher-led / optional</span>', e(r[2]), e(r[3]), e(r[4]), e(r[5]), link(r[6], "Privacy policy")) for r in TEACHER_LED])]
     o += [H2("s_opt"), table(hd, [(link(r[1], r[0]) + ' <span class="tag">optional</span>', e(r[2]), e(r[3]), e(r[4]), e(r[5]), link(r[6], "Privacy policy")) for r in OPTIONAL])]
     o += [H2("s_read"), table(["Site", "Privacy policy"], [(link(u, n), link(p, "Privacy policy") or '<span class="note">Read-only page, no sign-in</span>') for n, u, p in READ])]
-    o += [H2("s_teach"), table(["Site", "Why"], [(link(u, n), e(w)) for n, u, w in TEACH])]
+    o += [H2("s_teach"), table(["Site", "Why"], [(link(r[1], r[0]), e(r[2]) + ((" " + link(r[3], "Privacy policy")) if len(r) > 3 else "")) for r in TEACH])]
     o += [H2("s_own"), table(["Site", "What for"], [(link(u, n), e(w)) for n, u, w in OWN])]
     o += ["<p>" + "".join(f'<a data-l="{l}" href="{RES_URL}">{e(T["seeRes"][i])} →</a>' for i, l in enumerate(LANGS)) + "</p>", JS, "</div>"]
     return CSS + "".join(o)
