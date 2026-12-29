@@ -1,6 +1,7 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 # 4-language versions of the Welcome page (120) and Our apps page (675). 29 Dec 2026.
 import sys, json
-sys.path.insert(0, "/home/claude/yb")
+sys.path.insert(0, _DMCS+"yb")
 from deij_blocks import CSS, JS, L, W, e, bar, LANGS
 
 def block(inner, style=""):

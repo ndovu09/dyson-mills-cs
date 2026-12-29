@@ -1,0 +1,148 @@
+{
+"paras": [
+"aily Lesson Plan – Year 6 Computing (template Completed)",
+"Daily Plan: Computing",
+"Term: Autumn 2",
+"Unit Title / Text: Data Handling, Spreadsheets",
+"Year: Year 6",
+"Key Themes / Vocabulary",
+"Data, spreadsheet, cell, row, column, worksheet, workbook, format, formula, SUM, AVERAGE, calculate, sort, chart, classify, Domesday Book, feudal system, hierarchy.",
+"Cross Curricular Links",
+"History: The Middle Ages – Domesday Book, feudal system, medieval Europe, taxation and land ownership.\nScience: Classification of living things.\nMaths: Calculations, averages, interpreting charts.",
+"Overview",
+"This unit teaches pupils how to collect, organise, analyse and present data using spreadsheets. Meaningful historical and scientific contexts support pupils in understanding why data is collected and how it can be interpreted to answer questions.",
+"Subject KPIs",
+"Enter and organise data accurately in spreadsheets",
+"Use formulas (SUM, AVERAGE) to perform calculations",
+"Sort data and create charts",
+"Interpret and explain findings",
+"Lesson 1",
+"Lesson number, learning goals and success criteria:\nTo understand what data is and how spreadsheets organise information.\n• Identify rows, columns and cells\n• Enter labels and numbers accurately",
+"KPIs: Accurate data entry and identification of spreadsheet elements",
+"Lesson plan details – starter, main and plenary:\nStarter: Introduce the Domesday Book and discuss why William the Conqueror collected data.\nMain: Teacher models spreadsheet layout and demonstrates entering labels and numbers. Pupils identify specific cells.\nPlenary: Discuss how spreadsheets organise information more effectively than handwritten tables.",
+"Universal Design and challenge:\nScaffolded spreadsheet template and visual guides provided.\nChallenge: Add an extra column (e.g. tax owed) and apply formatting.",
+"Resources: Excel / Google Sheets, Domesday Book images",
+"Lesson 2",
+"Lesson number, learning goals and success criteria:\nTo format and structure data clearly.\n• Format headings and data cells\n• Use colour, borders and alignment appropriately",
+"KPIs: Effective use of formatting tools",
+"Lesson plan details – starter, main and plenary:\nStarter: Recap the feudal hierarchy and discuss how importance could be shown visually.\nMain: Demonstrate formatting tools such as bold text, shading and borders.\nPlenary: Pupils explain how their formatting helps the reader understand the data.",
+"Universal Design and challenge:\nColour keys and checklists provided.\nChallenge: Use conditional formatting to highlight hierarchy.",
+"Resources: Excel / Google Sheets, feudal system reference",
+"Lesson 3",
+"Lesson number, learning goals and success criteria:\nTo use formulas to calculate totals.\n• Write a SUM formula\n• Use cell references correctly",
+"KPIs: Correct and efficient use of formulas",
+"Lesson plan details – starter, main and plenary:\nStarter: Mental maths recap and introduction to formulas (equals sign first).\nMain: Teacher models SUM formulas using Domesday data.\nPlenary: Discuss how spreadsheets automatically recalculate results.",
+"Universal Design and challenge:\nFormula prompts and guided support available.\nChallenge: Apply a tax rate and explain how changes affect totals.",
+"Resources: Excel / Google Sheets, formula prompt cards",
+"Lesson 4",
+"Lesson number, learning goals and success criteria:\nTo sort data and present information using charts.\n• Sort data accurately\n• Create and label a chart",
+"KPIs: Accurate sorting and clear presentation of data",
+"Lesson plan details – starter, main and plenary:\nStarter: Ask which medieval village appears richest.\nMain: Demonstrate sorting data and creating a bar or column chart.\nPlenary: Pupils interpret what their chart shows.",
+"Universal Design and challenge:\nChart checklist and choice of chart type.\nChallenge: Create two charts and justify which is clearer.",
+"Resources: Excel / Google Sheets, example charts",
+"Lesson 5",
+"Lesson number, learning goals and success criteria:\nTo classify data and calculate averages.\n• Group data logically\n• Use the AVERAGE function",
+"KPIs: Correct classification and calculation of averages",
+"Lesson plan details – starter, main and plenary:\nStarter: Recap animal classification groups.\nMain: Model use of the AVERAGE function.\nPlenary: Discuss patterns found in the data.",
+"Universal Design and challenge:\nReduced datasets and visual supports provided.\nChallenge: Create a pie chart and justify its use.",
+"Resources: Excel / Google Sheets, animal data cards",
+"Lesson 6",
+"Lesson number, learning goals and success criteria:\nTo design and present a data investigation.\n• Organise data independently\n• Use formulas and charts appropriately",
+"KPIs: Independent application of spreadsheet skills",
+"Lesson plan details – starter, main and plenary:\nStarter: Recap key spreadsheet skills learned in the unit.\nMain: Explain investigation options and expectations.\nPlenary: Pupils share findings and reflect on learning.",
+"Universal Design and challenge:\nChoice of topic and planning template.\nChallenge: Evaluate the reliability of data used.",
+"Resources: Excel / Google Sheets, investigation planning template",
+"Lesson 7 (Optional)",
+"Focus: Review, assessment or catch-up lesson as required"
+],
+"tables": [
+[
+[
+"",
+"",
+"Daily Plan: \nComputing",
+"Term: Spring 1, 2026",
+""
+],
+[
+"",
+"",
+"Unit Title / Text:\nData handling, spreadsheets",
+""
+],
+[
+"",
+"Year 6",
+"Unit Title / Text:\nData handling, spreadsheets",
+""
+],
+[
+"Key Themes / Vocabulary:\nData, spreadsheet, cell, row, column, worksheet, workbook, format, formula, SUM, AVERAGE, calculate, sort, chart, classify, Domesday Book, feudal system, hierarchy.",
+"Cross Curricular Links:\nHistory: The Middle Ages – Domesday Book, feudal system, medieval Europe, taxation and land ownership.\nScience: Classification of living things.\nMaths: Calculations, averages, interpreting charts.",
+""
+],
+[
+"Overview: \nThis unit develops pupils’ understanding of how data is collected, organised, analysed and presented using spreadsheets. Through meaningful historical and scientific contexts, pupils learn to enter and format data, use formulas, sort information and create charts. Cross-curricular links support deeper understanding of how data has been used historically (e.g. Domesday Book) and scientifically (classification of living things). Universal Design principles ensure all pupils can access learning while providing appropriate challenge for higher-attaining learners.\n  Week 1: Understand what data is and how spreadsheets organise information.\n  Week 2: Format and structure data clearly.\n  Week 3: Use formulas to calculate totals.\n  Week 4: Sort data and present findings using charts.\n  Week 5: Classify data and calculate averages.\n  Week 6: Independently design and present a data investigation."
+],
+[
+"Subject Learning Outcomes: \nEnter and organise data accurately in spreadsheets\nUse formulas (SUM, AVERAGE) to perform calculations\nSort data and create charts\nInterpret and explain findings"
+],
+[
+"Lesson number, learning goals and success criteria",
+"Learning outcomes",
+"Weekly Overview:",
+"Universal Design and challenge",
+"Resources"
+],
+[
+"Lesson 1\nLG: To understand what data is and how spreadsheets organise information.\nSuccess Criteria:\n• Identify rows, columns and cells\n• Enter labels and numbers accurately",
+"Accurate data entry and identification of spreadsheet elements",
+"Lessons on class notebook\n\nStarter: Introduce the Domesday Book and discuss why William the Conqueror collected data.\nMain: What is a spreadsheet? \nWhat are they used for? \nWhat can they do? \nShow the children how to move around a spreadsheet and how to enter numbers and text labels.  \nAsk the class to identify the contents of particular cells. \nAsk the children to produce a table showing the data as on page 2 of worksheet \nCell\tNumber to type in \nD7\t2 \nG15\t16 \nA22\t7 \nT55\t32 \nB24\t22 \nAsk children to format the data in the table. \n \n\nTeacher models spreadsheet layout and demonstrates entering labels and numbers. Pupils identify specific cells.\nPlenary: Discuss how spreadsheets organise information more effectively than handwritten tables.",
+"Scaffolded spreadsheet template and visual guides provided.\nChallenge: Add an extra column (e.g. tax owed) and apply formatting.",
+"Resources: Excel / Google Sheets, Domesday Book images"
+],
+[
+"Lesson 2\nLG: To format and structure data clearly.\nSuccess Criteria:\n• Format headings and data cells\n• Use colour, borders and alignment appropriately",
+"Effective use of formatting tools",
+"Lessons on class notebook\n\nStarter: Recap the feudal hierarchy and discuss how importance could be shown visually.\nMain: Demonstrate formatting tools such as bold text, shading and borders.\nPlenary: Pupils explain how their formatting helps the reader understand the data.",
+"Colour keys and checklists provided.\nChallenge: Use conditional formatting to highlight hierarchy.",
+"Resources: Excel / Google Sheets, feudal system reference"
+],
+[
+"Lesson 3\nLG: To use formulas to calculate totals.\nSuccess Criteria:\n• Write a SUM formula\n• Use cell references correctly",
+"Correct and efficient use of formulas",
+"Starter: Mental maths recap and introduction to formulas (equals sign first).\nMain: Teacher models SUM formulas using Domesday data.\nPlenary: Discuss how spreadsheets automatically recalculate results.",
+"Formula prompts and guided support available.\nChallenge: Apply a tax rate and explain how changes affect totals.",
+"Excel / Google Sheets, formula prompt cards"
+],
+[
+"Lesson 4\nLG: To sort data and present information using charts.\nSuccess Criteria:\n• Sort data accurately\n• Create and label a chart",
+"Accurate sorting and clear presentation of data",
+"Starter: Ask which medieval village appears richest.\nMain: Demonstrate sorting data and creating a bar or column chart.\nPlenary: Pupils interpret what their chart shows.",
+"Chart checklist and choice of chart type.\nChallenge: Create two charts and justify which is clearer.",
+"Excel / Google Sheets, example charts"
+],
+[
+"Lesson 5\nLG: To classify data and calculate averages.\nSuccess Criteria:\n• Group data logically\n• Use the AVERAGE function",
+"Correct classification and calculation of averages",
+"Starter: Recap animal classification groups.\nMain: Model use of the AVERAGE function.\nPlenary: Discuss patterns found in the data.",
+"Reduced datasets and visual supports provided.\nChallenge: Create a pie chart and justify its use.",
+"Excel / Google Sheets, animal data cards"
+],
+[
+"Lesson 6\nLG: To design and present a data investigation.\nSuccess Criteria:\n• Organise data independently\n• Use formulas and charts appropriately",
+"Independent application of spreadsheet skills",
+"Starter: Recap key spreadsheet skills learned in the unit.\nMain: Explain investigation options and expectations.\nPlenary: Pupils share findings and reflect on learning.",
+"Choice of topic and planning template.\nChallenge: Evaluate the reliability of data used.",
+"Excel / Google Sheets, investigation planning template"
+],
+[
+"Lesson 7\nLG: \nSuccess Criteria:",
+"",
+"",
+"",
+""
+]
+]
+]
+}

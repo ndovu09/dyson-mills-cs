@@ -10,7 +10,7 @@ function r5(x){return Math.max(5,Math.round(x/5)*5);}
 /* Returns plain-text lines (no HTML), or "" when the plan already has timings. */
 function timing(l,teach,mins,opt){opt=opt||{};
  mins=mins||60;if(hasTimes(teach))return "";
- const typing=/typing|ndovu.org.uk/type|type\/|touch-typ/i.test(String(teach||""));const pl=5,st=(typing&&mins>=60)?10:5;const parts=[];
+ const typing=/typing|ndovu\.org\.uk\/type|type\/|touch-typ/i.test(String(teach||""));const pl=5,st=(typing&&mins>=60)?10:5;const parts=[];
  parts.push({w:10,t:"Teach: share the learning goal and the key ideas"+(l.words&&l.words.length?" (key words)":"")});
  (l.act||[]).forEach(a=>{const w=a.type==="video"?5:(LONG[a.type]||5);parts.push({w,t:"On screen: "+title2(a)});});
  if(l.task&&l.task.length)parts.push({w:15,t:"Task: "+(l.task.length>3?"follow the task steps on the pupil page":"pupils complete the task on the pupil page")});

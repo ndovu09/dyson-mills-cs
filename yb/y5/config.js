@@ -1,6 +1,6 @@
 /* Year 5 build configuration */
 const M=require("../mapstd.js");
-const T="/home/claude/y5/txt/";
+const T=(process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"y5/txt/";
 const W=(en,fr,de,lb,e)=>[en,fr,de,lb,e||""];
 module.exports={
 YEAR:5,hubSlug:"year-5-computing-hub",idBase:95001,cat:["year5-new","Year 5 (new pages)"],date:"28 December 2026",

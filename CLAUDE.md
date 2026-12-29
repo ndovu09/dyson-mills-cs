@@ -7,8 +7,10 @@ This repository is the record of everything on https://ndovu.org.uk/cs/. Read `d
 The build scripts use absolute paths under `/home/claude/` (for example `/home/claude/yb/y3/…`). After cloning to `/home/claude/dyson-mills-cs`, link the folders so the scripts find them:
 
 ```
-cd /home/claude && for d in yb y2 mapv5 music tts games qr docs; do [ -e "$d" ] || ln -s dyson-mills-cs/$d $d; done
+cd /home/claude && for d in yb y2 y3 y4 y5 y6 mapv5 music tts games qr docs map-src.js noteams.json; do [ -e "$d" ] || ln -s dyson-mills-cs/$d $d; done
 ```
+
+Alternatively set `DMCS_ROOT=/home/claude/dyson-mills-cs/` (all scripts read it). `tools/build-all.sh` builds every year; set `SITE_URL` only when building for another site.
 
 ## Every change to the live site goes into this repository
 

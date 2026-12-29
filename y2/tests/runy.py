@@ -1,6 +1,7 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 import sys,glob,os,json,random
 from playwright.sync_api import sync_playwright
-files=sorted(glob.glob(os.environ.get("OUT","/home/claude/y2/out")+"/**/*.html",recursive=True))
+files=sorted(glob.glob(os.environ.get("OUT",_DMCS+"y2/out")+"/**/*.html",recursive=True))
 only=sys.argv[1] if len(sys.argv)>1 else ""
 files=[f for f in files if only in f and "/99-" not in f]
 shots=os.environ.get("SHOTS","")
@@ -34,7 +35,7 @@ with sync_playwright() as p:
                             except Exception as e: pass
                     pg.wait_for_timeout(1500)
                 if shots and lang=="en":
-                    pg.screenshot(path="/home/claude/y2/tests/"+os.path.basename(f).replace(".html",".png"),full_page=True)
+                    pg.screenshot(path=_DMCS+"y2/tests/"+os.path.basename(f).replace(".html",".png"),full_page=True)
                 res.append((os.path.basename(f),mode,lang,info,clicks,errs[:3]))
                 pg.close()
     b.close()

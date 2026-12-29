@@ -1,0 +1,123 @@
+{
+"paras": [
+"All lessons in this topic have three parts:",
+"At the beginning of the lesson the children wait for Teams to open and work on their typing skills.",
+"The children are led by the teacher (or the video) to progress their coding work.",
+"The end of the lesson the children reflect back on what they have done or watch the next ‘Think like a coder video’ to consolidate their coding knowledge.",
+"For the video instructions / class materials for the children go to:",
+"Teams / Class Notebook",
+"Content Library / 3. Microbit",
+"The sections that follow give video / pictorial instructions which can be shared with the children for them to watch, pause and rewatch in order to follow the instructions carefully. I would suggest they are shown repeatedly how to change between two open programs using the icons on the dock."
+],
+"tables": [
+[
+[
+"",
+"",
+"Mid- Term Plan: Computing",
+"Term: Spring 1",
+""
+],
+[
+"",
+"",
+"Unit Title: Programming with the BBC Microbit",
+""
+],
+[
+"",
+"Year 3",
+"Unit Title: Programming with the BBC Microbit",
+""
+],
+[
+"Key Themes / Vocabulary:\nI can explain what the buttons and sensors on the micro:bit do\nI can program sensors and buttons using the MakeCode editor\nI can store data with variables using the MakeCode editor\nI can design a counting device using the micro:bit\nI can program a counting device using the MakeCode editor\nI can use a counting device to record data",
+"Cross Curricular Links:\nLinks with Maths especially the x and y coordinates used in the games positioning.",
+""
+],
+[
+"Overview: Programming with the BBC Microbit\n\nThis module will look at programming as well as looking at the inputs and outputs of a piece of computer hardware."
+],
+[
+"Standards",
+"CSTA Computer Science Standards\n\nComputing Systems (Hardware & Software)\n1A-CS-03: Describe basic hardware and software problems using accurate terminology.\n1B-CS-02: Model how computer hardware and software work together as a system to accomplish tasks.\n1B-CS-03: Determine potential solutions to solve simple hardware and software problems using common troubleshooting strategies.\n\nAlgorithms & Programming\n1A-AP-11: Decompose (break down) the steps needed to solve a problem into a precise sequence of instructions.\n1B-AP-09: Create programs that use variables to store and modify data.\n1B-AP-10: Create programs that include sequences, events, loops, and conditionals.\n\nISTE Standards (Student)\nThese standards focus on the broader digital learner attributes:\n\n1.1.d (Empowered Learner): Understand fundamental concepts of how technology works, demonstrate the ability to choose and use current technologies effectively, and are adept at thoughtfully exploring emerging technologies.\n1.2.d (Digital Citizen): Take action to protect their digital privacy on devices and manage their personal data and security when online.\n\nUK National Curriculum Alignment (Key Stage 2)\nBased on the \"Year 3\" level and \"St George's\" context, these are the statutory national curriculum aims that your module covers:\n\nDesign, write and debug programs that accomplish specific goals, including controlling or simulating physical systems. (Covered by Crashy Bird and Hot Potato projects).\nUse sequence, selection, and repetition in programs. (Covered by Rock Paper Scissors and loops in Crashy Bird).\nWork with variables and various forms of input and output. (Covered by the Dice and Counting objectives).\nUse logical reasoning to explain how some simple algorithms work and to detect and correct errors in algorithms and programs. (Covered by the troubleshooting standards 1A-CS-03 and 1B-CS-03)."
+]
+],
+[
+[
+"Week /Lesson",
+"Weekly Overview"
+],
+[
+"Week 1",
+"Introduction the BBC Micro: Bit, Micro: Bit classroom and creating a simple program."
+],
+[
+"Week 2",
+"Creating our first complex program – Rockpaper Scissors"
+],
+[
+"Week 3",
+"Modifying our ‘Rockpaper scissors program’"
+],
+[
+"Week 4",
+"Creating our second program – Crashy Bird"
+],
+[
+"Week 5",
+"Create a second program Hot potato"
+]
+],
+[
+[
+"Week /Lesson",
+"Learning Goal and Success Criteria",
+"Key Questions",
+"Teaching input and learning opportunities \nIncluding lesson structure, key vocabulary and questioning",
+"Differentiation/ Universal design e.g. support, scaffolding and challenge, focus groups",
+"Resources"
+],
+[
+"1",
+"UK National Curriculum (KS2): \"Design, write and debug programs that accomplish specific goals, including controlling or simulating physical systems.\"\nCSTA Standards:\n1B-CS-02: Model how computer hardware and software work together as a system to accomplish tasks. \n1B-CS-01: Describe how internal and external parts of computing devices function to form a system.\n🌐 ISTE Standards:\n1.1.d (Empowered Learner): Understand fundamental concepts of how technology works.",
+"Starter: \"How is this Micro:bit different from the desktop computer you usually use? How is it the same?\" (Prompt for: It has a brain/processor, but no keyboard/mouse).\nMain Activity: \"If we press Button A, that is an Input. What is the Output we see?\"\nDeepening Understanding: \"Can you trace the path of information? Where does it enter the device, and where does it come out?\"  Plenary: \"If the lights didn't turn on when you pressed the button, what is the first thing you would check?\" (Simple Troubleshooting/Debugging) .",
+"Introduction the BBC Micro: Bit, Micro: Bit classroom and creating a simple program.\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nIn this session the children will be learning about the BBC Micro: Bit, its parts and what it does. Start on Teams by looking at the \n\nSections. These include an opening video about the Micro: Bit and then some questions for them to discuss as a pair / group to consider what hardware this device has.\n\nTeachers can use the image on the screen or hand out the physical micro: bits for the children to handle.\n\nAfter a few minutes stop and go through the answers together, what have the children been able to work out about the micro: bit.\n\nNow open classroom micro: bit and share a session with the children, ask the children to join the session. Demonstrate a simple piece of coding as shown in ‘connecting your micro: bit’.\n\n\nAsk the children to replicate it and then see if they can download it to their micro: bits – instructions for this are at the bottom of the same page and can be watched as a class or individually by children.\n\nIf time allows allow children to experiment with this, producing some different short bits of code and downloading it to the micro: bit to test.\n\nPlenary\n\nRecap the learning, what is the micro: bit – how do we use it. Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nChallenge them when they have completed the basic code to produce their own. Can they use their learning from code.org and Scratch to produce their own outputs on the micro: bit.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room"
+],
+[
+"2",
+"UK National Curriculum (KS2): \"Use sequence, selection, and repetition in programs.\"\nCSTA Standards:\n1B-AP-10: Create programs that include sequences, events, loops, and conditionals. (Focus on the \"If Shake\" conditional).\n1B-AP-15: Test and debug (identify and fix errors) a program.\n🌐 ISTE Standards:\n1.5.d (Computational Thinker): Understand how automation works and use algorithmic thinking to develop a sequence of steps.",
+"Starter: \"How does the Micro:bit know when to choose a picture? What event wakes it up?\" (Answer: The 'Shake' event).\nMain Activity: \"We are using a block that says 'Pick Random'. Why can't we just tell the computer to pick 'Rock' every time?\"\nDeepening Understanding: \"Why do we need an 'IF' block? What is the computer checking for?\" (Explanation of Selection: If the number is 1, then show Rock).\nPlenary: \"If I wanted to add a fourth option, like 'Dynamite,' what two things would I need to change in my code?\"",
+"Creating our first complex program – Rock paper Scissors \n\nStarter:\n\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions on Teams create the ‘Rockpaper Scissors’ game.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can be opened again next session – this can also provide evidence of the work completed by the children.\n\nPlenary\n\nRecap the learning (possibly showing off a working piece of code or two). Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The Teams notes may help some.\n\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room"
+],
+[
+"3",
+"UK National Curriculum (KS2): \"Work with variables and various forms of input and output.\"\nCSTA Standards:\n1B-AP-12: Modify, remix, or incorporate portions of an existing program into one's own work.\n1B-AP-09: Create programs that use variables to store and modify data. (e.g., storing the dice roll number).\n🌐 ISTE Standards:\n1.4.a (Innovative Designer): Know and use a deliberate design process for generating ideas... or solving authentic problems.",
+"Starter: \"Is it faster to build a new house from scratch, or renovate an old one? How does that apply to our code today?\" (Concept of Remixing/Modifying).\nMain Activity: \"We are using a Variable called 'Roll'. Why is it called a 'variable'?\" (Answer: Because the number inside it can vary or change).\nDeepening Understanding: \"If I want a dice with 10 sides instead of 6, which specific number in the code do I change?\"\nPlenary: \"What would happen if we didn't save the random number into a variable? Could we still check it?\"",
+"Updating our program\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nReopen the Micro-Bit classroom from last lesson. The children will need access to their previous code. Can you now work out how to modify this code to make your own dice game?\n\nThink this through carefully – you might need to work together and share ideas but you can build this easily with only a few small changes to your existing code.\n\nIf you finish ask the teacher if you can play a whole class dice game.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The Teams notes may help some.\n\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room"
+],
+[
+"4",
+"UK National Curriculum (KS2): \"Use logical reasoning to explain how some simple algorithms work.\" (Explaining why the bird moves when button A is pressed).\nCSTA Standards:\n1B-AP-11: Decompose (break down) problems into smaller, manageable subproblems. (Breaking the game into: Player movement, Obstacle movement, Game Over logic).\n1B-AP-10: Create programs that include loops (Game loop).\n🌐 ISTE Standards:\n1.6.b (Creative Communicator): Create original works or responsibly repurpose or remix digital resources.",
+"Starter: \"This game has a bird, a wall, and a game over screen. Which part should we build first?\" (Decomposition - breaking the problem down).\nMain Activity: \"How does the computer know exactly where the bird is? What are the two numbers (coordinates) we need?\"\nDeepening Understanding: \"Why do we need a 'Forever' loop for the obstacle moving? What would happen if we used 'On Start' instead?\"\nPlenary: \"If the bird moves too fast, what number do we need to change to slow it down?\" (Debugging/Refining).",
+"Creating our second complex program – Crashy Bird\n\nStarter:\n\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions on Teams create the ‘Crashy Bird’ game.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can be opened again next session – this can also provide evidence of the work completed by the children.\n\nChildren may complete this quickly – in this care they should be encouraged to work through the exercises to extend their understanding of this project.\n\nPlenary\n\nRecap the learning (possibly showing off a working piece of code or two). Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The Teams notes may help some.\n\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room"
+],
+[
+"5",
+"UK National Curriculum (KS2): \"Work with variables.\" (The timer is a variable that decreases).\nCSTA Standards:\n1B-AP-09: Create programs that use variables to store and modify data.\n1B-CS-03: Determine potential solutions to solve simple hardware and software problems. (Troubleshooting why the timer didn't start).\n🌐 ISTE Standards:\n1.7.c (Global Collaborator): Contribute constructively to project teams. (If done in pairs).",
+"Starter: \"In a real game of Hot Potato, how do you know when you are 'out'? How can we teach the Micro:bit to do that?\"\n\nMain Activity: \"We have a variable called 'Timer'. What math are we doing to that variable every second?\" (Answer: Subtraction / Decrease by 1).\n\nDeepening Understanding: \"What is the 'condition' that ends the game? (Answer: If Timer = 0).\"\n\n\nPlenary: \"Did your game work exactly as you expected? If not, was the problem with the Hardware (the speaker/clips) or the Software (the code)?\".",
+"Create a second program Watch (complex) or Music (requires headphones and crocodile clips) \n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions on Teams ask the children to try building the ‘Hot Potato’ game ready to play with this friends.\n\n\nThey should build it exactly as on the instructions before trying to play the game. They can then go back and modify the game to make it more challenging. The link at the top of the section takes them to the Micro:Bit video which shows how to play this.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can provide evidence of the work completed by the children.\n\n\nPlenary\n\nRecap the learning over the last three lessons. Ask the children to reflect on it and what they have learnt. What do they think the micro: bit could be used for in school or their home.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The Teams notes may help some.\n\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room\n\nCrocodile clips and cables from the Science cupboard."
+]
+]
+]
+}

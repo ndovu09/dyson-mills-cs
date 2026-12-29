@@ -1,0 +1,53 @@
+{
+ "overview": [],
+ "lessons": [
+  {
+   "label": "Lesson 1 LG:",
+   "goal": "Lesson 1\nLG: To understand what data is and how spreadsheets organise information.\nSuccess Criteria:\n• Identify rows, columns and cells\n• Enter labels and numbers accurately",
+   "teach": "Lessons on class notebook\n\nStarter: Introduce the Domesday Book and discuss why William the Conqueror collected data.\nMain: What is a spreadsheet? \nWhat are they used for? \nWhat can they do? \nShow the children how to move around a spreadsheet and how to enter numbers and text labels.  \nAsk the class to identify the contents of particular cells. \nAsk the children to produce a table showing the data as on page 2 of worksheet \nCell\tNumber to type in \nD7\t2 \nG15\t16 \nA22\t7 \nT55\t32 \nB24\t22 \nAsk children to format the data in the table. \n \n\nTeacher models spreadsheet layout and demonstrates entering labels and numbers. Pupils identify specific cells.\nPlenary: Discuss how spreadsheets organise information more effectively than handwritten tables.",
+   "ud": "Scaffolded spreadsheet template and visual guides provided.\nChallenge: Add an extra column (e.g. tax owed) and apply formatting.",
+   "res": "Resources: Excel / Google Sheets, Domesday Book images",
+   "kq": ""
+  },
+  {
+   "label": "Lesson 2 LG:",
+   "goal": "Lesson 2\nLG: To format and structure data clearly.\nSuccess Criteria:\n• Format headings and data cells\n• Use colour, borders and alignment appropriately",
+   "teach": "Lessons on class notebook\n\nStarter: Recap the feudal hierarchy and discuss how importance could be shown visually.\nMain: Demonstrate formatting tools such as bold text, shading and borders.\nPlenary: Pupils explain how their formatting helps the reader understand the data.",
+   "ud": "Colour keys and checklists provided.\nChallenge: Use conditional formatting to highlight hierarchy.",
+   "res": "Resources: Excel / Google Sheets, feudal system reference",
+   "kq": ""
+  },
+  {
+   "label": "Lesson 3 LG:",
+   "goal": "Lesson 3\nLG: To use formulas to calculate totals.\nSuccess Criteria:\n• Write a SUM formula\n• Use cell references correctly",
+   "teach": "Starter: Mental maths recap and introduction to formulas (equals sign first).\nMain: Teacher models SUM formulas using Domesday data.\nPlenary: Discuss how spreadsheets automatically recalculate results.",
+   "ud": "Formula prompts and guided support available.\nChallenge: Apply a tax rate and explain how changes affect totals.",
+   "res": "Excel / Google Sheets, formula prompt cards",
+   "kq": ""
+  },
+  {
+   "label": "Lesson 4 LG:",
+   "goal": "Lesson 4\nLG: To sort data and present information using charts.\nSuccess Criteria:\n• Sort data accurately\n• Create and label a chart",
+   "teach": "Starter: Ask which medieval village appears richest.\nMain: Demonstrate sorting data and creating a bar or column chart.\nPlenary: Pupils interpret what their chart shows.",
+   "ud": "Chart checklist and choice of chart type.\nChallenge: Create two charts and justify which is clearer.",
+   "res": "Excel / Google Sheets, example charts",
+   "kq": ""
+  },
+  {
+   "label": "Lesson 5 LG:",
+   "goal": "Lesson 5\nLG: To classify data and calculate averages.\nSuccess Criteria:\n• Group data logically\n• Use the AVERAGE function",
+   "teach": "Starter: Recap animal classification groups.\nMain: Model use of the AVERAGE function.\nPlenary: Discuss patterns found in the data.",
+   "ud": "Reduced datasets and visual supports provided.\nChallenge: Create a pie chart and justify its use.",
+   "res": "Excel / Google Sheets, animal data cards",
+   "kq": ""
+  },
+  {
+   "label": "Lesson 6 LG:",
+   "goal": "Lesson 6\nLG: To design and present a data investigation.\nSuccess Criteria:\n• Organise data independently\n• Use formulas and charts appropriately",
+   "teach": "Starter: Recap key spreadsheet skills learned in the unit.\nMain: Explain investigation options and expectations.\nPlenary: Pupils share findings and reflect on learning.",
+   "ud": "Choice of topic and planning template.\nChallenge: Evaluate the reliability of data used.",
+   "res": "Excel / Google Sheets, investigation planning template",
+   "kq": ""
+  }
+ ]
+}

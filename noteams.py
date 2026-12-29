@@ -1,3 +1,4 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 # Remove Microsoft Teams from pupil pages, teacher notes and planning (28 Dec 2026).
 # Pairs are applied in order, as plain substring replacements, to source files and to the live pages.
 import json
@@ -142,5 +143,5 @@ P=[
 ("typingclub.com","the typing app (ndovu.org.uk/type)"),
 ("https://dyson-fereday.ovh/type/","https://ndovu.org.uk/type/"),
 ]
-json.dump(P,open('/home/claude/noteams.json','w'),ensure_ascii=False)
+json.dump(P,open(_DMCS+'noteams.json','w'),ensure_ascii=False)
 print(len(P))

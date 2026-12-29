@@ -1,0 +1,158 @@
+{
+"paras": [
+"All lessons in this topic have three parts:",
+"At the beginning of the lesson the children wait for Teams to open and work on their typing skills.",
+"The children are led by the teacher or the Teams instructions to progress their coding work.",
+"The end of the lesson the children reflect back on what they have done or watch the next ‘Think like a coder video’ to consolidate their coding knowledge.",
+"For the video instructions / class materials for the children go to:",
+"Teams / Class Notebook",
+"Content Library / 4. Python",
+"The sections that follow give video / pictorial instructions which can be shared with the children for them to watch, pause and rewatch in order to follow the instructions carefully. I would suggest they are shown repeatedly how to change between two open programs using the icons on the dock."
+],
+"tables": [
+[
+[
+"",
+"Year 6",
+"Mid- Term Plan: Computing",
+"Term: Summer",
+""
+],
+[
+"Unit Title: Coding in Python"
+],
+[
+"Key Themes / Vocabulary:\nThis topic will run through the basics of coding in Python, starting with the basics it will take the children into creating modules and their own working programs.",
+"Cross Curricular Links:\nPython has strong links with maths and algebra."
+],
+[
+"Overview: This module will run through how to code in Python, use of the interactive and non-interactive window and lead onto children creating their own detailed programs with user interaction."
+],
+[
+"Computing KPIs:",
+"Programming\nP6.1 I can plan a program by decomposing the problem / idea into parts and solving them separately\nP6.2 I can use more than one variable within a program\nP6.3 I can adapt / write a program for a specific person or group\nP6.4 I can evaluate the effectiveness of my program and debug if required",
+"•\tdesign, use and evaluate computational abstractions that model the state and behaviour of real-world problems and physical systems \n•\tuse two or more programming languages, at least one of which is textual, to solve a variety of computational problems; make appropriate use of data structures [for \n•\texample, lists, tables or arrays]; design and develop modular programs that use procedures or functions \n•\tunderstand simple Boolean logic [for example, AND, OR and NOT] and some of its uses in circuits and programming; understand how numbers can be represented in binary, and be able to carry out simple operations on binary numbers [for example, \nbinary addition, and conversion between binary and decimal]"
+]
+],
+[
+[
+"Empowered Learner",
+"Digital Citizen",
+"Knowledge Constructor",
+"Innovative Designer",
+"Computational Thinker",
+"Creative Communicator",
+"Global Collaborator"
+],
+[
+"Week /Lesson",
+"Weekly Overview"
+],
+[
+"Session 1",
+"Basics: Basic Python Code\nBasics: Using the 'non-interactive window'"
+],
+[
+"Session 2",
+"Basics: Functions and escape sequences\nBasics: Loops"
+],
+[
+"Session 3",
+"Basics: Variables and comments"
+],
+[
+"Session 4",
+"Basics: Inputs"
+],
+[
+"Session 5",
+"Selection and Magic 8 Ball"
+],
+[
+"Session 6",
+"The Big Adventure"
+],
+[
+"Session 7",
+"The Big Adventure"
+],
+[
+"Session 8",
+"The Big Adventure"
+],
+[
+"Session 9",
+"Functions"
+],
+[
+"Session 10",
+"How strong is your password"
+]
+],
+[
+[
+"Week /Lesson",
+"Learning Goal and Success Criteria",
+"Teaching input and learning opportunities \nIncluding lesson structure, key vocabulary and questioning",
+"Differentiation/ Universal design e.g. support, scaffolding and challenge, focus groups",
+"Resources"
+],
+[
+"1",
+"P6.1 I can plan a program by decomposing the problem / idea into parts and solving them separately\nP6.2 I can use more \n\nSC\n\nI can produce basic maths operations on Python.\n\nI can create a simple ‘print’ function on python.\n\nI can understand the difference between the ‘interactive’ and ‘non-interactive’ windows.",
+"Basics: Basic Python Code \nBasics: Using the 'non-interactive window'\n\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\n\nIn this session you will introduce Python to the children (or recap if they did it in year 5), the first section looks at basic maths operations in the ‘interactive’ window and the second section looks at basic functions including ‘print’ in the ‘non-interactive’ window. Use the videos to support and allow the children lots of time to play around with the elements in section 1 and 2 as they will be key elements for all the coding this term.\n\n\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+],
+[
+"2",
+"P6.1 I can plan a program by decomposing the problem / idea into parts and solving them separately.\n\nSC\n\nI can produce text on the screen which makes use of basic escape characters.\n\nI can use a simple variables as part of a while loop\n\nI can produce a working while loop which repeats and stops at the correct point.",
+"Basics: Functions and escape sequences\nBasics: Loops\n\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\n\nIn this lesson children will be looking at section 3 and 4. The first one looks at basic functions in Python including print but adds in escape characters which allow us to add normal formatting to our work. Use the example given (with or without the mistake in the joke shown in the video!) the children could try multiple versions of this with their own jokes to allow greater practice and understanding of this.\n\nWhen they seem comfortable with this move onto section 4 loops, this looks at ‘while’ loops which is one of the easiest type of loops – it also makes use of a variable which the while loop changes as the program runs. This is a good start to variables but we will be doing more on this in the following lesson. \n\nThey can practice by making loops of their own which show counting or repeating of words or numbers.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+],
+[
+"3",
+"P6.2 I can use more than one variable within a program\n\nSC \n\nI can create simple variables in my program\n\nI can use the variables I make within a maths equation.\n\nI can use different variables to solve simple problems.",
+"Basics: Variables and comments\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nThe focus this lesson is on variables and comments. Children should use the example to create a variable for sweets and another for children and then use it to complete a maths equation. The comments are key in helping the children leave instructions for themselves or whoever is trying to work on their code.\n\nIf they complete this they can first try the 7 exercises on the w3schools link which test their understanding of variables and after they can try and use variables and comments to work out how many winter tyres (wintertyres or winter_tyres or tyres) each teacher in the primary school will need to buy this winter.\n\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+],
+[
+"4",
+"P6.1 I can plan a program by decomposing the problem / idea into parts and solving them separately\n\nSC\n\nI can use inputs to add a range of data to variables.\nI can create my own inputs and print a result from those inputs.\nI can consider which inputs might be useful in my programming.",
+"Basics: Inputs\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nIn this section the children will be creating inputs to add values to variables – each time they run the code the user will be asked to input data leading to differing values for the variable.\nChildren should start by watching the video and using the example code to produce a working example. \nThey should then work on expanding this code by creating their own inputs and variables to produce a range of interesting questions which can be used to print differing results when their coding is run.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+],
+[
+"5",
+"P6.3 I can adapt / write a program for a specific person or group\n\nSC \n\nI can use if and elif statements to make choices in coding\n\nI can use create a working program which runs properly.\n\nI can customise my program to fit a different scenario or group of people.",
+"Selection and Magic 8 Ball\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\n\nThis lesson focuses on two elements. The first is the use of selection to make a choice, this involves explaining about if and elif statements – this is covered in the attached video.\nThe second part involves the children making their own version of the ‘magic8ball’ using the concept of selection. \nChildren should focus on making it work first and then look at how they can modify it to make extra or different choices. \n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+],
+[
+"6, 7 and 8",
+"P6.1 I can plan a program by decomposing the problem / idea into parts and solving them separately\n\nSC\nI can use variables and inputs to make choices in my program\nI can use use selection to produce a range of different outputs dependent on the users choices.\nI can use the indentation structure to continue to develop and enhance my program",
+"The Big Adventure\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nUse the video and example in the Teams / OneNote to show how to make a simple text adventure. I’ve allocated three lessons for the children to start this and continue to develop it.\nThe intention is that they use this to showcase all their learning so far – they need to use input for names and choice, selection to make different outcomes and they should be able to use loops and comments to explain and keep their coding short.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+],
+[
+"9",
+"P6.3 I can adapt / write a program for a specific person or group\n\nSC\n\nTo understand what a function is and how it’s used in programming.\n\nTo use and create our own functions\n\nTo use our own functions within a larger program.",
+"Functions\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nThis lesson will recap what a function is and then work on getting pupils to use and adapt functions to overcome problems.\n\nThe key element here is indenting to so things only run when the function is called.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+],
+[
+"10",
+"P6.3 I can adapt / write a program for a specific person or group\n\nSC\n\nI can use basic programming skills to make a simple program.\n\nI can create a program which uses the random module to produce unique references.\n\nI can adapt the program to produce the type of code I need.",
+"How strong is your password\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\n\nThis task will focus on using Python and the ‘random’ module to produce a childs password. The extension works on this but produces multiple characters at the same time.\n\nChildren should focus on using this to produce their own high security password.  If rapid progress is made this lesson could also be used to look at one of the next few sections including MyEtchASketch which is a more complex computing lesson.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"ICT room / Python / IDLE / Word to save evidence of success"
+]
+]
+]
+}

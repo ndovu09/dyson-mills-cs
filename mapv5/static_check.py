@@ -1,8 +1,9 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox"])
     for lang in ["en","fr","de","lb"]:
-        raw=open(f"/home/claude/mapv5/out/curriculum-map-static-{lang}.html",encoding="utf-8").read()
+        raw=open(f"{_DMCS}mapv5/out/curriculum-map-static-{lang}.html",encoding="utf-8").read()
         mang=''.join(c if ord(c)<128 else '&#%d;'%ord(c) for c in raw)
         for name,body in [("raw",raw),("wp",mang)]:
             pg=b.new_page(viewport={"width":390,"height":844})

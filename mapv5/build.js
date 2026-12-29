@@ -1,7 +1,7 @@
 /* Build map-src v5 (Years 2-6) from map-src.js (v4) and the new year data. */
 const fs=require("fs");
 const D=require("./data.js");const SH=D.SH;
-let s=fs.readFileSync("/home/claude/map-src.js","utf8");
+let s=fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"map-src.js","utf8");
 const W=(en,fr,de,lb)=>[en,fr,de,lb];
 const J=x=>JSON.stringify(x);
 function rep(a,b){if(s.split(a).length!==2)throw new Error("not unique: "+a.slice(0,60)+" ("+(s.split(a).length-1)+")");s=s.replace(a,()=>b);}
@@ -62,10 +62,10 @@ rep('var opts=[["all",t(UI.all)],["3","Year 3"]','var opts=[["all",t(UI.all)],["
 rep("<a href=\"'+B+'category/year'+u.y+'/\">'+esc(fill(t(UI.yearPosts),{n:u.y}))+\"</a></div>\"","<a href=\"'+B+(u.y===2?\"year-2-computing/\":\"year-\"+u.y+\"-computing-hub/\")+'\">'+esc(fill(t(UI.hubLink),{n:u.y}))+\"</a></div>\"");
 rep("  if(u.plan)links.push('<a href=\"'+u.plan+'\">'+esc(t(UI.plan))+\"</a>\");","  if(u.plan)links.push('<a href=\"'+u.plan+'\">'+esc(t(UI.plan))+\"</a>\");\n  if(u.as)links.push('<a href=\"'+u.as+'\">'+esc(t(UI.assessLink))+\"</a>\");");
 rep('t(CSTA[c]),en?"":CSTA[c][0],"C:"+c);','t(CSTA[c]),CSTA_SUM[c]?"":(en?"":CSTA[c][0]),"C:"+c).replace("</div><div class=\\"ll","</div>"+(CSTA_SUM[c]?\'<div class="off">\'+esc(t(UI.cstaSum))+"</div>":"")+"<div class=\\"ll");');
-fs.writeFileSync("/home/claude/mapv5/map-src-v5.js",s);
+fs.writeFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"mapv5/map-src-v5.js",s);
 new Function(s.replace(/^\s*\(function\(\)\{/,"(function(){return;"));
 console.log("ok",s.length);
 /* ---- KS1 draft source (appended step) ---- */
-s=fs.readFileSync("/home/claude/mapv5/map-src-v5.js","utf8");
+s=fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"mapv5/map-src-v5.js","utf8");
 rep('{h:"Consultation: Education for all','{h:"Draft national curriculum in England: computing, key stage 1",u:"https://nationalcurriculum.uk/subjects/computing/by-keystage/ks1",d:'+J(W("Prototype digital curriculum published with the same consultation; used for the Year 2 statements (codes 1-DL1 … 1-AI6 are this page’s own).","Curriculum numérique prototype publié avec la même consultation ; utilisé pour les objectifs de la Year 2 (les codes 1-DL1 … 1-AI6 sont propres à cette page).","Digitaler Prototyp-Lehrplan, mit derselben Konsultation veröffentlicht; verwendet für die Ziele in Year 2 (die Codes 1-DL1 … 1-AI6 gelten nur auf dieser Seite).","Digitale Prototyp-Curriculum, mat der selwechter Konsultatioun publizéiert; fir d'Ziler vum Year 2 benotzt (d'Codë 1-DL1 … 1-AI6 gëllen nëmmen op dëser Säit)."))+'},\n{h:"Consultation: Education for all');
-fs.writeFileSync("/home/claude/mapv5/map-src-v5.js",s);console.log("src ok");
+fs.writeFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"mapv5/map-src-v5.js",s);console.log("src ok");

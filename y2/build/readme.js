@@ -1,5 +1,5 @@
 const fs=require("fs");
-const p=JSON.parse(fs.readFileSync("/home/claude/y2/out/pages.json"));
+const p=JSON.parse(fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"y2/out/pages.json"));
 const nPost=p.filter(x=>x.type==="post").length;
 let t=`YEAR 2 COMPUTING: WEB PAGES, ASSESSMENTS AND TEACHER PLANNING
 Dyson-Mills Computer Science, ndovu.org.uk/cs. Built 8 December 2026.

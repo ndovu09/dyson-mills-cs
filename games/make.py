@@ -1,5 +1,7 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 import base64,sys,glob,os,subprocess
-D='/home/claude/games/'
+D=_DMCS+'games/'
+os.makedirs(D+'out',exist_ok=True)
 core=open(D+'core.js',encoding='utf-8').read()
 for f in sorted(glob.glob(D+'g_*.js')):
     gid=os.path.basename(f)[2:-3]

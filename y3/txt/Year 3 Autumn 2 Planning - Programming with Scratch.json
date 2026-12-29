@@ -1,0 +1,145 @@
+{
+"paras": [
+"All lessons in this topic have three parts:",
+"At the beginning of the lesson the children wait for Teams to open and work on their typing skills.",
+"The children are led by the teacher (or the video) to progress their coding work.",
+"The end of the lesson the children reflect back on what they have done or watch the next ‘Think like a coder video’ to consolidate their coding knowledge.",
+"To access videos in this module there are two areas in Teams:",
+"For the video instructions for the children go to:",
+"Teams / Class Notebook",
+"Content Library / 2. Scratch",
+"The sections that follow give video instructions which can be shared with the children for them to watch, pause and rewatch in order to follow the instructions carefully.",
+"The ‘Think like a coder’ videos can be found in the teacher section and will need to be shown the pupils on the main screen."
+],
+"tables": [
+[
+[
+"",
+"Year 3",
+"Mid- Term Plan: Computing",
+"Term: Autumn 2",
+""
+],
+[
+"",
+"Year 3",
+"Unit Title: Programming with Scratch",
+""
+],
+[
+"Key Themes / Vocabulary:\nLearning how to draw on a computer, learning how to install basic software, key programming vocabulary – loops, variables, sprites, backgrounds, events",
+"Cross Curricular Links:\nMaths / Humanities – links with coordinates and use of x and y axis.\nArt – drawing skills on a digital devices.",
+""
+],
+[
+"Overview: Programming with Scratch\nChildren will learn to install software, save and open programs correctly, use paint tools to paint – flip and rotate images. The children will then use to learn key programming elements with Scratch to make a working maze game using the coding blocks in Scratch."
+],
+[
+"Standards:\n\nCSTA K-12 Computer Science Standards (Level 1B: Ages 8-11)\n1B-CS-02: Model how computer hardware and software work together as a system to accomplish tasks.\nUsed in Lesson 4 (Hardware vs. Software).\n1B-AP-09: Create programs that use variables to store and modify data.\nUsed in Lesson 3 (Scoring/Lives).\n1B-AP-10: Create programs that include sequences, events, loops, and conditionals.\nUsed in Lesson 2 (Movement).\n1B-AP-11: Decompose (break down) problems into smaller, manageable subproblems to facilitate the program development process.\nUsed in Lesson 5 (Decomposition/Extension).\n1B-AP-15: Test and debug (identify and fix errors) a program or algorithm to ensure it runs as intended.\nUsed in Lesson 6 (Evaluation/Debugging).\n2. ISTE Standards for Students\n1.4.a (Innovative Designer): Know and use a deliberate design process for generating ideas, testing theories, creating innovative artifacts or solving authentic problems.\nUsed in Lesson 1 (Sprite Design).\n1.5.c (Computational Thinker): Break problems into component parts, extract key information, and develop descriptive models to understand complex systems or facilitate problem-solving.\nUsed in Lesson 5 (Planning improvements).\n3. UK National Curriculum (Computing - Key Stage 2)\nDesign, write and debug programs that accomplish specific goals, including controlling or simulating physical systems.\nUsed in Lesson 1 and Lesson 6.\nUse sequence, selection, and repetition in programs; work with variables and various forms of input and output.\nUsed in Lesson 2 (Sequence) and Lesson 3 (Selection/Variables).\nUse logical reasoning to explain how some simple algorithms work and to detect and correct errors in algorithms and programs.\nUsed in Lesson 6 (Debugging).\nSolve problems by decomposing them into smaller parts.\nUsed in Lesson 5."
+]
+],
+[
+[
+"Empowered Learner",
+"Digital Citizen",
+"Knowledge Constructor",
+"Innovative Designer",
+"Computational Thinker",
+"Creative Communicator",
+"Global Collaborator"
+]
+],
+[
+[
+"Week /Lesson",
+"Weekly Overview"
+],
+[
+"Week 1",
+"Introduction to Scratch and how to install it – creation of their first sprite and how to save the game to OneDrive."
+],
+[
+"Week 2",
+"Creating a background and adding movement to the sprite."
+],
+[
+"Week 3",
+"Teaching the sprite to sense objects and adding lives / creating a finishing point."
+],
+[
+"Week 4",
+"Introducing hardware and software and using it to add obstacles in the maze."
+],
+[
+"Week 5",
+"Improving and personalising the game – what can you do to your maze to improve it and take it further."
+],
+[
+"Week 6",
+"Comparing games. Allowing children to try each others games – ask them to evaluate them. They can also upload their work to http://drscratch.org/ to get a score on their coding."
+],
+[
+"Week 7",
+""
+]
+],
+[
+[
+"Week /Lesson",
+"Learning Goal and Success Criteria",
+"Key questions",
+"Teaching input and learning opportunities \nIncluding lesson structure, key vocabulary and questioning",
+"Differentiation/ Universal design e.g. support, scaffolding and challenge, focus groups",
+"Resources"
+],
+[
+"1",
+"ISTE 1.4.a: Design process. \n\n\nUK KS2: Design programs that accomplish specific goals.",
+"* \"Before you touch the mouse, can you draw your hero on paper?\" \n\n\n* \"What is an algorithm? (A plan/set of instructions).\" \n\n\n* \"Where is your work saved? Is it on this computer or a network?\"",
+"Installing Scratch and Creating a Sprite.\nStarter:\nBegin the session with children logging in and continuing their work on ndovu.org.uk/type a large focus on using their fingers correctly. If they need encouragement they can watch some of the ‘Das Keyboard 2010 Championships’ https://youtu.be/m9EXEpjSDEw?si=Hr5u8XgffoPN6yJy encourage the children to look at the fingers and how rarely the typists look at their fingers.\n\nMain:\nThis lesson we will start by explaining that the children will be working on a Maze game using Scratch. This will involve programming and problem solving skills. The children will follow the first two videos in Teams / Class Notebook / 2. Scratch which show how to install Scratch and secondly how to make a sprite. (Teachers can explain individually or show the first video to the class as a whole, for later videos the teacher can choose between showing to the class – explaining themselves or allowing the children to watch through teams individually which releases them to support pupils in need or help)\n\nPlenary\nThe end of the lesson can be used to showcase a success or challenge faced by a pupil in the class. Use the board control software to share the pupils screen with the board and either explain on their behalf or ideally allow them to talk through what they did. This may be a clever piece of art work, a nice design on the maze or just something they want to work through with the class.",
+"LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support LA but be aware HA may change, this lesson a lot of it is computer art which many of the HA computing users will find hard.\nHA can also be pushed onto the next set of instructions as when the maze is completed and programmed there is a lot of room for further extension.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Scratch software (Teams / Files / Scratch)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Teams / Class Notebook / Content Library / 2.Scratch)\n\nICT Room"
+],
+[
+"2",
+"CSTA 1B-AP-10: Create programs that include sequences, events.... \n\n\nUK KS2: Use sequence... in programs.\n.",
+"* \"If I press the 'Right Arrow' key, what instruction should the computer follow?\" \n\n\n* \"Why does the sprite need to know where 'X' and 'Y' start?\" \n\n\n* \"What happens if we put the 'Move' block before the 'Turn' block?\"",
+"Creating a background and adding movement to the sprite.\nStarter:\nBegin the session with children logging in and continuing their work on ndovu.org.uk/type a large focus on using their fingers correctly. \n\nMain:\nThis lesson we create the background and add movement to our character using the third and fourth videos in Teams / Class Notebook / 2. Scratch – some children may be further on and its okay for them to continue to be ahead as there is scope for extension of the game at later stages.\nWith the movement take care that the children are programming the sprite and not the background, this is covered in the video but is likely the biggest issue in their programming.\n\nPlenary\nThe end of the lesson can be used to showcase a success or challenge faced by a pupil in the class. Perhaps good examples of a maze could be shown and how the sprite moves through it.",
+"LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support .\nHA can also be pushed onto the next set of instructions – starting to add sensing to their sprite..\n\nChallenge\nFocus on quality of work, supporting others.",
+"Scratch software (Teams / Files / Scratch)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Teams / Class Notebook / Content Library / 2.Scratch)\n\nICT Room"
+],
+[
+"3",
+"CSTA 1B-AP-09: Create programs that use variables. \n\n\nUK KS2: Use selection... and variables.",
+"* \"If the sprite touches the black line, what should happen?\" (Prediction) \n\n\n* \"Why do we call 'Lives' a variable? Does the number stay the same or change?\" \n\n\n* \"Can you read your code out loud like a sentence? 'If touching colour... then...'\"",
+"Teaching the sprite to sense objects and adding lives / creating a finishing point.\nStarter:\nBegin the session with children logging in and continuing their work on ndovu.org.uk/type a large focus on using their fingers correctly.\n\nMain:\nThis lesson we will be adding sensing and lives to our sprite. This will involve programming and problem solving skills. The children will follow the fifth and sixth videos in Teams / Class Notebook / 2. Scratch – this involves creating a variable for the first time – emphasis should be put on what a variable is – in this case ‘lives’ is a variable because the remaining number of lives can change – reducing each time they touch the edge of the maze.\n\nPlenary\nThis could be a good change to show case childrens work – in particular showing any examples of work where children have struggled and overcome – it may help other children avoid the same issues.",
+"LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support .\nHA can also be pushed onto the next set of instructions as when the maze is completed and programmed there is a lot of room for further extension.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Scratch software (Teams / Files / Scratch)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Teams / Class Notebook / Content Library / 2.Scratch)\n\nICT Room"
+],
+[
+"4",
+"CSTA 1B-CS-02: Model how hardware and software work together. \n\n\nUK KS2: Controlling or simulating physical systems.",
+"* \"When you press the spacebar (Hardware), how does the Sprite (Software) know what to do?\" \n\n\n* \"Is your obstacle 'passive' (just sits there) or 'active' (moving)?\" \n\n\n* \"How is an obstacle different from a wall in our code?\"",
+"Introducing hardware and software and using it to add obstacles in the maze.\nStarter:\nBegin the session with children logging in and continuing their work on ndovu.org.uk/type a large focus on using their fingers correctly.\n\nMain:\nStart the main section of the lesson watching the hardware and software video together – can the children explain what hardware is and what software is? They can look through this again later if they need a reminder.\nThey will then be using this knowledge to add obstacles into their maze using the final video – these should not only follow the scratch rules but also demonstrate their understanding of hardware and software.\n\nPlenary\nIf anyone has completed the basic maze now might be a good time to share it? Did it work – are there any elements which need to be extended?",
+"LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support LA .\nHA can also be pushed onto the next set of instructions as when the maze is completed and programmed there is a lot of room for further extension.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Scratch software (Teams / Files / Scratch)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Teams / Class Notebook / Content Library / 2.Scratch)\n\nICT Room"
+],
+[
+"5",
+"CSTA 1B-AP-11: Decompose problems into smaller... subproblems. \n\n\nISTE 1.5.c: Break problems into component parts.",
+"* \"You want to add a speed boost? What 3 blocks might you need for that?\" (Decomposition) \n\n\n* \"If you change the speed, do you need to change anything else?\" \n\n\n* \"How does breaking the problem down help us solve it?\"",
+"Improving and personalising the game – what can you do to your maze to improve it and take it further.\nStarter:\nBegin the session with children logging in and continuing their work on ndovu.org.uk/type a large focus on using their fingers correctly.\n\nMain:\nFor many children they will need this lesson to complete the instructions covered in the videos – for those who have completed it now is a good time to extend their game? Can they add a second player? Can you add extra obstacles? What else could they do to make their game even more interesting?\n\nPlenary\nShare progress – if any of the class have started to add their own elements now might be a good chance to share them with the class.",
+"LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support .\nHA can also be pushed onto the next set of instructions as when the maze is completed and programmed there is a lot of room for further extension.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Scratch software (Teams / Files / Scratch)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Teams / Class Notebook / Content Library / 2.Scratch)\n\nICT Room"
+],
+[
+"6",
+"CSTA 1B-AP-15: Test and debug... to ensure it runs as intended. \n\n\nUK KS2: Detect and correct errors.",
+"* \"Did the game do exactly what the code told it to do? Or did it do what you wanted it to do?\" (Logic)\n\n\n* \"How can we make this game easier or harder for the player?\"\n\n\n* \"What was the hardest bug you fixed today?\"",
+"Comparing games.\nStarter:\nBegin the session with children logging in and continuing their work on ndovu.org.uk/type a large focus on using their fingers correctly.\n\nMain:\nThis lesson can be used to mark the projects. Give children a few minutes to finish off the projects and then use the link in Teams to upload the projects to ‘Dr. Scratch’ it will then mark them on the use of key programming concepts which they should share with you. They could then look back at their project and see if there are any of those elements they can fix – for instance sprites which are missing names.\nDr. Scratch doesn’t take into effort or creativity so its worth pointing that out to the children first – it only checks their main elements are properly used.\nUse the remainder of the lesson to let children play each others games and offer supportive feedback, this will give the children a much better set of personalised feedback and allow children to see what is possible.\n\nPlenary\nThe end of the lesson ask children to reflect on their project and this piece of work – how did it go? What would you have done differently? What could the teachers do differently to support you further next time. (I’d appreciate any feedback you get sent to me at james.dyson@st-georges.lu there is no formal method for this I think class discussion is likely to be the best and most open method).",
+"LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support LA.\nHA can also be pushed onto the next set of instructions as when the maze is completed and programmed there is a lot of room for further extension.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Scratch software (Teams / Files / Scratch)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Teams / Class Notebook / Content Library / 2.Scratch)\n\nICT Room"
+]
+]
+]
+}

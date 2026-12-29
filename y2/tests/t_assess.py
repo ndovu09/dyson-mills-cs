@@ -1,8 +1,9 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 import sys,glob
-sys.path.insert(0,"/home/claude/y2/tests")
+sys.path.insert(0,_DMCS+"y2/tests")
 from widget import load
 from playwright.sync_api import sync_playwright
-f=glob.glob("/home/claude/y2/out/6-*/*assessment.html")[0]
+f=glob.glob(_DMCS+"y2/out/6-*/*assessment.html")[0]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox"])
     for w in (1024,380):

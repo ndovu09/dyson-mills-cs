@@ -1,5 +1,6 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 import sys,glob
-sys.path.insert(0,"/home/claude/y2/tests")
+sys.path.insert(0,_DMCS+"y2/tests")
 from widget import load
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
@@ -15,7 +16,7 @@ with sync_playwright() as p:
     cbs[7].check();cbs[8].check()
     pg.wait_for_timeout(200)
     print("slide end:",a.query_selector(".cans").inner_text().count("✓"),"of 7 | fb:",a.query_selector(".fb").inner_text(),errs)
-    a.screenshot(path="/home/claude/y2/tests/act_slide.png");pg.close()
+    a.screenshot(path=_DMCS+"y2/tests/act_slide.png");pg.close()
     # Y5 kiosk fix
     f=glob.glob("/tmp/t5/**/*1-2-11-making*.html",recursive=True)[0];pg,errs=load(b,f)
     a=pg.query_selector_all(".act")[0]
@@ -37,7 +38,7 @@ with sync_playwright() as p:
     on=pg.evaluate("document.querySelectorAll('.act .mbscreen .led.on').length")
     r[0].fill("20");r[1].fill("200");pg.wait_for_timeout(2300)
     print("if goals:",a.query_selector(".cans").inner_text().replace("\n"," | "),"| fb:",a.query_selector(".fb").inner_text(),"| leds on when triggered:",on,errs)
-    a.screenshot(path="/home/claude/y2/tests/act_mbif.png");pg.close()
+    a.screenshot(path=_DMCS+"y2/tests/act_mbif.png");pg.close()
     # Y6 logger
     f=glob.glob("/tmp/t6/**/*1-2-9-live*.html",recursive=True)[0];pg,errs=load(b,f)
     a=pg.query_selector_all(".act")[0]
@@ -49,7 +50,7 @@ with sync_playwright() as p:
     for v in ["50","200","20","240","100","10"]:
         a.query_selector_all("input[type=range]")[1].fill(v);pg.wait_for_timeout(1050)
     print("log goals:",a.query_selector(".cans").inner_text().replace("\n"," | "),"| fb:",a.query_selector(".fb").inner_text(),errs)
-    a.screenshot(path="/home/claude/y2/tests/act_mblog.png");pg.close()
+    a.screenshot(path=_DMCS+"y2/tests/act_mblog.png");pg.close()
     # Y6 radio
     f=glob.glob("/tmp/t6/**/*1-2-10-radio*.html",recursive=True)[0];pg,errs=load(b,f)
     a=pg.query_selector_all(".act")[0]
@@ -64,5 +65,5 @@ with sync_playwright() as p:
     on=pg.evaluate("document.querySelectorAll('.act .mbpart .led.on').length")
     a.query_selector(".mbbtn:has-text('B')").click();pg.wait_for_timeout(900)
     print("radio goals:",a.query_selector(".cans").inner_text().replace("\n"," | "),"| fb:",a.query_selector(".fb").inner_text(),"| partner leds:",on,errs)
-    a.screenshot(path="/home/claude/y2/tests/act_mbradio.png");pg.close()
+    a.screenshot(path=_DMCS+"y2/tests/act_mbradio.png");pg.close()
     b.close()

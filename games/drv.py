@@ -1,3 +1,4 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 from playwright.sync_api import sync_playwright
 import sys
 B=None;P=None
@@ -5,7 +6,7 @@ def page(gid,lang='en',w=1000):
     global B,P
     if B is None:
         P=sync_playwright().start();B=P.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox"])
-    blk=open('/home/claude/games/out/'+gid+'.html').read()
+    blk=open(_DMCS+'games/out/'+gid+'.html').read()
     html='<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;font-family:Arial"><div style="padding:8px">'+blk+'</div></body></html>'
     pg=B.new_page(viewport={"width":w,"height":900})
     pg.route("**/*",lambda r: r.fulfill(body=html,content_type="text/html") if '/cs/gtest/' in r.request.url else r.abort())

@@ -1,7 +1,8 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 # PSHE and DEIJ mapping page for ndovu.org.uk/cs. Re-run and republish whenever lessons, planning or the
 # curriculum map change (see project doc "Maintenance"). Sources checked 29 December 2026.
 import sys, json
-sys.path.insert(0, "/home/claude/yb")
+sys.path.insert(0, _DMCS+"yb")
 from staffpages import CSS, JS, e, LANGS, link, table
 
 UPDATED = "29 December 2026"

@@ -1,13 +1,13 @@
 /* Build Year 2 Custom HTML snippets and a WordPress import file. */
 const fs=require("fs"),path=require("path");
-const OUT=process.argv[2]||"/home/claude/y2/out";
+const OUT=process.argv[2]||(process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"y2/out";
 const SH=require("./shared.js");
 const UNITFILES=["u1_seesaw","u2_robots","u3_photo","u4_anim","u5_music","u6_picto","u7_ai"].filter(f=>fs.existsSync(path.join(__dirname,f+".js")));
 const UNITS=UNITFILES.map(f=>require("./"+f+".js"));
 /* ISTE 1.1.a/1.1.b: the first new lesson of each unit carries the unit goal box */
 const EXCL0=(process.env.EXCLUDE||"").split(",");UNITS.forEach(u=>{const l=u.lessons.find(x=>!x.stub&&EXCL0.indexOf("yr2-term-"+x.n.replace(/\./g,"-")+"-"+x.slug)<0);if(!l)return;l.goalbox=1;l.std=Object.assign({},l.std);l.std.i=(l.std.i||[]).slice();["1.1.a","1.1.b"].forEach(c=>{if(l.std.i.indexOf(c)<0)l.std.i.push(c);});});
 const MTP=JSON.parse(fs.readFileSync(path.join(__dirname,"mtp.json"),"utf8"));
-const BASE="https://ndovu.org.uk/cs/";
+const BASE=(process.env.SITE_URL||"https://ndovu.org.uk/cs/").replace(/\/?$/,"/");
 const MAP=BASE+"curriculum-overview/";
 const HUBSLUG="year-2-computing";
 const EXTRA=require("./y2_extra.js");
@@ -20,7 +20,7 @@ const CREDIT=["The lessons on this page are based on the Year 2 computing planni
 const AINOTE=["Made with help from Claude (AI): the web pages, interactive activities, curriculum links and the French, German and Luxembourgish translations were drafted with Claude from that planning in December 2026. If you spot a mistake, please tell your teacher.","Réalisé avec l'aide de Claude (IA) : les pages web, les activités interactives, les liens avec les programmes et les traductions en français, allemand et luxembourgeois ont été préparés avec Claude à partir de cette planification en décembre 2026. Si tu remarques une erreur, dis-le à ton enseignant.","Mit Hilfe von Claude (KI) erstellt: Die Webseiten, interaktiven Aktivitäten, Lehrplanbezüge und die französischen, deutschen und luxemburgischen Übersetzungen wurden im Dezember 2026 mit Claude aus dieser Planung entworfen. Wenn du einen Fehler findest, sag es bitte deiner Lehrkraft.","Mat Hëllef vum Claude (KI) gemaach: D'Websäiten, d'interaktiv Aktivitéiten, d'Bezéiunge zum Curriculum an d'Iwwersetzungen op Franséisch, Däitsch a Lëtzebuergesch goufen am Dezember 2026 mam Claude aus dëser Planung erstallt. Wann s du e Feeler fënns, so et w.e.g. dengem Enseignant."];
 
 /* ISTE summaries and CSTA wording from the curriculum map source */
-const mapSrc=fs.readFileSync("/home/claude/map-src.js","utf8");
+const mapSrc=fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"map-src.js","utf8");
 function grab(name){const m=mapSrc.match(new RegExp("var "+name+"=(\\{[\\s\\S]*?\\n\\});"));return eval("("+m[1]+")");}
 const ISTE=grab("ISTE");
 const CSTA_MAP=grab("CSTA");
@@ -51,12 +51,12 @@ const S={YEAR:2,CREDIT,AINOTE,UI:SH.UI,TERM:SH.TERM,G:SH.G,CSTA,NC:SH.NC_KS1,DRA
  UNITS:UNITS.map(u=>({k:u.k,term:u.term,e:u.e,t:u.t,about:u.about,url:u.url,plan:u.plan,assess:u.assessUrl,words:u.words,cans:u.assess?u.assess.cans:null,tnote:u.tnote,lessons:u.lessons.map(l=>({n:l.n,url:l.url,t:l.t,goal:l.goal}))}))};
 
 const CSS=fs.readFileSync(path.join(__dirname,"engine.css"),"utf8").replace(/\n/g,"");
-const ENGINE=fs.readFileSync(path.join(__dirname,"engine.js"),"utf8")+"\n"+fs.readFileSync("/home/claude/qr/qrlib.js","utf8")+"\n"+fs.readFileSync("/home/claude/qr/qrpanel.js","utf8");
+const ENGINE=fs.readFileSync(path.join(__dirname,"engine.js"),"utf8")+"\n"+fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"qr/qrlib.js","utf8")+"\n"+fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"qr/qrpanel.js","utf8");
 for(const ch of CSS)if(ch.charCodeAt(0)>127)throw new Error("non-ASCII in CSS: "+ch);
 
 function tnFor(u,l){const d=MTP[u.mtp]||{};const key=Object.keys(d).find(k=>k.indexOf(l.wk+" ")===0||k===l.wk)||Object.keys(d).find(k=>k.indexOf(l.wkAlt||"@@")===0);const w=key?d[key]:null;
  return {week:(l.wkLabel||l.wk)+(key&&key!==l.wk?" ("+key.replace(/\s+/g," ")+")":""),goal:w?w.goal:"",teach:w?w.teach:"",ud:w?w.ud:"",seesaw:l.seesaw||null,res:l.res||null};}
-const NOTEAMS=JSON.parse(fs.readFileSync("/home/claude/noteams.json","utf8"));function noTeams(s){NOTEAMS.forEach(([a,b])=>{s=s.split(a).join(b);});return s;}
+const NOTEAMS=JSON.parse(fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"noteams.json","utf8"));function noTeams(s){NOTEAMS.forEach(([a,b])=>{s=s.split(a).join(b);});return s;}
 function pick(d,codes){const o={};(codes||[]).forEach(c=>{if(d[c])o[c]=d[c];});return o;}
 function snippet(page,label){
  const st=page.std||{c:[],n:[],d:[],i:[]};
@@ -77,7 +77,7 @@ function list(items){return '<!-- wp:list -->\n<ul class="wp-block-list">'+items
 function table(rows,headRow){return '<!-- wp:table {"className":"is-style-stripes"} -->\n<figure class="wp-block-table is-style-stripes"><table class="has-fixed-layout"><thead><tr>'+headRow.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+rows.map(r=>"<tr>"+r.map(c=>"<td>"+c+"</td>").join("")+"</tr>").join("")+"</tbody></table></figure>\n<!-- /wp:table -->\n";}
 function br(s){return escH(String(s||"").trim()).replace(/\s*\n\s*/g,"<br>");}
 function codeLine(k,cd){const d={c:CSTA,n:SH.NC_KS1,d:SH.DRAFT_KS1,i:ISTE}[k][cd];let w="";if(k==="i"&&Array.isArray(d))w=d[0][0]+": "+d[1][0];else{w=d?(d.s||d.t||d):"";if(Array.isArray(w))w=w[0];}return "<strong>"+escH(cd)+"</strong> "+escH(String(w));}
-const TM=require("./timing.js");const GAMES=JSON.parse(require("fs").readFileSync("/home/claude/games/games.json","utf8"));function gameFor(y,n){var g=(GAMES.map[String(y)]||{})[n];return g?{id:g,note:GAMES.notes[g],html:require("fs").existsSync("/home/claude/games/out/"+g+".html")?require("fs").readFileSync("/home/claude/games/out/"+g+".html","utf8").replace("<!-- wp:html -->\n","").replace("\n<!-- /wp:html -->",""):""}:null;}
+const TM=require("./timing.js");const GAMES=JSON.parse(require("fs").readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"games/games.json","utf8"));function gameFor(y,n){var g=(GAMES.map[String(y)]||{})[n];return g?{id:g,note:GAMES.notes[g],html:require("fs").existsSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"games/out/"+g+".html")?require("fs").readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"games/out/"+g+".html","utf8").replace("<!-- wp:html -->\n","").replace("\n<!-- /wp:html -->",""):""}:null;}
 function TIMEH(t){if(!t)return "";const a=t.split("\n");return "<strong>"+escH(a[0])+"</strong><br>"+a.slice(1).map(escH).join("<br>")+"<br><br>";}
 function planningPage(u){
  const term=SH.TERM[u.term][0];let h="";
@@ -134,20 +134,23 @@ const hub=snippet({kind:"hub"},"Year 2 Computing hub");fs.writeFileSync(path.joi
 posts.unshift({title:"Year 2 Computing",slug:HUBSLUG,html:hub,type:"page",order:0});
 
 /* WordPress eXtended RSS import file */
+/* Reuse (CC BY 4.0): when built for another site (SITE_URL), every page carries a credit to the source */
+const CREDITBLK=BASE==="https://ndovu.org.uk/cs/"?"":(function(){const A='<a href="https://ndovu.org.uk/cs/">Dyson-Mills Computer Science</a>',L='<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>',Q=t=>'<a href="https://github.com/ndovu09/dyson-mills-cs">'+t+'</a>';
+ return '\n<!-- wp:html -->\n<p class="dmcs-source" style="font-size:.85em;opacity:.8">'+['Based on '+A+' ('+Q('source')+'), licence '+L+'.','D’après '+A+' ('+Q('source')+'), licence '+L+'.','Nach '+A+' ('+Q('Quelle')+'), Lizenz '+L+'.','No '+A+' ('+Q('Quell')+'), Lizenz '+L+'.'].join(' · ')+'</p>\n<!-- /wp:html -->';})();
 function cdata(s){return "<![CDATA["+String(s).replace(/\]\]>/g,"]]]]><![CDATA[>")+"]]>";}
 let id=90001;const now="2026-12-08 18:00:00";
 const EXCL=(process.env.EXCLUDE||"").split(",").filter(Boolean);const postsOut=posts.filter(p=>EXCL.indexOf(p.slug)<0);
 let items=postsOut.map((p,i)=>{const t=process.env.PDATE?new Date(Date.parse(process.env.PDATE+"T07:00:00Z")+i*1000):new Date(Date.UTC(2026,11,8,17,0,i));const d=t.toISOString().replace("T"," ").slice(0,19);
  return `<item><title>${cdata(p.title)}</title><dc:creator>${cdata("admin")}</dc:creator><description></description>
-<content:encoded>${cdata(p.native?p.html:"<!-- wp:html -->\n"+p.html+"<!-- /wp:html -->")}</content:encoded><excerpt:encoded>${cdata("")}</excerpt:encoded>
+<content:encoded>${cdata((p.native?p.html:"<!-- wp:html -->\n"+p.html+"<!-- /wp:html -->")+CREDITBLK)}</content:encoded><excerpt:encoded>${cdata("")}</excerpt:encoded>
 <wp:post_id>${id++}</wp:post_id><wp:post_date>${cdata(d)}</wp:post_date><wp:post_date_gmt>${cdata(d)}</wp:post_date_gmt>
 <wp:comment_status>${cdata("closed")}</wp:comment_status><wp:ping_status>${cdata("closed")}</wp:ping_status><wp:post_name>${cdata(p.slug)}</wp:post_name>
 <wp:status>${cdata("draft")}</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>${p.order}</wp:menu_order><wp:post_type>${cdata(p.type)}</wp:post_type><wp:post_password>${cdata("")}</wp:post_password><wp:is_sticky>0</wp:is_sticky>
 ${p.type==="post"?(p.cat?`<category domain="category" nicename="${p.cat[0]}">${cdata(p.cat[1])}</category>`:`<category domain="category" nicename="year2">${cdata("Year 2")}</category>`):""}</item>`;}).join("\n");
 const wxr=`<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
-<channel><title>Dyson-Mills Computer Science</title><link>https://ndovu.org.uk/cs</link><description>Year 2 computing import</description><language>en-GB</language><wp:wxr_version>1.2</wp:wxr_version>
-<wp:base_site_url>https://ndovu.org.uk/cs</wp:base_site_url><wp:base_blog_url>https://ndovu.org.uk/cs</wp:base_blog_url>
+<channel><title>Dyson-Mills Computer Science</title><link>${BASE.slice(0,-1)}</link><description>Year 2 computing import</description><language>en-GB</language><wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>${BASE.slice(0,-1)}</wp:base_site_url><wp:base_blog_url>${BASE.slice(0,-1)}</wp:base_blog_url>
 <wp:author><wp:author_id>1</wp:author_id><wp:author_login>${cdata("admin")}</wp:author_login><wp:author_email>${cdata("")}</wp:author_email><wp:author_display_name>${cdata("admin")}</wp:author_display_name><wp:author_first_name>${cdata("")}</wp:author_first_name><wp:author_last_name>${cdata("")}</wp:author_last_name></wp:author>
 <wp:category><wp:term_id>9003</wp:term_id><wp:category_nicename>${cdata("teacher-planning")}</wp:category_nicename><wp:category_parent>${cdata("")}</wp:category_parent><wp:cat_name>${cdata("Teacher planning")}</wp:cat_name></wp:category>
 <wp:category><wp:term_id>9002</wp:term_id><wp:category_nicename>${cdata("year2")}</wp:category_nicename><wp:category_parent>${cdata("")}</wp:category_parent><wp:cat_name>${cdata("Year 2")}</wp:cat_name></wp:category>

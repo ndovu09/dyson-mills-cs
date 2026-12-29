@@ -1,6 +1,6 @@
 /* Year 4 build configuration */
 const M=require("../mapstd.js");
-const T="/home/claude/y4/txt/";
+const T=(process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"y4/txt/";
 const W=(en,fr,de,lb,e)=>[en,fr,de,lb,e||""];
 module.exports={
 YEAR:4,hubSlug:"year-4-computing-hub",idBase:94001,cat:["year4-new","Year 4 (new pages)"],date:"28 December 2026",

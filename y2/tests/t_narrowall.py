@@ -1,5 +1,6 @@
+import os as _os;_DMCS=_os.environ.get("DMCS_ROOT","/home/claude/").rstrip("/")+"/"  # project folder (default: where it was first built)
 import sys,glob
-sys.path.insert(0,"/home/claude/y2/tests")
+sys.path.insert(0,_DMCS+"y2/tests")
 from widget import load
 from playwright.sync_api import sync_playwright
 fs=[f for f in sorted(glob.glob(sys.argv[1]+"/**/*.html",recursive=True)) if "/99-" not in f]

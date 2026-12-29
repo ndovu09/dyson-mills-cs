@@ -1,0 +1,135 @@
+{
+"paras": [
+"All lessons in this topic have three parts:",
+"At the beginning of the lesson the children wait for Teams to open and work on their typing skills.",
+"The children are led by the teacher (or the video) to progress their coding work.",
+"The end of the lesson the children reflect back on what they have done or watch the next ‘Think like a coder video’ to consolidate their coding knowledge.",
+"For the video instructions / class materials for the children go to:",
+"Teams / Class Notebook",
+"Content Library / 4. PowerPoint",
+"The sections that follow give pictorial and written instructions for the children to follow, they may work at different paces and those who grasp it rapidly should be pushed to produce a more cohesive and in depth set of questions with more action buttons and a greater number of responses consolidating their learning."
+],
+"tables": [
+[
+[
+"",
+"",
+"Mid- Term Plan: Computing",
+"Term: Spring 2",
+""
+],
+[
+"",
+"",
+"Unit Title: PowerPoint Kiosk Mode",
+""
+],
+[
+"",
+"Year 3",
+"Unit Title: PowerPoint Kiosk Mode",
+""
+],
+[
+"Key Themes / Vocabulary:\nThis topic will mirror work in science about plants and dichotomous diagrams. The children will need to use their research skills, presentation skills and make use of the action buttons to link all the elements of the presentation together.",
+"Cross Curricular Links:\nScience: Plants",
+""
+],
+[
+"Overview: This module will work on using PowerPoint in Kiosk to produce a quiz. The arrow keys will be disabled, and action buttons used to make links between pages so they children can create a working quiz. Images will be used from PowerPoints online search and reference made to creative commons, so the children are using images which they have permission to access."
+],
+[
+"Standards",
+"Here is the combined list of standards referenced in the previous response, categorized by the framework they belong to. This list includes the standards explicitly identified in your lesson plan as well as those aligned with the specific activities (such as \"Kiosk Mode\" logic and peer review) found in the CSTA and ISTE documents.\n1. UK National Curriculum (Key Stage 2 Computing)\nThese objectives correspond to the skills and concepts covered in the \"PowerPoint Kiosk\" unit plan.\nSafety and Responsibility: \"Use technology safely, respectfully and responsibly; recognise acceptable/unacceptable behaviour; identify a range of ways to report concerns about content and contact.\" (Aligned with Lesson 1: Copyright/Attribution).\nDigital Literacy: \"Use search technologies effectively, appreciate how results are selected and ranked, and be discerning in evaluating digital content.\" (Aligned with Lesson 3: Research).\nInformation Technology: \"Select, use and combine a variety of software (including internet services) on a range of digital devices to design and create a range of programs, systems and content that accomplish given goals.\" (Aligned with the overall project).\nComputer Science (Logic): \"Use logical reasoning to explain how some simple algorithms work and to detect and correct errors in algorithms and programs.\" (Aligned with Lesson 2 & 5: Action buttons and navigation logic).\nComputer Science (Programming): \"Design, write and debug programs that accomplish specific goals, including controlling or simulating physical systems; solve problems by decomposing them into smaller parts.\" (Aligned with Lesson 4: Quiz branching).\n\n2. ISTE Standards for Students\nSources: \n1.1. Empowered Learner\n1.1.c: \"Use technology to seek feedback that informs and improves their practice and to demonstrate their learning in a variety of ways.\" \nContext: Lesson 5 & 6 (Testing and Peer Review).\n1.3. Knowledge Constructor\n1.3.a: \"Use effective research strategies to find resources that support their learning needs, personal interests and creative pursuits.\" \nContext: Lesson 3 (Researching the topic).\n1.4. Innovative Designer\n1.4.a: \"Know and use a deliberate design process for generating ideas, testing theories, creating innovative artifacts or solving authentic problems.\" \nContext: Lesson 2 (Planning the non-linear navigation structure).\n1.6. Creative Communicator\n1.6.b: \"Create original works or responsibly repurpose or remix digital resources into new creations.\" \nContext: Lesson 1 (Creating the Title Page and using images).\n1.6.c: \"Use digital tools to visually communicate complex ideas to others.\" \nContext: Lesson 4 (Designing intuitive buttons and quiz layouts).\n1.6.d: \"Publish or present content that customizes the message and medium for their intended audiences.\" \nContext: Lesson 1 (Adapting the presentation for a user-driven \"Kiosk\" experience).\n1.7. Global Collaborator\n1.7: \"Students use digital tools to broaden their perspectives and enrich their learning by collaborating with others and working effectively in teams locally and globally.\" \nContext: Lesson 6 (Peer rotation and feedback).\n\n3. CSTA K-12 Computer Science Standards\nSources: \nComputing Systems\n1A-CS-01: \"Select and operate appropriate software to perform a variety of tasks, and recognize that users have different needs and preferences for the technology they use.\" \nContext: Lesson 1 (Choosing PowerPoint for a quiz application).\nData & Analysis\n1A-DA-06: \"Collect and present the same data in various visual formats.\" \nContext: Lesson 1 & 3 (Presenting research data).\n1B-DA-06: \"Organize and present collected data visually to highlight relationships and support a claim.\" \nContext: Lesson 3 (Organizing science facts into a quiz format).\nAlgorithms & Programming\n1A-AP-13: \"Give attribution when using the ideas and creations of others while developing programs.\" \nContext: Lesson 1 (Attribution of images).\n1B-AP-10: \"Create programs that include sequences, events, loops, and conditionals.\" \nContext: Lesson 2 & 4 (Using \"Action Buttons\" as events that trigger navigation conditionals).\n1B-AP-11: \"Decompose (break down) problems into smaller, manageable subproblems to facilitate the program development process.\" \nContext: Lesson 4 (Breaking the quiz into individual questions and answers).\n1B-AP-15: \"Test and debug (identify and fix errors) a program or algorithm to ensure it runs as intended.\" \nContext: Lesson 5 (Iterative testing of links and Kiosk mode).\nImpacts of Computing\n1B-IC-20: \"Seek diverse perspectives for the purpose of improving computational artifacts.\" \nContext: Lesson 6 (Peer review rotation)."
+]
+],
+[
+[
+"Week /Lesson",
+"Weekly Overview"
+],
+[
+"Week 1",
+"Creating the PowerPoint and Title Page."
+],
+[
+"Week 2",
+"Adding the second page and learning about action buttons."
+],
+[
+"Week 3",
+"Adding extra pages and creating the first information page."
+],
+[
+"Week 4.",
+"Building more quiz pages including researching their topic online."
+],
+[
+"Week 5.",
+"Continuing to build and finalise the pages."
+],
+[
+"Week 6.",
+"Completing any outstanding work and setting their quiz so children can rotate around the classroom and try them out."
+]
+],
+[
+[
+"Week /Lesson",
+"Learning Goal and Success Criteria",
+"Teaching input and learning opportunities \nIncluding lesson structure, key vocabulary and questioning",
+"Key Questions",
+"Differentiation/ Universal design e.g. support, scaffolding and challenge, focus groups",
+"Resources"
+],
+[
+"1",
+"UK NC: \"Use technology safely, respectfully and responsibly.\"\nISTE: 1.2.c (Digital Citizen - Intellectual Property).\nCSTA: 1A-AP-13 (Give attribution).",
+"Creating the PowerPoint and Title Page.\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\nMain:\nIn this lesson the children will be introduced to the project – that they will be using ‘PowerPoint’ to make an interactive quiz that they can click on and navigate. In this lesson the children need to create the PowerPoint and the title page using the first two support pages in ‘class notebook’. \n\nPut a lot of focus on clarity of writing – is the contrast clear against the picture. In Week 1 or 2, ask students to define who the quiz is for (e.g., \"A Year 2 student learning about plants\").\n\nDon’t allow children to disable the creative commons option – this would be a good chance to talk about copyright. In 2018 a child found an image online and added it to a school PowerPoint – the school loved the PowerPoint and added it to their website – as the child didn’t check the permissions of the image and the school effectively republished it they were sued in the EU high court and were lucky to only get a 400 euro fine (https://www.bbc.com/news/technology-45113092) the maximum for illegal use of images is 2% of the companies turnover or a maximum of 20 million euros.\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"Safety/Ethics: \"If we find a picture on Google, does it belong to us? Why might the school get in trouble if we use a picture without checking who owns it?\" (Links to the 'Creative Commons' focus in your plan).\nDesign/UX: \"When you look at a title page, what is the first thing you should see? How does the colour of your text help (or hurt) how easy it is to read against the background?\"\nTechnical: \"Why is it important to log in and open our files independently rather than waiting for help?\"",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"Teams / ICT room / PowerPoint"
+],
+[
+"2",
+"UK NC: \"Use logical reasoning to explain how some simple algorithms work.\"\nISTE: 1.4.a (Innovative Designer - deliberate design process).\nCSTA: 1A-CS-01 (Select/operate software), 1B-AP-10 (Events/Conditionals - rudimentary).",
+"Adding the second page and learning about action buttons.\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nRecap the learning from last time and emphasis again about the conversations about creative commons. This lesson we are adding in our second page and starting to add action buttons (depending on classes its highly likely you may find yourself at a different place – as long as the children are working sequentially through the team’s support sheets continue to push them onwards). The big focus today is learning to enable the kiosk mode so we can’t use arrow keys (they need to test this as shown in Teams) and then working on and testing the action buttons.\n\n\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"Concept (Logic): \"In 'Kiosk Mode', we turn off the arrow keys. Why do we want to stop the user from using the keyboard to change slides?\" (Focus on forcing the user to use the interface you built).\nAlgorithm/Flow: \"If a user clicks this button, exactly where do you want them to go? Does the computer know where to go if you don't tell it?\"\nUser Experience: \"How will the person playing your quiz know that the shape you drew is actually a button they can click?\"",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"Teams / ICT room / PowerPoint"
+],
+[
+"3",
+"UK NC: \"Use search technologies effectively... be discerning in evaluating digital content.\"\nISTE: 1.3.a (Knowledge Constructor - effective research).\nCSTA: 1B-DA-06 (Organize and present collected data).",
+"Adding extra pages and creating the first information page.\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nAs in previous lessons recap the learning in the last lesson and check on progress. Children may be ahead but most are likely to be working on creating the extra pages and then starting to make them into information pages. \nDepending on progress in lessons the information can come from their class exercise books or carefully selected websites. There is a link on the information page to Kiddle which they can use. \n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"Digital Literacy: \"When we use Kiddle (or Koddle), how do we know the information we find is true? Can we trust just one website?\"\nData Structure: \"You are making a 'dichotomous diagram' in Science. How is your quiz similar? Does it split into two paths (Right answer vs. Wrong answer)?\"\nContent Creation: \"You have pasted information onto your slide. Is that enough, or do we need to rewrite it so a Year 3 student can actually understand it?\"",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"Teams / ICT room / PowerPoint"
+],
+[
+"4",
+"UK NC: \"Use sequence, selection, and repetition in programs.\"\nISTE: 1.6.c (Creative Communicator - visual communication).\nCSTA: 1B-AP-11 (Decompose problems).",
+"Building more quiz pages including researching their topic online.\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nIntroduce a \"Bug Hunt\". Students swap computers with the specific goal of breaking the quiz (e.g., clicking the wrong area, trying to use arrow keys).\n\nAs with previous lessons recap the prior learning. Unless children have covered this already in previous lessons they will be mostly working on ‘next steps’.\n\n\nThis runs through how they can continue to add more information pages, add extra shapes and action buttons and also add images to those action buttons.  The expectation is that they will continue to research and add in more information pages – each with its own questions and action buttons for correct and incorrect responses. When researching plants (Science link), have students justify why they chose a specific image. Is it accurate? Is it high quality? Is it free to use?\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"Programming Logic (Selection): \"If the user clicks the wrong answer, why shouldn't they just go to the next question? Where should they go instead?\"\nDebugging: \"What happens if you have a 'Try Again' button, but it sends you back to the Title page instead of the question? How do we fix that link?\"\nDesign: \"Why are we using images on our buttons instead of just text? How does that help someone who might not read very fast?\"",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"Teams / ICT room / PowerPoint"
+],
+[
+"5",
+"UK NC: \"Design, write and debug programs.\"\nISTE: 1.1.c (Empowered Learner - seek feedback/improve).\nCSTA: 1B-AP-15 (Test and debug).",
+"Continuing to build and finalise the pages.\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis lesson the children can start the lesson by telling the teacher what they need to do to finish their quiz – most will need time to produce more information pages and linked correct / incorrect pages. They need to keep testing these to check the pages work properly.\n\nThey ideally will be in a position where most work is completed by the end of this lesson – the following lesson will be finishing off and then trying the quizzes produced by the other children in the class.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+"Testing: \"Have you played your own quiz from start to finish without using the arrow keys? Did you get stuck on any page?\"\nQuality Control: \"Look at your fonts and colors across all your pages. Do they look like they belong to the same quiz, or does it look like 5 different quizzes stuck together?\"\nLogic Check: \"Does your 'Correct' page link to the next question, and your 'Incorrect' page link back to the current question? Why is that difference important?\"",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"Teams / ICT room / PowerPoint"
+],
+[
+"6",
+"UK NC: \"Evaluate and apply information technology.\"\nISTE: 1.7 (Global Collaborator - working with others/feedback).\nCSTA: 1B-IC-20 (Seek diverse perspectives).",
+"Completing any outstanding work and setting their quiz so children can rotate around the classroom and try them out.\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis lesson the children will be given some time to finish and test their quiz. They will then save the PowerPoint and leave it in Kiosk mode (press play slide show of F5). Children will rotate around the classroom trying each others PowerPoints. Do they work correctly? Was kiosk mode setup correctly? (check arrow keys) - allow them to reflect on the most interesting Presentation – what was it that made that one such a success?\n\n(If there are any great presentations ask the child to send it to you so we can use it as an example next year).\n\nPlenary:\nReflect on what we have learnt, PowerPoint, use of images, creative commons and safe searches are some of the topics we have covered.",
+"Evaluation: \"When you played your partner's quiz, was there ever a time you didn't know what to click? Why was that?\"\nReflection: \"What is the 'coolest' feature you saw in someone else's quiz that you wish you had added to yours?\"\nSystem Design: \"Did Kiosk mode work on everyone's computer? If someone could still use the arrow keys, what setting did they forget to change?\"",
+"HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+"Teams / ICT room / PowerPoint"
+]
+]
+]
+}

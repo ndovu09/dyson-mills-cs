@@ -1,0 +1,72 @@
+{
+ "overview": [
+  [
+   "Week 1",
+   "Introduce HTML and CSS: Create Index.html as the start of the website"
+  ],
+  [
+   "Week 2",
+   "Add text, bullet points and comment"
+  ],
+  [
+   "Week 3",
+   "Creating style sheets and adding more style"
+  ],
+  [
+   "Week 4",
+   "Adding images"
+  ],
+  [
+   "Week 5",
+   "Adding links"
+  ],
+  [
+   "Week 6",
+   "Completing our site and checking for errors."
+  ]
+ ],
+ "lessons": [
+  {
+   "label": "1",
+   "goal": "I know that websites are written in HTML\n\nSC\n\nTo understand the basics of HTML\n\nTo create a basic site using HTML\n\nTo be able to change file extensions.",
+   "teach": "Introduce HTML and CSS: Create Index.html as the start of the website\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nBefore starting think of a topic the children should produce their website about – links with Science or Humanities will allow them to also consolidate their learning beyond computing.\n\nIntroduce the topic of HTML and CSS – the coding needed to make websites work. Use the videos in Introduction and HTML and CSS to give the children a grounding in the topic before starting to make their own webpages.\n\nMost webdesign these days is done with a WSIWYG editor (what you see if what you get) we are going back to basics and using text – there are two reasons for this – 1. You don’t need to buy any software and 2. It helps build a basic understanding of HTML and CSS which comes up a lot in GCSE and beyond.\n\nRun carefully through 3. Creating a webpage ensuring that they understand that they are editing it in one program and opening it in another. If they can grasp this the following lessons will be much easier.\n\nThe ideal end of this lesson is for every child to be able to open a browser window with a small amount of text – if some children are grasping this quickly allow them to progress through the following sections on Teams whilst you support those needing more input. \n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "ICT room / Notepad / OneDrive / Chrome /MS Teams"
+  },
+  {
+   "label": "2",
+   "goal": "I can add content to my own web page\nI can preview what my web page looks like\n\nSC\n\nTo create text content for my website.\n\nTo use tags effectively to populate my site.\n\nTo preview content successfully in the browser.",
+   "teach": "Add text, bullet points and comment\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nThis session we are building on the progress of the previous lesson. A key part will be setting the screen up again and reminding the children how to open the file. See the reminders in the OneNote which should help with this.\n\nWe are now looking at adding content into the HTML document we made last time. This will allow us to add titles, text and bullet points about a topic they are covering this term. The keypoint to stress is the need to open and close the tags so all the content is properly formatted. We won’t be adding fonts or colour yet though so don’t go on onto section 6.\n\n\nBy the end of the lesson all children should have some content working which will allow us to look at stylesheets together the start of the following lesson.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "ICT room / Notepad / OneDrive / Chrome /MS Teams"
+  },
+  {
+   "label": "3",
+   "goal": "I can create a web page layout that suits my purpose\n\nSC \n\nI can create a simple style sheet\n\nI can link my style sheet to my html document.\n\nI can preview style changes in the browser.",
+   "teach": "Creating style sheets and adding more style\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis lesson all children will need to start together and go through section 6, stylesheets.\n\n\n\nThis isn’t complicated but there is room for basic error here. The children will be producing a new document called style.css and linking it to their index.html document. Its essential that they understand that all content goes in the index.html and the style.css is just for formatting. This doesn’t have to go in a separate document but its good practise and allows us to reuse the style sheet without producing a new one for each html document we make. It also allows consistency of format across pages on a website.\n\nBy the end of the lesson they should have colour, fonts and other effects added to the elements of their webpage.\n\n\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": ". ICT room / Notepad / OneDrive / Chrome /MS Teams"
+  },
+  {
+   "label": "4",
+   "goal": "I can suggest media to include on my page\n\nSC\n\nI understand what images support the content on my site.\n\nI understand which images I am allowed to use on my website.\n\nI can support my images with relevant text.",
+   "teach": "Adding images\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis section and the following ones may be quite quick for some children and in this case they should be encouraged to research additional information to add alongside images to make this an interesting page to view.\n\nMake creative commons  a key point of this lesson – they should only be using images they have permission to use. (This would be a good chance to talk about copyright. In 2018 a child found an image online and added it to a school PowerPoint – the school loved the PowerPoint and added it to their website – as the child didn’t check the permissions of the image and the school effectively republished it they were sued in the EU high court and were lucky to only get a 400 euro fine (https://www.bbc.com/news/technology-45113092) the maximum for illegal use of images is 2% of the companies turnover or a maximum of 20 million euros.)\n\nIf children finish adding images they can continue to add text in from their research on the web. They should be adding links and can therefore look at section 8 which discusses this.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "ICT room / Notepad / OneDrive / Chrome /MS Teams"
+  },
+  {
+   "label": "5",
+   "goal": "I can add content to my own web page\n\nSC \n\nI can use links to add routes to additional content.\n\nI can use links to reference content I have found on other sites.\n\nI can test my links to check all elements of my site work appropriately.",
+   "teach": "Adding links\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis is the last section of taught content. In this section we show how to add links and make references to other sites so show when we have made use of outside content on our webpage.\n\nThis isn’t complicated but a good deal of time should be given for the children to find and add quotes from sites which support their school research – links need to be included as shown in the Teams example.\n\nThis webpage will be completed next lesson and shown to other classmates so if the children have a working page they should check if it is attractive and interesting – if all links work and see what can be done to improve on the site.\n\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "ICT room / Notepad / OneDrive / Chrome /MS Teams"
+  },
+  {
+   "label": "6",
+   "goal": "I can preview what my web page looks like\nI can evaluate what my web page looks like on different devices and suggest/make edits\n\nSC \n\nI can check my content for errors.\n\nI can check my links work and go to the correct locations.\n\nI can check my design and make improvements.\n\nI recognise and comment positively on others content.",
+   "teach": "Completing our site and checking for errors.\nStart:\nChildren to log in as independently as possible. All children to then use the ‘ndovu.org.uk/type’ app in the ‘General’ tab of Teams until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis is essentially a wrap up and present lesson. Children should be given roughly half the lesson to complete, check and upgrade their websites. Do all the links work – is all the formatting correct, does their site inform about something useful?\n\nThe second half of the lesson the children should open their website in the browser and allow other children to rotate around and see their work. What positive feedback can they give to each other. If the teacher wants screen shots of the finished websites and code page can be uploaded using windows, shift and s and put into the childrens HTML space which is under their name (see screenshot below).\n\n\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "ICT room / Notepad / OneDrive / Chrome /MS Teams"
+  }
+ ]
+}

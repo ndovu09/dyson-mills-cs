@@ -1,0 +1,78 @@
+{
+ "overview": [
+  [
+   "Week 1",
+   "Creating a new world"
+  ],
+  [
+   "Week 2",
+   "Adding and programming characters"
+  ],
+  [
+   "Week 3",
+   "Adding challenges and changing camera view"
+  ],
+  [
+   "Week 4.",
+   "Scoring and lives (variables)"
+  ],
+  [
+   "Week 5.",
+   "Health and multiple levels"
+  ],
+  [
+   "Week 6.",
+   "Completing and sharing"
+  ]
+ ],
+ "lessons": [
+  {
+   "label": "1",
+   "goal": "UK Nat. Curr.\t\"Use technology purposefully to create, organise, store, manipulate and retrieve digital content.\"\n\nCSTA (L1B)\t1B-CS-02: Model how computer hardware and software work together as a system to accomplish tasks.\n\nISTE\t1.1.d (Empowered Learner): Demonstrate the ability to choose and use current technologies effectively.",
+   "kq": "Focus: Systems & User Interface (UI)\nTechnical Understanding: \"When you click the mouse to paint the hills, what is the hardware sending to the software?\" (Aligns with CSTA 1B-CS-02: Hardware/software systems ).\nDesign Thinking: \"If you are making a racing game versus an adventure game, how would your landscape choices be different?\" (Promotes purposeful use of technology ).\nPrediction: \"What happens if we create a world with too much water and no land? How would that change the game rules?\"",
+   "teach": "Creating a new world\n\nStarter\n\nStart with ndovu.org.uk/type continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIntroduce Kodu – either by running through the program on the screen or by using the video in section 2. The children specifically need to know how the left, middle and right button control the movement on the screen.\n\n\n\nShow them either using the video or through your demonstration how to create a landmass, create hills, water and save their work. If they are making good progress they can independently look at the next section – the purpose of this unit is to make a working game and if they are ahead of schedule that’s fine as it will give them more individual time to further develop their game later.\nAsk students to predict what specific tools (hills, water) might be useful for a specific type of game (e.g., \"What landscape features would a racing game need vs. an adventure game?\").\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "Teams / ICT room / Kodu"
+  },
+  {
+   "label": "2",
+   "goal": "UK Nat. Curr.\"Design, write and debug programs that accomplish specific goals... use sequence, selection, and repetition in programs.\"CSTA (L1B)1B-AP-10: Create programs that include sequences, events, loops, and conditionals.ISTE1.5.d (Computational Thinker): Understand how automation works and use algorithmic thinking to develop a sequence of steps.",
+   "kq": "Focus: Algorithms & Events (The \"When/Do\" Logic)\nComputational Thinking: \"Can you describe the algorithm for your character's movement before you code it?\" (Aligns with CSTA 1B-AP-10: Sequences and events ).\nLogic: \"In Kodu's 'When/Do' blocks, which part is the cause (event) and which is the effect (action)?\"\nDebugging: \"If your character isn't moving when you press the arrow keys, which part of your instruction might be missing?\" (Introduction to debugging ).",
+   "teach": "Adding and programming characters\n\nStarter\n\nStart with ndovu.org.uk/type continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nRecap the learning from last lesson, what did they make – how did it work. If any of the children are already adding characters they could perhaps demonstrate what they did to the rest of the class.\n\nThen using teacher demonstration or using the video show the children how to add and program at least two characters in the game.\n\nConsider having students write their algorithm on paper (pseudocode) before entering it into Kodu. (e.g., \"WHEN see apple DO move towards\").\n\nThey should be able to get through section 3 and 4 this lesson although they may still want to come back later and add more characters and objects.\n\n\n\n\nAt least one of the characters should be controllable by the player and the other could be set to follow as in the video or could use a different set of controls to make it into a two player game.\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "Teams / ICT room / Kodu"
+  },
+  {
+   "label": "3",
+   "goal": "UK Nat. Curr.\"Solve problems by decomposing them into smaller parts.\"\n\nCSTA (L1B)1B-AP-11: Decompose (break down) problems into smaller, manageable subproblems to facilitate the program development process.\n\nISTE1.4.a (Innovative Designer): Know and use a deliberate design process for generating ideas... or solving authentic problems.",
+   "kq": "Focus: Decomposition & User Experience (UX)\nDecomposition: \"What are the three separate problems or challenges your player needs to solve to win?\" (Aligns with CSTA 1B-AP-11: Decomposing problems ).\nUser Experience: \"How does changing the camera view from 'First Person' to 'Bird's Eye' change how easy it is to play your game?\" (Aligns with ISTE 1.4.a: Deliberate design process ).\nDesign: \"Why might we want to hide an object behind a hill? How does that change what the player does?\"",
+   "teach": "Adding challenges and changing camera view\n\nStarter\n\nStart with ndovu.org.uk/type continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIn this lesson the children will mostly be using sections 5 and 6 in teams, they should be working to make their game more challenging by adding other elements that enhance the game play. This could be interactive trees, changes to the landform or other new elements they want to add. The video gives some ideas but its likely they will have their own creative ideas.\n\nDecomposition Activity: Ask students to list the 3 distinct \"problems\" their game needs to solve this week (e.g., \"1. The player can't see the enemy. 2. The hill is too flat. 3. The game is too easy.\").\n\n\n\n\nThe second element is to change the camera view, the children need to know how to do this – even if they then revert to the original game view. \n\nVisual Programming: Explicitly link the camera angle change to \"User Experience (UX)\" design—how does the change affect how the player feels?\n\nThis is particularly important if they want to make things more difficult to see which works well with obstacles in the first person view.\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "Teams / ICT room / Kodu"
+  },
+  {
+   "label": "4",
+   "goal": "UK Nat. Curr.\"Work with variables and various forms of input and output.\"\n\nCSTA (L1B)1B-AP-09: Create programs that use variables to store and modify data.\n\nISTE1.5.c (Computational Thinker): Break problems into component parts... to understand complex systems.",
+   "kq": "Focus: Variables & Conditionals\nTerminology: \"We are tracking points. What is the computer word for a value that changes, like a score?\" (Answer: Variable) (Aligns with CSTA 1B-AP-09: Variables ).\nLogic (Conditionals): \"Complete this sentence: IF my character touches the apple, THEN the score should...\" (Aligns with UK Nat. Curr. logic goals).\nDifferentiation: \"If you wanted the game to be harder, how could you change the variable (score) rules?\" (e.g., losing points for hitting rocks) .",
+   "teach": "Scoring and lives\n\nStarter\n\nStart with ndovu.org.uk/type continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIn this section we make the game more playable by adding scores (variables). The video shows a simple approach to this, but the children can take it further, adding a larger or smaller number of points for different objects – they can even allow points to be awarded only if the object is of a certain colour.\n\nTerminology: Replace \"Scoring\" with \"Variables\" in your teaching input. Explain that a score is just a number (data) that the computer remembers and changes.\n\nEncourage the children to share their practice with each other and learn from one another – they can use any remaining time to add objects, characters and extra sections to the settings to further enhance the game play.\n\n\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+   "ud": "HA:\n\nFor higher achievers (HA), ask them to create a \"Countdown Timer\" (a variable that decreases) instead of just a score that increases.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "Teams / ICT room / Kodu"
+  },
+  {
+   "label": "5",
+   "goal": "UK Nat. Curr.\"Use logical reasoning to explain how some simple algorithms work and to detect and correct errors in algorithms and programs.\"\n\nCSTA (L1B)1B-AP-15: Test and debug (identify and fix errors) a program or algorithm to ensure it runs as intended.\n\nISTE1.4.c (Innovative Designer): Develop, test and refine prototypes as part of a cyclical design process.",
+   "kq": "Focus: Game States (Win/Loss) & Logical Reasoning\nLogical Reasoning: \"What creates the rule for 'Game Over'? Is it when health equals zero or when time runs out?\" (Aligns with CSTA 1B-AP-15: Testing and refining ).\nSystem Thinking: \"If you have a 'Heal' object and a 'Damage' object, how do they balance each other out in the game?\"\nTesting: \"How many times did you have to play-test your level to make sure the health bar actually went down?\" (Promotes iterative testing ).",
+   "teach": "Health and multiple levels\n\nStarter\n\nStart with ndovu.org.uk/type continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nThe key part in this section is the ability to lose the game. The children need to master the health bar and adding objects that deduct health from them. They can counter this by adding other objects that replace some or all of their health. \n\nThey may want to redesign some of the land so its easier or harder to find damaging or rewarding objects in the game. \n\nThe following lesson will be the final one, so encourage children to develop their games as far as they can. They can also look ‘9: speech and response’ to add an extra element to the game play.\n\nRefinement: Ask students to play-test their game specifically to check if the game ends correctly (Win/Loss conditions).\n\n\n\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "Teams / ICT room / Kodu"
+  },
+  {
+   "label": "6",
+   "goal": "UK Nat. Curr.\"Evaluate and apply information technology... analytically to solve problems.\"\n\nCSTA (L1B)1B-IC-20: Seek diverse perspectives for the purpose of improving computational artifacts.\nISTE1.6.c (Creative Communicator): Use digital tools to visually communicate complex ideas to others.\n\nISTE1.7.c (Global Collaborator): Contribute constructively to project teams... to work effectively toward a common goal.",
+   "kq": "Focus: Evaluation & Peer Feedback\nEvaluation: \"When you played your partner's game, was the objective clear? Did you know how to win?\" (Aligns with CSTA 1B-IC-20: Seek diverse perspectives ).\nConstructive Feedback: \"What is one specific algorithm or feature your partner could change to improve their game?\" (Aligns with ISTE 1.6.c: Communicating complex ideas ).\nSelf-Reflection: \"Which part of your code was the hardest to debug, and how did you fix it?\".",
+   "teach": "Completing and sharing\n\nStarter\n\nStart with ndovu.org.uk/type continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIf children haven’t already added the speech and response element into their game then this is a good time. They can use the first half of the lesson to finish their games as far as possible and then use the second half of the lesson to explore each others games and perhaps make adjustments to their own game based on what they saw in their peers work.\n\nConsider:\n\"Does the algorithm for scoring work as expected?\"\n\"Is the objective of the game clear to the user?\"\n\nIterative Design: Ensure there is time after the feedback for students to implement at least one suggestion (CSTA 1B-AP-15).\n\n\n\nNear the end of the lesson ask them to click on the home button, then select print code and choose ‘pdf’ – they can then export all their code as a pdf to be saved somewhere the teacher can access it as evidence of their work this term.\n\n\n\nPlenary\n\nEnsure all work is saved, recap successes and difficulties encountered during the game. If any of the children achieved something significant, please try and let me know as we might be able to work it into next years update of this planning – james.dyson@st-georges.lu",
+   "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+   "res": "Teams / ICT room / Kodu"
+  }
+ ]
+}

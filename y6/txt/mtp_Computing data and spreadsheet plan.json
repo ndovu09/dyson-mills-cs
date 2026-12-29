@@ -1,0 +1,40 @@
+{
+ "overview": [],
+ "lessons": [
+  {
+   "label": "Lesson 1\nLG: To understand what data is and how spreadsheets organise information.\nSuccess Criteria:\n• Identify rows, columns and cells\n• Enter labels and numbers accurately",
+   "goal": "Lesson 1\nLG: To understand what data is and how spreadsheets organise information.\nSuccess Criteria:\n• Identify rows, columns and cells\n• Enter labels and numbers accurately",
+   "res": "Resources: Excel / Google Sheets, Domesday Book images"
+  },
+  {
+   "label": "Lesson 2\nLG: To format and structure data clearly.\nSuccess Criteria:\n• Format headings and data cells\n• Use colour, borders and alignment appropriately",
+   "goal": "Lesson 2\nLG: To format and structure data clearly.\nSuccess Criteria:\n• Format headings and data cells\n• Use colour, borders and alignment appropriately",
+   "res": "Resources: Excel / Google Sheets, feudal system reference"
+  },
+  {
+   "label": "Lesson 3\nLG: To use formulas to calculate totals.\nSuccess Criteria:\n• Write a SUM formula\n• Use cell references correctly",
+   "goal": "Lesson 3\nLG: To use formulas to calculate totals.\nSuccess Criteria:\n• Write a SUM formula\n• Use cell references correctly",
+   "res": "Excel / Google Sheets, formula prompt cards"
+  },
+  {
+   "label": "Lesson 4\nLG: To sort data and present information using charts.\nSuccess Criteria:\n• Sort data accurately\n• Create and label a chart",
+   "goal": "Lesson 4\nLG: To sort data and present information using charts.\nSuccess Criteria:\n• Sort data accurately\n• Create and label a chart",
+   "res": "Excel / Google Sheets, example charts"
+  },
+  {
+   "label": "Lesson 5\nLG: To classify data and calculate averages.\nSuccess Criteria:\n• Group data logically\n• Use the AVERAGE function",
+   "goal": "Lesson 5\nLG: To classify data and calculate averages.\nSuccess Criteria:\n• Group data logically\n• Use the AVERAGE function",
+   "res": "Excel / Google Sheets, animal data cards"
+  },
+  {
+   "label": "Lesson 6\nLG: To design and present a data investigation.\nSuccess Criteria:\n• Organise data independently\n• Use formulas and charts appropriately",
+   "goal": "Lesson 6\nLG: To design and present a data investigation.\nSuccess Criteria:\n• Organise data independently\n• Use formulas and charts appropriately",
+   "res": "Excel / Google Sheets, investigation planning template"
+  },
+  {
+   "label": "Lesson 7\nLG: \nSuccess Criteria:",
+   "goal": "Lesson 7\nLG: \nSuccess Criteria:",
+   "res": ""
+  }
+ ]
+}

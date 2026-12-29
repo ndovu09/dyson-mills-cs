@@ -1,7 +1,7 @@
 /* Autumn 2 additions (28 Dec 2026): the lessons already on the site become "stub" lessons (listed and linked, not rebuilt);
    the missing lessons from the plan and the December additions are renumbered to follow them. */
 const path=require("path"),fs=require("fs");
-const D=require("/home/claude/mapv5/data.js");
+const D=require((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"mapv5/data.js");
 const SPEC={
  3:{file:"u2_scratch.js",old:"y3b",pick:["1.2.5","1.2.6"]},
  4:{file:"u1_esafety.js",old:"y4b",pick:["1.2.6","1.2.8","1.2.9","1.2.10","1.2.12","1.2.1","1.2.2","1.2.3"]},
@@ -9,7 +9,7 @@ const SPEC={
  6:{file:"u2_microbit.js",old:"y6b",pick:["1.2.2","1.2.3","1.2.6","1.2.7","1.2.8","1.2.9","1.2.10","1.2.11","1.2.1"]}};
 function deepReplace(o,from,to){if(typeof o==="string")return o.split(from).join(to);if(Array.isArray(o))return o.map(x=>deepReplace(x,from,to));if(o&&typeof o==="object"){const r={};for(const k in o)r[k]=deepReplace(o[k],from,to);return r;}return o;}
 module.exports=function(Y){
- const sp=SPEC[Y];const U=require("/home/claude/yb/y"+Y+"/"+sp.file);
+ const sp=SPEC[Y];const U=require((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"yb/y"+Y+"/"+sp.file);
  const stubs=D.OLDL.filter(l=>l.u===sp.old).map(l=>({n:l.n,stub:true,url:l.url,t:l.t,goal:l.s,std:{c:l.c||[],n:l.n2||[],d:l.d||[],i:l.i||[]}}));
  let next=stubs.length+1;const map={};
  const added=sp.pick.map(n=>{const l=U.lessons.find(x=>x.n===n);if(!l)throw new Error("Y"+Y+" no lesson "+n);const nn="1.2."+(next++);map[n]=nn;return Object.assign({},l,{n:nn,origN:n});});

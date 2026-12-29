@@ -1,0 +1,54 @@
+{
+ "overview": [
+  [
+   "Lesson 1",
+   "Introduction to TinkerCad – Make your name"
+  ],
+  [
+   "Lesson 2",
+   "Tinkercad challenges\nMake your own Explorer mobile\nUse the information on chapter 5 of Oliver and the Seawigs to recreate the Thurlstone\nDesign a pair of glasses for Iris\nDesign your own Rambling Isle"
+  ],
+  [
+   "Lesson 3",
+   "Tinkercad challenges\nMake your own Explorer mobile\nUse the information on chapter 5 of Oliver and the Seawigs to recreate the Thurlstone\nDesign a pair of glasses for Iris\nDesign your own Rambling Isle"
+  ],
+  [
+   "Lesson 4",
+   "Tinkercad challenges\nMake your own Explorer mobile\nUse the information on chapter 5 of Oliver and the Seawigs to recreate the Thurlstone\nDesign a pair of glasses for Iris\nDesign your own Rambling Isle"
+  ]
+ ],
+ "lessons": [
+  {
+   "label": "Lesson 1",
+   "goal": "UKNC: Use technology purposefully to create, organise, store, and retrieve digital content.\n\nCSTA 1B-AP-12: Modify or incorporate portions of an existing program into one’s own work.\n\nISTE 1.1.d: Demonstrate the ability to choose and use current technologies effectively.",
+   "kq": "CSTA 1A-CS-02: Can you name the \"hardware\" we are using to move objects in this \"software\"? \nISTE 1.2.a: Why is it important to use our specific class \"nicknames\" rather than our full real names when logging in? \nUKNC: How do we \"group\" shapes together so they move as one single object? \nCritical Thinking: If you move a shape on the 'Z-axis' (up and down), how does that change its position on the workplane?",
+   "teach": "Name tag\n\nStarter:\nBegin the lesson with ndovu.org.uk/type so the children have a focused task whilst the rest login. Turn the login process into a \"Digital Citizen\" objective. Discuss why we keep nicknames/passwords secure.\n\nMain:\nIntroduce children to TinkerCAD – you can do this yourself or use the embedded video in Teams (you can show this to the class or they can watch individually).\nThe logins for the children are on the first page:\n\n\n\nThe children just need to enter their username which is their class followed by their register position – so the first child in 3K would be 3k1 and so forth.\n\n\n\nOnce on they need to go to classes\n\n\n\nThey can then click on the first task from the choices\n\n\nClick on\n\nAnd then 3D design\n\nAfter that they can use the video or teacher instructions to produce a simple name tag. Make a big focus on checking the parts the children add are all connected!\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+   "ud": "Children will be shown what to do at the start of the session – there is a video in Teams / OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+   "res": "OneNote / Teams\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in Teams."
+  },
+  {
+   "label": "2",
+   "goal": "UKNC: Design, write and debug programs that accomplish specific goals.\n\nCSTA 1B-CS-02: Model how hardware and software work together to accomplish tasks.\n\nISTE 1.4.a: Use a deliberate design process for generating ideas and creating innovative artifacts.",
+   "kq": "  ISTE 1.4.a: Before you start building, which shapes from the library will best represent the parts of a mobile vehicle described in Oliver and the Seawigs? \n  CSTA 1B-CS-02: If this were a real vehicle, which parts would be the \"input\" (like a steering wheel) and which would be the \"output\" (like moving wheels)? \n  UKNC: How can we \"debug\" our design if the shapes are floating in the air instead of being connected? \n  Critical Thinking: How does changing the \"view\" (Top, Front, Side) help you make sure your shapes are actually touching?",
+   "teach": "Design the explorer mobile\n\nStarter:\nBegin the lesson with ndovu.org.uk/type so the children have a focused task whilst the rest login.\n\nMain:\n\nThis lesson basically follows the same format as the last lesson but this time the children will be working on designing an explorer mobile from the story they can use the videos in the OneNote / Teams to remind them of the events and descriptions in the story.\n\nInclude a 5-minute discussion about Attribution. Explain that because they are using ideas from an author (Philip Reeve), they should \"give credit\" in their project titles or descriptions.\n\nExplicitly teach Decomposition. Before starting on the computer, ask children to \"break down\" the Thurlstone or Mobile into simple 3D shapes (cubes, spheres, etc.) on paper or in discussion.\n\n\n\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+   "ud": "Children will be shown what to do at the start of the session – there is a video in Teams / OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+   "res": "OneNote / Teams\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in Teams."
+  },
+  {
+   "label": "3",
+   "goal": "UKNC: Solve problems by decomposing them into smaller parts.\n\nCSTA 1B-AP-11: Decompose (break down) problems into smaller, manageable sub-problems.\n\nISTE 1.4.c: Develop, test and refine prototypes as part of a cyclical design process.",
+   "kq": "  CSTA 1B-AP-11: Can you \"decompose\" the Thurlstone into 3 smaller, simpler shapes before you begin? \n  ISTE 1.4.c: Looking at your first version (prototype), what is one thing you could \"refine\" to make it look more like the description in the book? \n  UKNC: If we wanted to 3D print this, why must all the shapes be \"interconnected\" rather than just placed near each other? \n  Critical Thinking: What happens to the \"hole\" shape when you group it with a solid shape?",
+   "teach": "Design the Thurlstone\n\nStarter:\nBegin the lesson with ndovu.org.uk/type so the children have a focused task whilst the rest login.\n\nMain:\n\nThis lesson basically follows the same format as the last lesson but this time the children will be working on designing a Thurlstone – they can continue with the work from the last lesson if it isn’t finished first as it’s the same skills and can use the videos in the OneNote / Teams to remind them of the events and descriptions in the story.\n\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+   "ud": "Children will be shown what to do do at the start of the session – there is a video in Teams / OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+   "res": "OneNote / Teams\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in Teams."
+  },
+  {
+   "label": "4",
+   "goal": "UKNC: Select, use and combine a variety of software... to design and create a range of programs.\n\nCSTA 1B-IC-19: Brainstorm ways to improve accessibility/usability for diverse needs (e.g., glasses).\n\nISTE 1.6.c: Use digital tools to visually communicate complex ideas to others.",
+   "kq": "  CSTA 1B-IC-19: How can we design these glasses so they are \"usable\" and comfortable for a character like Iris? \n  ISTE 1.6.c: How does your 3D model communicate Iris's personality better than a 2D drawing could? \n  UKNC: How do we use the \"align\" tool to make sure both eyepieces of the glasses are perfectly level? \n  Critical Thinking: If you had to explain your design process to the author of the book, what \"choices\" did you make to match their description?",
+   "teach": "Design glasses for Iris\n\nStarter:\nBegin the lesson with ndovu.org.uk/type so the children have a focused task whilst the rest login.\n\nMain:\n\nThis lesson basically follows the same format as the last lesson but this time the children will be working on glasses for Iris – they can continue with the work from the last lesson if it isn’t finished first as it’s the same skills and can use the videos in the OneNote / Teams to remind them of the events and descriptions in the story.\n\nHave children \"peer review\" each other’s designs to see if they would actually fit a face (usability).\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+   "ud": "Children will be shown what to do do at the start of the session – there is a video in Teams / OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+   "res": "OneNote / Teams\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in Teams."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+"paras": [],
+"tables": [
+[
+[
+"",
+"",
+"Mid- Term Plan: Computing",
+"Term: Spring 1",
+""
+],
+[
+"",
+"",
+"Unit Title: Spreadsheets and mapping",
+""
+],
+[
+"",
+"Year 4",
+"Unit Title: Spreadsheets and mapping",
+""
+],
+[
+"Key Themes / Vocabulary:\nLearning how to use a Spreadsheet\nUnderstanding of cells and cell references.\nCreating basic formulas so that data can be updated.\nCreating a visualisation of data in the form of graphs and maps.",
+"Cross Curricular Links:\nLinks with Maths especially the data collection and graphs.",
+""
+],
+[
+"Overview: \n\nThis module will look creating tables in a spreadsheet program which will allow the children to sort, process and make visualisations of the data they collect."
+],
+[
+"Standards",
+"CSTA K-12 Computer Science Standards (Level 1B: Ages 8-11)\nThese standards align with Year 4 expectations, shifting the focus from simple data entry to analysis and critical thinking.\n1B-DA-06 (Data & Analysis): Organize and present collected data visually to highlight relationships and support a claim.\n1B-DA-07 (Data & Analysis): Use data to highlight or propose cause-and-effect relationships, predict outcomes, or communicate an idea.\n1B-AP-09 (Algorithms & Programming): Create programs that use variables to store and modify data.\nContext: In spreadsheets, a cell reference (e.g., A1) acts as a variable.\n1B-AP-15 (Algorithms & Programming): Test and debug (identify and fix errors) a program or algorithm to ensure it runs as intended.\nContext: Used when checking formulas or ensuring graphs display correctly.\n1B-IC-18 (Impacts of Computing): Discuss computing technologies that have changed the world, and express how those technologies influence, and are influenced by, cultural practices.\nISTE Standards for Students\nThese standards focus on the learner's agency and their ability to communicate effectively using digital tools.\n1.1. Empowered Learner\n1.1.a: Set learning goals, develop strategies leveraging technology to achieve them and reflect on the learning process to improve learning outcomes.\n1.1.d: Understand fundamental concepts of how technology works, demonstrate the ability to choose and use current technologies effectively, and are adept at thoughtfully exploring emerging technologies.\n1.3. Knowledge Constructor\n1.3.a: Use effective research strategies to find resources that support their learning needs, personal interests and creative pursuits.\n1.3.b: Evaluate the accuracy, validity, bias, origin, and relevance of digital content.\n1.5. Computational Thinker\n1.5.b: Collect data or identify relevant data sets, use digital tools to analyze them, and represent data in various ways to facilitate problem-solving and decision-making.\n1.6. Creative Communicator\n1.6.c: Use digital tools to visually communicate complex ideas to others.\n1.6.d: Publish or present content that customizes the message and medium for their intended audiences.\nUK National Curriculum (Computing - Key Stage 2)\nThese objectives provide the statutory framework for the lesson plan.\n\"Select, use and combine a variety of software (including internet services) on a range of digital devices to design and create a range of programs, systems and content that accomplish given goals, including collecting, analysing, evaluating and presenting data and information.\"\n\"Use search technologies effectively, appreciate how results are selected and ranked, and be discerning in evaluating digital content.\""
+]
+],
+[
+[
+"Week /Lesson",
+"Weekly Overview"
+],
+[
+"Week 1",
+"Introduce Spreadsheets cells / columns / rows and references."
+],
+[
+"Week 2",
+"Introduce the DYSON-MILLS  factbook and bookmark it. Ask the children to collect data and save it into a Spreadsheet."
+],
+[
+"Week 3",
+"Complete the data collection and produce graphs for the data."
+],
+[
+"Week 4",
+"Modify the graphs to add data labels, change colours and make use of ctrl to select specific data ranges."
+],
+[
+"Week 5",
+"Maps – look at how to produce maps. Produce maps for the different sets of date they have collected."
+],
+[
+"Week 6",
+"Complete the maps, copy and paste the maps into word with a title. Add observations about what the maps show."
+]
+],
+[
+[
+"Week /Lesson",
+"Learning Goal and Success Criteria",
+"Teaching input and learning opportunities \nIncluding lesson structure, key vocabulary and questioning",
+"Key Questions",
+"Differentiation/ Universal design e.g. support, scaffolding and challenge, focus groups",
+"Resources"
+],
+[
+"1",
+"CSTA (Lev 1B)1B-DA-06: Organize and present collected data visually to highlight relationships and support a claim.\n\nISTE1.1.d (Empowered Learner): Understand fundamental concepts of how technology works, demonstrate the ability to choose and use current technologies effectively.\n\nUK Nat. Cur.\"Select, use and combine a variety of software... on a range of digital devices...\"",
+"Introduction Spreadsheets\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nThe first lesson has quite a bit of reading and showing to the children. This isn’t the most exciting part of this unit but the terms are important and they will need them later so try to run through it all even if its done quickly.\n\nI’ve added some short silent videos (around 12 seconds) which should help demonstrate to you or the children what is needed at each stage.\n\nFollow the OneNote with the children (probably sharing from your screen) and then ask the children to add to their worksheet at you go through the session.\nI don’t mention adding columns or rows or sorting but all of this can also be done if the class has grasped the rest quick enough.\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+"  Concept Check: \"If I change the number in this cell, what will happen to my total? Why?\" (Tests understanding of variables and dynamic modelling—CSTA 1B-AP-09).\n  Critical Thinking: \"Why are we using a spreadsheet for this list instead of just writing it in a Word document or on paper?\" (Highlights the computational advantage of sorting and calculating).\n",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook."
+],
+[
+"2",
+"CSTA (Lev 1B)\n1B-DA-06: Organize and present collected data visually to highlight relationships and support a claim. \n1B-AP-09: Create programs [spreadsheets] that use variables to store and modify data.\nISTE 1.3.a (Knowledge Constructor): Use effective research strategies to find resources that support their learning needs.\n1.3.b: Evaluate the accuracy, validity, bias, origin, and relevance of digital content.\nUK Nat. Cur.\"Use search technologies effectively... and be discerning in evaluating digital content.\"",
+"Collecting data for our Spreadsheet.\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\n\nFollow the OneNote and run through how to split the screen and collect data from the DYSON-MILLS world factbook http://worldfactbook.ovh/ , its probably best to work through country by country and if necessary in later lessons reduce or increase the number of countries the children are looking at. Feel free to add additional columns if there is additional details you wish to cover in class.\n\nRigor: Move beyond data entry. Have students estimate the data before finding it (e.g., \"Which country do you think has the highest population?\"). This hits CSTA 1B-DA-07 (Prediction).\n\nData Integrity: Discuss validation. What happens if you type \"Ten\" instead of \"10\" into a cell? (Spreadsheets can't calculate words).\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+"  Data Integrity: \"How do we know the data on this website is accurate? Who wrote it?\" (Addresses ISTE 1.3.b—evaluating accuracy and bias ).\n  Prediction (CSTA 1B-DA-07): \"Before we search, which country do you predict will have the highest population? Why?\" (Encourages hypothesis testing ).\n  Efficiency: \"What is the fastest way to copy this data without making a typing mistake?\" (Prompts discussion on copy/paste vs. transcribing and reducing human error).",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook."
+],
+[
+"3",
+"CSTA (Lev 1B)1B-DA-06: Organize and present collected data visually to highlight relationships and support a claim.\n\nISTE1.6.c (Creative Communicator): Use digital tools to visually communicate complex ideas to others.\n\nUK Nat. Cur.\"...collecting, analysing, evaluating and presenting data and information.\"",
+"Using Excel to make graphs\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\n\nMany children may need to complete the data entry from last week. If they haven’t done that let them do it first – once complete they can then start to look at how to turn the large amount of numerical data into easier to read graphs – the OneNote and video should help with this.\n\nSelection: Explicitly teach which graph to choose. \"Why use a bar chart here instead of a pie chart?\" (Bar charts compare amounts; pie charts show parts of a whole).\n\nObjective: Students should not just make a graph but be able to explain one thing the graph shows that the raw table did not make obvious.\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+"  Selection: \"If I want to compare the size of different populations, should I use a Line Graph or a Bar Chart? Why?\" (Tests understanding of visual formats—CSTA 1B-DA-06 ).\n  Analysis: \"Look at your graph. What is one piece of information that is easier to see now than it was when it was just numbers in the table?\"\n  Pattern Recognition: \"Do you see any clusters or groups in your data? Are there many small countries or mostly large ones?\" (Addresses CSTA 1B-DA-07 ).",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook."
+],
+[
+"4",
+"CSTA (Lev 1B)1B-AP-15: Test and debug (identify and fix errors) a program or algorithm [in this case, the spreadsheet formula/graph setup] to ensure it runs as intended.\n\nISTE1.6.d (Creative Communicator): Publish or present content that customizes the message and medium for their intended audiences.\n\nUK Nat. Cur.\"Select, use and combine a variety of software... to design and create a range of programs, systems and content.\"",
+"Learning to modify the graphs\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\n\nAs in the previous lessons judge sessions may be ahead or behind depending on the speed of your class. However, once they have finished creating their graphs they should use the OneNote and video instructions to look at how to personalise their graphs.\n\nAudience Focus: Frame the lesson around readability. \"If you print this in black and white, will the colors still make sense?\" \"Is the font too small for a poster?\"\n\nAdvanced Skill: Introduce filtering/sorting (e.g., \"Show me only countries with populations over 1 million\"). This aligns with 1B-DA-06 (Organizing data).\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+"  Audience Design: \"If we were putting this graph on a poster for younger children, what changes would we make to the labels or colours?\" (Addresses ISTE 1.6.d—customizing message for audience ).\n  Clarity: \"Does adding more colors make the graph easier to read or more confusing?\"\n  Inquiry: \"What happens to our graph if we select only the top 5 countries? Does that tell a different story?\" (Focuses on filtering data to support a specific claim—CSTA 1B-DA-06 ).",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook."
+],
+[
+"5",
+"CSTA (Lev 1B)1B-DA-07: Use data to highlight or propose cause-and-effect relationships, predict outcomes, or communicate an idea.\n\nISTE1.5.b (Computational Thinker): Collect data or identify relevant data sets, use digital tools to analyze them, and represent data in various ways.\n\nUK Nat. Cur.\"Understand computer networks... and the opportunities they offer for communication.\" (loosely related via global data)",
+"Creating maps in Excel.\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\n\nAs in the previous lessons we will be looking at creating new ways of showing the data we have collected. This time using the ability of Excel to create maps. Take care it won’t produce a map for the ‘area’ column as this is already shown by the map itself.\n\nFollow the OneNote and video instructions to complete this.\n\nAnalysis: This is the best week for 1B-DA-07 (Relationships). Ask: \"Are the countries with the highest populations also the biggest in size?\" (Correlation).\n\nVisual Literacy: Discuss why a map might be better than a bar chart for geographical data.\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+"  Correlation: \"Look at your map. Are the countries with the most people also the countries with the largest land area?\" (Encourages finding cause-and-effect relationships—CSTA 1B-DA-07 ).\n  Visual Literacy: \"Why is a map better than a bar chart for showing where these countries are?\"\n  Data Representation: \"How does the map show the difference between a high number and a low number? (e.g., Colour intensity or bubble size).\"",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook."
+],
+[
+"6",
+"CSTA (Lev 1B)1B-IC-18: Discuss computing technologies that have changed the world... (Reflecting on how data helps us understand the world).\n\nISTE1.6.d (Creative Communicator): Publish or present content that customizes the message and medium for their intended audiences.\n\nUK Nat. Cur.\"...presenting data and information.\"",
+"Collecting data for our Spreadsheet.\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\n\nThe priority this lesson is to complete the piece of work they are on. Ideally, they should then look at copying some of the graphs and maps across to Microsoft Word, under the graphs they can then produce a couple of short sentences to show what they can find out from the graph. Examples could include this graph shows that Luxembourg has the biggest percentage of solar power….\n\nSynthesis: Instead of just copying the map, the observation text must include a data-driven claim (e.g., \"My map proves that...\").\n\nCross-Curricular: Link explicitly to Geography. \"How does the climate data you mapped explain why people live where they live?\"\n\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+"  Synthesis: \"Based on your data, what is the most surprising fact you found about these countries?\" (Moves from collecting to interpreting).\n  Claim & Support: \"Can you use your graph to prove to me that [Country A] is larger than [Country B]?\" (Addresses CSTA 1B-DA-06—supporting a claim ).\n  Reflection: \"If we had to do this project again, what other data would be useful to collect to understand these countries better?\" (Addresses ISTE 1.1.a—reflecting on the learning process ).",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook."
+]
+]
+]
+}

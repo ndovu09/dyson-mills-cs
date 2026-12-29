@@ -1,6 +1,6 @@
 /* Year 3 build configuration */
 const M=require("../mapstd.js");
-const T="/home/claude/y3/txt/";
+const T=(process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"y3/txt/";
 const W=(en,fr,de,lb,e)=>[en,fr,de,lb,e||""];
 module.exports={
 YEAR:3,hubSlug:"year-3-computing-hub",idBase:93001,cat:["year3-new","Year 3 (new pages)"],date:"28 December 2026",

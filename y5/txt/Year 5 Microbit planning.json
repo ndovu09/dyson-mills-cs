@@ -1,0 +1,102 @@
+{
+"paras": [
+"All lessons in this topic have three parts:",
+"At the beginning of the lesson the children wait for Teams to open and work on their typing skills.",
+"The children are led by the teacher (or the video) to progress their coding work.",
+"The end of the lesson the children reflect back on what they have done or watch the next ‘Think like a coder video’ to consolidate their coding knowledge.",
+"For the video instructions / class materials for the children go to:",
+"Teams / Class Notebook",
+"Content Library / 2. Microbit",
+"The sections that follow give video / pictorial instructions which can be shared with the children for them to watch, pause and rewatch in order to follow the instructions carefully. I would suggest they are shown repeatedly how to change between two open programs using the icons on the dock."
+],
+"tables": [
+[
+[
+"",
+"Year 5",
+"Mid- Term Plan: Computing",
+"Term: Spring 1",
+""
+],
+[
+"",
+"Year 5",
+"Unit Title: Programming with the BBC Microbit",
+""
+],
+[
+"Key Themes / Vocabulary:\nI can explain what the buttons and sensors on the micro:bit do\nI can program sensors and buttons using the MakeCode editor\nI can store data with variables using the MakeCode editor\nI can design a counting device using the micro:bit\nI can program a counting device using the MakeCode editor\nI can use a counting device to record data",
+"Cross Curricular Links:\nLinks with Maths especially the x and y coordinates used in the games positioning.",
+""
+],
+[
+"Overview: Programming with the BBC Microbit\n\nThis module will look at programming as well as looking at the inputs and outputs of a piece of computer hardware."
+],
+[
+"Computing KPIs:",
+"Programming\nP5.1 I can create a variable to hold a number or word, and use within a program \nP5.2 I can use multiple selection (if… then… else) within a program \nP5.3 I can create and use a loop with a condition (repeat until) \nP5.4 I can use an input and / or sensor to control or simulate a physical system \nP5.5 I can debug programming errors (repetition, selection, variables)",
+"Understanding\nunderstand the hardware and software components that make up computer systems, and how they communicate with one another and with other systems",
+"Research\nStudents develop learning goals in collaboration with an educator, select the technology tools to achieve them, and reflect on and revise the learning process as needed to achieve goals."
+]
+],
+[
+[
+"Empowered Learner",
+"Digital Citizen",
+"Knowledge Constructor",
+"Innovative Designer",
+"Computational Thinker",
+"Creative Communicator",
+"Global Collaborator"
+]
+],
+[
+[
+"Week /Lesson",
+"Weekly Overview"
+],
+[
+"Week 1",
+"Introduction the BBC Micro: Bit, Micro: Bit classroom and creating a simple program."
+],
+[
+"Week 2",
+"Creating our first complex program – Rockpaper Scissors or Crashy Bird (Teacher to decide)"
+],
+[
+"Week 3",
+"Create a second program Watch (complex) or Music (requires headphones and crocodile clips)"
+]
+],
+[
+[
+"Week /Lesson",
+"Learning Goal and Success Criteria",
+"Teaching input and learning opportunities \nIncluding lesson structure, key vocabulary and questioning",
+"Differentiation/ Universal design e.g. support, scaffolding and challenge, focus groups",
+"Resources"
+],
+[
+"1",
+"LG: \n\nTo learn about the BBC Micro: Bit hardware and learn how to use it.\n\nSC:\n\nI will understand what some of hardware elements of the micro: bit are and be able to name them.\nI will be able to connect my micro: bit successfully via USB\n\nI will be able to produce a simple code within the micro: bit software",
+"Introduction the BBC Micro: Bit, Micro: Bit classroom and creating a simple program.\n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nIn this session the children will be learning about the BBC Micro: Bit, its parts and what it does. Start on Teams by looking at the \n\nSections. These include an opening video about the Micro: Bit and then some questions for them to discuss as a pair / group to consider what hardware this device has.\n\nTeachers can use the image on the screen or hand out the physical micro: bits for the children to handle.\n\nAfter a few minutes stop and go through the answers together, what have the children been able to work out about the micro: bit.\n\nNow open classroom micro: bit and share a session with the children, ask the children to join the session. Demonstrate a simple piece of coding as shown in ‘connecting your micro: bit’.\n\n\nAsk the children to replicate it and then see if they can download it to their micro: bits – instructions for this are at the bottom of the same page and can we watched as a class or individually by children.\n\nIf time allows allow children to experiment with this, producing some different short bits of code and downloading it to the micro: bit to test.\n\nPlenary\n\nRecap the learning, what is the micro: bit – how do we use it. Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nChallenge them when they have completed the basic code to produce their own. Can they use their learning from code.org and Scratch to produce their own outputs on the micro: bit.\n\nChallenge\nFocus on quality of work, supporting others.",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room"
+],
+[
+"2",
+"LG: \nI can adapt / write a program for a specific person or group\n\nSC\nI will produce a simple working program\n\nI will adapt the program to solve a problem or improve the design",
+"Creating our first complex program – Rockpaper Scissors or Crashy Bird (Teacher to decide)\n\nStarter:\n\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions on Teams choose as a teacher or class whether to do ‘Rockpaper Scissors’ or ‘Crashy bird’ – children have access to both on their Teams so you may choose to let them pick themselves.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can be opened again next session – this can also provide evidence of the work completed by the children.\n\nPlenary\n\nRecap the learning (possibly showing off a working piece of code or two). Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The Teams notes may help some.\n\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room"
+],
+[
+"3",
+"LG: \n\nI can evaluate the effectiveness of my program and debug if required\n\nSC\n\nI will produce a program which works as I expected.\n\nI will adapt the program to include my own elements.",
+"Create a second program Watch (complex) or Music (requires headphones and crocodile clips) \n\nStarter:\n\nBegin the lesson by getting all children to login, wait for Teams to open and then going to ndovu.org.uk/type for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\n\n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions on Teams choose as a teacher or class whether to do:\n\n\nMusic isn’t difficult but it is loud and the children will need crocodile leads from the science cupboard (they must not wear them it will be exceptionally loud).\nThe watch is a longer piece of code and Hot Potato is the simplest.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can provide evidence of the work completed by the children.\n\n\nPlenary\n\nRecap the learning over the last three lessons. Ask the children to reflect on it and what they have learnt. What do they think the micro: bit could be used for in school or their home.",
+"LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The Teams notes may help some.\n\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+"Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Teams / Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room\n\nCrocodile clips and cables from the Science cupboard."
+]
+]
+]
+}
