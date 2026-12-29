@@ -247,3 +247,9 @@ Recounted on 29 Dec 2026 at 217 lessons.
 - Sources for the site live only in this workspace (`yb/`, `y2/build/`, `mapv5/`, `music/`, `games/`, `qr/`): not in a repository yet.
 - Welcome (120) and Our apps (675) are now in 4 languages (`yb/welcome_apps.py`). Our apps no longer loads Google Play / Microsoft Store badges or app icons from Google, Microsoft or dyson-fereday.ovh (plain text buttons instead).
 - Weekly scheduled task "CS curriculum overview check" (Mondays 07:34 Paris) rewritten: whole-site upkeep check (inventory, languages, links/videos/QR, children's data and external domains, standards, staff pages, teacher-note rules), report titled "CS website check – <date>". It proposes exact fixes and applies them only after James replies with the numbers, and only when a browser signed in to wp-admin is available in the run (that needs the task set to "Require this computer" in the desktop app); otherwise it reports only.
+
+## 29 Dec 2026: sources on GitHub
+
+- All site sources are now in the public GitHub repository https://github.com/ndovu09/dyson-mills-cs (code MIT, lesson content CC BY-SA 4.0; Codeberg dropped to keep it simple). James agreed that all planning, his school email and Louise Firth's credit can be public.
+- School originals (y2/src), backups, build output, voice models and Gemini crops are excluded. `CLAUDE.md` in the repository holds the working rules for Claude sessions; `docs/RULES.md` holds the standing rules.
+- Workflow: every change to the live site is made in the source, deployed, re-checked, then committed and pushed with the post IDs in the message. The weekly "CS curriculum overview check" now clones the repository, compares the live site with it, and (only for fixes James approves, with a signed-in browser) commits and pushes the source changes too.
