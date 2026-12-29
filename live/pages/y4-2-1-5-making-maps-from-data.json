@@ -1,0 +1,267 @@
+{
+ "act": [
+  {
+   "id": "nl-EyNJprxI",
+   "title": [
+    "Using Excel to make basic map data",
+    "Créer des données de carte simples avec Excel",
+    "Mit Excel einfache Kartendaten erstellen",
+    "Mat Excel einfach Kaartendonnéeë maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "No: some small countries have lots of people",
+       "Non : certains petits pays sont très peuplés",
+       "Nein: Manche kleinen Länder haben viele Menschen",
+       "Neen: Verschidde kleng Länner hu vill Leit"
+      ],
+      [
+       "Yes, always",
+       "Oui, toujours",
+       "Ja, immer",
+       "Jo, ëmmer"
+      ]
+     ],
+     "pic": "🗺️",
+     "q": [
+      "Countries with the most people are always the biggest countries. True?",
+      "Les pays les plus peuplés sont toujours les plus grands. Vrai ?",
+      "Die Länder mit den meisten Menschen sind immer die größten. Stimmt das?",
+      "D'Länner mat de meeschte Leit sinn ëmmer déi gréisst. Stëmmt dat?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "a higher value",
+       "une valeur plus élevée",
+       "einen höheren Wert",
+       "e méi héije Wäert"
+      ],
+      [
+       "no data",
+       "pas de données",
+       "keine Daten",
+       "keng Donnéeën"
+      ]
+     ],
+     "pic": "🎨",
+     "q": [
+      "On a map chart, a dark colour usually means…",
+      "Sur une carte, une couleur foncée veut souvent dire…",
+      "Auf einer Kartendarstellung bedeutet eine dunkle Farbe meist…",
+      "Op enger Kaart bedeit eng donkel Faarf meeschtens…"
+     ]
+    }
+   ],
+   "title": [
+    "Read the data",
+    "Lis les données",
+    "Lies die Daten",
+    "Lies d'Donnéeën"
+   ],
+   "type": "quiz"
+  },
+  {
+   "intro": [
+    "A map chart colours each country by its data. To draw the map, Excel sends the country names and numbers in your chart to Microsoft's Bing map service over the internet. That is why we only put country facts in the table: never names or anything about people.",
+    "Un graphique en carte colorie chaque pays selon ses données. Pour dessiner la carte, Excel envoie les noms des pays et les nombres de ton graphique au service de cartes Bing de Microsoft, par Internet. C'est pourquoi on ne met que des informations sur les pays dans le tableau : jamais de noms ni d'informations sur des personnes.",
+    "Ein Kartendiagramm färbt jedes Land nach seinen Daten ein. Um die Karte zu zeichnen, schickt Excel die Ländernamen und Zahlen aus deinem Diagramm über das Internet an den Kartendienst Bing von Microsoft. Deshalb tragen wir nur Fakten über Länder in die Tabelle ein: niemals Namen oder Angaben über Menschen.",
+    "E Kaartendiagramm fierft all Land no sengen Donnéeën. Fir d'Kaart ze molen, schéckt Excel d'Nimm vun de Länner an d'Zuelen aus dengem Diagramm iwwer den Internet un de Kaartendéngscht Bing vu Microsoft. Dofir schreiwe mir just Fakten iwwer Länner an d'Tabell: ni Nimm oder Informatiounen iwwer Leit."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/excel-country-table.webp",
+     "l": [
+      "Make a table with a Country column and a number column, for example Population. Write the country names in full.",
+      "Fais un tableau avec une colonne Pays et une colonne de nombres, par exemple la population. Écris les noms des pays en entier.",
+      "Erstelle eine Tabelle mit einer Spalte Land und einer Zahlenspalte, zum Beispiel Einwohner. Schreibe die Ländernamen ganz aus.",
+      "Maach eng Tabell mat enger Kolonn Land an enger Kolonn mat Zuelen, zum Beispill d'Awunner. Schreif d'Nimm vun de Länner ganz aus."
+     ]
+    },
+    {
+     "l": [
+      "Select the Country column and the Population column, including the headings.",
+      "Sélectionne la colonne Pays et la colonne Population, avec les titres.",
+      "Markiere die Spalte Land und die Spalte Einwohner, mit den Überschriften.",
+      "Markéier d'Kolonn Land an d'Kolonn Awunner, mat den Iwwerschrëften."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/excel-map-chart.webp",
+     "l": [
+      "Choose Insert > Maps > Filled Map. Excel colours each country: the darker the colour, the bigger the number.",
+      "Choisis Insert > Maps > Filled Map (en français : Insertion > Cartes). Excel colorie chaque pays : plus la couleur est foncée, plus le nombre est grand.",
+      "Wähle Insert > Maps > Filled Map (auf Deutsch: Einfügen > Karten). Excel färbt jedes Land: Je dunkler die Farbe, desto größer die Zahl.",
+      "Wiel Insert > Maps > Filled Map. Excel fierft all Land: Wat d'Faarf méi däischter ass, wat d'Zuel méi grouss ass."
+     ]
+    },
+    {
+     "l": [
+      "Add a chart title and check the legend. Which country has the most people?",
+      "Ajoute un titre et vérifie la légende. Quel pays a le plus d'habitants ?",
+      "Füge einen Diagrammtitel hinzu und prüfe die Legende. Welches Land hat die meisten Einwohner?",
+      "Setz en Titel derbäi a kontrolléier d'Legend. Wéi engt Land huet déi meescht Awunner?"
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: a map chart in Excel",
+    "Étape par étape : un graphique en carte dans Excel",
+    "Schritt für Schritt: ein Kartendiagramm in Excel",
+    "Schrëtt fir Schrëtt: e Kaartendiagramm an Excel"
+   ],
+   "type": "guide"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can make a map chart in Excel.",
+   "Je sais créer une carte dans Excel.",
+   "Ich kann in Excel eine Kartendarstellung machen.",
+   "Ech kann am Excel eng Kaart maachen."
+  ],
+  [
+   "I can describe a pattern on a map.",
+   "Je sais décrire une tendance sur une carte.",
+   "Ich kann ein Muster auf einer Karte beschreiben.",
+   "Ech kann e Muster op enger Kaart beschreiwen."
+  ],
+  [
+   "I can compare two kinds of data.",
+   "Je sais comparer deux types de données.",
+   "Ich kann zwei Arten von Daten vergleichen.",
+   "Ech kann zwou Zorten Donnéeë vergläichen."
+  ]
+ ],
+ "goal": [
+  "To make a map chart and look for patterns and relationships.",
+  "Créer une carte et chercher des tendances et des relations.",
+  "Eine Kartendarstellung erstellen und nach Mustern und Zusammenhängen suchen.",
+  "Eng Kaart maachen an no Musteren a Bezéiunge sichen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A map chart colours each country by its value: darker usually means more. Maps help us see where things are.",
+   "Une carte colore chaque pays selon sa valeur : plus foncé veut souvent dire plus. Les cartes montrent où se trouvent les choses.",
+   "Eine Kartendarstellung färbt jedes Land nach seinem Wert: dunkler heißt meist mehr. Karten zeigen, wo etwas ist.",
+   "Eng Kaart fierft all Land no sengem Wäert: méi donkel heescht meeschtens méi. Kaarte weisen, wou eppes ass."
+  ],
+  [
+   "Comparing two maps can show a relationship, but it doesn't always prove that one thing causes the other.",
+   "Comparer deux cartes peut montrer une relation, mais ne prouve pas toujours que l'un cause l'autre.",
+   "Zwei Karten zu vergleichen kann einen Zusammenhang zeigen, beweist aber nicht immer eine Ursache.",
+   "Zwou Kaarten ze vergläiche ka eng Bezéiung weisen, beweist awer net ëmmer eng Ursaach."
+  ]
+ ],
+ "n": "2.1.5",
+ "next": {
+  "t": [
+   "What does the data show?",
+   "Que montrent les données ?",
+   "Was zeigen die Daten?",
+   "Wat weisen d'Donnéeën?"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-6-what-does-the-data-show/"
+ },
+ "prev": {
+  "t": [
+   "Improving charts",
+   "Améliorer des graphiques",
+   "Diagramme verbessern",
+   "Grafike verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-4-improving-charts/"
+ },
+ "share": [
+  "Are the countries with the most people also the ones with the largest area?",
+  "Les pays les plus peuplés sont-ils aussi les plus grands ?",
+  "Sind die Länder mit den meisten Menschen auch die größten?",
+  "Sinn d'Länner mat de meeschte Leit och déi gréisst?"
+ ],
+ "slug": "y4-2-1-5-making-maps-from-data",
+ "std": {
+  "c": [
+   "E3-DAT-DI-10",
+   "E5-DAT-DI-10"
+  ],
+  "d": [
+   "DA4",
+   "DA5",
+   "DA1"
+  ],
+  "i": [
+   "1.5.b",
+   "1.5.a"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Making maps from data",
+  "Créer des cartes à partir de données",
+  "Karten aus Daten erstellen",
+  "Kaarten aus Donnéeë maachen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Select your country names and one column of data, then Insert > Maps.",
+   "Sélectionne les noms des pays et une colonne de données, puis Insertion > Cartes.",
+   "Markiere die Ländernamen und eine Datenspalte und wähle Einfügen > Karten.",
+   "Markéier d'Nimm vun de Länner an eng Kolonn Donnéeën a wiel Asetzen > Kaarten."
+  ],
+  [
+   "Make a map for each type of data you collected.",
+   "Crée une carte pour chaque type de données collectées.",
+   "Erstelle für jede gesammelte Datenart eine Karte.",
+   "Maach fir all Zort Donnéeën eng Kaart."
+  ],
+  [
+   "Save your spreadsheet in OneDrive.",
+   "Enregistre ton tableur dans OneDrive.",
+   "Speichere deine Tabelle in OneDrive.",
+   "Späicher deng Tabell op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA (Lev 1B)1B-DA-07: Use data to highlight or propose cause-and-effect relationships, predict outcomes, or communicate an idea.\n\nISTE1.5.b (Computational Thinker): Collect data or identify relevant data sets, use digital tools to analyze them, and represent data in various ways.\n\nUK Nat. Cur.\"Understand computer networks... and the opportunities they offer for communication.\" (loosely related via global data)",
+  "kq": " Correlation: \"Look at your map. Are the countries with the most people also the countries with the largest land area?\" (Encourages finding cause-and-effect relationships—CSTA 1B-DA-07 ).\n Visual Literacy: \"Why is a map better than a bar chart for showing where these countries are?\"\n Data Representation: \"How does the map show the difference between a high number and a low number? (e.g., Colour intensity or bubble size).\"",
+  "res": null,
+  "resT": "Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook.\n\nData note (added December 2026): Excel map charts use Microsoft's Bing map service over the internet. When a pupil creates or changes a map chart, Excel sends the chart's data (the country names and the numbers) to Microsoft so it can draw the map. Our tables contain only public country facts, so no pupil data is shared. Pupils must not type names or anything about people into the table. If the school turns off Microsoft's connected experiences, map charts will not draw: use the screenshots on the lesson page instead.",
+  "teach": "Creating maps in Excel.\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nAs in the previous lessons we will be looking at creating new ways of showing the data we have collected. This time using the ability of Excel to create maps. Take care it won’t produce a map for the ‘area’ column as this is already shown by the map itself.\n\nFollow the OneNote and video instructions to complete this.\n\nAnalysis: This is the best week for 1B-DA-07 (Relationships). Ask: \"Are the countries with the highest populations also the biggest in size?\" (Correlation).\n\nVisual Literacy: Discuss why a map might be better than a bar chart for geographical data.\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "5"
+ },
+ "u": "sheets",
+ "words": [
+  "chart",
+  "data",
+  "pattern"
+ ]
+}

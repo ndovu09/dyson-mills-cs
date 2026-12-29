@@ -1,0 +1,313 @@
+{
+ "act": [
+  {
+   "actions": [
+    "send",
+    "rnum",
+    "icon",
+    "txt",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "a",
+    "b",
+    "recv"
+   ],
+   "goals": [
+    {
+     "id": "send",
+     "l": [
+      "A button sends a number",
+      "Un bouton envoie un nombre",
+      "Ein Knopf sendet eine Zahl",
+      "E Knäppchen schéckt eng Zuel"
+     ]
+    },
+    {
+     "id": "recv",
+     "l": [
+      "On radio received: show the number",
+      "Quand reçu par radio : afficher le nombre",
+      "Wenn Funk empfängt: Zahl zeigen",
+      "Wann iwwer Funk empfaangen: Zuel weisen"
+     ]
+    },
+    {
+     "id": "got",
+     "l": [
+      "Test it: the partner receives a message",
+      "Teste : le partenaire reçoit un message",
+      "Teste: Der Partner empfängt eine Nachricht",
+      "Test: De Partner kritt e Message"
+     ]
+    },
+    {
+     "id": "abDiff",
+     "l": [
+      "A and B send different things",
+      "A et B envoient des choses différentes",
+      "A und B senden Verschiedenes",
+      "A a B schécken eppes Verschiddenes"
+     ]
+    }
+   ],
+   "instr": [
+    "Your program runs on both micro:bits. Make button A send a number and button B send a different one. On radio received, show the number. Press A and B and watch the partner micro:bit.",
+    "Ton programme tourne sur les deux micro:bits. Fais envoyer un nombre au bouton A et un autre au bouton B. Quand un message radio est reçu, affiche le nombre. Appuie sur A et B et regarde le micro:bit partenaire.",
+    "Dein Programm läuft auf beiden micro:bits. Lass Knopf A eine Zahl und Knopf B eine andere senden. Wenn Funk empfängt, zeige die Zahl. Drücke A und B und beobachte den Partner-micro:bit.",
+    "Däi Programm leeft op allen zwee micro:bits. Looss de Knäppchen A eng Zuel an de Knäppchen B eng aner schécken. Wann iwwer Funk empfaangen, weis d'Zuel. Dréck op A a B a kuck de Partner-micro:bit."
+   ],
+   "radio": true,
+   "title": [
+    "Send a number by radio",
+    "Envoie un nombre par radio",
+    "Eine Zahl per Funk senden",
+    "Eng Zuel iwwer Funk schécken"
+   ],
+   "type": "microbit",
+   "usb": true
+  },
+  {
+   "bins": [
+    {
+     "e": "🔌",
+     "id": "w",
+     "l": [
+      "Wired",
+      "Filaire",
+      "Mit Kabel",
+      "Mat Kabel"
+     ]
+    },
+    {
+     "e": "📶",
+     "id": "r",
+     "l": [
+      "Wireless",
+      "Sans fil",
+      "Kabellos",
+      "Ouni Kabel"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "r",
+     "e": "📻",
+     "l": [
+      "micro:bit radio",
+      "Radio du micro:bit",
+      "micro:bit-Funk",
+      "micro:bit-Funk"
+     ]
+    },
+    {
+     "bin": "w",
+     "e": "🖥️",
+     "l": [
+      "A desktop PC with an Ethernet cable",
+      "Un PC fixe avec un câble Ethernet",
+      "Ein PC mit Ethernet-Kabel",
+      "E PC mat engem Ethernet-Kabel"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "📱",
+     "l": [
+      "A tablet on the school Wi-Fi",
+      "Une tablette sur le Wi-Fi de l'école",
+      "Ein Tablet im Schul-WLAN",
+      "En Tablet am Schoul-WLAN"
+     ]
+    },
+    {
+     "bin": "w",
+     "e": "🌊",
+     "l": [
+      "Undersea internet cables",
+      "Câbles Internet sous-marins",
+      "Internet-Unterseekabel",
+      "Internet-Kabelen ënner dem Mier"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🎧",
+     "l": [
+      "Bluetooth headphones",
+      "Casque Bluetooth",
+      "Bluetooth-Kopfhörer",
+      "Bluetooth-Kopfhörer"
+     ]
+    }
+   ],
+   "title": [
+    "Wired or wireless?",
+    "Filaire ou sans fil ?",
+    "Mit Kabel oder kabellos?",
+    "Mat Kabel oder ouni Kabel?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can set a radio group and send a number.",
+   "Je sais choisir un groupe radio et envoyer un nombre.",
+   "Ich kann eine Funkgruppe einstellen und eine Zahl senden.",
+   "Ech kann eng Funkgrupp astellen an eng Zuel schécken."
+  ],
+  [
+   "I can react when a message is received.",
+   "Je sais réagir quand un message est reçu.",
+   "Ich kann reagieren, wenn eine Nachricht ankommt.",
+   "Ech kann reagéieren, wann e Message ukënnt."
+  ],
+  [
+   "I can compare radio with a wired network.",
+   "Je sais comparer la radio à un réseau filaire.",
+   "Ich kann Funk mit einem Kabelnetzwerk vergleichen.",
+   "Ech kann Funk mat engem Netzwierk mat Kabel vergläichen."
+  ]
+ ],
+ "goal": [
+  "To send and receive data between micro:bits by radio, and compare wired and wireless networks.",
+  "Envoyer et recevoir des données entre micro:bits par radio, et comparer réseaux filaires et sans fil.",
+  "Daten per Funk zwischen micro:bits senden und empfangen und kabelgebundene mit kabellosen Netzwerken vergleichen.",
+  "Donnéeën iwwer Funk tëscht micro:bits schécken an empfänken, a Netzwierker mat a ouni Kabel vergläichen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Every micro:bit has a radio. Micro:bits on the same radio group (0–255) hear each other's messages, like walkie-talkies on the same channel. The radio works while plugged in by USB, so neighbours can message each other.",
+   "Chaque micro:bit a une radio. Les micro:bits du même groupe radio (0–255) entendent leurs messages, comme des talkies-walkies sur le même canal. La radio marche aussi quand le micro:bit est branché en USB, donc des voisins peuvent s'envoyer des messages.",
+   "Jeder micro:bit hat ein Funkmodul. micro:bits in derselben Funkgruppe (0–255) hören die Nachrichten der anderen, wie Walkie-Talkies auf demselben Kanal. Der Funk funktioniert auch per USB eingesteckt, also können Sitznachbarn sich Nachrichten schicken.",
+   "All micro:bit huet e Funk. micro:bits an der selwechter Funkgrupp (0–255) héieren dem anere seng Messagen, wéi Walkie-Talkien um selwechte Kanal. De Funk funktionéiert och iwwer USB ugestach, also kënnen Noperen sech Messagë schécken."
+  ],
+  [
+   "Radio is a wireless network: no cables, easy to move, but others nearby can listen in and it has a short range. A wired network is faster and more private, but less flexible.",
+   "La radio est un réseau sans fil : pas de câbles, facile à déplacer, mais d'autres à proximité peuvent écouter et la portée est courte. Un réseau filaire est plus rapide et plus privé, mais moins souple.",
+   "Funk ist ein kabelloses Netzwerk: keine Kabel, leicht beweglich, aber andere in der Nähe können mithören und die Reichweite ist kurz. Ein Kabelnetzwerk ist schneller und privater, aber weniger flexibel.",
+   "Funk ass en Netzwierk ouni Kabel: keng Kabelen, liicht ze beweegen, mee aner Leit an der Géigend kënne matlauschteren an d'Reechwäit ass kuerz. En Netzwierk mat Kabel ass méi séier a méi privat, mee manner flexibel."
+  ]
+ ],
+ "n": "1.2.11",
+ "next": {
+  "t": [
+   "My USB gadget project",
+   "Mon projet de gadget USB",
+   "Mein USB-Gadget-Projekt",
+   "Mäi USB-Gadget-Projet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-12-my-usb-gadget-project/"
+ },
+ "prev": {
+  "t": [
+   "Live data and graphs",
+   "Données en direct et graphiques",
+   "Live-Daten und Diagramme",
+   "Live-Donnéeën an Diagrammer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-10-live-data-and-graphs/"
+ },
+ "share": [
+  "Another pair used the same group by accident. What happened, and what does that tell us about wireless networks?",
+  "Un autre binôme a utilisé le même groupe par erreur. Que s'est-il passé, et qu'est-ce que cela nous apprend sur les réseaux sans fil ?",
+  "Ein anderes Paar hat aus Versehen dieselbe Gruppe benutzt. Was ist passiert, und was sagt uns das über kabellose Netzwerke?",
+  "En anert Pärchen huet aus Versinn déi selwecht Grupp benotzt. Wat ass geschitt, a wat seet eis dat iwwer Netzwierker ouni Kabel?"
+ ],
+ "slug": "y6-1-2-11-radio-messages",
+ "std": {
+  "c": [
+   "E5-SYS-NT-14",
+   "MS-SYS-NT-34"
+  ],
+  "d": [
+   "CS4",
+   "AP3"
+  ],
+  "i": [
+   "1.7.c"
+  ],
+  "n": [
+   "KS2.4",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Radio messages",
+  "Messages radio",
+  "Funknachrichten",
+  "Funkmessagen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom (MakeCode) and join your teacher's session.",
+    "Ouvre micro:bit classroom (MakeCode) et rejoins la session de ton enseignant.",
+    "Öffne micro:bit classroom (MakeCode) und tritt der Sitzung deiner Lehrkraft bei.",
+    "Maach micro:bit classroom (MakeCode) op a mell dech bei der Sessioun vun dengem Enseignant un."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Plug your micro:bit into the computer with the USB cable. In MakeCode choose “Connect device” so each Download goes straight onto it. The cable powers it, so no battery pack is needed.",
+   "Branche ton micro:bit à l'ordinateur avec le câble USB. Dans MakeCode, choisis « Connecter l'appareil » pour que chaque téléchargement aille directement dessus. Le câble l'alimente : pas besoin de boîtier de piles.",
+   "Stecke deinen micro:bit mit dem USB-Kabel an den Computer. Wähle in MakeCode „Gerät verbinden“, damit jeder Download direkt darauf landet. Das Kabel versorgt ihn mit Strom, du brauchst also kein Batteriepack.",
+   "Stéiss däi micro:bit mam USB-Kabel un de Computer. Wiel am MakeCode „Apparat verbannen“, fir datt all Download direkt drop geet. De Kabel gëtt him Stroum, du brauchs also kee Batteriepak."
+  ],
+  [
+   "Agree a secret radio group number with your neighbour. Code: on start → radio set group; button A → radio send number; on radio received → show number. Download to both micro:bits and test.",
+   "Choisis un numéro de groupe radio secret avec ton voisin. Code : au démarrage → radio définir groupe ; bouton A → radio envoyer nombre ; quand reçu par radio → afficher le nombre. Télécharge sur les deux micro:bits et teste.",
+   "Vereinbare mit deinem Nachbarn eine geheime Funkgruppe. Code: beim Start → Funk setze Gruppe; Knopf A → Funk sende Zahl; wenn Funk empfängt → zeige Zahl. Auf beide micro:bits laden und testen.",
+   "Maacht mat dengem Noper eng geheim Funkgrupp aus. Code: beim Start → Funk Grupp setzen; Knäppchen A → Funk Zuel schécken; wann iwwer Funk empfaangen → Zuel weisen. Op allen zwee micro:bits eroflueden an testen."
+  ],
+  [
+   "Challenge: a class vote. Everyone presses A for yes or B for no; one micro:bit counts the votes.",
+   "Défi : un vote en classe. Chacun appuie sur A pour oui ou B pour non ; un micro:bit compte les votes.",
+   "Herausforderung: eine Klassenabstimmung. Alle drücken A für ja oder B für nein; ein micro:bit zählt die Stimmen.",
+   "Challenge: e Klassevott. Jiddereen dréckt A fir jo oder B fir neen; ee micro:bit zielt d'Stëmmen."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nRadio between micro:bits; wired and wireless networks.",
+  "kq": "How do micro:bits send messages without wires? How is that like Wi-Fi?",
+  "res": null,
+  "resT": "Lesson page\nmicro:bits and USB cables\nSticky notes for group numbers",
+  "teach": "Starter: typing warm-up.\n\nMain: explain radio groups as channels. Neighbours agree a secret group number (write it on a sticky note to avoid clashes). Build send and receive programs; simulator activity. Sort wired and wireless examples. Challenge: class vote counter.\n\nPlenary: what happens when two pairs use the same group? Link to privacy on wireless networks.",
+  "ud": "Give pairs pre-assigned group numbers; more able pupils send strings or use received signal strength.",
+  "week": "11 (new lesson, December 2026)"
+ },
+ "u": "microbit",
+ "words": [
+  "radio",
+  "network",
+  "event",
+  "packet"
+ ]
+}

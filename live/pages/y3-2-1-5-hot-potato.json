@@ -1,0 +1,373 @@
+{
+ "act": [
+  {
+   "id": "xLEy1B_gWKY",
+   "title": [
+    "Hot potato (MakeCode tutorial)",
+    "Patate chaude (tutoriel MakeCode)",
+    "Heiße Kartoffel (MakeCode-Anleitung)",
+    "Waarm Gromper (MakeCode-Tutorial)"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "The loop says “change timer by 1”: it should be “change timer by -1”.",
+       "La boucle dit « changer minuteur de 1 » : il faut « changer minuteur de -1 ».",
+       "In der Schleife steht „ändere Timer um 1“: Es muss „um -1“ heißen.",
+       "An der Schleef steet „änner Timer ëm 1“: Et muss „ëm -1“ sinn."
+      ],
+      [
+       "The timer should start at 100.",
+       "Le minuteur devrait commencer à 100.",
+       "Der Timer sollte bei 100 starten.",
+       "Den Timer sollt bei 100 ufänken."
+      ],
+      [
+       "Take out the pause block.",
+       "Enlève le bloc pause.",
+       "Nimm den Pause-Block heraus.",
+       "Huel de Paus-Block eraus."
+      ]
+     ],
+     "pic": "🥔",
+     "q": [
+      "“My countdown should go from 10 to 0, but it goes 10, 11, 12, 13… and never ends.” What is the bug?",
+      "« Mon compte à rebours devrait aller de 10 à 0, mais il fait 10, 11, 12, 13… et ne s'arrête jamais. » Quel est le bug ?",
+      "„Mein Countdown soll von 10 bis 0 gehen, aber er zählt 10, 11, 12, 13 … und hört nie auf.“ Was ist der Fehler?",
+      "„Mäi Countdown soll vun 10 op 0 goen, mee en zielt 10, 11, 12, 13 … an hält ni op.“ Wat ass de Feeler?"
+     ]
+    }
+   ],
+   "title": [
+    "Debug challenge",
+    "Défi débogage",
+    "Fehlersuche-Challenge",
+    "Feeler-Challenge"
+   ],
+   "type": "quiz"
+  },
+  {
+   "actions": [
+    "icon",
+    "count",
+    "tone",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "a",
+    "shake"
+   ],
+   "goals": [
+    {
+     "id": "startIcon",
+     "l": [
+      "Show a potato-ready icon on start",
+      "Afficher une icône « prêt » au démarrage",
+      "Beim Start ein „Bereit“-Symbol zeigen",
+      "Beim Start e „Prett“-Symbol weisen"
+     ]
+    },
+    {
+     "id": "countdown",
+     "l": [
+      "Button A starts the 5-to-0 countdown",
+      "Le bouton A lance le compte à rebours de 5 à 0",
+      "Knopf A startet den Countdown von 5 bis 0",
+      "Knäppchen A start de Countdown vu 5 bis 0"
+     ]
+    },
+    {
+     "id": "sound",
+     "l": [
+      "Add a sound (listen in the simulator with headphones: our micro:bits have no speaker)",
+      "Ajouter un son (écoute-le dans le simulateur avec un casque : nos micro:bits n'ont pas de haut-parleur)",
+      "Einen Ton hinzufügen (hör ihn im Simulator mit Kopfhörern: Unsere micro:bits haben keinen Lautsprecher)",
+      "En Toun derbäisetzen (lauschter en am Simulator mat Kopfhörer: eis micro:bits hu kee Lautsprecher)"
+     ]
+    }
+   ],
+   "type": "microbit"
+  },
+  {
+   "intro": [
+    "In this version nobody knows when the potato will go off!",
+    "Dans cette version, personne ne sait quand la patate va exploser !",
+    "In dieser Version weiß niemand, wann die Kartoffel losgeht!",
+    "An dëser Versioun weess keen, wéini d'Gromper lassgeet!"
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/microbit-hot-potato.webp",
+     "l": [
+      "On button A pressed: set timer to pick random 5 to 15, then show a potato icon.",
+      "Lorsque le bouton A est pressé : mets timer à choisir au hasard de 5 à 15, puis montre une icône de patate.",
+      "Wenn Knopf A gedrückt: setze timer auf Zufallszahl von 5 bis 15 und zeige dann ein Kartoffel-Symbol.",
+      "Wann Knäppchen A gedréckt: setz timer op eng Zoufallszuel vu 5 bis 15 a weis dann e Gromper-Symbol."
+     ]
+    },
+    {
+     "l": [
+      "Add while timer > 0. Inside it: change timer by -1, then pause 1000 ms (one second).",
+      "Ajoute tant que timer > 0. À l'intérieur : modifie timer de -1, puis pause 1000 ms (une seconde).",
+      "Füge solange timer > 0 hinzu. Darin: ändere timer um -1 und dann pausiere 1000 ms (eine Sekunde).",
+      "Setz soulaang timer > 0 derbäi. Dobannen: änner timer ëm -1 an dann paus 1000 ms (eng Sekonn)."
+     ]
+    },
+    {
+     "l": [
+      "After the loop, show a boom icon: whoever is holding the micro:bit is out.",
+      "Après la boucle, montre une icône d'explosion : la personne qui tient le micro:bit est éliminée.",
+      "Zeige nach der Schleife ein Explosions-Symbol: Wer den micro:bit hält, ist raus.",
+      "Weis no der Schleef en Explosiouns-Symbol: Deen, deen de micro:bit hält, ass eraus."
+     ]
+    }
+   ],
+   "title": [
+    "Extension: a random Hot Potato",
+    "Pour aller plus loin : une patate chaude au hasard",
+    "Erweiterung: eine zufällige heiße Kartoffel",
+    "Erweiderung: eng zoufälleg waarm Gromper"
+   ],
+   "type": "guide"
+  },
+  {
+   "bins": [
+    {
+     "e": "🔌",
+     "id": "h",
+     "l": [
+      "Hardware",
+      "Matériel",
+      "Hardware",
+      "Hardware"
+     ]
+    },
+    {
+     "e": "🧩",
+     "id": "c",
+     "l": [
+      "Code",
+      "Code",
+      "Code",
+      "Code"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "h",
+     "e": "🔋",
+     "l": [
+      "The battery is flat",
+      "La pile est vide",
+      "Die Batterie ist leer",
+      "D'Batterie ass eidel"
+     ]
+    },
+    {
+     "bin": "h",
+     "e": "🔌",
+     "l": [
+      "The USB cable is loose",
+      "Le câble USB est mal branché",
+      "Das USB-Kabel ist locker",
+      "De USB-Kabel ass lass"
+     ]
+    },
+    {
+     "bin": "c",
+     "e": "⏳",
+     "l": [
+      "The timer goes up instead of down",
+      "Le minuteur monte au lieu de descendre",
+      "Der Timer zählt hoch statt runter",
+      "Den Timer zielt erop amplaz erof"
+     ]
+    },
+    {
+     "bin": "c",
+     "e": "🔘",
+     "l": [
+      "Button B starts the game instead of A",
+      "Le bouton B lance le jeu au lieu de A",
+      "Knopf B startet das Spiel statt A",
+      "Knäppchen B start d'Spill amplaz A"
+     ]
+    }
+   ],
+   "title": [
+    "Hardware problem or code problem?",
+    "Problème de matériel ou de code ?",
+    "Hardware- oder Code-Problem?",
+    "Hardware- oder Code-Problem?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can make a timer variable count down.",
+   "Je sais faire décompter une variable minuteur.",
+   "Ich kann eine Timer-Variable herunterzählen lassen.",
+   "Ech kann eng Timer-Variabel erofziele loossen."
+  ],
+  [
+   "I can show “game over” when the timer reaches zero.",
+   "Je sais afficher « fin » quand le minuteur arrive à zéro.",
+   "Ich kann „Spiel vorbei“ zeigen, wenn der Timer null erreicht.",
+   "Ech kann „Spill eriwwer“ weisen, wann den Timer null erreecht."
+  ],
+  [
+   "I can fix problems with the hardware or code.",
+   "Je sais résoudre des problèmes de matériel ou de code.",
+   "Ich kann Probleme mit Hardware oder Code lösen.",
+   "Ech kann Problemer mat Hardware oder Code léisen."
+  ]
+ ],
+ "goal": [
+  "To use a variable that counts down to make a game.",
+  "Utiliser une variable qui décompte pour créer un jeu.",
+  "Eine Variable, die herunterzählt, für ein Spiel nutzen.",
+  "Eng Variabel, déi erofzielt, fir e Spill benotzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "In Hot Potato, a variable called timer starts at a number and goes down by 1 every second. At 0 the person holding it is out!",
+   "Dans Patate chaude, une variable « minuteur » commence à un nombre et baisse de 1 chaque seconde. À 0, celui qui la tient a perdu !",
+   "Bei Heiße Kartoffel startet eine Variable „Timer“ bei einer Zahl und wird jede Sekunde um 1 kleiner. Bei 0 ist, wer ihn hält, raus!",
+   "Bei Waarm Gromper fänkt eng Variabel „Timer“ bei enger Zuel un a gëtt all Sekonn ëm 1 méi kleng. Bei 0 ass deen, deen en hält, eraus!"
+  ],
+  [
+   "If it doesn't work, check the hardware too: is the battery connected? Did the code download?",
+   "Si ça ne marche pas, vérifie aussi le matériel : la pile est-elle branchée ? Le code est-il téléchargé ?",
+   "Wenn es nicht klappt, prüfe auch die Hardware: Ist die Batterie angeschlossen? Wurde der Code geladen?",
+   "Wann et net klappt, préif och d'Hardware: Ass d'Batterie ugeschloss? Gouf de Code gelueden?"
+  ]
+ ],
+ "n": "2.1.5",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Programming the BBC micro:bit",
+   "Évaluation de fin d'unité: Programmer le BBC micro:bit",
+   "Abschlusstest der Einheit: Den BBC micro:bit programmieren",
+   "Evaluatioun um Enn vun der Eenheet: De BBC micro:bit programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-programming-the-microbit-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Crashy Bird: decomposition and coordinates",
+   "Crashy Bird : décomposition et coordonnées",
+   "Crashy Bird: Zerlegung und Koordinaten",
+   "Crashy Bird: Zerleeung a Koordinaten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-4-crashy-bird/"
+ },
+ "share": [
+  "We have a variable called timer. What maths are we doing to it every second?",
+  "Nous avons une variable « minuteur ». Quel calcul lui faisons-nous chaque seconde ?",
+  "Wir haben eine Variable „Timer“. Welche Rechnung machen wir jede Sekunde damit?",
+  "Mir hunn eng Variabel „Timer“. Wéi eng Rechnung maache mir all Sekonn domat?"
+ ],
+ "slug": "y3-2-1-5-hot-potato",
+ "std": {
+  "c": [
+   "E3-PRO-VD-06",
+   "E2-SYS-HW-11",
+   "E2-PRO-TR-07"
+  ],
+  "d": [
+   "AP6",
+   "CS2"
+  ],
+  "i": [
+   "1.5.d",
+   "1.1.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Hot Potato: a timer variable",
+  "Patate chaude : une variable minuteur",
+  "Heiße Kartoffel: eine Timer-Variable",
+  "Waarm Gromper: eng Timer-Variabel"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom, join your teacher's session and follow this week's instructions.",
+    "Ouvre micro:bit classroom, rejoins la session de ton enseignant et suis les consignes de la semaine.",
+    "Öffne micro:bit classroom, tritt der Sitzung deiner Lehrkraft bei und folge den Anweisungen dieser Woche.",
+    "Maach micro:bit classroom op, mell dech bei der Sessioun vun dengem Enseignant un a folleg den Uweisunge vun dëser Woch."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Build Hot Potato exactly as in the instructions, then change the start time.",
+   "Crée Patate chaude exactement comme dans les consignes, puis change le temps de départ.",
+   "Baue Heiße Kartoffel genau nach Anleitung und ändere dann die Startzeit.",
+   "Bau Waarm Gromper genee no der Uleedung an änner dann d'Startzäit."
+  ],
+  [
+   "Play it in a circle with your group. Who is out?",
+   "Jouez en cercle avec ton groupe. Qui a perdu ?",
+   "Spielt im Kreis mit eurer Gruppe. Wer ist raus?",
+   "Spillt am Krees mat ärem Grupp. Wien ass eraus?"
+  ],
+  [
+   "Download your code to a real micro:bit and test it. Does it do what you predicted?",
+   "Télécharge ton code sur un vrai micro:bit et teste-le. Fait-il ce que tu avais prévu ?",
+   "Lade deinen Code auf einen echten micro:bit und teste ihn. Tut er, was du vorhergesagt hast?",
+   "Lued däi Code op e richtege micro:bit an test en. Mécht en dat, wat s du virausgesot hues?"
+  ]
+ ],
+ "tn": {
+  "goal": "UK National Curriculum (KS2): \"Work with variables.\" (The timer is a variable that decreases).\nCSTA Standards:\n1B-AP-09: Create programs that use variables to store and modify data.\n1B-CS-03: Determine potential solutions to solve simple hardware and software problems. (Troubleshooting why the timer didn't start).\n🌐 ISTE Standards:\n1.7.c (Global Collaborator): Contribute constructively to project teams. (If done in pairs).",
+  "kq": "Starter: \"In a real game of Hot Potato, how do you know when you are 'out'? How can we teach the Micro:bit to do that?\"\n\nMain Activity: \"We have a variable called 'Timer'. What math are we doing to that variable every second?\" (Answer: Subtraction / Decrease by 1).\n\nDeepening Understanding: \"What is the 'condition' that ends the game? (Answer: If Timer = 0).\"\n\nPlenary: \"Did your game work exactly as you expected? If not, was the problem with the Hardware (the speaker/clips) or the Software (the code)?\".",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room\n\nCrocodile clips and cables from the Science cupboard.",
+  "teach": "Create a second program Watch (complex) or Music (requires headphones and crocodile clips) \n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions in the OneNote ask the children to try building the ‘Hot Potato’ game ready to play with this friends.\n\nThey should build it exactly as on the instructions before trying to play the game. They can then go back and modify the game to make it more challenging. The link at the top of the section takes them to the Micro:Bit video which shows how to play this.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can provide evidence of the work completed by the children.\n\nPlenary\n\nRecap the learning over the last three lessons. Ask the children to reflect on it and what they have learnt. What do they think the micro: bit could be used for in school or their home.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The OneNote notes may help some.\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+  "week": "5"
+ },
+ "u": "microbit",
+ "words": [
+  "variable",
+  "event",
+  "output",
+  "debug"
+ ]
+}

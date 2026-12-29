@@ -1,0 +1,332 @@
+{
+ "act": [
+  {
+   "id": "nHqWzkzgBRk",
+   "title": [
+    "Kodu: creating and saving our first world",
+    "Kodu : créer et enregistrer notre premier monde",
+    "Kodu: unsere erste Welt erstellen und speichern",
+    "Kodu: eis éischt Welt maachen a späicheren"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "hZfb9sE8yQw",
+   "title": [
+    "Different views in Kodu",
+    "Les différentes vues dans Kodu",
+    "Verschiedene Ansichten in Kodu",
+    "Verschidden Usiichten am Kodu"
+   ],
+   "type": "video"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "🖌️",
+      "l": [
+       "Ground brush",
+       "Pinceau de terrain",
+       "Bodenpinsel",
+       "Buedempinsel"
+      ]
+     },
+     [
+      "adds new land",
+      "ajoute de la terre",
+      "fügt Land hinzu",
+      "setzt Land derbäi"
+     ]
+    ],
+    [
+     {
+      "e": "⛰️",
+      "l": [
+       "Up/down tool",
+       "Outil monter/descendre",
+       "Hoch/Runter-Werkzeug",
+       "Erop/Erof-Tool"
+      ]
+     },
+     [
+      "makes hills and valleys",
+      "fait des collines et des vallées",
+      "macht Hügel und Täler",
+      "mécht Hiwwelen an Däller"
+     ]
+    ],
+    [
+     {
+      "e": "🌊",
+      "l": [
+       "Water tool",
+       "Outil eau",
+       "Wasserwerkzeug",
+       "Waassertool"
+      ]
+     },
+     [
+      "adds lakes and seas",
+      "ajoute des lacs et des mers",
+      "fügt Seen und Meere hinzu",
+      "setzt Séien a Mierer derbäi"
+     ]
+    ],
+    [
+     {
+      "e": "🎥",
+      "l": [
+       "Camera move",
+       "Déplacer la caméra",
+       "Kamera bewegen",
+       "Kamera beweegen"
+      ]
+     },
+     [
+      "changes what you can see",
+      "change ce que tu vois",
+      "ändert, was du siehst",
+      "ännert, wat s du gesäis"
+     ]
+    ]
+   ],
+   "title": [
+    "Match the tool to its job",
+    "Associe l'outil à son rôle",
+    "Ordne das Werkzeug seiner Aufgabe zu",
+    "Ordnen d'Tool senger Aufgab zou"
+   ],
+   "type": "match"
+  },
+  {
+   "items": [
+    [
+     "Build rolling hills, mountains with a white peak and valleys, using at least two ground materials.",
+     "Construis des collines, des montagnes au sommet blanc et des vallées, avec au moins deux matériaux de sol.",
+     "Baue Hügel, Berge mit weißer Spitze und Täler mit mindestens zwei Bodenmaterialien.",
+     "Bau Hiwwelen, Bierger mat engem wäisse Gipfel an Däller mat mindestens zwee Buedemmaterialien."
+    ],
+    [
+     "Add water: a river, a lake, an ocean, or all three.",
+     "Ajoute de l'eau : une rivière, un lac, un océan, ou les trois.",
+     "Füge Wasser hinzu: einen Fluss, einen See, ein Meer oder alles drei.",
+     "Setz Waasser derbäi: e Floss, e Weier, e Mier oder all dräi."
+    ],
+    [
+     "Make an island or two off the coast.",
+     "Crée une ou deux îles au large.",
+     "Baue eine oder zwei Inseln vor der Küste.",
+     "Bau eng oder zwou Insele virun der Küst."
+    ],
+    [
+     "Create a magical forest, and storm clouds over one part of your land.",
+     "Crée une forêt magique et des nuages d'orage au-dessus d'une partie de ton terrain.",
+     "Gestalte einen Zauberwald und Gewitterwolken über einem Teil deines Landes.",
+     "Maach e Zauberbësch an Donnerwolleken iwwer engem Deel vun dengem Land."
+    ],
+    [
+     "Change the world settings (lighting, wave height, water strength, breeze). How does each one change the feeling of your world?",
+     "Change les réglages du monde (lumière, hauteur des vagues, force de l'eau, brise). Comment chacun change-t-il l'ambiance ?",
+     "Ändere die Welteinstellungen (Licht, Wellenhöhe, Wasserstärke, Brise). Wie verändert jede die Stimmung deiner Welt?",
+     "Änner d'Welt-Astellungen (Liicht, Wellenhéicht, Waasserstäerkt, Wand). Wéi ännert all eenzel d'Stëmmung vun denger Welt?"
+    ]
+   ],
+   "title": [
+    "Extension: world builder challenges",
+    "Pour aller plus loin : défis de construction",
+    "Für Profis: Welt-Bau-Challenges",
+    "Fir méi: Welt-Bau-Challengen"
+   ],
+   "type": "check"
+  },
+  {
+   "intro": [
+    "Save your world before the end of the lesson so you can carry on next time.",
+    "Enregistre ton monde avant la fin de la leçon pour pouvoir continuer la prochaine fois.",
+    "Speichere deine Welt vor dem Ende der Stunde, damit du nächstes Mal weitermachen kannst.",
+    "Späicher deng Welt virum Enn vum Cours, fir datt s du déi nächst Kéier weiderfuere kanns."
+   ],
+   "steps": [
+    {
+     "l": [
+      "Press Esc to open the Home Menu.",
+      "Appuie sur Échap pour ouvrir le menu d'accueil (Home Menu).",
+      "Drücke Esc, um das Hauptmenü (Home Menu) zu öffnen.",
+      "Dréck op Esc, fir den Haaptmenü (Home Menu) opzemaachen."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-save-world.webp",
+     "l": [
+      "Choose Save my world.",
+      "Choisis Save my world (enregistrer mon monde).",
+      "Wähle Save my world (meine Welt speichern).",
+      "Wiel Save my world (meng Welt späicheren)."
+     ]
+    },
+    {
+     "l": [
+      "Give your world a name with your initials and the lesson number, for example AB world 1, then press Save.",
+      "Donne à ton monde un nom avec tes initiales et le numéro de la leçon, par exemple AB monde 1, puis clique sur Save.",
+      "Gib deiner Welt einen Namen mit deinen Initialen und der Stundennummer, zum Beispiel AB Welt 1, und klicke dann auf Save.",
+      "Gëff denger Welt en Numm mat denge Initialen an der Nummer vum Cours, zum Beispill AB Welt 1, a klick dann op Save."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: saving your world",
+    "Étape par étape : enregistrer ton monde",
+    "Schritt für Schritt: deine Welt speichern",
+    "Schrëtt fir Schrëtt: deng Welt späicheren"
+   ],
+   "type": "guide"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use the mouse buttons to move around the world.",
+   "Je sais utiliser les boutons de la souris pour me déplacer dans le monde.",
+   "Ich kann mich mit den Maustasten in der Welt bewegen.",
+   "Ech kann mech mat de Maustasten an der Welt beweegen."
+  ],
+  [
+   "I can add land, hills and water.",
+   "Je sais ajouter de la terre, des collines et de l'eau.",
+   "Ich kann Land, Hügel und Wasser hinzufügen.",
+   "Ech kann Land, Hiwwelen a Waasser derbäisetzen."
+  ],
+  [
+   "I can save my world.",
+   "Je sais enregistrer mon monde.",
+   "Ich kann meine Welt speichern.",
+   "Ech kann meng Welt späicheren."
+  ]
+ ],
+ "goal": [
+  "To use Kodu's tools to build a landscape for a game.",
+  "Utiliser les outils de Kodu pour construire un paysage de jeu.",
+  "Mit den Werkzeugen von Kodu eine Landschaft für ein Spiel bauen.",
+  "Mat den Tools vu Kodu eng Landschaft fir e Spill bauen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The left, middle and right mouse buttons do different jobs in Kodu: they are inputs the software responds to.",
+   "Les boutons gauche, central et droit de la souris ont des rôles différents dans Kodu : ce sont des entrées auxquelles le logiciel répond.",
+   "Die linke, mittlere und rechte Maustaste haben in Kodu verschiedene Aufgaben: Es sind Eingaben, auf die die Software reagiert.",
+   "Déi lénks, mëttelst a riets Maustast hunn am Kodu verschidden Aufgaben: Et sinn Inputen, op déi d'Software reagéiert."
+  ],
+  [
+   "Design your world with the player in mind: where will they start, and where is the challenge?",
+   "Conçois ton monde en pensant au joueur : où commencera-t-il et où est le défi ?",
+   "Plane deine Welt für den Spieler: Wo startet er und wo ist die Herausforderung?",
+   "Plang deng Welt fir de Spiller: Wou start hien a wou ass d'Erausfuerderung?"
+  ]
+ ],
+ "n": "3.1.1",
+ "next": {
+  "t": [
+   "Adding and programming characters",
+   "Ajouter et programmer des personnages",
+   "Figuren hinzufügen und programmieren",
+   "Figuren derbäisetzen a programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-2-programming-characters/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Programming the BBC micro:bit",
+   "Évaluation de fin d'unité: Programmer le BBC micro:bit",
+   "Abschlusstest der Einheit: Den BBC micro:bit programmieren",
+   "Evaluatioun um Enn vun der Eenheet: De BBC micro:bit programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-programming-the-microbit-end-of-unit-assessment/"
+ },
+ "share": [
+  "When you click the mouse to paint the hills, what is the hardware sending to the software?",
+  "Quand tu cliques pour peindre les collines, qu'envoie le matériel au logiciel ?",
+  "Wenn du klickst, um Hügel zu malen, was schickt die Hardware an die Software?",
+  "Wann s du klicks, fir d'Hiwwelen ze molen, wat schéckt d'Hardware un d'Software?"
+ ],
+ "slug": "y3-3-1-1-creating-a-new-world",
+ "std": {
+  "c": [
+   "E2-SYS-HW-11",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "CA1",
+   "CS1"
+  ],
+  "i": [
+   "1.4.a",
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Creating a new world",
+  "Créer un nouveau monde",
+  "Eine neue Welt erstellen",
+  "Eng nei Welt erstellen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accuracy first, then speed.",
+    "Échauffement de frappe : précision d'abord, puis vitesse.",
+    "Tipp-Aufwärmen: zuerst genau, dann schnell.",
+    "Tipp-Opwiermen: fir d'éischt genee, dann séier."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Watch the Kodu introduction (or your teacher's demo). Learn what each mouse button does.",
+   "Regarde l'introduction à Kodu (ou la démo). Apprends le rôle de chaque bouton de la souris.",
+   "Sieh dir die Kodu-Einführung (oder die Vorführung) an. Lerne, was jede Maustaste macht.",
+   "Kuck d'Kodu-Aféierung (oder d'Demo). Léier, wat all Maustast mécht."
+  ],
+  [
+   "Create land, hills and water for your game world.",
+   "Crée de la terre, des collines et de l'eau pour ton monde.",
+   "Erstelle Land, Hügel und Wasser für deine Spielwelt.",
+   "Maach Land, Hiwwelen a Waasser fir deng Spillwelt."
+  ],
+  [
+   "Save your world with a clear name.",
+   "Enregistre ton monde avec un nom clair.",
+   "Speichere deine Welt mit einem klaren Namen.",
+   "Späicher deng Welt mat engem däitlechen Numm."
+  ]
+ ],
+ "tn": {
+  "goal": "UK Nat. Curr. \"Use technology purposefully to create, organise, store, manipulate and retrieve digital content.\"\n\nCSTA (L1B) 1B-CS-02: Model how computer hardware and software work together as a system to accomplish tasks.\n\nISTE 1.1.d (Empowered Learner): Demonstrate the ability to choose and use current technologies effectively.",
+  "kq": "Focus: Systems & User Interface (UI)\nTechnical Understanding: \"When you click the mouse to paint the hills, what is the hardware sending to the software?\" (Aligns with CSTA 1B-CS-02: Hardware/software systems ).\nDesign Thinking: \"If you are making a racing game versus an adventure game, how would your landscape choices be different?\" (Promotes purposeful use of technology ).\nPrediction: \"What happens if we create a world with too much water and no land? How would that change the game rules?\"",
+  "res": null,
+  "resT": "ICT room / Kodu",
+  "teach": "Creating a new world\n\nStarter\n\nStart with the typing app (ndovu.org.uk/type) continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIntroduce Kodu – either by running through the program on the screen or by using the video in section 2. The children specifically need to know how the left, middle and right button control the movement on the screen.\n\nShow them either using the video or through your demonstration how to create a landmass, create hills, water and save their work. If they are making good progress they can independently look at the next section – the purpose of this unit is to make a working game and if they are ahead of schedule that’s fine as it will give them more individual time to further develop their game later.\nAsk students to predict what specific tools (hills, water) might be useful for a specific type of game (e.g., \"What landscape features would a racing game need vs. an adventure game?\").\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "1"
+ },
+ "u": "kodu",
+ "words": [
+  "world",
+  "hardware",
+  "software",
+  "design"
+ ]
+}

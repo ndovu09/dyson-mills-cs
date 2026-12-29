@@ -1,0 +1,293 @@
+{
+ "act": [
+  {
+   "id": "iIOT8xn3Z08",
+   "title": [
+    "Using our spreadsheet data to make graphs",
+    "Créer des graphiques avec les données de notre tableur",
+    "Mit unseren Tabellendaten Diagramme erstellen",
+    "Mat eisen Tabellendonnéeën Diagrammer maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "NXZsZYaRIvY",
+   "title": [
+    "Personalising our graphs in Excel",
+    "Personnaliser nos graphiques dans Excel",
+    "Unsere Diagramme in Excel gestalten",
+    "Eis Diagrammer an Excel gestalten"
+   ],
+   "type": "video"
+  },
+  {
+   "cells": {
+    "A1": [
+     "Village",
+     "Village",
+     "Dorf",
+     "Duerf"
+    ],
+    "A2": "Ashby",
+    "A3": "Brockley",
+    "A4": "Cranford",
+    "A5": "Dunmow",
+    "B1": [
+     "Households",
+     "Foyers",
+     "Haushalte",
+     "Stéit"
+    ],
+    "B2": "24",
+    "B3": "15",
+    "B4": "32",
+    "B5": "9",
+    "C1": [
+     "Ploughs",
+     "Charrues",
+     "Pflüge",
+     "Plou"
+    ],
+    "C2": "6",
+    "C3": "4",
+    "C4": "9",
+    "C5": "2",
+    "D1": [
+     "Value (shillings)",
+     "Valeur (shillings)",
+     "Wert (Schilling)",
+     "Wäert (Schilling)"
+    ],
+    "D2": "60",
+    "D3": "40",
+    "D4": "100",
+    "D5": "20"
+   },
+   "chart": {
+    "labels": "A2:A5",
+    "title": [
+     "Value (shillings)",
+     "Valeur (shillings)",
+     "Wert (Schilling)",
+     "Wäert (Schilling)"
+    ],
+    "values": "D2:D5"
+   },
+   "cols": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "instr": [
+    "Which village appears richest? Change a value and watch the chart update.",
+    "Quel village semble le plus riche ? Change une valeur et regarde le graphique.",
+    "Welches Dorf scheint am reichsten? Ändere einen Wert und sieh, wie sich das Diagramm ändert.",
+    "Wéi en Duerf schéngt am räichsten? Änner e Wäert a kuck, wéi d'Grafik sech ännert."
+   ],
+   "lock": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "rows": 5,
+   "title": [
+    "Chart the values",
+    "Représente les valeurs",
+    "Stelle die Werte dar",
+    "Weis d'Wäerter"
+   ],
+   "type": "sheet"
+  },
+  {
+   "steps": [
+    {
+     "l": [
+      "Cranford (100)",
+      "Cranford (100)",
+      "Cranford (100)",
+      "Cranford (100)"
+     ]
+    },
+    {
+     "l": [
+      "Ashby (60)",
+      "Ashby (60)",
+      "Ashby (60)",
+      "Ashby (60)"
+     ]
+    },
+    {
+     "l": [
+      "Brockley (40)",
+      "Brockley (40)",
+      "Brockley (40)",
+      "Brockley (40)"
+     ]
+    },
+    {
+     "l": [
+      "Dunmow (20)",
+      "Dunmow (20)",
+      "Dunmow (20)",
+      "Dunmow (20)"
+     ]
+    }
+   ],
+   "title": [
+    "Sort by value, richest first",
+    "Trie par valeur, le plus riche d'abord",
+    "Nach Wert sortieren, reichstes zuerst",
+    "No Wäert sortéieren, dat räichst fir d'éischt"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can sort data accurately.",
+   "Je sais trier des données avec précision.",
+   "Ich kann Daten genau sortieren.",
+   "Ech kann Donnéeë genee sortéieren."
+  ],
+  [
+   "I can create and label a chart.",
+   "Je sais créer et légender un graphique.",
+   "Ich kann ein Diagramm erstellen und beschriften.",
+   "Ech kann eng Grafik maachen a beschrëften."
+  ],
+  [
+   "I can interpret what a chart shows.",
+   "Je sais interpréter ce que montre un graphique.",
+   "Ich kann deuten, was ein Diagramm zeigt.",
+   "Ech kann interpretéieren, wat eng Grafik weist."
+  ]
+ ],
+ "goal": [
+  "To sort data and present information using charts.",
+  "Trier des données et présenter l'information avec des graphiques.",
+  "Daten sortieren und Informationen mit Diagrammen darstellen.",
+  "Donnéeë sortéieren an Informatioune mat Grafike weisen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Select the whole table before sorting, or the rows will get mixed up! Sort largest-first (descending) to find the richest village.",
+   "Sélectionne tout le tableau avant de trier, sinon les lignes se mélangent ! Trie du plus grand au plus petit pour trouver le village le plus riche.",
+   "Markiere vor dem Sortieren die ganze Tabelle, sonst geraten die Zeilen durcheinander! Sortiere absteigend, um das reichste Dorf zu finden.",
+   "Markéier virum Sortéieren déi ganz Tabell, soss kommen d'Zeilen duerchenee! Sortéier ofsteigend, fir dat räichst Duerf ze fannen."
+  ]
+ ],
+ "n": "2.1.4",
+ "next": {
+  "t": [
+   "Classifying data and averages",
+   "Classer des données et moyennes",
+   "Daten klassifizieren und Durchschnitte",
+   "Donnéeë klasséieren an Duerchschnëtter"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-5-classifying-data-and-averages/"
+ },
+ "prev": {
+  "t": [
+   "Formulas and totals",
+   "Formules et totaux",
+   "Formeln und Summen",
+   "Formelen a Zommen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-3-formulas-and-totals/"
+ },
+ "share": [
+  "What does your chart show? Which village appears richest, and could the data be misleading?",
+  "Que montre ton graphique ? Quel village semble le plus riche, et les données pourraient-elles tromper ?",
+  "Was zeigt dein Diagramm? Welches Dorf wirkt am reichsten, und könnten die Daten täuschen?",
+  "Wat weist deng Grafik? Wéi en Duerf schéngt am räichsten, a kéinten d'Donnéeën täuschen?"
+ ],
+ "slug": "y6-2-1-4-sorting-and-charts",
+ "std": {
+  "c": [
+   "E5-DAT-DI-10",
+   "E4-DAT-DC-09"
+  ],
+  "d": [
+   "DA4",
+   "DA5"
+  ],
+  "i": [
+   "1.5.b",
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Sorting data and making charts",
+  "Trier des données et créer des graphiques",
+  "Daten sortieren und Diagramme erstellen",
+  "Donnéeë sortéieren a Grafike maachen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open this lesson in the Class Notebook and Excel.",
+   "Ouvre ce cours dans le bloc-notes et dans Excel.",
+   "Öffne diese Stunde im Kursnotizbuch und in Excel.",
+   "Maach dës Stonn am Klassennotizbuch an am Excel op."
+  ],
+  [
+   "Sort your data, then create and label a bar or column chart.",
+   "Trie tes données, puis crée et légende un diagramme en barres ou en colonnes.",
+   "Sortiere deine Daten und erstelle und beschrifte ein Balken- oder Säulendiagramm.",
+   "Sortéier deng Donnéeën a maach a beschrëft e Balken- oder Säulendiagramm."
+  ],
+  [
+   "Challenge: make two charts and compare what each one shows best.",
+   "Défi : crée deux graphiques et compare ce que chacun montre le mieux.",
+   "Aufgabe: Erstelle zwei Diagramme und vergleiche, was jedes am besten zeigt.",
+   "Challenge: Maach zwou Grafiken a vergläich, wat all eng am beschte weist."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Lesson 4\nLG: To sort data and present information using charts.\nSuccess Criteria:\n• Sort data accurately\n• Create and label a chart",
+  "kq": "",
+  "res": null,
+  "resT": "Excel / Google Sheets, example charts",
+  "teach": "Starter: Ask which medieval village appears richest.\nMain: Demonstrate sorting data and creating a bar or column chart.\nPlenary: Pupils interpret what their chart shows.",
+  "ud": "Chart checklist and choice of chart type.\nChallenge: Create two charts and justify which is clearer.",
+  "week": "Lesson 4 LG:"
+ },
+ "u": "sheets",
+ "words": [
+  "sortw",
+  "chart",
+  "data"
+ ]
+}

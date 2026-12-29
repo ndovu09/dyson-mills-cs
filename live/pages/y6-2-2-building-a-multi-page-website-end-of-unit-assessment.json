@@ -1,0 +1,281 @@
+{
+ "cans": [
+  [
+   "I can plan a website with a site map and structure pages with header, nav, main and footer.",
+   "Je sais planifier un site avec un plan du site et structurer les pages avec header, nav, main et footer.",
+   "Ich kann eine Website mit einer Sitemap planen und Seiten mit header, nav, main und footer strukturieren.",
+   "Ech kann eng Websäit mat enger Sitemap plangen an d'Säite mat header, nav, main a footer strukturéieren."
+  ],
+  [
+   "I can style a whole site with classes, ids and the box model.",
+   "Je sais mettre en forme tout un site avec classes, ids et le modèle de boîte.",
+   "Ich kann eine ganze Website mit Klassen, IDs und dem Box-Modell gestalten.",
+   "Ech kann eng ganz Websäit mat Klassen, IDen an dem Box-Modell gestalten."
+  ],
+  [
+   "I can link pages in folders with relative links and a navigation bar.",
+   "Je sais relier des pages rangées en dossiers avec des liens relatifs et une barre de navigation.",
+   "Ich kann Seiten in Ordnern mit relativen Links und einer Navigationsleiste verbinden.",
+   "Ech kann Säiten an Dossieren mat relative Linken an enger Navigatiounsleescht verbannen."
+  ],
+  [
+   "I can make my site accessible, check it on a phone and validate it.",
+   "Je sais rendre mon site accessible, le vérifier sur téléphone et le valider.",
+   "Ich kann meine Website barrierearm machen, auf dem Handy prüfen und validieren.",
+   "Ech kann meng Websäit accessibel maachen, um Handy préiwen a validéieren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Python recap: the code detective",
+   "Rappel Python : le détective du code",
+   "Python-Wiederholung: Code-Detektiv",
+   "Python-Widderhuelung: de Code-Detektiv"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-1-python-recap-the-code-detective/"
+ },
+ "prev": {
+  "t": [
+   "A web page with a partner class",
+   "Une page web avec une classe partenaire",
+   "Eine Webseite mit einer Partnerklasse",
+   "Eng Websäit mat enger Partnerklass"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-9-a-page-with-a-partner-class/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "<main>",
+     "<main>",
+     "<main>",
+     "<main>"
+    ],
+    [
+     "<nav>",
+     "<nav>",
+     "<nav>",
+     "<nav>"
+    ],
+    [
+     "<footer>",
+     "<footer>",
+     "<footer>",
+     "<footer>"
+    ]
+   ],
+   "pic": "🧱",
+   "q": [
+    "Which tag holds the main content of a page, different on every page?",
+    "Quelle balise contient le contenu principal d'une page, différent sur chaque page ?",
+    "Welches Tag enthält den Hauptinhalt einer Seite, der auf jeder Seite anders ist?",
+    "Wéi en Tag huet den Haaptinhalt vun enger Säit, deen op all Säit anescht ass?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The one element with id=\"top\"",
+     "Le seul élément avec id=\"top\"",
+     "Das eine Element mit id=\"top\"",
+     "Dat eent Element mat id=\"top\""
+    ],
+    [
+     "Every element at the top of the page",
+     "Tous les éléments en haut de la page",
+     "Alle Elemente oben auf der Seite",
+     "All Elementer uewen op der Säit"
+    ]
+   ],
+   "pic": "🏷️",
+   "q": [
+    "In CSS, .fact { … } styles class=\"fact\". What does #top { … } style?",
+    "En CSS, .fact { … } met en forme class=\"fact\". Que met en forme #top { … } ?",
+    "In CSS gestaltet .fact { … } class=\"fact\". Was gestaltet #top { … }?",
+    "An CSS gestalt .fact { … } class=\"fact\". Wat gestalt #top { … }?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "padding",
+     "padding",
+     "padding",
+     "padding"
+    ],
+    [
+     "margin",
+     "margin",
+     "margin",
+     "margin"
+    ],
+    [
+     "border",
+     "border",
+     "border",
+     "border"
+    ]
+   ],
+   "pic": "📦",
+   "q": [
+    "Which CSS property adds space INSIDE a box, between its border and its content?",
+    "Quelle propriété CSS ajoute de l'espace À L'INTÉRIEUR d'une boîte, entre la bordure et le contenu ?",
+    "Welche CSS-Eigenschaft fügt Abstand INNERHALB einer Box ein, zwischen Rahmen und Inhalt?",
+    "Wéi eng CSS-Eegenschaft setzt Plaz BANNE an enger Këscht, tëscht Rumm an Inhalt?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Puts the links side by side in a row",
+     "Met les liens côte à côte en ligne",
+     "Stellt die Links nebeneinander in eine Reihe",
+     "Stellt d'Linken niewentenee an eng Rei"
+    ],
+    [
+     "Makes the links bold",
+     "Met les liens en gras",
+     "Macht die Links fett",
+     "Mécht d'Linken fett"
+    ]
+   ],
+   "pic": "🧭",
+   "q": [
+    "What does display: flex; on a nav ul do?",
+    "Que fait display: flex; sur le ul d'un nav ?",
+    "Was macht display: flex; bei der ul in einem nav?",
+    "Wat mécht display: flex; beim ul an engem nav?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "<a href=\"../index.html\">",
+     "<a href=\"../index.html\">",
+     "<a href=\"../index.html\">",
+     "<a href=\"../index.html\">"
+    ],
+    [
+     "<a href=\"index.html\">",
+     "<a href=\"index.html\">",
+     "<a href=\"index.html\">",
+     "<a href=\"index.html\">"
+    ],
+    [
+     "<a href=\"pages/index.html\">",
+     "<a href=\"pages/index.html\">",
+     "<a href=\"pages/index.html\">",
+     "<a href=\"pages/index.html\">"
+    ]
+   ],
+   "pic": "📁",
+   "q": [
+    "You are on pages/vikings.html. Which link goes back to index.html in the folder above?",
+    "Tu es sur pages/vikings.html. Quel lien ramène à index.html dans le dossier au-dessus ?",
+    "Du bist auf pages/vikings.html. Welcher Link führt zurück zu index.html im Ordner darüber?",
+    "Du bass op pages/vikings.html. Wéi e Link féiert zréck op index.html am Dossier driwwer?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Read more about Viking longships",
+     "Lire la suite sur les drakkars vikings",
+     "Mehr über Wikingerschiffe lesen",
+     "Méi iwwer Wikingerschëffer liesen"
+    ],
+    [
+     "Click here",
+     "Clique ici",
+     "Hier klicken",
+     "Klick hei"
+    ]
+   ],
+   "pic": "♿",
+   "q": [
+    "Which link text is most accessible?",
+    "Quel texte de lien est le plus accessible ?",
+    "Welcher Linktext ist am barriereärmsten?",
+    "Wéi en Linktext ass am accessibelsten?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Checks your code against the rules of HTML and lists errors",
+     "Vérifie ton code selon les règles du HTML et liste les erreurs",
+     "Prüft deinen Code nach den HTML-Regeln und listet Fehler auf",
+     "Préift däi Code no den HTML-Reegelen a lëscht Feeler op"
+    ],
+    [
+     "Makes your website appear on Google",
+     "Fait apparaître ton site sur Google",
+     "Bringt deine Website auf Google",
+     "Bréngt deng Websäit op Google"
+    ]
+   ],
+   "pic": "✅",
+   "q": [
+    "What does an HTML validator do?",
+    "Que fait un validateur HTML ?",
+    "Was macht ein HTML-Validator?",
+    "Wat mécht en HTML-Validator?"
+   ]
+  }
+ ],
+ "slug": "y6-2-2-building-a-multi-page-website-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E3-PRO-RD-07",
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04",
+   "E5-PRO-PD-05",
+   "E5-PRO-TR-08",
+   "E5-SOC-CE-19",
+   "MS-PRO-PD-14"
+  ],
+  "d": [
+   "AP3",
+   "AP7",
+   "CA2",
+   "CA3",
+   "CA4",
+   "CA5",
+   "DL6"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.2.a",
+   "1.2.b",
+   "1.3.c",
+   "1.4.a",
+   "1.4.c",
+   "1.6.a",
+   "1.6.b",
+   "1.6.d",
+   "1.7.a",
+   "1.7.b",
+   "1.7.c",
+   "1.7.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.3",
+   "KS2.6",
+   "KS2.7",
+   "KS3.3"
+  ]
+ },
+ "u": "html"
+}

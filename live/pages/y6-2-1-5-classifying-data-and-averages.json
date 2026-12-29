@@ -1,0 +1,340 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🐄",
+     "id": "m",
+     "l": [
+      "Mammals",
+      "Mammifères",
+      "Säugetiere",
+      "Mamendéieren"
+     ]
+    },
+    {
+     "e": "🐦",
+     "id": "b",
+     "l": [
+      "Birds",
+      "Oiseaux",
+      "Vögel",
+      "Vigel"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "m",
+     "e": "🐄",
+     "l": [
+      "cow",
+      "vache",
+      "Kuh",
+      "Kou"
+     ]
+    },
+    {
+     "bin": "m",
+     "e": "🐖",
+     "l": [
+      "pig",
+      "cochon",
+      "Schwein",
+      "Schwäin"
+     ]
+    },
+    {
+     "bin": "m",
+     "e": "🐑",
+     "l": [
+      "sheep",
+      "mouton",
+      "Schaf",
+      "Schof"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "🐓",
+     "l": [
+      "hen",
+      "poule",
+      "Huhn",
+      "Hong"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "🦢",
+     "l": [
+      "goose",
+      "oie",
+      "Gans",
+      "Gäns"
+     ]
+    }
+   ],
+   "title": [
+    "Classify the animals",
+    "Classe les animaux",
+    "Klassifiziere die Tiere",
+    "Klasséier d'Déieren"
+   ],
+   "type": "sort"
+  },
+  {
+   "cells": {
+    "A1": [
+     "Farm",
+     "Ferme",
+     "Hof",
+     "Haff"
+    ],
+    "A2": "1",
+    "A3": "2",
+    "A4": "3",
+    "A5": "4",
+    "A6": [
+     "Average",
+     "Moyenne",
+     "Durchschnitt",
+     "Duerchschnëtt"
+    ],
+    "B1": [
+     "Sheep",
+     "Moutons",
+     "Schafe",
+     "Schof"
+    ],
+    "B2": "40",
+    "B3": "25",
+    "B4": "55",
+    "B5": "20",
+    "C1": [
+     "Pigs",
+     "Cochons",
+     "Schweine",
+     "Schwäin"
+    ],
+    "C2": "12",
+    "C3": "8",
+    "C4": "20",
+    "C5": "4"
+   },
+   "chart": {
+    "labels": "A2:A5",
+    "title": [
+     "Sheep per farm",
+     "Moutons par ferme",
+     "Schafe pro Hof",
+     "Schof pro Haff"
+    ],
+    "values": "B2:B5"
+   },
+   "cols": [
+    "A",
+    "B",
+    "C"
+   ],
+   "instr": [
+    "(example figures for practice) Use =AVERAGE to find the mean number of sheep and pigs.",
+    "(chiffres d'exemple pour s'entraîner) Utilise =AVERAGE pour trouver la moyenne des moutons et des cochons.",
+    "(Beispielzahlen zum Üben) Finde mit =AVERAGE den Durchschnitt der Schafe und Schweine.",
+    "(Beispillzuelen fir ze üben) Fann mat =AVERAGE den Duerchschnëtt vun de Schof a Schwäin."
+   ],
+   "lock": [
+    "A1",
+    "B1",
+    "C1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "rows": 6,
+   "tasks": [
+    {
+     "cell": "B6",
+     "expect": 35,
+     "formula": true,
+     "l": [
+      "B6: average sheep",
+      "B6 : moyenne des moutons",
+      "B6: Durchschnitt Schafe",
+      "B6: Duerchschnëtt Schof"
+     ]
+    },
+    {
+     "cell": "C6",
+     "expect": 11,
+     "formula": true,
+     "l": [
+      "C6: average pigs",
+      "C6 : moyenne des cochons",
+      "C6: Durchschnitt Schweine",
+      "C6: Duerchschnëtt Schwäin"
+     ]
+    }
+   ],
+   "title": [
+    "Average animals per farm",
+    "Moyenne d'animaux par ferme",
+    "Durchschnittliche Tiere pro Hof",
+    "Duerchschnëttlech Déieren pro Haff"
+   ],
+   "type": "sheet"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can group data logically.",
+   "Je sais regrouper des données logiquement.",
+   "Ich kann Daten logisch gruppieren.",
+   "Ech kann Donnéeë logesch gruppéieren."
+  ],
+  [
+   "I can use the AVERAGE function.",
+   "Je sais utiliser la fonction AVERAGE.",
+   "Ich kann die Funktion AVERAGE benutzen.",
+   "Ech kann d'Funktioun AVERAGE benotzen."
+  ],
+  [
+   "I can describe patterns in data.",
+   "Je sais décrire des tendances dans des données.",
+   "Ich kann Muster in Daten beschreiben.",
+   "Ech kann Musteren an Donnéeë beschreiwen."
+  ]
+ ],
+ "goal": [
+  "To classify data and calculate averages.",
+  "Classer des données et calculer des moyennes.",
+  "Daten klassifizieren und Durchschnitte berechnen.",
+  "Donnéeë klasséieren an Duerchschnëtter berechnen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The mean average adds all the values and divides by how many there are. =AVERAGE(B2:B5) does this in one step.",
+   "La moyenne additionne toutes les valeurs et divise par leur nombre. =AVERAGE(B2:B5) le fait en une étape.",
+   "Der Durchschnitt addiert alle Werte und teilt durch ihre Anzahl. =AVERAGE(B2:B5) macht das in einem Schritt.",
+   "Den Duerchschnëtt rechent all Wäerter zesummen an deelt duerch hir Zuel. =AVERAGE(B2:B5) mécht dat an engem Schrëtt."
+  ]
+ ],
+ "n": "2.1.5",
+ "next": {
+  "t": [
+   "My data investigation",
+   "Mon enquête de données",
+   "Meine Datenuntersuchung",
+   "Meng Donnéeënënnersichung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-6-my-data-investigation/"
+ },
+ "prev": {
+  "t": [
+   "Sorting data and making charts",
+   "Trier des données et créer des graphiques",
+   "Daten sortieren und Diagramme erstellen",
+   "Donnéeë sortéieren a Grafike maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-4-sorting-and-charts/"
+ },
+ "share": [
+  "What patterns did you find in the data?",
+  "Quelles tendances as-tu trouvées dans les données ?",
+  "Welche Muster hast du in den Daten gefunden?",
+  "Wéi eng Musteren hues du an den Donnéeë fonnt?"
+ ],
+ "slug": "y6-2-1-5-classifying-data-and-averages",
+ "std": {
+  "c": [
+   "E5-DAT-DI-10",
+   "E3-DAT-DI-10"
+  ],
+  "d": [
+   "DA3",
+   "DA5"
+  ],
+  "i": [
+   "1.5.b",
+   "1.5.a"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Classifying data and averages",
+  "Classer des données et moyennes",
+  "Daten klassifizieren und Durchschnitte",
+  "Donnéeë klasséieren an Duerchschnëtter"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open this lesson in the Class Notebook and Excel.",
+   "Ouvre ce cours dans le bloc-notes et dans Excel.",
+   "Öffne diese Stunde im Kursnotizbuch und in Excel.",
+   "Maach dës Stonn am Klassennotizbuch an am Excel op."
+  ],
+  [
+   "Recap animal classification, then group your data and use AVERAGE.",
+   "Revois la classification des animaux, puis regroupe tes données et utilise AVERAGE.",
+   "Wiederhole die Tierklassifikation, gruppiere deine Daten und nutze AVERAGE.",
+   "Widderhuel d'Déiereklassifikatioun, gruppéier deng Donnéeën a benotz AVERAGE."
+  ],
+  [
+   "Challenge: make a pie chart of your groups.",
+   "Défi : crée un diagramme circulaire de tes groupes.",
+   "Aufgabe: Erstelle ein Kreisdiagramm deiner Gruppen.",
+   "Challenge: Maach e Kreesdiagramm vun denge Gruppen."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Lesson 5\nLG: To classify data and calculate averages.\nSuccess Criteria:\n• Group data logically\n• Use the AVERAGE function",
+  "kq": "",
+  "res": null,
+  "resT": "Excel / Google Sheets, animal data cards",
+  "teach": "Starter: Recap animal classification groups.\nMain: Model use of the AVERAGE function.\nPlenary: Discuss patterns found in the data.",
+  "ud": "Reduced datasets and visual supports provided.\nChallenge: Create a pie chart and justify its use.",
+  "week": "Lesson 5 LG:"
+ },
+ "u": "sheets",
+ "words": [
+  "average",
+  "data",
+  "formula"
+ ]
+}

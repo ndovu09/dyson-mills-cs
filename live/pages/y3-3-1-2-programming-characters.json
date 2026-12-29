@@ -1,0 +1,393 @@
+{
+ "act": [
+  {
+   "id": "SZV0F7Y4r_o",
+   "title": [
+    "Adding objects into Kodu",
+    "Ajouter des objets dans Kodu",
+    "Objekte in Kodu einfügen",
+    "Objeten am Kodu derbäisetzen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "T_l8pXRoCok",
+   "title": [
+    "Coding in Kodu for movement and to eat the apples",
+    "Programmer dans Kodu pour bouger et manger les pommes",
+    "In Kodu Bewegung und Äpfelessen programmieren",
+    "Am Kodu Beweegung an Äppelessen programméieren"
+   ],
+   "type": "video"
+  },
+  {
+   "intro": [
+    "Program Kodu to find the apples and eat them. Each rule is WHEN something happens, DO something.",
+    "Programme Kodu pour qu'il trouve les pommes et les mange. Chaque règle dit QUAND (WHEN) quelque chose arrive, FAIS (DO) quelque chose.",
+    "Programmiere Kodu so, dass er die Äpfel findet und frisst. Jede Regel heißt: WENN (WHEN) etwas passiert, MACHE (DO) etwas.",
+    "Programméier de Kodu, fir datt en d'Äppel fënnt an ësst. All Reegel heescht: WANN (WHEN) eppes geschitt, MAACH (DO) eppes."
+   ],
+   "steps": [
+    {
+     "l": [
+      "Right-click Kodu and choose Program.",
+      "Fais un clic droit sur Kodu et choisis Program.",
+      "Klicke mit der rechten Maustaste auf Kodu und wähle Program.",
+      "Klick mat der rietser Maustast op de Kodu a wiel Program."
+     ]
+    },
+    {
+     "l": [
+      "Rule 1: WHEN see apple, DO move toward it.",
+      "Règle 1 : WHEN see apple (quand il voit une pomme), DO move toward it (il avance vers elle).",
+      "Regel 1: WHEN see apple (wenn er einen Apfel sieht), DO move toward it (bewegt er sich darauf zu).",
+      "Reegel 1: WHEN see apple (wann en en Apel gesäit), DO move toward it (beweegt e sech dohinner)."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-apple-code.webp",
+     "l": [
+      "Rule 2: WHEN bumped apple, DO eat it.",
+      "Règle 2 : WHEN bumped apple (quand il touche une pomme), DO eat it (il la mange).",
+      "Regel 2: WHEN bumped apple (wenn er einen Apfel berührt), DO eat it (frisst er ihn).",
+      "Reegel 2: WHEN bumped apple (wann en en Apel beréiert), DO eat it (ësst en en)."
+     ]
+    },
+    {
+     "l": [
+      "Press Esc to play and test: does Kodu find and eat every apple?",
+      "Appuie sur Échap pour jouer et tester : Kodu trouve-t-il et mange-t-il toutes les pommes ?",
+      "Drücke Esc, um zu spielen und zu testen: Findet und frisst Kodu jeden Apfel?",
+      "Dréck op Esc, fir ze spillen an ze testen: Fënnt an ësst de Kodu all Apel?"
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: a Kodu that eats apples",
+    "Étape par étape : un Kodu qui mange des pommes",
+    "Schritt für Schritt: ein Kodu, der Äpfel frisst",
+    "Schrëtt fir Schrëtt: e Kodu, deen Äppel ësst"
+   ],
+   "type": "guide"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "⌨️",
+        "l": [
+         "arrow keys pressed",
+         "flèches pressées",
+         "Pfeiltasten gedrückt",
+         "Feiltaste gedréckt"
+        ]
+       },
+       {
+        "e": "👀",
+        "l": [
+         "see apple",
+         "voit une pomme",
+         "sieht Apfel",
+         "gesäit en Apel"
+        ]
+       },
+       {
+        "e": "💥",
+        "l": [
+         "bump enemy",
+         "touche l'ennemi",
+         "stößt an Gegner",
+         "stéisst un de Géigner"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🏃",
+        "l": [
+         "move",
+         "avancer",
+         "bewegen",
+         "beweegen"
+        ]
+       },
+       {
+        "e": "😋",
+        "l": [
+         "eat it",
+         "le manger",
+         "es essen",
+         "et iessen"
+        ]
+       },
+       {
+        "e": "💔",
+        "l": [
+         "lose health",
+         "perdre des vies",
+         "Energie verlieren",
+         "Energie verléieren"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "WHEN {0} DO {1}",
+      "QUAND {0} FAIRE {1}",
+      "WENN {0} DANN {1}",
+      "WANN {0} DANN {1}"
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "e": "🍎",
+        "l": [
+         "see apple",
+         "voit une pomme",
+         "sieht Apfel",
+         "gesäit en Apel"
+        ]
+       },
+       {
+        "e": "⏱️",
+        "l": [
+         "timer 5 seconds",
+         "minuteur 5 secondes",
+         "Timer 5 Sekunden",
+         "Timer 5 Sekonnen"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "➡️",
+        "l": [
+         "move towards it",
+         "aller vers elle",
+         "sich dorthin bewegen",
+         "sech dohi beweegen"
+        ]
+       },
+       {
+        "e": "🎉",
+        "l": [
+         "say “Well done!”",
+         "dire « Bravo ! »",
+         "sagen „Super!“",
+         "soen „Super!“"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "WHEN {0} DO {1}",
+      "QUAND {0} FAIRE {1}",
+      "WENN {0} DANN {1}",
+      "WANN {0} DANN {1}"
+     ]
+    }
+   ],
+   "title": [
+    "Write Kodu rules",
+    "Écris des règles Kodu",
+    "Schreibe Kodu-Regeln",
+    "Schreif Kodu-Reegelen"
+   ],
+   "type": "build"
+  },
+  {
+   "steps": [
+    {
+     "e": "👀",
+     "l": [
+      "WHEN it sees Kodu",
+      "QUAND il voit Kodu",
+      "WENN er Kodu sieht",
+      "WANN en de Kodu gesäit"
+     ]
+    },
+    {
+     "e": "➡️",
+     "l": [
+      "DO move towards Kodu",
+      "FAIRE aller vers Kodu",
+      "DANN zu Kodu bewegen",
+      "DANN op de Kodu zou beweegen"
+     ]
+    },
+    {
+     "e": "💥",
+     "l": [
+      "WHEN it bumps Kodu",
+      "QUAND il touche Kodu",
+      "WENN er Kodu berührt",
+      "WANN en de Kodu beréiert"
+     ]
+    },
+    {
+     "e": "💔",
+     "l": [
+      "DO take away 1 health",
+      "FAIRE retirer 1 point de vie",
+      "DANN 1 Leben abziehen",
+      "DANN 1 Liewe wechhuelen"
+     ]
+    }
+   ],
+   "title": [
+    "Algorithm: the chasing bot",
+    "Algorithme : le robot poursuivant",
+    "Algorithmus: der Verfolger-Bot",
+    "Algorithmus: de Verfolger-Bot"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add at least two characters.",
+   "Je sais ajouter au moins deux personnages.",
+   "Ich kann mindestens zwei Figuren hinzufügen.",
+   "Ech kann mindestens zwou Figuren derbäisetzen."
+  ],
+  [
+   "I can write WHEN … DO … rules.",
+   "Je sais écrire des règles QUAND … FAIRE ….",
+   "Ich kann WENN … DANN …-Regeln schreiben.",
+   "Ech kann WANN … DANN …-Reegele schreiwen."
+  ],
+  [
+   "I can describe my algorithm before I code it.",
+   "Je sais décrire mon algorithme avant de le coder.",
+   "Ich kann meinen Algorithmus beschreiben, bevor ich ihn programmiere.",
+   "Ech kann mäin Algorithmus beschreiwen, ier ech en programméieren."
+  ]
+ ],
+ "goal": [
+  "To add characters and program them with WHEN … DO … rules.",
+  "Ajouter des personnages et les programmer avec des règles QUAND … FAIRE ….",
+  "Figuren hinzufügen und mit WENN … DANN …-Regeln programmieren.",
+  "Figuren derbäisetzen a mat WANN … DANN …-Reegele programméieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Kodu rules have two parts: WHEN (the event or condition) and DO (the action). For example: WHEN keyboard arrows DO move.",
+   "Les règles Kodu ont deux parties : QUAND (l'événement ou la condition) et FAIRE (l'action). Par exemple : QUAND flèches du clavier FAIRE avancer.",
+   "Kodu-Regeln haben zwei Teile: WENN (das Ereignis oder die Bedingung) und DANN (die Aktion). Zum Beispiel: WENN Pfeiltasten DANN bewegen.",
+   "Kodu-Reegelen hunn zwee Deeler: WANN (den Event oder d'Bedingung) an DANN (d'Aktioun). Zum Beispill: WANN Feiltasten DANN beweegen."
+  ],
+  [
+   "Write your algorithm on paper first, then turn it into rules.",
+   "Écris d'abord ton algorithme sur papier, puis transforme-le en règles.",
+   "Schreibe deinen Algorithmus zuerst auf Papier und mache dann Regeln daraus.",
+   "Schreif däin Algorithmus fir d'éischt op Pabeier a maach dann Reegelen draus."
+  ]
+ ],
+ "n": "3.1.2",
+ "next": {
+  "t": [
+   "Adding challenges and changing the camera view",
+   "Ajouter des défis et changer la vue de la caméra",
+   "Herausforderungen und Kameraansicht",
+   "Erausfuerderungen a Kamera-Usiicht"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-3-challenges-and-camera-view/"
+ },
+ "prev": {
+  "t": [
+   "Creating a new world",
+   "Créer un nouveau monde",
+   "Eine neue Welt erstellen",
+   "Eng nei Welt erstellen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-1-creating-a-new-world/"
+ },
+ "share": [
+  "Can you describe your character's algorithm in WHEN … DO … sentences?",
+  "Peux-tu décrire l'algorithme de ton personnage en phrases QUAND … FAIRE … ?",
+  "Kannst du den Algorithmus deiner Figur in WENN … DANN …-Sätzen beschreiben?",
+  "Kanns du den Algorithmus vun denger Figur a WANN … DANN …-Sätz beschreiwen?"
+ ],
+ "slug": "y3-3-1-2-programming-characters",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-PRO-PD-04"
+  ],
+  "d": [
+   "AP1",
+   "AP3"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Adding and programming characters",
+  "Ajouter et programmer des personnages",
+  "Figuren hinzufügen und programmieren",
+  "Figuren derbäisetzen a programméieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accuracy first, then speed.",
+    "Échauffement de frappe : précision d'abord, puis vitesse.",
+    "Tipp-Aufwärmen: zuerst genau, dann schnell.",
+    "Tipp-Opwiermen: fir d'éischt genee, dann séier."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Recap last lesson: what did you make and how does it work?",
+   "Rappel : qu'as-tu créé la dernière fois et comment ça marche ?",
+   "Wiederholung: Was hast du gebaut und wie funktioniert es?",
+   "Widderhuelung: Wat hues du gebaut a wéi funktionéiert et?"
+  ],
+  [
+   "Write your character's algorithm on paper, then add and program at least two characters.",
+   "Écris l'algorithme de ton personnage sur papier, puis ajoute et programme au moins deux personnages.",
+   "Schreibe den Algorithmus deiner Figur auf Papier und füge dann mindestens zwei Figuren hinzu und programmiere sie.",
+   "Schreif den Algorithmus vun denger Figur op Pabeier a setz dann mindestens zwou Figuren derbäi a programméier se."
+  ],
+  [
+   "Save your world with a clear name.",
+   "Enregistre ton monde avec un nom clair.",
+   "Speichere deine Welt mit einem klaren Namen.",
+   "Späicher deng Welt mat engem däitlechen Numm."
+  ]
+ ],
+ "tn": {
+  "goal": "UK Nat. Curr.\"Design, write and debug programs that accomplish specific goals... use sequence, selection, and repetition in programs.\"CSTA (L1B)1B-AP-10: Create programs that include sequences, events, loops, and conditionals.ISTE1.5.d (Computational Thinker): Understand how automation works and use algorithmic thinking to develop a sequence of steps.",
+  "kq": "Focus: Algorithms & Events (The \"When/Do\" Logic)\nComputational Thinking: \"Can you describe the algorithm for your character's movement before you code it?\" (Aligns with CSTA 1B-AP-10: Sequences and events ).\nLogic: \"In Kodu's 'When/Do' blocks, which part is the cause (event) and which is the effect (action)?\"\nDebugging: \"If your character isn't moving when you press the arrow keys, which part of your instruction might be missing?\" (Introduction to debugging ).",
+  "res": null,
+  "resT": "ICT room / Kodu",
+  "teach": "Adding and programming characters\n\nStarter\n\nStart with the typing app (ndovu.org.uk/type) continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nRecap the learning from last lesson, what did they make – how did it work. If any of the children are already adding characters they could perhaps demonstrate what they did to the rest of the class.\n\nThen using teacher demonstration or using the video show the children how to add and program at least two characters in the game.\n\nConsider having students write their algorithm on paper (pseudocode) before entering it into Kodu. (e.g., \"WHEN see apple DO move towards\").\n\nThey should be able to get through section 3 and 4 this lesson although they may still want to come back later and add more characters and objects.\n\nAt least one of the characters should be controllable by the player and the other could be set to follow as in the video or could use a different set of controls to make it into a two player game.\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "2"
+ },
+ "u": "kodu",
+ "words": [
+  "character",
+  "whendo",
+  "event",
+  "algorithm"
+ ]
+}

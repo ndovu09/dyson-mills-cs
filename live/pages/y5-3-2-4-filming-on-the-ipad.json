@@ -1,0 +1,250 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "🙋",
+     "l": [
+      "Consent manager checks everyone in the shot has said yes",
+      "Le responsable du consentement vérifie que tout le monde a dit oui",
+      "Einverständnis-Check: Alle im Bild haben Ja gesagt",
+      "Averständnis-Check: Jiddereen am Bild huet jo gesot"
+     ]
+    },
+    {
+     "e": "🔢",
+     "l": [
+      "Hold up the shot number",
+      "Montrer le numéro du plan",
+      "Die Nummer der Einstellung hochhalten",
+      "D'Nummer vun der Astellung an d'Luucht halen"
+     ]
+    },
+    {
+     "e": "🔴",
+     "l": [
+      "Press record and count 3 seconds",
+      "Appuyer sur enregistrer et compter 3 secondes",
+      "Aufnahme drücken und 3 Sekunden zählen",
+      "Op Ophuelen drécken an 3 Sekonnen zielen"
+     ]
+    },
+    {
+     "e": "🎭",
+     "l": [
+      "Action!",
+      "Action !",
+      "Action!",
+      "Action!"
+     ]
+    },
+    {
+     "e": "⏹️",
+     "l": [
+      "Count 3 seconds, then stop",
+      "Compter 3 secondes, puis arrêter",
+      "3 Sekunden zählen, dann stoppen",
+      "3 Sekonnen zielen, dann stoppen"
+     ]
+    },
+    {
+     "e": "👀",
+     "l": [
+      "Watch it back: steady, clear, nobody else in it?",
+      "Revoir : stable, net, personne d'autre dedans ?",
+      "Ansehen: ruhig, klar, sonst niemand im Bild?",
+      "Nokucken: roueg, kloer, soss keen am Bild?"
+     ]
+    }
+   ],
+   "title": [
+    "Put the filming steps in order",
+    "Remets les étapes du tournage dans l'ordre",
+    "Bring die Drehschritte in die richtige Reihenfolge",
+    "Bréngt d'Dréischrëtt an déi richteg Reiefolleg"
+   ],
+   "type": "order"
+  },
+  {
+   "items": [
+    [
+     "Every shot on our list is filmed",
+     "Tous les plans de notre liste sont filmés",
+     "Alle Einstellungen unserer Liste sind gedreht",
+     "All Astellungen op eiser Lëscht sinn gedréint"
+    ],
+    [
+     "All clips are sideways (landscape)",
+     "Tous les clips sont à l'horizontale",
+     "Alle Clips sind im Querformat",
+     "All Clippe sinn am Landschaftsformat"
+    ],
+    [
+     "Nobody who has not agreed appears in any clip",
+     "Personne qui n'a pas accepté n'apparaît dans un clip",
+     "Niemand ohne Einverständnis ist in einem Clip zu sehen",
+     "Keen ouni Averständnis ass an engem Clip ze gesinn"
+    ],
+    [
+     "We deleted the bad takes we will not use",
+     "Nous avons supprimé les prises ratées",
+     "Wir haben missglückte Aufnahmen gelöscht",
+     "Mir hunn déi verfuelte Prisen geläscht"
+    ],
+    [
+     "We told our teacher our group name for the upload",
+     "Nous avons donné le nom du groupe à l'enseignant pour le transfert",
+     "Wir haben der Lehrkraft unseren Gruppennamen fürs Hochladen gesagt",
+     "Mir hunn dem Enseignant eisen Gruppennumm fir den Upload gesot"
+    ]
+   ],
+   "title": [
+    "Before you hand the iPad back",
+    "Avant de rendre l'iPad",
+    "Bevor du das iPad zurückgibst",
+    "Ier s du den iPad zréckgëss"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can hold the iPad sideways and keep it steady.",
+   "Je sais tenir l'iPad à l'horizontale et le garder stable.",
+   "Ich kann das iPad quer und ruhig halten.",
+   "Ech kann den iPad quer a roueg halen."
+  ],
+  [
+   "I can frame a shot and get close for clear sound.",
+   "Je sais cadrer un plan et m'approcher pour un son clair.",
+   "Ich kann eine Einstellung rahmen und für klaren Ton nah herangehen.",
+   "Ech kann eng Astellung arumme a fir e kloren Toun no erugoen."
+  ],
+  [
+   "I can check every shot for consent before and after filming it.",
+   "Je sais vérifier le consentement pour chaque plan avant et après l'avoir filmé.",
+   "Ich kann bei jeder Einstellung vor und nach dem Filmen das Einverständnis prüfen.",
+   "Ech kann bei all Astellung virum an nom Filmen d'Averständnis préiwen."
+  ]
+ ],
+ "goal": [
+  "To film steady, well-framed shots with clear sound, following our plan.",
+  "Filmer des plans stables et bien cadrés, avec un son clair, en suivant notre plan.",
+  "Ruhige, gut gerahmte Einstellungen mit klarem Ton nach unserem Plan filmen.",
+  "Roueg, gutt agerumm Astellunge mat kloerem Toun no eisem Plang filmen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Hold the iPad sideways (landscape), with both hands and your elbows tucked in, or use a stand. Move closer instead of zooming: zoom makes the picture blurry and wobbly.",
+   "Tiens l'iPad à l'horizontale (paysage), à deux mains et les coudes contre le corps, ou utilise un support. Approche-toi au lieu de zoomer : le zoom rend l'image floue et tremblante.",
+   "Halte das iPad quer (Querformat) mit beiden Händen und angelegten Ellbogen oder benutze einen Ständer. Geh näher heran, statt zu zoomen: Zoom macht das Bild unscharf und wackelig.",
+   "Hal den iPad quer (Landschaftsformat) mat zwou Hänn an den Ielebou um Kierper, oder benotz e Stänner. Gëff méi no, amplaz ze zoomen: Zoom mécht d'Bild verschwomm a wackeleg."
+  ],
+  [
+   "Light should be behind the camera, not behind the person. Film somewhere quiet and keep the iPad close to the speaker so the voice is clear.",
+   "La lumière doit être derrière la caméra, pas derrière la personne. Filme dans un endroit calme et garde l'iPad près de la personne qui parle pour que la voix soit claire.",
+   "Das Licht sollte hinter der Kamera sein, nicht hinter der Person. Filmt an einem ruhigen Ort und haltet das iPad nah an der sprechenden Person, damit die Stimme klar ist.",
+   "D'Liicht soll hannert der Kamera sinn, net hannert der Persoun. Filmt op enger rueger Plaz an halt den iPad no bei der Persoun, déi schwätzt, fir datt d'Stëmm kloer ass."
+  ],
+  [
+   "Before each shot, hold up the shot number from your storyboard. Count 3 seconds before the action and 3 seconds after: this gives space to cut later. Watch the clip back, and film it again if needed.",
+   "Avant chaque plan, montre le numéro du plan de ton storyboard. Compte 3 secondes avant l'action et 3 secondes après : cela laisse de la place pour couper ensuite. Revois le clip et refais-le si besoin.",
+   "Haltet vor jeder Einstellung die Nummer aus dem Storyboard hoch. Zählt 3 Sekunden vor und 3 Sekunden nach der Handlung: So habt ihr später Platz zum Schneiden. Seht euch den Clip an und dreht ihn bei Bedarf neu.",
+   "Halt virun all Astellung d'Nummer aus dem Storyboard an d'Luucht. Zielt 3 Sekonne virun an 3 Sekonnen no der Aktioun: Sou hutt dir duerno Plaz fir ze schneiden. Kuckt de Clip nach eng Kéier an dréint en, wann et néideg ass, nei."
+  ]
+ ],
+ "n": "3.2.4",
+ "next": {
+  "t": [
+   "Editing in OpenShot: import, trim and slice",
+   "Monter dans OpenShot : importer, raccourcir et couper",
+   "Schneiden in OpenShot: importieren, kürzen und teilen",
+   "Schneiden an OpenShot: importéieren, kierzen an deelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-5-editing-in-openshot-import-trim-and-slice/"
+ },
+ "prev": {
+  "t": [
+   "Planning our film: storyboard and shot list",
+   "Planifier notre film : storyboard et liste des plans",
+   "Unseren Film planen: Storyboard und Drehliste",
+   "Eise Film plangen: Storyboard an Dréilëscht"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-3-planning-our-film-storyboard-and-shot-list/"
+ },
+ "share": [
+  "Which shot did you film again, and what made the second try better?",
+  "Quel plan avez-vous refait, et qu'est-ce qui a rendu le deuxième essai meilleur ?",
+  "Welche Einstellung habt ihr neu gedreht, und was war beim zweiten Versuch besser?",
+  "Wéi eng Astellung hutt dir nei gedréint, a wat war beim zweete Versuch besser?"
+ ],
+ "slug": "y5-3-2-4-filming-on-the-ipad",
+ "std": {
+  "c": [
+   "E5-SYS-HW-12",
+   "E4-DAT-IM-11"
+  ],
+  "d": [
+   "CA2",
+   "DL3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.7.c"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Filming on the iPad",
+  "Filmer avec l'iPad",
+  "Mit dem iPad filmen",
+  "Mam iPad filmen"
+ ],
+ "task": [
+  [
+   "Collect your iPad and shot list. The consent manager checks the first shot before you start.",
+   "Prends ton iPad et ta liste des plans. Le responsable du consentement vérifie le premier plan avant de commencer.",
+   "Holt das iPad und die Drehliste. Die oder der Einverständnis-Verantwortliche prüft die erste Einstellung, bevor ihr anfangt.",
+   "Huelt den iPad an d'Dréilëscht. De Responsabel fir d'Averständnis préift déi éischt Astellung, ier dir ufänkt."
+  ],
+  [
+   "Film every shot on your list. Swap jobs halfway so everyone has a turn with the camera.",
+   "Filmez tous les plans de la liste. Échangez les rôles à mi-chemin pour que chacun tienne la caméra.",
+   "Dreht alle Einstellungen eurer Liste. Tauscht in der Mitte die Aufgaben, damit alle einmal filmen.",
+   "Dréint all Astellungen vun ärer Lëscht. Tauscht an der Mëtt d'Aufgaben, fir datt jiddereen eng Kéier filmt."
+  ],
+  [
+   "Consent check: everyone in today's shots has said yes, and nobody else is in the picture.",
+   "Vérification du consentement : toutes les personnes filmées aujourd'hui ont dit oui, et personne d'autre n'est dans l'image.",
+   "Einverständnis-Check: Alle, die heute gefilmt werden, haben Ja gesagt, und sonst ist niemand im Bild.",
+   "Averständnis-Check: All Mënsch, deen haut gefilmt gëtt, huet jo gesot, a soss ass keen am Bild."
+  ],
+  [
+   "Give the iPad to your teacher. Your teacher uploads your clips to your group's OneDrive folder for next lesson.",
+   "Donne l'iPad à ton enseignant. Il transfère vos clips dans le dossier OneDrive du groupe pour la prochaine leçon.",
+   "Gebt das iPad der Lehrkraft. Sie lädt eure Clips für die nächste Stunde in den OneDrive-Ordner eurer Gruppe hoch.",
+   "Gitt den iPad dem Enseignant. Hie lued är Clippe fir déi nächst Stonn an den OneDrive-Dossier vun ärer Grupp erop."
+  ]
+ ],
+ "tn": {
+  "goal": "I can film steady, well-framed shots with clear sound, following our plan.\n\nSC\nI can hold the iPad sideways and keep it steady.\nI can frame a shot and get close for clear sound.\nI can check every shot for consent before and after filming.",
+  "kq": "Why do we film sideways? Why move closer instead of zooming? Why count 3 seconds before and after? Is everyone in this shot someone who agreed?",
+  "res": null,
+  "resT": "School iPads (Camera app, one per group), stands or tripods if available\nShot lists and shot-number cards\nOneDrive folder for each group (teacher uploads the clips)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: show one wobbly, back-lit, zoomed clip and one good clip. What is different?\n10–20 min · Teach and model: landscape, two hands with elbows in (or a stand), light behind the camera, get close for sound, hold up the shot number, count 3 seconds before and after, watch back and retake.\n20–50 min · Groups film their shot list in agreed places around school, with adults supervising each area. The consent manager checks every shot. Swap jobs halfway.\n50–60 min · Groups return the iPads and delete bad takes. The teacher uploads each group's clips into its OneDrive folder after the lesson (AirDrop to the teacher's computer or the school's usual upload route).\n\nIf time is short, use two lessons for filming. Keep the clips on the school iPads and in school OneDrive only.",
+  "ud": "Support: a filming card with the six steps; an adult films alongside a group that needs it.\nChallenge: film one shot from two angles and choose the better one when editing.",
+  "week": "4"
+ },
+ "u": "video",
+ "words": [
+  "footage",
+  "shot",
+  "consent"
+ ]
+}

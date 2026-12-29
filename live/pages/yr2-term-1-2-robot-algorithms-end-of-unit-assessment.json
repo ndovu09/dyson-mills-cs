@@ -1,0 +1,272 @@
+{
+ "cans": [
+  [
+   "I can give clear instructions in the right order.",
+   "Je sais donner des instructions claires dans le bon ordre.",
+   "Ich kann klare Anweisungen in der richtigen Reihenfolge geben.",
+   "Ech kann kloer Uweisungen an der richteger Reiefolleg ginn."
+  ],
+  [
+   "I can program a Bee-Bot to reach a place on the mat.",
+   "Je sais programmer un Bee-Bot pour atteindre un endroit du tapis.",
+   "Ich kann einen Bee-Bot programmieren, damit er einen Ort auf der Matte erreicht.",
+   "Ech kann e Bee-Bot programméieren, fir eng Plaz op der Matt z'erreechen."
+  ],
+  [
+   "I can predict where a robot will stop.",
+   "Je sais prédire où un robot va s'arrêter.",
+   "Ich kann vorhersagen, wo ein Roboter anhält.",
+   "Ech kann virausso, wou e Roboter stoe bleift."
+  ],
+  [
+   "I can find and fix a mistake in an algorithm.",
+   "Je sais trouver et corriger une erreur dans un algorithme.",
+   "Ich kann einen Fehler in einem Algorithmus finden und verbessern.",
+   "Ech kann e Feeler an engem Algorithmus fannen a verbesseren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Taking photographs",
+   "Prendre des photos",
+   "Fotos machen",
+   "Fotoe maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-1-taking-photographs/"
+ },
+ "prev": {
+  "t": [
+   "Challenge cards and debugging",
+   "Cartes défis et débogage",
+   "Aufgabenkarten und Fehlersuche",
+   "Challengekaarten a Feelersich"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-7-challenge-cards-and-debugging/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A set of instructions in order",
+     "Une suite d'instructions dans l'ordre",
+     "Eine Reihe von Anweisungen in einer Reihenfolge",
+     "Eng Rei Uweisungen an enger Reiefolleg"
+    ],
+    [
+     "A kind of robot",
+     "Une sorte de robot",
+     "Eine Art Roboter",
+     "Eng Zort Roboter"
+    ],
+    [
+     "A colour",
+     "Une couleur",
+     "Eine Farbe",
+     "Eng Faarf"
+    ]
+   ],
+   "pic": "🐝",
+   "q": [
+    "What is an algorithm?",
+    "Qu'est-ce qu'un algorithme ?",
+    "Was ist ein Algorithmus?",
+    "Wat ass en Algorithmus?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "It moves one square left",
+     "Il avance d'une case à gauche",
+     "Er fährt ein Feld nach links",
+     "En fiert ee Feld no lénks"
+    ],
+    [
+     "It turns on the spot to face left",
+     "Il tourne sur place vers la gauche",
+     "Er dreht sich auf der Stelle nach links",
+     "En dréit sech op der Plaz no lénks"
+    ],
+    [
+     "It goes backwards",
+     "Il recule",
+     "Er fährt rückwärts",
+     "En fiert no hannen"
+    ]
+   ],
+   "pic": "⬆️",
+   "q": [
+    "The Bee-Bot faces up. You press LEFT once. What happens?",
+    "Le Bee-Bot regarde vers le haut. Tu appuies une fois sur GAUCHE. Que se passe-t-il ?",
+    "Der Bee-Bot schaut nach oben. Du drückst einmal LINKS. Was passiert?",
+    "De Bee-Bot kuckt no uewen. Du drécks eemol LÉNKS. Wat geschitt?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "A different order gives a different result",
+     "Un ordre différent donne un résultat différent",
+     "Eine andere Reihenfolge ergibt ein anderes Ergebnis",
+     "Eng aner Reiefolleg gëtt en anert Resultat"
+    ],
+    [
+     "It doesn't matter",
+     "Ça n'a pas d'importance",
+     "Das ist egal",
+     "Dat ass egal"
+    ],
+    [
+     "The robot gets tired",
+     "Le robot se fatigue",
+     "Der Roboter wird müde",
+     "De Roboter gëtt midd"
+    ]
+   ],
+   "pic": "🔁",
+   "q": [
+    "Why does the order of instructions matter?",
+    "Pourquoi l'ordre des instructions est-il important ?",
+    "Warum ist die Reihenfolge der Anweisungen wichtig?",
+    "Firwat ass d'Reiefolleg vun den Uweisunge wichteg?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "A bug",
+     "Un bug",
+     "Ein Fehler (Bug)",
+     "E Bug"
+    ],
+    [
+     "A sticker",
+     "Un autocollant",
+     "Ein Aufkleber",
+     "E Bitzbild"
+    ],
+    [
+     "A battery",
+     "Une pile",
+     "Eine Batterie",
+     "Eng Batterie"
+    ]
+   ],
+   "pic": "🐞",
+   "q": [
+    "Your Bee-Bot stops one square too early. What is this called?",
+    "Ton Bee-Bot s'arrête une case trop tôt. Comment appelle-t-on cela ?",
+    "Dein Bee-Bot hält ein Feld zu früh an. Wie nennt man das?",
+    "Däi Bee-Bot bleift ee Feld ze fréi stoen. Wéi nennt een dat?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Clear the program, check each step and test again",
+     "Effacer le programme, vérifier chaque étape et tester à nouveau",
+     "Programm löschen, jeden Schritt prüfen und neu testen",
+     "De Programm läschen, all Schrëtt préiwen an nach eng Kéier testen"
+    ],
+    [
+     "Throw the robot away",
+     "Jeter le robot",
+     "Den Roboter wegwerfen",
+     "De Roboter ewechgeheien"
+    ],
+    [
+     "Press GO lots of times",
+     "Appuyer plein de fois sur GO",
+     "Ganz oft GO drücken",
+     "Ganz dacks op GO drécken"
+    ]
+   ],
+   "pic": "🛠️",
+   "q": [
+    "How do we fix a bug?",
+    "Comment corrige-t-on un bug ?",
+    "Wie verbessern wir einen Fehler?",
+    "Wéi verbessere mir e Bug?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Something the robot must go around",
+     "Quelque chose que le robot doit contourner",
+     "Etwas, um das der Roboter herumfahren muss",
+     "Eppes, ronderëm dat de Roboter muss fueren"
+    ],
+    [
+     "The finish",
+     "L'arrivée",
+     "Das Ziel",
+     "D'Zil"
+    ],
+    [
+     "A button",
+     "Un bouton",
+     "Ein Knopf",
+     "E Knäppchen"
+    ]
+   ],
+   "pic": "🧱",
+   "q": [
+    "What is an obstacle on a Bee-Bot mat?",
+    "Qu'est-ce qu'un obstacle sur un tapis Bee-Bot ?",
+    "Was ist ein Hindernis auf einer Bee-Bot-Matte?",
+    "Wat ass en Hindernis op enger Bee-Bot-Matt?"
+   ]
+  }
+ ],
+ "slug": "yr2-term-1-2-robot-algorithms-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E1-ALG-IM-03",
+   "E1-ALG-PS-01",
+   "E1-PRO-PD-04",
+   "E1-PRO-RD-06",
+   "E1-PRO-TR-07",
+   "E1-SOC-CE-16",
+   "E1-SOC-HU-15",
+   "E1-SYS-HW-11",
+   "E1-SYS-IM-13"
+  ],
+  "d": [
+   "1-AP1",
+   "1-AP2",
+   "1-AP3",
+   "1-CS2",
+   "1-DL1",
+   "1-DL4"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.2.c",
+   "1.4.a",
+   "1.4.b",
+   "1.4.c",
+   "1.4.d",
+   "1.5.c",
+   "1.5.d",
+   "1.7.c"
+  ],
+  "n": [
+   "KS1.1",
+   "KS1.2",
+   "KS1.3",
+   "KS1.5",
+   "KS1.6"
+  ]
+ },
+ "u": "robots"
+}

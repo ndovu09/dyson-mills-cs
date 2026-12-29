@@ -1,0 +1,432 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🟥",
+     "id": "r",
+     "l": [
+      "red",
+      "rouge",
+      "rot",
+      "rout"
+     ]
+    },
+    {
+     "e": "🟨",
+     "id": "y",
+     "l": [
+      "yellow",
+      "jaune",
+      "gelb",
+      "giel"
+     ]
+    },
+    {
+     "e": "🟩",
+     "id": "g",
+     "l": [
+      "green",
+      "vert",
+      "grün",
+      "gréng"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "r",
+     "e": "🍎",
+     "l": [
+      "apple",
+      "pomme",
+      "Apfel",
+      "Apel"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🚒",
+     "l": [
+      "fire engine",
+      "camion de pompiers",
+      "Feuerwehrauto",
+      "Pompjeesauto"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🍓",
+     "l": [
+      "strawberry",
+      "fraise",
+      "Erdbeere",
+      "Äerdbier"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🍌",
+     "l": [
+      "banana",
+      "banane",
+      "Banane",
+      "Banann"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🌻",
+     "l": [
+      "sunflower",
+      "tournesol",
+      "Sonnenblume",
+      "Sonneblumm"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🐥",
+     "l": [
+      "chick",
+      "poussin",
+      "Küken",
+      "Biberchen"
+     ]
+    },
+    {
+     "bin": "g",
+     "e": "🥦",
+     "l": [
+      "broccoli",
+      "brocoli",
+      "Brokkoli",
+      "Brokkoli"
+     ]
+    },
+    {
+     "bin": "g",
+     "e": "🐸",
+     "l": [
+      "frog",
+      "grenouille",
+      "Frosch",
+      "Fräsch"
+     ]
+    },
+    {
+     "bin": "g",
+     "e": "🍀",
+     "l": [
+      "clover",
+      "trèfle",
+      "Kleeblatt",
+      "Kléiblat"
+     ]
+    }
+   ],
+   "title": [
+    "Sort by colour",
+    "Trie par couleur",
+    "Nach Farbe sortieren",
+    "No Faarf sortéieren"
+   ],
+   "type": "sort"
+  },
+  {
+   "bins": [
+    {
+     "e": "2️⃣",
+     "id": "2",
+     "l": [
+      "2 wheels",
+      "2 roues",
+      "2 Räder",
+      "2 Rieder"
+     ]
+    },
+    {
+     "e": "4️⃣",
+     "id": "4",
+     "l": [
+      "4 wheels",
+      "4 roues",
+      "4 Räder",
+      "4 Rieder"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "2",
+     "e": "🚲",
+     "l": [
+      "bike",
+      "vélo",
+      "Fahrrad",
+      "Vëlo"
+     ]
+    },
+    {
+     "bin": "2",
+     "e": "🛵",
+     "l": [
+      "scooter",
+      "scooter",
+      "Motorroller",
+      "Scooter"
+     ]
+    },
+    {
+     "bin": "2",
+     "e": "🏍️",
+     "l": [
+      "motorbike",
+      "moto",
+      "Motorrad",
+      "Moto"
+     ]
+    },
+    {
+     "bin": "4",
+     "e": "🚗",
+     "l": [
+      "car",
+      "voiture",
+      "Auto",
+      "Auto"
+     ]
+    },
+    {
+     "bin": "4",
+     "e": "🚕",
+     "l": [
+      "taxi",
+      "taxi",
+      "Taxi",
+      "Taxi"
+     ]
+    },
+    {
+     "bin": "4",
+     "e": "🚙",
+     "l": [
+      "jeep",
+      "jeep",
+      "Geländewagen",
+      "Jeep"
+     ]
+    }
+   ],
+   "title": [
+    "Sort by number of wheels",
+    "Trie par nombre de roues",
+    "Nach Anzahl der Räder sortieren",
+    "No der Zuel vu Rieder sortéieren"
+   ],
+   "type": "sort"
+  },
+  {
+   "cats": [
+    {
+     "e": "🟥",
+     "l": [
+      "red",
+      "rouge",
+      "rot",
+      "rout"
+     ]
+    },
+    {
+     "e": "🟦",
+     "l": [
+      "blue",
+      "bleu",
+      "blau",
+      "blo"
+     ]
+    },
+    {
+     "e": "🟨",
+     "l": [
+      "yellow",
+      "jaune",
+      "gelb",
+      "giel"
+     ]
+    },
+    {
+     "e": "🟩",
+     "l": [
+      "green",
+      "vert",
+      "grün",
+      "gréng"
+     ]
+    }
+   ],
+   "ptitle": [
+    "Colours of our objects",
+    "Couleurs de nos objets",
+    "Farben unserer Gegenstände",
+    "Faarwe vun eisen Objeten"
+   ],
+   "type": "tally"
+  }
+ ],
+ "can": [
+  [
+   "I can tally objects using a common attribute.",
+   "Je sais compter des objets selon un critère commun.",
+   "Ich kann Gegenstände nach einem gemeinsamen Merkmal zählen.",
+   "Ech kann Objeten no engem gemeinsame Merkmol zielen."
+  ],
+  [
+   "I can create a pictogram to arrange objects by an attribute.",
+   "Je sais créer un pictogramme pour classer des objets selon un critère.",
+   "Ich kann ein Piktogramm erstellen, das Gegenstände nach einem Merkmal ordnet.",
+   "Ech kann e Piktogramm erstellen, dat Objeten no engem Merkmol ordnet."
+  ],
+  [
+   "I can answer more, less, most and least questions.",
+   "Je sais répondre aux questions « plus, moins, le plus, le moins ».",
+   "Ich kann Fragen zu mehr, weniger, am meisten und am wenigsten beantworten.",
+   "Ech kann Froen iwwer méi, manner, am meeschten an am mannsten beäntweren."
+  ]
+ ],
+ "goal": [
+  "To select objects by attribute and make comparisons.",
+  "Choisir des objets selon un critère et faire des comparaisons.",
+  "Gegenstände nach einem Merkmal auswählen und vergleichen.",
+  "Objeten no engem Merkmol auswielen a vergläichen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "An attribute is a feature we can sort by, like colour, size or number of wheels.",
+   "Un critère est une caractéristique qui permet de trier : couleur, taille ou nombre de roues.",
+   "Ein Merkmal ist eine Eigenschaft, nach der wir sortieren, zum Beispiel Farbe, Größe oder Anzahl der Räder.",
+   "E Merkmol ass eng Eegenschaft, no där mir sortéieren, z. B. Faarf, Gréisst oder Zuel vu Rieder."
+  ],
+  [
+   "The same objects can be sorted in different ways.",
+   "On peut trier les mêmes objets de différentes façons.",
+   "Dieselben Gegenstände kann man unterschiedlich sortieren.",
+   "Déi selwecht Objete kann een ënnerschiddlech sortéieren."
+  ],
+  [
+   "Always give your pictogram a title, so we know what it is about.",
+   "Donne toujours un titre à ton pictogramme, pour qu'on sache de quoi il parle.",
+   "Gib deinem Piktogramm immer einen Titel, damit man weiß, worum es geht.",
+   "Gëff dengem Piktogramm ëmmer en Titel, fir datt een weess, ëm wat et geet."
+  ]
+ ],
+ "n": "3.2.2",
+ "next": {
+  "t": [
+   "Personal data and collecting data",
+   "Données personnelles et collecte de données",
+   "Persönliche Daten und Daten sammeln",
+   "Perséinlech Donnéeën an Donnéeë sammelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-3-personal-data-and-collecting-data/"
+ },
+ "prev": {
+  "t": [
+   "Our favourite fruit",
+   "Notre fruit préféré",
+   "Unser Lieblingsobst",
+   "Eist Léiwlingsuebst"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-1-our-favourite-fruit/"
+ },
+ "share": [
+  "Which attribute was easier to sort by? Which objects could go in more than one group?",
+  "Quel critère était le plus facile ? Quels objets pouvaient aller dans plusieurs groupes ?",
+  "Nach welchem Merkmal war das Sortieren leichter? Welche Gegenstände passten in mehr als eine Gruppe?",
+  "No wéi engem Merkmol war d'Sortéieren méi einfach? Wéi eng Objete passen a méi wéi ee Grupp?"
+ ],
+ "slug": "yr2-term-3-2-2-sorting-by-attribute",
+ "std": {
+  "c": [
+   "EK-ALG-ML-02",
+   "E1-DAT-DC-08"
+  ],
+  "d": [
+   "1-CA1"
+  ],
+  "i": [
+   "1.5.b",
+   "1.5.c"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Sorting by attribute",
+  "Trier selon un critère",
+  "Nach Merkmalen sortieren",
+  "No Merkmoler sortéieren"
+ ],
+ "task": [
+  [
+   "With a partner, make a tally chart for your set of objects.",
+   "Avec un camarade, fais un tableau de comptage pour ton ensemble d'objets.",
+   "Mach mit einem Partner eine Strichliste für eure Gegenstände.",
+   "Maach mat engem Partner eng Strécherlëscht fir är Objeten."
+  ],
+  {
+   "l": [
+    "Make a pictogram on our data website without a template. Remember the title!",
+    "Crée un pictogramme sur notre site de données sans modèle. N'oublie pas le titre !",
+    "Erstelle ein Piktogramm auf unserer Daten-Website ohne Vorlage. Denk an den Titel!",
+    "Maach e Piktogramm op eiser Donnéeën-Websäit ouni Virlag. Denk un den Titel!"
+   ],
+   "link": [
+    "Dyson-Mills Data",
+    "Dyson-Mills Data (données)",
+    "Dyson-Mills Data (Daten)",
+    "Dyson-Mills Data (Donnéeën)"
+   ],
+   "url": "https://ndovu.org.uk/data/"
+  },
+  {
+   "l": [
+    "Extra: on our data website, open the Minibeasts template and choose Branching database. Sort the minibeasts with yes/no questions, like “Does it have legs?”",
+    "En plus : sur notre site de données, ouvre le modèle Minibeasts et choisis Branching database. Trie les petites bêtes avec des questions oui/non, comme « A-t-il des pattes ? »",
+    "Extra: Öffne auf unserer Daten-Website die Vorlage Minibeasts und wähle Branching database. Sortiere die Krabbeltiere mit Ja/Nein-Fragen, z. B. „Hat es Beine?“",
+    "Extra: Maach op eiser Donnéeë-Websäit d'Virlag Minibeasts op a wiel Branching database. Sortéier d'Déierercher mat Jo/Nee-Froen, wéi „Huet et Been?“"
+   ],
+   "link": [
+    "Dyson-Mills Data",
+    "Dyson-Mills Data (données)",
+    "Dyson-Mills Data (Daten)",
+    "Dyson-Mills Data (Donnéeën)"
+   ],
+   "url": "https://ndovu.org.uk/data/"
+  },
+  [
+   "Take a screenshot of your pictogram and upload it to Seesaw.",
+   "Fais une capture d'écran de ton pictogramme et mets-la sur Seesaw.",
+   "Mach einen Screenshot deines Piktogramms und lade ihn in Seesaw hoch.",
+   "Maach e Screenshot vun dengem Piktogramm a lued en op Seesaw erop."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To select objects by attribute and make comparisons Success Criteria: I can tally objects using a common attribute I can create a pictogram to arrange objects by an attribute I can answer more than/less than, most/least questions about an attribute",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning: Sitting in a learning circle, have a selection of objects that can be grouped by just colour (there is a slide that could be used if objects cannot be found). Ask the children to sort these items by colour, explain that is called an attribute. An Attribute is simply a criterion, remind them of other times they have sorted things this year. Present a different set of objects that can be sorted by 2 different attributes, it could be number of wheels, type of animal (use small world animals). There is a PowerPoint slide that can be used if physical objects cannot be used. Work through the slides from slide 4 and get the children to state what attribute the objects have been sorted by. Paired Learning Activity: Explain to the children that for their learning activity, they will need to complete three steps as follows: Create a tally chart for a set of data Using https://ndovu.org.uk/data/, create a pictogram to present this information. The children will not be able to use a template for this, instead they will need to create a pictogram without a template. Remind them to use a title, so we know what their pictogram is about.* Take a screen shot of their pictogram and upload to seesaw. *The children should be given time within this lesson to explore the programme independently, if this was not done last lesson. Plenary Ask the children a series of questions about the pictogram e.g. Which is the most/least popular?",
+  "ud": "Support Accessing website on iPads Navigating programme Greater Depth After sorting by one attribute (e.g., colour), ask children to sort the same objects by a second attribute (e.g., size or shape). Discuss: “Which objects appear in both groups? Which attribute was easier to sort by?” EAL Support with new vocabulary: tally chart, data, pictogram, attribute, sort, criteria Evidence of Learning Screen shot uploaded to seesaw. Resources PowerPoint slides iPads Objects to sort QR code to link to website. Tally chart sheet Items to use for tally chart (printed copy for reach pair)",
+  "week": "Week 2 (Week 2 Knowledge Content)"
+ },
+ "u": "picto",
+ "words": [
+  "attribute",
+  "most",
+  "least",
+  "pictogramw"
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "act": [
+  {
+   "id": "Xqr8kSHNGjo",
+   "title": [
+    "Connecting the micro:bit and downloading your file",
+    "Brancher le micro:bit et télécharger ton fichier",
+    "Den micro:bit anschließen und deine Datei herunterladen",
+    "De micro:bit uschléissen an däi Fichier eroflueden"
+   ],
+   "type": "video"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "🔘",
+      "l": [
+       "Buttons A and B",
+       "Boutons A et B",
+       "Knöpfe A und B",
+       "Knäppercher A a B"
+      ]
+     },
+     [
+      "press to give input",
+      "appuyer pour donner une entrée",
+      "drücken für eine Eingabe",
+      "drécke fir en Input"
+     ]
+    ],
+    [
+     {
+      "e": "🫨",
+      "l": [
+       "Accelerometer",
+       "Accéléromètre",
+       "Beschleunigungssensor",
+       "Beschleunigungssensor"
+      ]
+     },
+     [
+      "senses shaking and tilting",
+      "détecte secousses et inclinaisons",
+      "misst Schütteln und Kippen",
+      "moosst Rëselen a Kippen"
+     ]
+    ],
+    [
+     {
+      "e": "🧭",
+      "l": [
+       "Compass",
+       "Boussole",
+       "Kompass",
+       "Kompass"
+      ]
+     },
+     [
+      "finds north",
+      "trouve le nord",
+      "findet Norden",
+      "fënnt den Norden"
+     ]
+    ],
+    [
+     {
+      "e": "💡",
+      "l": [
+       "LED display",
+       "Écran de LED",
+       "LED-Anzeige",
+       "LED-Display"
+      ]
+     },
+     [
+      "shows pictures and text",
+      "affiche images et texte",
+      "zeigt Bilder und Text",
+      "weist Biller an Text"
+     ]
+    ],
+    [
+     {
+      "e": "📡",
+      "l": [
+       "Radio",
+       "Radio",
+       "Funk",
+       "Funk"
+      ]
+     },
+     [
+      "sends messages to other micro:bits",
+      "envoie des messages aux autres micro:bits",
+      "schickt Nachrichten an andere micro:bits",
+      "schéckt Messagen un aner micro:bits"
+     ]
+    ]
+   ],
+   "title": [
+    "Match the part to its job",
+    "Associe la partie à son rôle",
+    "Ordne das Teil seiner Aufgabe zu",
+    "Ordnen den Deel senger Aufgab zou"
+   ],
+   "type": "match"
+  },
+  {
+   "actions": [
+    "icon",
+    "txt",
+    "num",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "a",
+    "b"
+   ],
+   "goals": [
+    {
+     "id": "startText",
+     "l": [
+      "Show your name on start",
+      "Afficher ton prénom au démarrage",
+      "Beim Start deinen Namen zeigen",
+      "Beim Start däin Numm weisen"
+     ]
+    },
+    {
+     "id": "aIcon",
+     "l": [
+      "Button A shows an icon",
+      "Le bouton A affiche une icône",
+      "Knopf A zeigt ein Symbol",
+      "Knäppchen A weist e Symbol"
+     ]
+    },
+    {
+     "id": "bText",
+     "l": [
+      "Button B shows a message",
+      "Le bouton B affiche un message",
+      "Knopf B zeigt eine Nachricht",
+      "Knäppchen B weist e Message"
+     ]
+    },
+    {
+     "id": "tested",
+     "l": [
+      "Test both buttons",
+      "Teste les deux boutons",
+      "Teste beide Knöpfe",
+      "Test béid Knäppercher"
+     ]
+    }
+   ],
+   "type": "microbit"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can name parts of the micro:bit and their jobs.",
+   "Je sais nommer des parties du micro:bit et leur rôle.",
+   "Ich kann Teile des micro:bit und ihre Aufgaben nennen.",
+   "Ech kann Deeler vum micro:bit an hir Aufgabe nennen."
+  ],
+  [
+   "I can sort inputs and outputs.",
+   "Je sais trier les entrées et sorties.",
+   "Ich kann Eingaben und Ausgaben sortieren.",
+   "Ech kann Inputen an Outpute sortéieren."
+  ],
+  [
+   "I can write and test a simple program.",
+   "Je sais écrire et tester un programme simple.",
+   "Ich kann ein einfaches Programm schreiben und testen.",
+   "Ech kann en einfache Programm schreiwen an testen."
+  ]
+ ],
+ "goal": [
+  "To learn about the BBC micro:bit hardware and how to use it.",
+  "Découvrir le matériel du BBC micro:bit et comment l'utiliser.",
+  "Die Hardware des BBC micro:bit kennenlernen und nutzen.",
+  "D'Hardware vum BBC micro:bit kenne léieren a benotzen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The micro:bit has buttons, an accelerometer (motion), a compass, light and temperature sensors (inputs), 25 LEDs and pins (outputs), plus radio and Bluetooth.",
+   "Le micro:bit a des boutons, un accéléromètre, une boussole, des capteurs de lumière et de température (entrées), 25 LED et des broches (sorties), ainsi que la radio et le Bluetooth.",
+   "Der micro:bit hat Knöpfe, einen Beschleunigungssensor, einen Kompass, Licht- und Temperatursensoren (Eingaben), 25 LEDs und Pins (Ausgaben) sowie Funk und Bluetooth.",
+   "De micro:bit huet Knäppercher, en Beschleunigungssensor, e Kompass, Liicht- an Temperatursensoren (Inputen), 25 LEDen a Pins (Outputen), plus Funk a Bluetooth."
+  ]
+ ],
+ "n": "2.1.1",
+ "next": {
+  "t": [
+   "Adapting a program for a user",
+   "Adapter un programme à un utilisateur",
+   "Ein Programm für einen Nutzer anpassen",
+   "E Programm fir e Benotzer upassen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-1-2-adapting-a-program-for-a-user/"
+ },
+ "prev": null,
+ "share": [
+  "Which sensor would be most useful for a game you'd like to invent?",
+  "Quel capteur serait le plus utile pour un jeu que tu voudrais inventer ?",
+  "Welcher Sensor wäre für ein Spiel, das du erfinden möchtest, am nützlichsten?",
+  "Wéi e Sensor wier fir e Spill, dat s du erfanne wëlls, am nëtzlechsten?"
+ ],
+ "slug": "y5-2-1-1-microbit-hardware",
+ "std": {
+  "c": [
+   "E5-SYS-HW-12",
+   "E2-SYS-HW-11"
+  ],
+  "d": [
+   "CS2",
+   "CS3"
+  ],
+  "i": [
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "micro:bit hardware",
+  "Le matériel du micro:bit",
+  "Die micro:bit-Hardware",
+  "D'micro:bit-Hardware"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Watch the opening video and discuss: what hardware does the micro:bit have?",
+   "Regarde la vidéo d'ouverture et discute : quel matériel a le micro:bit ?",
+   "Sieh dir das Einführungsvideo an: Welche Hardware hat der micro:bit?",
+   "Kuck de Video: Wéi eng Hardware huet de micro:bit?"
+  ],
+  {
+   "l": [
+    "Open micro:bit classroom and join your teacher's session.",
+    "Ouvre micro:bit classroom et rejoins la session de ton enseignant.",
+    "Öffne micro:bit classroom und tritt der Sitzung deiner Lehrkraft bei.",
+    "Maach micro:bit classroom op a mell dech bei der Sessioun vun dengem Enseignant un."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Download to a real micro:bit and test. Does it work for your user?",
+   "Télécharge sur un vrai micro:bit et teste. Est-ce que ça marche pour ton utilisateur ?",
+   "Lade auf einen echten micro:bit und teste. Funktioniert es für deinen Nutzer?",
+   "Lued op e richtege micro:bit an test. Funktionéiert et fir däi Benotzer?"
+  ]
+ ],
+ "tn": {
+  "goal": "LG: \n\nTo learn about the BBC Micro: Bit hardware and learn how to use it.\n\nSC:\n\nI will understand what some of hardware elements of the micro: bit are and be able to name them.\nI will be able to connect my micro: bit successfully via USB\n\nI will be able to produce a simple code within the micro: bit software",
+  "kq": "",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room",
+  "teach": "Introduction the BBC Micro: Bit, Micro: Bit classroom and creating a simple program.\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nIn this session the children will be learning about the BBC Micro: Bit, its parts and what it does. Start in the Class Notebook by looking at the \n\nSections. These include an opening video about the Micro: Bit and then some questions for them to discuss as a pair / group to consider what hardware this device has.\n\nTeachers can use the image on the screen or hand out the physical micro: bits for the children to handle.\n\nAfter a few minutes stop and go through the answers together, what have the children been able to work out about the micro: bit.\n\nNow open classroom micro: bit and share a session with the children, ask the children to join the session. Demonstrate a simple piece of coding as shown in ‘connecting your micro: bit’.\n\nAsk the children to replicate it and then see if they can download it to their micro: bits – instructions for this are at the bottom of the same page and can we watched as a class or individually by children.\n\nIf time allows allow children to experiment with this, producing some different short bits of code and downloading it to the micro: bit to test.\n\nPlenary\n\nRecap the learning, what is the micro: bit – how do we use it. Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nChallenge them when they have completed the basic code to produce their own. Can they use their learning from code.org and Scratch to produce their own outputs on the micro: bit.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "1"
+ },
+ "u": "microbit",
+ "words": [
+  "microbit",
+  "input",
+  "output",
+  "hardware"
+ ]
+}

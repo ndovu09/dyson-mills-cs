@@ -1,0 +1,213 @@
+{
+ "act": [
+  {
+   "end": 1,
+   "goal": {
+    "blocks": 5
+   },
+   "goals": [
+    {
+     "id": "blocks",
+     "l": [
+      "Start block + 5 move blocks + end block",
+      "Bloc de départ + 5 blocs de mouvement + bloc de fin",
+      "Startblock + 5 Bewegungsblöcke + Endblock",
+      "Startblock + 5 Beweegungsbléck + Ennblock"
+     ]
+    }
+   ],
+   "instr": [
+    "Tap blocks to add them to your program: a start block, five move blocks and an end block. Then press Run.",
+    "Touche les blocs pour les ajouter : un bloc de départ, cinq blocs de mouvement et un bloc de fin. Puis appuie sur Lancer.",
+    "Tippe auf Blöcke, um sie hinzuzufügen: einen Startblock, fünf Bewegungsblöcke und einen Endblock. Drück dann auf Starten.",
+    "Tipp op Bléck, fir se derbäizesetzen: e Startblock, fënnef Beweegungsbléck an en Ennblock. Dréck dann op Starten."
+   ],
+   "sprites": [
+    {
+     "e": "🐱",
+     "x": 0,
+     "y": 2
+    }
+   ],
+   "title": [
+    "Build your first program",
+    "Crée ton premier programme",
+    "Baue dein erstes Programm",
+    "Bau däin éischte Programm"
+   ],
+   "type": "scratch"
+  },
+  {
+   "steps": [
+    {
+     "e": "🚩",
+     "l": [
+      "Start block",
+      "Bloc de départ",
+      "Startblock",
+      "Startblock"
+     ]
+    },
+    {
+     "e": "➡️",
+     "l": [
+      "Move blocks",
+      "Blocs de mouvement",
+      "Bewegungsblöcke",
+      "Beweegungsbléck"
+     ]
+    },
+    {
+     "e": "🔴",
+     "l": [
+      "End block",
+      "Bloc de fin",
+      "Endblock",
+      "Ennblock"
+     ]
+    }
+   ],
+   "title": [
+    "Which comes first?",
+    "Qu'est-ce qui vient en premier ?",
+    "Was kommt zuerst?",
+    "Wat kënnt als éischt?"
+   ],
+   "type": "order"
+  }
+ ],
+ "can": [
+  [
+   "I can join more than one block together.",
+   "Je sais assembler plusieurs blocs.",
+   "Ich kann mehrere Blöcke verbinden.",
+   "Ech kann e puer Bléck verbannen."
+  ],
+  [
+   "I can use a start and an end block in a program.",
+   "Je sais utiliser un bloc de départ et un bloc de fin dans un programme.",
+   "Ich kann einen Start- und einen Endblock in einem Programm nutzen.",
+   "Ech kann e Start- an en Ennblock an engem Programm benotzen."
+  ],
+  [
+   "I can run my program.",
+   "Je sais lancer mon programme.",
+   "Ich kann mein Programm starten.",
+   "Ech kann mäi Programm starten."
+  ]
+ ],
+ "goal": [
+  "To join a series of commands together.",
+  "Assembler une série de commandes.",
+  "Mehrere Befehle miteinander verbinden.",
+  "Méi Befeeler mateneen verbannen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Blocks join together side by side. We read a program from left to right, like a book.",
+   "Les blocs s'assemblent côte à côte. On lit un programme de gauche à droite, comme un livre.",
+   "Blöcke werden nebeneinander verbunden. Wir lesen ein Programm von links nach rechts, wie ein Buch.",
+   "Bléck gi niewenteneen zesummegesat. Mir liesen e Programm vu lénks no riets, wéi e Buch."
+  ],
+  [
+   "The yellow green-flag block starts the program. The red block ends it.",
+   "Le bloc jaune au drapeau vert lance le programme. Le bloc rouge le termine.",
+   "Der gelbe Block mit der grünen Flagge startet das Programm. Der rote Block beendet es.",
+   "De gielen Block mam gréie Fändel start de Programm. De roude Block schléisst en of."
+  ],
+  [
+   "An algorithm is the plan of where the sprite should go. The blocks turn it into code.",
+   "Un algorithme est le plan du trajet du lutin. Les blocs le transforment en code.",
+   "Ein Algorithmus ist der Plan, wohin die Figur gehen soll. Die Blöcke machen daraus Code.",
+   "En Algorithmus ass de Plang, wou d'Figur hi soll. D'Bléck maachen draus Code."
+  ]
+ ],
+ "n": "2.2.2",
+ "next": {
+  "t": [
+   "Adding a background",
+   "Ajouter un arrière-plan",
+   "Einen Hintergrund hinzufügen",
+   "En Hannergrond derbäisetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-3-adding-a-background/"
+ },
+ "prev": {
+  "t": [
+   "Moving a sprite",
+   "Déplacer un lutin",
+   "Eine Figur bewegen",
+   "Eng Figur beweegen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-1-moving-a-sprite/"
+ },
+ "share": [
+  "What happens if you move the end block to the middle? Try it!",
+  "Que se passe-t-il si tu mets le bloc de fin au milieu ? Essaie !",
+  "Was passiert, wenn du den Endblock in die Mitte setzt? Probier es aus!",
+  "Wat geschitt, wann s du den Ennblock an d'Mëtt setz? Prouf et aus!"
+ ],
+ "slug": "yr2-term-2-2-2-start-and-end-blocks",
+ "std": {
+  "c": [
+   "E1-PRO-PD-04",
+   "E1-PRO-RD-06"
+  ],
+  "d": [
+   "1-AP2",
+   "1-AP3"
+  ],
+  "i": [
+   "1.5.d",
+   "1.5.c"
+  ],
+  "n": [
+   "KS1.1",
+   "KS1.2"
+  ]
+ },
+ "t": [
+  "Start and end blocks",
+  "Blocs de départ et de fin",
+  "Start- und Endblöcke",
+  "Start- an Ennbléck"
+ ],
+ "task": [
+  [
+   "Join some move blocks together. How do they click?",
+   "Assemble quelques blocs de mouvement. Comment s'emboîtent-ils ?",
+   "Verbinde ein paar Bewegungsblöcke. Wie rasten sie ein?",
+   "Setz e puer Beweegungsbléck zesummen. Wéi klicke se an?"
+  ],
+  [
+   "Make a program with a start block, five move blocks and an end block.",
+   "Crée un programme avec un bloc de départ, cinq blocs de mouvement et un bloc de fin.",
+   "Mach ein Programm mit einem Startblock, fünf Bewegungsblöcken und einem Endblock.",
+   "Maach e Programm mat engem Startblock, fënnef Beweegungsbléck an engem Ennblock."
+  ],
+  [
+   "Tap the green flag to run it.",
+   "Touche le drapeau vert pour le lancer.",
+   "Tippe auf die grüne Flagge, um es zu starten.",
+   "Tipp op de gréie Fändel, fir et ze starten."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Objective: To join a series of commands together. Success Criteria: I can use more than one block by joining them together. I can use a Start and End block in a program. I can run my program. Learning Outcomes: CSTA Level 1A 1A-AP-08: “Model daily processes by creating and following algorithms (sets of step-by-step instructions) to complete tasks.” 1A-AP-11: “Decompose (break down) the steps needed to solve a problem into a precise sequence of instructions.” (joining blocks = sequencing instructions) 1A-AP-12: “Develop plans that describe a program’s sequence of events, goals, and expected outcomes.” (start → moves → end) 1A-AP-14: “Debug (identify and fix) errors in an algorithm or program that includes sequences and simple loops.” (fixing mistakes in joined blocks) ISTE Student Standards 1.5.c Computational Thinker: “Break problems into component parts, extract key information, and develop descriptive models to understand complex systems or facilitate problem-solving.” (constructing multi-step programs) 1.6.b Creative Communicator: “Create original works or responsibly repurpose or remix digital resources into new creations.” (building their own program sequences) UK KS1 National Curriculum “create and debug simple programs” “use logical reasoning to predict the behaviour of simple programs” “understand what algorithms are…”",
+  "res": null,
+  "seesaw": null,
+  "teach": "It would be useful if the children could use the iPad alongside looking at the PowerPoint, but this is left up to teacher discretion. Main Learning- PowerPoint used Quick recap of last lesson’s learning. What program did we use? What did we learn to do? Did we have any problems to fix? Show slide 2. Discuss the learning objectives for today’s lesson with the children. This week’s PowerPoint has 2 tasks built into it. The first is exploring if you can add more than one block together and how we do this. The PowerPoint then teaches the children about different coloured blocks (start and end) and how these are used. The term ‘algorithm’ is introduced and should be explained to the children (see below). An algorithm is a precise set of ordered instructions, which can be turned into code. An algorithm is a part of the design of the program; it is not the program itself. After an algorithm has been designed, it can be implemented on a computer as ‘code’. In ScratchJr terms, the algorithm explains precisely where you want the sprite to go; this is then turned into code by using the programming blocks. Independent Learning The children are asked to use a start block, end block and 5 move blocks to create their first algorithm. Note: The pieces only click together horizontally, unlike jigsaw pieces which often have multiple options for joining the pieces. You may need to explain this to the children. You could also mention that they can read the program from left to right, just like reading the pages of a book. Plenary Gallery walk or view via visualiser to view programmes.",
+  "ud": "Support Visual scaffolding: Provide a picture strip showing the correct order: Start -Moves - End Use floor arrows or physical blocks for children to arrange before doing it on the iPad. Greater Depth Ask pupils to explain why the order matters: “What happens if you move the End block?” “What would happen if we shuffled the moves? EAL Provide picture-supported cards for: Start End Move Program Algorithm Resources PowerPoint iPads with ScratchJr installed",
+  "week": "Week 2"
+ },
+ "u": "anim",
+ "words": [
+  "startblock",
+  "endblock",
+  "run",
+  "algorithm",
+  "programw"
+ ]
+}

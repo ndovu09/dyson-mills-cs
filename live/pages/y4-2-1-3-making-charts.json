@@ -1,0 +1,293 @@
+{
+ "act": [
+  {
+   "id": "iIOT8xn3Z08",
+   "title": [
+    "Using our spreadsheet data to make graphs",
+    "Créer des graphiques avec les données de notre tableur",
+    "Mit unseren Tabellendaten Diagramme erstellen",
+    "Mat eisen Tabellendonnéeën Diagrammer maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Bar chart",
+       "Diagramme en barres",
+       "Balkendiagramm",
+       "Balkendiagramm"
+      ],
+      [
+       "Line graph",
+       "Courbe",
+       "Liniendiagramm",
+       "Kurv"
+      ]
+     ],
+     "pic": "🌍",
+     "q": [
+      "Comparing the area of 6 countries",
+      "Comparer la superficie de 6 pays",
+      "Die Fläche von 6 Ländern vergleichen",
+      "D'Fläch vu 6 Länner vergläichen"
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "Bar chart",
+       "Diagramme en barres",
+       "Balkendiagramm",
+       "Balkendiagramm"
+      ],
+      [
+       "Line graph",
+       "Courbe",
+       "Liniendiagramm",
+       "Kurv"
+      ]
+     ],
+     "pic": "📈",
+     "q": [
+      "Luxembourg's population every year from 2000 to 2025",
+      "La population du Luxembourg chaque année de 2000 à 2025",
+      "Luxemburgs Bevölkerung jedes Jahr von 2000 bis 2025",
+      "D'Bevëlkerung vu Lëtzebuerg all Joer vun 2000 bis 2025"
+     ]
+    }
+   ],
+   "title": [
+    "Which chart?",
+    "Quel graphique ?",
+    "Welches Diagramm?",
+    "Wéi eng Grafik?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "cells": {
+    "A1": [
+     "Country",
+     "Pays",
+     "Land",
+     "Land"
+    ],
+    "A2": [
+     "Luxembourg",
+     "Luxembourg",
+     "Luxemburg",
+     "Lëtzebuerg"
+    ],
+    "A3": [
+     "Belgium",
+     "Belgique",
+     "Belgien",
+     "Belsch"
+    ],
+    "A4": [
+     "Netherlands",
+     "Pays-Bas",
+     "Niederlande",
+     "Holland"
+    ],
+    "A5": [
+     "Portugal",
+     "Portugal",
+     "Portugal",
+     "Portugal"
+    ],
+    "B1": [
+     "Area (1000 km²)",
+     "Superficie (1000 km²)",
+     "Fläche (1000 km²)",
+     "Fläch (1000 km²)"
+    ],
+    "B2": "2.6",
+    "B3": "30.7",
+    "B4": "41.5",
+    "B5": "92.2"
+   },
+   "chart": {
+    "labels": "A2:A5",
+    "title": [
+     "Area (1000 km²)",
+     "Superficie (1000 km²)",
+     "Fläche (1000 km²)",
+     "Fläch (1000 km²)"
+    ],
+    "values": "B2:B5"
+   },
+   "cols": [
+    "A",
+    "B"
+   ],
+   "instr": [
+    "Change the numbers and watch the bar chart change.",
+    "Change les nombres et regarde le graphique changer.",
+    "Ändere die Zahlen und sieh, wie sich das Diagramm ändert.",
+    "Änner d'Zuelen a kuck, wéi sech d'Grafik ännert."
+   ],
+   "lock": [
+    "A1",
+    "B1"
+   ],
+   "rows": 5,
+   "title": [
+    "Chart it",
+    "Fais un graphique",
+    "Mach ein Diagramm",
+    "Maach eng Grafik"
+   ],
+   "type": "sheet"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can make a chart from my data.",
+   "Je sais créer un graphique à partir de mes données.",
+   "Ich kann aus meinen Daten ein Diagramm erstellen.",
+   "Ech kann aus menge Donnéeën eng Grafik maachen."
+  ],
+  [
+   "I can choose a bar chart or a line graph.",
+   "Je sais choisir entre diagramme en barres et courbe.",
+   "Ich kann zwischen Balken- und Liniendiagramm wählen.",
+   "Ech kann tëscht Balkendiagramm a Kurv wielen."
+  ],
+  [
+   "I can say what my chart shows.",
+   "Je sais dire ce que montre mon graphique.",
+   "Ich kann sagen, was mein Diagramm zeigt.",
+   "Ech kann soen, wat meng Grafik weist."
+  ]
+ ],
+ "goal": [
+  "To present data in a chart and choose the right chart type.",
+  "Présenter des données dans un graphique et choisir le bon type.",
+  "Daten in einem Diagramm darstellen und den richtigen Diagrammtyp wählen.",
+  "Donnéeën an enger Grafik weisen an déi richteg Zort Grafik wielen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Bar charts compare separate things (like countries). Line graphs show how something changes over time.",
+   "Les diagrammes en barres comparent des choses séparées (comme des pays). Les courbes montrent une évolution dans le temps.",
+   "Balkendiagramme vergleichen einzelne Dinge (wie Länder). Liniendiagramme zeigen Veränderungen über die Zeit.",
+   "Balkendiagrammer vergläichen eenzel Saachen (wéi Länner). Kurve weisen, wéi sech eppes mat der Zäit ännert."
+  ]
+ ],
+ "n": "2.1.3",
+ "next": {
+  "t": [
+   "Improving charts",
+   "Améliorer des graphiques",
+   "Diagramme verbessern",
+   "Grafike verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-4-improving-charts/"
+ },
+ "prev": {
+  "t": [
+   "Collecting country data",
+   "Collecter des données sur des pays",
+   "Länderdaten sammeln",
+   "Länner-Donnéeë sammelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-2-collecting-country-data/"
+ },
+ "share": [
+  "Look at your chart. Which country stands out, and why?",
+  "Regarde ton graphique. Quel pays se remarque, et pourquoi ?",
+  "Sieh dir dein Diagramm an. Welches Land fällt auf und warum?",
+  "Kuck deng Grafik. Wéi e Land fält op a firwat?"
+ ],
+ "slug": "y4-2-1-3-making-charts",
+ "std": {
+  "c": [
+   "E3-DAT-DI-10",
+   "E4-DAT-DC-09"
+  ],
+  "d": [
+   "DA4",
+   "DA5"
+  ],
+  "i": [
+   "1.6.c",
+   "1.5.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Making charts",
+  "Créer des graphiques",
+  "Diagramme erstellen",
+  "Grafike maachen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open the Dyson-Mills world factbook (bookmark it!).",
+    "Ouvre le world factbook Dyson-Mills (ajoute-le aux favoris !).",
+    "Öffne das Dyson-Mills World Factbook (setze ein Lesezeichen!).",
+    "Maach den Dyson-Mills World Factbook op (setz en als Favorit!)."
+   ],
+   "link": [
+    "World factbook",
+    "World Factbook (faits sur les pays)",
+    "World Factbook (Länderfakten)",
+    "World Factbook (Lännerfakten)"
+   ],
+   "url": "https://worldfactbook.ovh/"
+  },
+  [
+   "Finish collecting your data, then select it and insert a chart in Excel.",
+   "Termine la collecte, puis sélectionne les données et insère un graphique dans Excel.",
+   "Sammle die restlichen Daten, markiere sie und füge in Excel ein Diagramm ein.",
+   "Sammel de Rescht vun den Donnéeën, markéier se a setz am Excel eng Grafik an."
+  ],
+  [
+   "Save your spreadsheet in OneDrive.",
+   "Enregistre ton tableur dans OneDrive.",
+   "Speichere deine Tabelle in OneDrive.",
+   "Späicher deng Tabell op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA (Lev 1B)1B-DA-06: Organize and present collected data visually to highlight relationships and support a claim.\n\nISTE1.6.c (Creative Communicator): Use digital tools to visually communicate complex ideas to others.\n\nUK Nat. Cur.\"...collecting, analysing, evaluating and presenting data and information.\"",
+  "kq": " Selection: \"If I want to compare the size of different populations, should I use a Line Graph or a Bar Chart? Why?\" (Tests understanding of visual formats—CSTA 1B-DA-06 ).\n Analysis: \"Look at your graph. What is one piece of information that is easier to see now than it was when it was just numbers in the table?\"\n Pattern Recognition: \"Do you see any clusters or groups in your data? Are there many small countries or mostly large ones?\" (Addresses CSTA 1B-DA-07 ).",
+  "res": null,
+  "resT": "Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook.",
+  "teach": "Using Excel to make graphs\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nMany children may need to complete the data entry from last week. If they haven’t done that let them do it first – once complete they can then start to look at how to turn the large amount of numerical data into easier to read graphs – the OneNote and video should help with this.\n\nSelection: Explicitly teach which graph to choose. \"Why use a bar chart here instead of a pie chart?\" (Bar charts compare amounts; pie charts show parts of a whole).\n\nObjective: Students should not just make a graph but be able to explain one thing the graph shows that the raw table did not make obvious.\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "3"
+ },
+ "u": "sheets",
+ "words": [
+  "chart",
+  "data"
+ ]
+}

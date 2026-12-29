@@ -1,0 +1,328 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "🗳️",
+     "l": [
+      "Agree the issue with the partner class",
+      "Choisir l'enjeu avec la classe partenaire",
+      "Das Thema mit der Partnerklasse festlegen",
+      "D'Thema mat der Partnerklass ofmaachen"
+     ]
+    },
+    {
+     "e": "🗂️",
+     "l": [
+      "Split the jobs: who writes which section",
+      "Se répartir le travail : qui écrit quelle partie",
+      "Aufgaben verteilen: wer welchen Abschnitt schreibt",
+      "D'Aarbecht opdeelen: wien wéi en Deel schreift"
+     ]
+    },
+    {
+     "e": "💻",
+     "l": [
+      "Build your section in HTML",
+      "Construire sa partie en HTML",
+      "Den eigenen Abschnitt in HTML bauen",
+      "Däin Deel an HTML bauen"
+     ]
+    },
+    {
+     "e": "💬",
+     "l": [
+      "Swap pages and give kind, useful feedback",
+      "Échanger les pages et donner des retours utiles et bienveillants",
+      "Seiten tauschen und freundliches, hilfreiches Feedback geben",
+      "Säiten tauschen a frëndleche, nëtzleche Feedback ginn"
+     ]
+    },
+    {
+     "e": "🔗",
+     "l": [
+      "Link the pages together and credit everyone",
+      "Relier les pages et citer tout le monde",
+      "Die Seiten verlinken und alle nennen",
+      "D'Säite verlinken an all Mënsch nennen"
+     ]
+    }
+   ],
+   "title": [
+    "Steps of a partner project",
+    "Étapes d'un projet avec des partenaires",
+    "Schritte eines Partnerprojekts",
+    "Schrëtt vun engem Partnerprojet"
+   ],
+   "type": "order"
+  },
+  {
+   "bins": [
+    {
+     "e": "✅",
+     "id": "y",
+     "l": [
+      "OK to share",
+      "D'accord",
+      "Okay",
+      "Ok"
+     ]
+    },
+    {
+     "e": "🚫",
+     "id": "n",
+     "l": [
+      "Keep private",
+      "Garder privé",
+      "Privat halten",
+      "Privat halen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "🙂",
+     "l": [
+      "Your first name",
+      "Ton prénom",
+      "Dein Vorname",
+      "Däi Virnumm"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "♻️",
+     "l": [
+      "Your ideas about the issue",
+      "Tes idées sur le sujet",
+      "Deine Ideen zum Thema",
+      "Deng Iddien zum Thema"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🏠",
+     "l": [
+      "Your home address",
+      "Ton adresse",
+      "Deine Adresse",
+      "Deng Adress"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🤳",
+     "l": [
+      "A photo of your face",
+      "Une photo de ton visage",
+      "Ein Foto deines Gesichts",
+      "Eng Foto vun dengem Gesiicht"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🔑",
+     "l": [
+      "Your password",
+      "Ton mot de passe",
+      "Dein Passwort",
+      "Däi Passwuert"
+     ]
+    }
+   ],
+   "title": [
+    "OK to share with the partner class?",
+    "D'accord pour partager avec la classe partenaire ?",
+    "Okay, das mit der Partnerklasse zu teilen?",
+    "Ok, dat mat der Partnerklass ze deelen?"
+   ],
+   "type": "sort"
+  },
+  {
+   "items": [
+    [
+     "Our page explains the issue in our own words",
+     "Notre page explique l'enjeu avec nos mots",
+     "Unsere Seite erklärt das Thema in eigenen Worten",
+     "Eis Säit erkläert d'Thema an eegene Wierder"
+    ],
+    [
+     "It shows the partner class's view too",
+     "Elle montre aussi le point de vue de la classe partenaire",
+     "Sie zeigt auch die Sicht der Partnerklasse",
+     "Si weist och d'Siicht vun der Partnerklass"
+    ],
+    [
+     "Links work in both directions",
+     "Les liens marchent dans les deux sens",
+     "Die Links funktionieren in beide Richtungen",
+     "D'Linke funktionéieren an allen zwou Richtungen"
+    ],
+    [
+     "First names only, no faces, sources credited",
+     "Prénoms seulement, pas de visages, sources citées",
+     "Nur Vornamen, keine Gesichter, Quellen genannt",
+     "Nëmme Virnimm, keng Gesiichter, Quelle genannt"
+    ]
+   ],
+   "title": [
+    "Partner page checklist",
+    "Liste de la page partenaire",
+    "Checkliste Partnerseite",
+    "Checklëscht Partnersäit"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can plan a page with people outside my class.",
+   "Je sais planifier une page avec des personnes extérieures à ma classe.",
+   "Ich kann eine Seite mit Menschen außerhalb meiner Klasse planen.",
+   "Ech kann eng Säit mat Leit ausserhalb vu menger Klass plangen."
+  ],
+  [
+   "I can include more than one point of view.",
+   "Je sais inclure plusieurs points de vue.",
+   "Ich kann mehr als eine Sichtweise einbauen.",
+   "Ech kann méi wéi eng Siichtweis abauen."
+  ],
+  [
+   "I can share work safely and credit everyone.",
+   "Je sais partager un travail en sécurité et citer tout le monde.",
+   "Ich kann Arbeit sicher teilen und alle nennen.",
+   "Ech kann Aarbecht sécher deelen an all Mënsch nennen."
+  ]
+ ],
+ "goal": [
+  "To work with a partner class on a web page about a local or global issue.",
+  "Travailler avec une classe partenaire sur une page web consacrée à un enjeu local ou mondial.",
+  "Mit einer Partnerklasse an einer Webseite zu einem lokalen oder globalen Thema arbeiten.",
+  "Mat enger Partnerklass un enger Websäit iwwer e lokaalt oder globaalt Thema schaffen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Your teacher sets up a safe project with a partner class: another class in our school, or a school in another country through eTwinning, the European Union's platform for school projects.",
+   "Ton enseignant organise un projet sûr avec une classe partenaire : une autre classe de notre école, ou une école d'un autre pays grâce à eTwinning, la plateforme de l'Union européenne pour les projets scolaires.",
+   "Deine Lehrkraft richtet ein sicheres Projekt mit einer Partnerklasse ein: einer anderen Klasse unserer Schule oder einer Schule in einem anderen Land über eTwinning, die Plattform der Europäischen Union für Schulprojekte.",
+   "Deng Léierpersoun organiséiert e séchere Projet mat enger Partnerklass: enger anerer Klass aus eiser Schoul oder enger Schoul an engem anere Land iwwer eTwinning, d'Plattform vun der Europäescher Unioun fir Schoulprojeten."
+  ],
+  [
+   "Choose an issue that matters to both classes, such as saving energy, plastic waste or living with many languages. Each class adds its own view and you link the pages together. Use first names only and no photos of faces.",
+   "Choisissez un enjeu important pour les deux classes, comme économiser l'énergie, les déchets plastiques ou vivre avec plusieurs langues. Chaque classe ajoute son point de vue et vous reliez les pages. Seulement des prénoms et aucune photo de visage.",
+   "Wählt ein Thema, das beiden Klassen wichtig ist, etwa Energie sparen, Plastikmüll oder das Leben mit vielen Sprachen. Jede Klasse ergänzt ihre Sicht, und ihr verlinkt die Seiten. Nur Vornamen und keine Fotos von Gesichtern.",
+   "Wielt en Thema, dat fir allen zwou Klassen wichteg ass, wéi Energie spueren, Plastiksoffall oder liewe mat ville Sproochen. All Klass setzt hir Siicht derbäi an dir verlinkt d'Säiten. Nëmme Virnimm a keng Fotoe vu Gesiichter."
+  ]
+ ],
+ "n": "2.2.9",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Building a multi-page website",
+   "Évaluation de fin d'unité: Créer un site web de plusieurs pages",
+   "Abschlusstest der Einheit: Eine Website mit mehreren Seiten bauen",
+   "Evaluatioun um Enn vun der Eenheet: Eng Websäit mat e puer Säite bauen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-building-a-multi-page-website-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Validating, testing and presenting",
+   "Valider, tester et présenter",
+   "Validieren, testen und präsentieren",
+   "Validéieren, testen a presentéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-8-validating-testing-and-presenting/"
+ },
+ "share": [
+  "What did the partner class see differently from us?",
+  "Qu'est-ce que la classe partenaire a vu différemment de nous ?",
+  "Was hat die Partnerklasse anders gesehen als wir?",
+  "Wat huet d'Partnerklass anescht gesinn wéi mir?"
+ ],
+ "slug": "y6-2-2-9-a-page-with-a-partner-class",
+ "std": {
+  "c": [
+   "E5-PRO-PD-05",
+   "E5-SOC-CE-19"
+  ],
+  "d": [
+   "CA4",
+   "CA5"
+  ],
+  "i": [
+   "1.7.a",
+   "1.7.b",
+   "1.7.c",
+   "1.7.d"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "A web page with a partner class",
+  "Une page web avec une classe partenaire",
+  "Eine Webseite mit einer Partnerklasse",
+  "Eng Websäit mat enger Partnerklass"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "With your group, write your section of the shared page (partner.html) and add it to your site's menu.",
+   "Avec ton groupe, écris ta partie de la page commune (partner.html) et ajoute-la au menu de ton site.",
+   "Schreibe mit deiner Gruppe euren Abschnitt der gemeinsamen Seite (partner.html) und füge sie dem Menü eurer Website hinzu.",
+   "Schreif mat denger Grupp ären Deel vun der gemeinsamer Säit (partner.html) a setz se an de Menü vun ärer Websäit."
+  ],
+  [
+   "Swap with the partner class (through your teacher), give two stars and a wish, then improve your section.",
+   "Échangez avec la classe partenaire (par ton enseignant), donnez deux étoiles et un souhait, puis améliorez votre partie.",
+   "Tauscht mit der Partnerklasse (über die Lehrkraft), gebt zwei Sterne und einen Wunsch und verbessert dann euren Abschnitt.",
+   "Tauscht mat der Partnerklass (iwwer d'Léierpersoun), gitt zwee Stären an ee Wonsch a verbessert dann ären Deel."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nA shared web page with a partner class on a local or global issue (ISTE 1.7.a-d).",
+  "kq": "How do we work with people outside our class? How do we show more than one point of view?",
+  "res": null,
+  "resT": "Lesson page\nPupils' websites\nPartner class contact (eTwinning)",
+  "teach": "Before the lesson: agree a partner class (another class in school, or a school abroad through eTwinning on the European School Education Platform) and a shared issue.\n\nStarter: typing warm-up.\n\nMain: order the project steps; sort what is safe to share. Groups build their section of partner.html, swap pages with the partner class through the teacher, give feedback and improve. Link the pages and credit everyone.\n\nPlenary: what did the partner class see differently?",
+  "ud": "Page template with headings; more able pupils add a comparison table of both classes' views.",
+  "week": "+ (new lesson, December 2026)"
+ },
+ "u": "html",
+ "words": [
+  "collaboration",
+  "html",
+  "hyperlink"
+ ]
+}

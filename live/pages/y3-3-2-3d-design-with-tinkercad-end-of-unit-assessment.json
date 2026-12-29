@@ -1,0 +1,221 @@
+{
+ "cans": [
+  [
+   "I can place, resize and move shapes on the workplane.",
+   "Je sais placer, redimensionner et déplacer des formes sur le plan de travail.",
+   "Ich kann Formen auf der Arbeitsebene platzieren, skalieren und bewegen.",
+   "Ech kann Formen op der Aarbechtsebene placéieren, änneren a beweegen."
+  ],
+  [
+   "I can use holes and grouping.",
+   "Je sais utiliser les trous et le groupement.",
+   "Ich kann Bohrungen und Gruppieren benutzen.",
+   "Ech kann Lächer a Gruppéieren benotzen."
+  ],
+  [
+   "I can decompose a model into simple shapes.",
+   "Je sais décomposer un modèle en formes simples.",
+   "Ich kann ein Modell in einfache Formen zerlegen.",
+   "Ech kann e Modell an einfach Forme zerleeën."
+  ],
+  [
+   "I can improve my design using feedback.",
+   "Je sais améliorer mon modèle grâce aux retours.",
+   "Ich kann mein Design mit Rückmeldungen verbessern.",
+   "Ech kann mäin Design mat Feedback verbesseren."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "Designing glasses for Iris",
+   "Concevoir des lunettes pour Iris",
+   "Eine Brille für Iris gestalten",
+   "Eng Brëll fir d'Iris gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-4-designing-glasses-for-iris/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "Cuts away from the solid shape",
+     "Elle creuse la forme pleine",
+     "Sie schneidet aus der Volumenform heraus",
+     "Si schneit aus der voller Form eraus"
+    ],
+    [
+     "Adds colour",
+     "Elle ajoute de la couleur",
+     "Sie fügt Farbe hinzu",
+     "Si setzt Faarf derbäi"
+    ]
+   ],
+   "pic": "⭕",
+   "q": [
+    "In Tinkercad, what does a “hole” shape do when grouped?",
+    "Dans Tinkercad, que fait une forme « trou » une fois groupée ?",
+    "Was macht eine „Bohrung“ in Tinkercad beim Gruppieren?",
+    "Wat mécht eng „Lach“-Form am Tinkercad beim Gruppéieren?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So they move and act as one object",
+     "Pour qu'elles bougent comme un seul objet",
+     "Damit sie sich wie ein Objekt verhalten",
+     "Fir datt se sech wéi een Objet beweegen"
+    ],
+    [
+     "To delete them",
+     "Pour les supprimer",
+     "Um sie zu löschen",
+     "Fir se ze läschen"
+    ]
+   ],
+   "pic": "🧷",
+   "q": [
+    "Why do we group shapes?",
+    "Pourquoi grouper des formes ?",
+    "Warum gruppieren wir Formen?",
+    "Firwat gruppéiere mir Formen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The flat grid where we build",
+     "La grille plate où l'on construit",
+     "Das flache Raster, auf dem wir bauen",
+     "Dat flaacht Gitter, op deem mir bauen"
+    ],
+    [
+     "A printer",
+     "Une imprimante",
+     "Ein Drucker",
+     "En Drécker"
+    ]
+   ],
+   "pic": "⬜",
+   "q": [
+    "What is the workplane?",
+    "Qu'est-ce que le plan de travail ?",
+    "Was ist die Arbeitsebene?",
+    "Wat ass d'Aarbechtsebene?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "To keep our real names private",
+     "Pour garder nos vrais noms privés",
+     "Um unsere echten Namen privat zu halten",
+     "Fir eis richteg Nimm privat ze halen"
+    ],
+    [
+     "Because it's shorter",
+     "Parce que c'est plus court",
+     "Weil er kürzer ist",
+     "Well en méi kuerz ass"
+    ]
+   ],
+   "pic": "👤",
+   "q": [
+    "Why do we log in with a class nickname?",
+    "Pourquoi se connecter avec un pseudo de classe ?",
+    "Warum melden wir uns mit einem Klassen-Spitznamen an?",
+    "Firwat mell mir eis mat engem Klassen-Spëtznumm un?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "splitting it into simple shapes like boxes and cylinders",
+     "le découper en formes simples comme des pavés et des cylindres",
+     "ihn in einfache Formen wie Quader und Zylinder aufteilen",
+     "en an einfach Forme wéi Quaderen an Zylinneren opdeelen"
+    ],
+    [
+     "printing it",
+     "l'imprimer",
+     "ihn drucken",
+     "en drécken"
+    ]
+   ],
+   "pic": "🧩",
+   "q": [
+    "Decomposing the Thurlstone means…",
+    "Décomposer le Thurlstone veut dire…",
+    "Den Thurlstone zerlegen bedeutet…",
+    "Den Thurlstone zerleeë bedeit…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Say the idea came from his book",
+     "Dire que l'idée vient de son livre",
+     "Sagen, dass die Idee aus seinem Buch stammt",
+     "Soen, datt d'Iddi aus sengem Buch kënnt"
+    ],
+    [
+     "Say we invented it all",
+     "Dire qu'on a tout inventé",
+     "Sagen, dass wir alles erfunden haben",
+     "Soen, datt mir alles erfonnt hunn"
+    ]
+   ],
+   "pic": "📚",
+   "q": [
+    "Our designs use ideas from Philip Reeve's book. What should we do?",
+    "Nos modèles utilisent des idées du livre de Philip Reeve. Que devons-nous faire ?",
+    "Unsere Designs nutzen Ideen aus Philip Reeves Buch. Was sollten wir tun?",
+    "Eis Designen benotzen Iddien aus dem Philip Reeve sengem Buch. Wat solle mir maachen?"
+   ]
+  }
+ ],
+ "slug": "y3-3-2-3d-design-with-tinkercad-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-SYS-HW-11",
+   "E2-SYS-SE-12",
+   "E3-PRO-PD-05",
+   "E3-SOC-HU-18"
+  ],
+  "d": [
+   "AP1",
+   "CA1",
+   "CA2",
+   "CA3",
+   "CA4",
+   "CA5",
+   "DL5"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.2.a",
+   "1.2.c",
+   "1.4.a",
+   "1.4.c",
+   "1.5.c",
+   "1.6.a",
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "u": "tinkercad"
+}

@@ -1,0 +1,361 @@
+{
+ "act": [
+  {
+   "code": "from tkinter import *\n\nwindow = Tk()\nwindow.title(\"My town\")\ncanvas = Canvas(window, width=400, height=300, bg=\"skyblue\")\ncanvas.pack()\n\ncanvas.create_rectangle(0, 220, 400, 300, fill=\"green\")          # grass\ncanvas.create_line(0, 260, 400, 260, fill=\"grey\", width=8)      # road\ncanvas.create_oval(310, 30, 370, 90, fill=\"yellow\")               # sun\ncanvas.create_rectangle(120, 140, 220, 220, fill=\"white\")         # house\ncanvas.create_polygon(110, 140, 170, 90, 230, 140, fill=\"red\")    # roof\ncanvas.create_text(200, 20, text=\"My town\", font=(\"Arial\", 16))\n\nwindow.mainloop()\n",
+   "instr": [
+    "Type it, save it as my_canvas.py and run it. Then change one number at a time and predict what will move before you press F5.",
+    "Tape-le, enregistre-le sous my_canvas.py et lance-le. Puis change un nombre à la fois et prédis ce qui va bouger avant d'appuyer sur F5.",
+    "Tippe es ab, speichere es als my_canvas.py und starte es. Ändere dann immer nur eine Zahl und sag voraus, was sich bewegt, bevor du F5 drückst.",
+    "Tipp et of, späicher et als my_canvas.py a start et. Änner dann ëmmer nëmmen eng Zuel a sief viraus, wat sech beweegt, ier s du op F5 drécks."
+   ],
+   "title": [
+    "My town",
+    "Ma ville",
+    "Meine Stadt",
+    "Meng Stad"
+   ],
+   "type": "code"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "In the top-left corner",
+       "Dans le coin en haut à gauche",
+       "In der Ecke oben links",
+       "Am Eck uewe lénks"
+      ],
+      [
+       "In the bottom-left corner",
+       "Dans le coin en bas à gauche",
+       "In der Ecke unten links",
+       "Am Eck ënne lénks"
+      ],
+      [
+       "In the middle",
+       "Au milieu",
+       "In der Mitte",
+       "An der Mëtt"
+      ]
+     ],
+     "pic": "🟥",
+     "q": [
+      "canvas.create_rectangle(0, 0, 50, 50, fill=\"red\") on a 400 × 300 canvas. Where is the square?",
+      "canvas.create_rectangle(0, 0, 50, 50, fill=\"red\") sur un canevas de 400 × 300. Où est le carré ?",
+      "canvas.create_rectangle(0, 0, 50, 50, fill=\"red\") auf einer 400 × 300 großen Fläche. Wo ist das Quadrat?",
+      "canvas.create_rectangle(0, 0, 50, 50, fill=\"red\") op enger Fläch vu 400 × 300. Wou ass de Quadrat?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "A circle 60 pixels wide",
+       "Un cercle de 60 pixels de large",
+       "Einen Kreis, 60 Pixel breit",
+       "E Krees, 60 Pixel breet"
+      ],
+      [
+       "A circle with a radius of 160",
+       "Un cercle de rayon 160",
+       "Einen Kreis mit Radius 160",
+       "E Krees mat engem Radius vu 160"
+      ],
+      [
+       "A long, thin oval",
+       "Un ovale long et fin",
+       "Ein langes, dünnes Oval",
+       "En laangen, dënnen Oval"
+      ]
+     ],
+     "pic": "⚪",
+     "q": [
+      "What does create_oval(100, 100, 160, 160) draw?",
+      "Que dessine create_oval(100, 100, 160, 160) ?",
+      "Was zeichnet create_oval(100, 100, 160, 160)?",
+      "Wat zeechent create_oval(100, 100, 160, 160)?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "create_oval(310, 80, 370, 140)",
+       "create_oval(310, 80, 370, 140)",
+       "create_oval(310, 80, 370, 140)",
+       "create_oval(310, 80, 370, 140)"
+      ],
+      [
+       "create_oval(310, 0, 370, 60)",
+       "create_oval(310, 0, 370, 60)",
+       "create_oval(310, 0, 370, 60)",
+       "create_oval(310, 0, 370, 60)"
+      ],
+      [
+       "create_oval(250, 30, 310, 90)",
+       "create_oval(250, 30, 310, 90)",
+       "create_oval(250, 30, 310, 90)",
+       "create_oval(250, 30, 310, 90)"
+      ]
+     ],
+     "pic": "⬇️",
+     "q": [
+      "The sun is at create_oval(310, 30, 370, 90). Which version is LOWER in the sky?",
+      "Le soleil est à create_oval(310, 30, 370, 90). Quelle version est plus BASSE dans le ciel ?",
+      "Die Sonne ist bei create_oval(310, 30, 370, 90). Welche Version steht TIEFER am Himmel?",
+      "D'Sonn ass bei create_oval(310, 30, 370, 90). Wéi eng Versioun ass méi DÉIF um Himmel?"
+     ]
+    }
+   ],
+   "title": [
+    "Where will it be?",
+    "Où sera-t-il ?",
+    "Wo wird es sein?",
+    "Wou wäert et sinn?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "🐢",
+      "l": [
+       "turtle (0, 0)",
+       "tortue (0, 0)",
+       "Turtle (0, 0)",
+       "Turtle (0, 0)"
+      ]
+     },
+     [
+      "the middle of the window",
+      "le milieu de la fenêtre",
+      "die Mitte des Fensters",
+      "d'Mëtt vun der Fënster"
+     ]
+    ],
+    [
+     {
+      "e": "🖼️",
+      "l": [
+       "canvas (0, 0)",
+       "canevas (0, 0)",
+       "Zeichenfläche (0, 0)",
+       "Zeechefläch (0, 0)"
+      ]
+     },
+     [
+      "the top-left corner",
+      "le coin en haut à gauche",
+      "die Ecke oben links",
+      "den Eck uewe lénks"
+     ]
+    ],
+    [
+     {
+      "e": "⬆️",
+      "l": [
+       "turtle: bigger y",
+       "tortue : y plus grand",
+       "Turtle: größeres y",
+       "Turtle: méi grousst y"
+      ]
+     },
+     [
+      "further up",
+      "plus haut",
+      "weiter oben",
+      "méi héich"
+     ]
+    ],
+    [
+     {
+      "e": "⬇️",
+      "l": [
+       "canvas: bigger y",
+       "canevas : y plus grand",
+       "Zeichenfläche: größeres y",
+       "Zeechefläch: méi grousst y"
+      ]
+     },
+     [
+      "further down",
+      "plus bas",
+      "weiter unten",
+      "méi déif"
+     ]
+    ]
+   ],
+   "title": [
+    "Turtle or canvas?",
+    "Tortue ou canevas ?",
+    "Turtle oder Zeichenfläche?",
+    "Turtle oder Zeechefläch?"
+   ],
+   "type": "match"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain that canvas coordinates start at the top left and y gets bigger going down.",
+   "Je sais expliquer que les coordonnées du canevas partent d'en haut à gauche et que y augmente vers le bas.",
+   "Ich kann erklären, dass Koordinaten auf der Zeichenfläche oben links beginnen und y nach unten größer wird.",
+   "Ech kann erklären, datt d'Koordinaten op der Zeechefläch uewe lénks ufänken an y no ënne méi grouss gëtt."
+  ],
+  [
+   "I can draw rectangles, ovals, lines and text with create_ methods.",
+   "Je sais dessiner des rectangles, des ovales, des lignes et du texte avec les méthodes create_.",
+   "Ich kann mit den create_-Methoden Rechtecke, Ovale, Linien und Text zeichnen.",
+   "Ech kann mat de create_-Methoden Rechtecker, Ovaler, Linnen an Text zeechnen."
+  ],
+  [
+   "I can use a for loop to draw a row of shapes.",
+   "Je sais utiliser une boucle for pour dessiner une rangée de formes.",
+   "Ich kann mit einer for-Schleife eine Reihe von Formen zeichnen.",
+   "Ech kann mat enger for-Schleef eng Rei vu Forme zeechnen."
+  ]
+ ],
+ "goal": [
+  "To draw shapes and text on a tkinter canvas by working out their coordinates, and to use a loop to draw a pattern.",
+  "Dessiner des formes et du texte sur un canevas tkinter en calculant leurs coordonnées, et utiliser une boucle pour dessiner un motif.",
+  "Formen und Text auf einer tkinter-Zeichenfläche zeichnen, indem ich ihre Koordinaten berechne, und mit einer Schleife ein Muster zeichnen.",
+  "Formen an Text op enger tkinter-Zeechefläch zeechnen, andeems ech hir Koordinaten ausrechnen, a mat enger Schleef e Muster zeechnen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A Canvas is a widget you can draw on: canvas = Canvas(window, width=400, height=300, bg=\"skyblue\"). Each dot on it is a pixel.",
+   "Un Canvas est un widget sur lequel on peut dessiner : canvas = Canvas(window, width=400, height=300, bg=\"skyblue\"). Chaque point est un pixel.",
+   "Ein Canvas ist ein Widget, auf das man zeichnen kann: canvas = Canvas(window, width=400, height=300, bg=\"skyblue\"). Jeder Punkt darauf ist ein Pixel.",
+   "E Canvas ass e Widget, op dat ee ka zeechnen: canvas = Canvas(window, width=400, height=300, bg=\"skyblue\"). All Punkt dorop ass e Pixel."
+  ],
+  [
+   "Careful: canvas coordinates are not like turtle or maths graphs. (0, 0) is the top-left corner, x gets bigger to the right and y gets bigger going DOWN. So on a 400 × 300 canvas the bottom-right corner is (400, 300).",
+   "Attention : les coordonnées du canevas ne sont pas comme celles de la tortue ou des graphiques de maths. (0, 0) est le coin en haut à gauche, x augmente vers la droite et y augmente vers le BAS. Sur un canevas de 400 × 300, le coin en bas à droite est donc (400, 300).",
+   "Vorsicht: Koordinaten auf der Zeichenfläche sind anders als bei der Turtle oder in Mathe-Diagrammen. (0, 0) ist die Ecke oben links, x wird nach rechts größer und y wird nach UNTEN größer. Auf einer 400 × 300 großen Fläche ist die Ecke unten rechts also (400, 300).",
+   "Opgepasst: d'Koordinaten op der Zeechefläch sinn net wéi bei der Turtle oder bei Mathematikgrafiken. (0, 0) ass den Eck uewe lénks, x gëtt no riets méi grouss an y gëtt no ËNNEN méi grouss. Op enger Fläch vu 400 × 300 ass den Eck ënne riets also (400, 300)."
+  ],
+  [
+   "Shapes are drawn inside a box given by two corners: create_rectangle(x1, y1, x2, y2) and create_oval(x1, y1, x2, y2), where (x1, y1) is the top left of the box and (x2, y2) the bottom right. create_line joins points and create_text writes words at a point. Add fill=\"red\" to colour a shape.",
+   "Les formes sont dessinées dans une boîte définie par deux coins : create_rectangle(x1, y1, x2, y2) et create_oval(x1, y1, x2, y2), où (x1, y1) est le haut gauche de la boîte et (x2, y2) le bas droit. create_line relie des points et create_text écrit des mots à un point. Ajoute fill=\"red\" pour colorier une forme.",
+   "Formen werden in einen Kasten gezeichnet, der durch zwei Ecken bestimmt ist: create_rectangle(x1, y1, x2, y2) und create_oval(x1, y1, x2, y2), wobei (x1, y1) oben links und (x2, y2) unten rechts im Kasten liegt. create_line verbindet Punkte, create_text schreibt Wörter an einen Punkt. Mit fill=\"red\" färbst du eine Form.",
+   "Forme gi bannent an enger Këscht gezeechent, déi duerch zwee Ecker bestëmmt ass: create_rectangle(x1, y1, x2, y2) an create_oval(x1, y1, x2, y2), wou (x1, y1) uewe lénks an der Këscht ass an (x2, y2) ënne riets. create_line verbënnt Punkten a create_text schreift Wierder un e Punkt. Mat fill=\"red\" fierfs du eng Form."
+  ],
+  [
+   "tkinter windows open on the computer, not on this web page, so build these programs in IDLE. The practice editors on this page run the logic (no windows).",
+   "Les fenêtres tkinter s'ouvrent sur l'ordinateur, pas sur cette page web : construis donc ces programmes dans IDLE. Les éditeurs d'entraînement de cette page exécutent la logique (sans fenêtres).",
+   "tkinter-Fenster öffnen sich am Computer, nicht auf dieser Webseite. Baue diese Programme also in IDLE. Die Übungseditoren auf dieser Seite führen die Logik aus (ohne Fenster).",
+   "tkinter-Fënstere ginn um Computer op, net op dëser Websäit, bau dës Programmer also an IDLE. D'Übungseditoren op dëser Säit lafen d'Logik (ouni Fënsteren)."
+  ]
+ ],
+ "n": "3.2.2",
+ "next": {
+  "t": [
+   "Keys and events: Etch-a-Sketch",
+   "Touches et événements : Etch-a-Sketch",
+   "Tasten und Ereignisse: Etch-a-Sketch",
+   "Tasten an Evenementer: Etch-a-Sketch"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-3-keys-and-events-etch-a-sketch/"
+ },
+ "prev": {
+  "t": [
+   "Windows and buttons with tkinter",
+   "Fenêtres et boutons avec tkinter",
+   "Fenster und Knöpfe mit tkinter",
+   "Fënsteren a Knäppercher mat tkinter"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-1-windows-and-buttons-with-tkinter/"
+ },
+ "share": [
+  "Show a partner one number you changed. Can they predict where the shape will move before you run it?",
+  "Montre à un partenaire un nombre que tu as changé. Peut-il prédire où la forme va bouger avant que tu lances le programme ?",
+  "Zeig einem Partner eine Zahl, die du geändert hast. Kann er vorhersagen, wohin sich die Form bewegt, bevor du startest?",
+  "Weis engem Partner eng Zuel, déi s du geännert hues. Kann en viraussoen, wouhin d'Form sech beweegt, ier s du de Programm starts?"
+ ],
+ "slug": "y6-3-2-2-drawing-on-a-canvas",
+ "std": {
+  "c": [
+   "E5-PRO-VD-06",
+   "E5-PRO-PD-04"
+  ],
+  "d": [
+   "AP2",
+   "AP4"
+  ],
+  "i": [
+   "1.5.c",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Drawing on a canvas",
+  "Dessiner sur un canevas",
+  "Zeichnen auf einer Zeichenfläche",
+  "Zeechnen op enger Zeechefläch"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "Build my_canvas.py and add three things of your own (a tree, a car, clouds…). Then make flag.py and draw the flag of Luxembourg: three equal horizontal stripes, red at the top, then white, then light blue (try fill=\"#00A1DE\"). More challenge: use a for loop to draw a row of ten circles, for x in range(0, 400, 40): canvas.create_oval(x, 100, x + 30, 130), then a whole grid with a loop inside a loop.",
+   "Construis my_canvas.py et ajoute trois éléments à toi (un arbre, une voiture, des nuages…). Puis crée flag.py et dessine le drapeau du Luxembourg : trois bandes horizontales égales, rouge en haut, puis blanc, puis bleu clair (essaie fill=\"#00A1DE\"). Plus difficile : utilise une boucle for pour dessiner une rangée de dix cercles, for x in range(0, 400, 40): canvas.create_oval(x, 100, x + 30, 130), puis toute une grille avec une boucle dans une boucle.",
+   "Baue my_canvas.py und füge drei eigene Dinge hinzu (einen Baum, ein Auto, Wolken …). Erstelle dann flag.py und zeichne die Flagge Luxemburgs: drei gleich breite waagrechte Streifen, oben Rot, dann Weiß, dann Hellblau (probiere fill=\"#00A1DE\"). Mehr Herausforderung: Zeichne mit einer for-Schleife eine Reihe von zehn Kreisen, for x in range(0, 400, 40): canvas.create_oval(x, 100, x + 30, 130), und dann ein ganzes Gitter mit einer Schleife in einer Schleife.",
+   "Bau my_canvas.py a setz dräi eege Saachen derbäi (e Bam, en Auto, Wolleken …). Maach dann flag.py a zeechen de Lëtzebuerger Fändel: dräi gläich breet horizontal Sträifen, uewen rout, dann wäiss, dann hellblo (prouf fill=\"#00A1DE\"). Méi Erausfuerderung: Zeechen mat enger for-Schleef eng Rei vun zéng Kreesser, for x in range(0, 400, 40): canvas.create_oval(x, 100, x + 30, 130), an dann e ganze Gitter mat enger Schleef an enger Schleef."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can draw shapes and text on a tkinter canvas by working out their coordinates.\n\nSC\nI can explain that canvas coordinates start at the top left and y gets bigger going down.\nI can draw rectangles, ovals, lines and text with create_ methods.\nI can use a for loop to draw a row of shapes.",
+  "kq": "Where is (0, 0) on a canvas? How is that different from the turtle? Which two corners describe a rectangle or oval?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nSquared paper or a printed 400 × 300 grid",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a squared-paper grid on the board with (0, 0) at the top left; pupils plot three points.\n10–20 min · Teach: Canvas, create_rectangle, create_oval, create_line, create_polygon, create_text, fill=. Contrast with turtle coordinates (centre, y up).\n20–30 min · \"Where will it be?\" quiz and turtle-or-canvas matching on the lesson page.\n30–52 min · Pupils build my_canvas.py, add three items, then draw the flag of Luxembourg in flag.py.\n52–60 min · Plenary: predict-then-run: change one number and ask the class where the shape will move.",
+  "ud": "Support: give a printed 400 × 300 grid to plan shapes before typing.\nChallenge: a row of circles with a for loop, then a grid with a nested loop; a chessboard with alternating colours.",
+  "week": "2"
+ },
+ "u": "pygui",
+ "words": [
+  "canvasw",
+  "coordinates",
+  "loop"
+ ]
+}

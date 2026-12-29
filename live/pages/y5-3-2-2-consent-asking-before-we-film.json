@@ -1,0 +1,420 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "✅",
+     "id": "y",
+     "l": [
+      "OK to film",
+      "On peut filmer",
+      "Darf gefilmt werden",
+      "Däerf gefilmt ginn"
+     ]
+    },
+    {
+     "e": "✋",
+     "id": "n",
+     "l": [
+      "Stop: ask first, or do not film",
+      "Stop : demander d'abord, ou ne pas filmer",
+      "Stopp: erst fragen oder nicht filmen",
+      "Stopp: als éischt froen oder net filmen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "🙋",
+     "l": [
+      "Your group explained the film, everyone said yes and the teacher has checked the list",
+      "Le groupe a expliqué le film, tout le monde a dit oui et l'enseignant a vérifié la liste",
+      "Die Gruppe hat den Film erklärt, alle haben Ja gesagt, und die Lehrkraft hat die Liste geprüft",
+      "D'Grupp huet de Film erkläert, jiddereen huet jo gesot, an den Enseignant huet d'Lëscht kontrolléiert"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "😟",
+     "l": [
+      "A friend says “fine, whatever” but looks upset",
+      "Un ami dit « bon, si tu veux » mais a l'air contrarié",
+      "Ein Freund sagt „na gut, egal“, sieht aber traurig aus",
+      "E Frënd seet „bon, egal“, gesäit awer traureg aus"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🚶",
+     "l": [
+      "Children from another class are playing behind your presenter",
+      "Des enfants d'une autre classe jouent derrière ton présentateur",
+      "Kinder aus einer anderen Klasse spielen hinter deinem Moderator",
+      "Kanner aus enger anerer Klass spillen hannert dengem Presentateur"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🖐️",
+     "l": [
+      "Filming your own hands building a model",
+      "Filmer tes propres mains qui construisent une maquette",
+      "Die eigenen Hände filmen, die ein Modell bauen",
+      "Deng eegen Hänn filmen, déi e Modell bauen"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🔄",
+     "l": [
+      "Your actor said yes last week but says no today",
+      "Ton acteur a dit oui la semaine dernière mais dit non aujourd'hui",
+      "Dein Schauspieler hat letzte Woche Ja gesagt, heute sagt er Nein",
+      "Däi Schauspiller huet d'lescht Woch jo gesot, haut seet en nee"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🎙️",
+     "l": [
+      "Recording an adult's voice in the corridor without asking",
+      "Enregistrer la voix d'un adulte dans le couloir sans demander",
+      "Die Stimme eines Erwachsenen im Flur ohne Fragen aufnehmen",
+      "D'Stëmm vun engem Erwuessenen am Gang ouni froen ophuelen"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🌻",
+     "l": [
+      "Filming the school garden when nobody is there",
+      "Filmer le jardin de l'école quand personne n'y est",
+      "Den Schulgarten filmen, wenn niemand da ist",
+      "De Schoulgaart filmen, wann keen do ass"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "😂",
+     "l": [
+      "Secretly filming a classmate as a joke",
+      "Filmer un camarade en cachette pour rire",
+      "Heimlich einen Mitschüler zum Spaß filmen",
+      "Heemlech e Klassekomerod fir de Spaass filmen"
+     ]
+    }
+   ],
+   "title": [
+    "OK to film, or stop and ask?",
+    "On peut filmer, ou on s'arrête pour demander ?",
+    "Darf ich filmen, oder stopp und fragen?",
+    "Däerf ech filmen, oder stopp a froen?"
+   ],
+   "type": "sort"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🏫",
+        "l": [
+         "our school",
+         "notre école",
+         "unsere Schule",
+         "eis Schoul"
+        ]
+       },
+       {
+        "e": "🌱",
+        "l": [
+         "growing plants",
+         "la culture des plantes",
+         "Pflanzen ziehen",
+         "Planzen zillen"
+        ]
+       },
+       {
+        "e": "♻️",
+        "l": [
+         "recycling",
+         "le recyclage",
+         "Recycling",
+         "Recycling"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "👧",
+        "l": [
+         "the new Year 1 children",
+         "les nouveaux enfants de Year 1",
+         "die neuen Kinder in Year 1",
+         "déi nei Kanner am Year 1"
+        ]
+       },
+       {
+        "e": "👨‍👩‍👧",
+        "l": [
+         "our parents at the class assembly",
+         "nos parents à la réunion de classe",
+         "unsere Eltern bei der Klassenversammlung",
+         "eis Elteren um Klassen-Treffen"
+        ]
+       },
+       {
+        "e": "🧑‍🏫",
+        "l": [
+         "our class",
+         "notre classe",
+         "unsere Klasse",
+         "eis Klass"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "Hello! We are making a film about {0} for {1}. It will be kept in our school folder. Would you like to be in it? You can say no, and you can change your mind later.",
+      "Bonjour ! Nous faisons un film sur {0} pour {1}. Il sera gardé dans le dossier de l'école. Veux-tu être dedans ? Tu peux dire non, et tu peux changer d'avis plus tard.",
+      "Hallo! Wir drehen einen Film über {0} für {1}. Er wird im Schulordner gespeichert. Möchtest du mitmachen? Du kannst Nein sagen, und du kannst es dir später anders überlegen.",
+      "Moien! Mir maachen e Film iwwer {0} fir {1}. E gëtt am Dossier vun der Schoul gespäichert. Wëlls du matmaachen? Du kanns nee soen, an du kanns der et méi spéit anescht iwwerleeën."
+     ]
+    }
+   ],
+   "title": [
+    "Our consent question",
+    "Notre question de consentement",
+    "Unsere Einverständnis-Frage",
+    "Eis Averständnis-Fro"
+   ],
+   "type": "build"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "No: consent must be freely given",
+       "Non : le consentement doit être libre",
+       "Nein: Einverständnis muss freiwillig sein",
+       "Nee: Averständnis muss fräiwëlleg sinn"
+      ],
+      [
+       "Yes: they said the words",
+       "Oui : la personne l'a dit",
+       "Ja: Die Person hat es gesagt",
+       "Jo: D'Persoun huet et gesot"
+      ]
+     ],
+     "pic": "🤐",
+     "q": [
+      "Is “I suppose so…”, said while looking unhappy, real consent?",
+      "« Bon, d'accord… » dit avec un air malheureux, est-ce un vrai consentement ?",
+      "Ist ein „na gut…“ mit traurigem Gesicht ein echtes Einverständnis?",
+      "Ass e „bon, ok…“ mat engem traurege Gesiicht e richtegt Averständnis?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "No: it stays in school and is shown only to the agreed audience",
+       "Non : il reste à l'école et n'est montré qu'au public prévu",
+       "Nein: Er bleibt in der Schule und wird nur dem vereinbarten Publikum gezeigt",
+       "Nee: E bleift an der Schoul a gëtt nëmmen dem ofgemaache Publikum gewisen"
+      ],
+      [
+       "Yes, if it looks good",
+       "Oui, s'il est réussi",
+       "Ja, wenn er gut aussieht",
+       "Jo, wann e gutt ausgesäit"
+      ]
+     ],
+     "pic": "🌐",
+     "q": [
+      "Your film is finished. Can you post it on a video website?",
+      "Ton film est fini. Peux-tu le publier sur un site de vidéos ?",
+      "Dein Film ist fertig. Darfst du ihn auf eine Video-Website stellen?",
+      "Däi Film ass fäerdeg. Däerfs du en op eng Video-Websäit setzen?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "We do not use them, and the teacher deletes them",
+       "Nous ne les utilisons pas, et l'enseignant les supprime",
+       "Wir benutzen sie nicht, und die Lehrkraft löscht sie",
+       "Mir benotze se net, an den Enseignant läscht se"
+      ],
+      [
+       "We blur them a little and keep them",
+       "Nous les floutons un peu et les gardons",
+       "Wir machen sie etwas unscharf und behalten sie",
+       "Mir maache se e bësse verschwomm a behalen se"
+      ]
+     ],
+     "pic": "🗑️",
+     "q": [
+      "What happens to clips of someone who changes their mind?",
+      "Que deviennent les clips d'une personne qui change d'avis ?",
+      "Was passiert mit Clips von jemandem, der es sich anders überlegt?",
+      "Wat geschitt mat Clippe vun engem, deen et sech anescht iwwerleet?"
+     ]
+    }
+   ],
+   "title": [
+    "Consent check",
+    "Vérification : le consentement",
+    "Einverständnis-Check",
+    "Averständnis-Check"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain the three parts of consent: free, informed and can be changed.",
+   "Je sais expliquer les trois parties du consentement : libre, éclairé et modifiable.",
+   "Ich kann die drei Teile des Einverständnisses erklären: freiwillig, informiert und widerrufbar.",
+   "Ech kann déi dräi Deeler vum Averständnis erklären: fräiwëlleg, informéiert an zréckzéibar."
+  ],
+  [
+   "I can ask someone clearly and accept their answer, even if it is no.",
+   "Je sais demander clairement à quelqu'un et accepter sa réponse, même si c'est non.",
+   "Ich kann jemanden deutlich fragen und die Antwort annehmen, auch wenn sie Nein ist.",
+   "Ech kann een däitlech froen an d'Äntwert unhuelen, och wann et nee ass."
+  ],
+  [
+   "I can explain why we keep our film private and only show it to the agreed audience.",
+   "Je sais expliquer pourquoi notre film reste privé et n'est montré qu'au public prévu.",
+   "Ich kann erklären, warum unser Film privat bleibt und nur dem vereinbarten Publikum gezeigt wird.",
+   "Ech kann erklären, firwat eise Film privat bleift an nëmmen dem ofgemaache Publikum gewise gëtt."
+  ]
+ ],
+ "goal": [
+  "To explain what consent means and to ask for it properly before filming anyone.",
+  "Expliquer ce qu'est le consentement et le demander correctement avant de filmer quelqu'un.",
+  "Erklären, was Einverständnis bedeutet, und richtig danach fragen, bevor wir jemanden filmen.",
+  "Erklären, wat Averständnis heescht, a richteg dono froen, ier mir een filmen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Consent means agreeing to something freely. Nobody should feel pushed, teased or scared into saying yes. A quiet “I suppose so” while looking unhappy is not a real yes.",
+   "Le consentement, c'est accepter quelque chose librement. Personne ne doit se sentir poussé, moqué ou effrayé pour dire oui. Un petit « bon, d'accord » avec un air malheureux n'est pas un vrai oui.",
+   "Einverständnis heißt, freiwillig zuzustimmen. Niemand darf gedrängt, ausgelacht oder eingeschüchtert werden, damit er Ja sagt. Ein leises „na gut“ mit traurigem Gesicht ist kein echtes Ja.",
+   "Averständnis heescht, fräiwëlleg zouzestëmmen. Keen däerf gedrängt, ausgelaacht oder agescheet ginn, fir jo ze soen. E lues „bon, ok“ mat engem traurege Gesiicht ass kee richtegt Jo."
+  ],
+  [
+   "Consent must be informed: people need to know what the film is about, who will watch it and where it will be kept before they decide.",
+   "Le consentement doit être éclairé : les personnes doivent savoir de quoi parle le film, qui le regardera et où il sera gardé avant de décider.",
+   "Einverständnis muss informiert sein: Die Leute müssen wissen, worum es im Film geht, wer ihn sieht und wo er gespeichert wird, bevor sie entscheiden.",
+   "Averständnis muss informéiert sinn: D'Leit musse wëssen, ëm wat et am Film geet, wien en kuckt a wou e gespäichert gëtt, ier se decidéieren."
+  ],
+  [
+   "People can change their mind at any time, even after filming. Then we do not use their clips. A film of a person is their personal information, so it stays in our school folder and we never post it online.",
+   "On peut changer d'avis à tout moment, même après le tournage. Alors, nous n'utilisons pas les clips. Un film d'une personne est une information personnelle : il reste dans le dossier de l'école et nous ne le publions jamais en ligne.",
+   "Man kann es sich jederzeit anders überlegen, auch nach dem Filmen. Dann benutzen wir die Clips nicht. Ein Film von einer Person ist eine persönliche Information: Er bleibt im Schulordner, und wir stellen ihn nie ins Internet.",
+   "Een kann sech et zu all Moment anescht iwwerleeën, och nom Filmen. Dann benotze mir d'Clippen net. E Film vun enger Persoun ass eng perséinlech Informatioun: E bleift am Dossier vun der Schoul, a mir setzen en ni op den Internet."
+  ],
+  [
+   "Our teacher also checks the school's photo and video permission list before we film. Some people would rather not be seen on camera, and that is fine: there are great jobs behind the camera, as a voice, or as “hands only”.",
+   "Notre enseignant vérifie aussi la liste d'autorisations photo et vidéo de l'école avant le tournage. Certaines personnes préfèrent ne pas être filmées, et c'est très bien : il y a de super rôles derrière la caméra, comme voix ou « mains seulement ».",
+   "Unsere Lehrkraft prüft vor dem Filmen auch die Foto- und Video-Erlaubnisliste der Schule. Manche möchten lieber nicht vor der Kamera sein, und das ist in Ordnung: Es gibt tolle Aufgaben hinter der Kamera, als Stimme oder „nur Hände“.",
+   "Eisen Enseignant kontrolléiert virum Filmen och d'Lëscht vun de Foto- a Video-Erlaabnisser vun der Schoul. E puer Leit wëllen net virun der Kamera sinn, an dat ass an der Rei: Et gëtt flott Aufgabe hannert der Kamera, als Stëmm oder „nëmmen Hänn“."
+  ]
+ ],
+ "n": "3.2.2",
+ "next": {
+  "t": [
+   "Planning our film: storyboard and shot list",
+   "Planifier notre film : storyboard et liste des plans",
+   "Unseren Film planen: Storyboard und Drehliste",
+   "Eise Film plangen: Storyboard an Dréilëscht"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-3-planning-our-film-storyboard-and-shot-list/"
+ },
+ "prev": {
+  "t": [
+   "Reading a film: shots, angles and sound",
+   "Lire un film : plans, angles et son",
+   "Filme lesen: Einstellungen, Winkel und Ton",
+   "E Film liesen: Astellungen, Wénkelen an Toun"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-1-reading-a-film-shots-angles-and-sound/"
+ },
+ "share": [
+  "Why does it matter that people can change their mind, even after filming?",
+  "Pourquoi est-il important de pouvoir changer d'avis, même après le tournage ?",
+  "Warum ist es wichtig, dass man es sich auch nach dem Filmen anders überlegen kann?",
+  "Firwat ass et wichteg, datt een et sech och nom Filmen anescht iwwerleeë kann?"
+ ],
+ "slug": "y5-3-2-2-consent-asking-before-we-film",
+ "std": {
+  "c": [
+   "E4-DAT-IM-11",
+   "E5-SYS-SE-13"
+  ],
+  "d": [
+   "DL3",
+   "DL6",
+   "DL7"
+  ],
+  "i": [
+   "1.2.a",
+   "1.2.b",
+   "1.2.d"
+  ],
+  "n": [
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Consent: asking before we film",
+  "Le consentement : demander avant de filmer",
+  "Einverständnis: fragen, bevor wir filmen",
+  "Averständnis: froen, ier mir filmen"
+ ],
+ "task": [
+  [
+   "Talk with your group: why might someone not want to be filmed? List three reasons and how you would respond kindly.",
+   "Discute avec ton groupe : pourquoi quelqu'un pourrait-il ne pas vouloir être filmé ? Note trois raisons et comment tu répondrais gentiment.",
+   "Sprecht in der Gruppe: Warum möchte jemand vielleicht nicht gefilmt werden? Schreibt drei Gründe auf und wie ihr freundlich reagiert.",
+   "Schwätzt an der Grupp: Firwat wëll een vläicht net gefilmt ginn? Schreift dräi Grënn op a wéi dir frëndlech reagéiert."
+  ],
+  [
+   "Build your consent question with the sentence builder, then practise asking it in pairs. The partner sometimes says no: practise accepting it with a smile.",
+   "Construis ta question de consentement, puis entraîne-toi à la poser à deux. Le partenaire dit parfois non : entraîne-toi à l'accepter avec le sourire.",
+   "Baue deine Einverständnis-Frage und übe sie zu zweit. Der Partner sagt manchmal Nein: Übe, das mit einem Lächeln anzunehmen.",
+   "Bau deng Averständnis-Fro an üb se zu zwee. De Partner seet heiansdo nee: Üb, dat mat engem Laachen unzehuelen."
+  ],
+  [
+   "Choose your group's consent manager. This person checks that everyone in each shot has said yes, and that nobody else is in the picture.",
+   "Choisis le responsable du consentement du groupe. Cette personne vérifie que toutes les personnes de chaque plan ont dit oui et que personne d'autre n'est dans l'image.",
+   "Wählt eure Einverständnis-Verantwortliche oder euren Einverständnis-Verantwortlichen. Diese Person prüft, dass alle in jeder Einstellung Ja gesagt haben und sonst niemand im Bild ist.",
+   "Wielt de Responsabel fir d'Averständnis vun ärer Grupp. Dës Persoun préift, datt jiddereen an all Astellung jo gesot huet an datt soss keen am Bild ass."
+  ]
+ ],
+ "tn": {
+  "goal": "I can explain what consent means and ask for it properly before filming anyone.\n\nSC\nI can explain that consent is free, informed and can be changed.\nI can ask clearly and accept the answer, even if it is no.\nI can explain why our film stays in school and is shown only to the agreed audience.",
+  "kq": "What makes a yes a real yes? What must people know before they agree? What do we do if someone changes their mind? Why is a video of a person personal information?",
+  "res": null,
+  "resT": "Lesson page (sorting activity, sentence builder and quiz)\nThe school's photo and video consent list (teacher only)\nConsent question cards (optional)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: How would you feel if someone filmed you without asking and showed it to the whole school? Quick pair talk.\n10–25 min · Teach the three parts of consent: freely given (no pressure or teasing), informed (what the film is, who will see it, where it is kept) and can be withdrawn at any time, even after filming. Explain the school permission list without naming anyone: the teacher checks it and gives out roles. Bystanders count: if someone has not agreed, film again or film somewhere else.\n25–40 min · Lesson page: the sorting activity (OK to film or stop and ask) and the quiz. Discuss the tricky cards, especially \"fine, whatever\" said while looking upset.\n40–52 min · Pupils build their consent question with the sentence builder and practise in pairs. The partner sometimes says no, and the asker practises accepting it kindly.\n52–60 min · Each group chooses a sound and consent manager. Plenary: why does it matter that people can change their mind?\n\nSafeguarding note: never ask pupils to say aloud who is or is not on the permission list. Assign roles quietly.",
+  "ud": "Support: give the consent question as a printed card to read.\nChallenge: write a short consent note to send home with the film's purpose, audience and where it will be kept.",
+  "week": "2"
+ },
+ "u": "video",
+ "words": [
+  "consent",
+  "footage",
+  "personalinfo"
+ ]
+}

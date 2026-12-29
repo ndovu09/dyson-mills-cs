@@ -1,0 +1,187 @@
+{
+ "act": [
+  {
+   "goals": [
+    {
+     "id": "textBig",
+     "l": [
+      "Make your name big",
+      "Écris ton prénom en grand",
+      "Mach deinen Namen groß",
+      "Maach däin Numm grouss"
+     ]
+    },
+    {
+     "id": "textSmall",
+     "l": [
+      "Make your name small",
+      "Écris ton prénom en petit",
+      "Mach deinen Namen klein",
+      "Maach däin Numm kleng"
+     ]
+    },
+    {
+     "id": "font",
+     "l": [
+      "Use a different font",
+      "Utilise une autre police",
+      "Nimm eine andere Schriftart",
+      "Huel eng aner Schrëft"
+     ]
+    },
+    {
+     "id": "twoColours",
+     "l": [
+      "Use at least two colours",
+      "Utilise au moins deux couleurs",
+      "Nimm mindestens zwei Farben",
+      "Huel op d'mannst zwou Faarwen"
+     ]
+    }
+   ],
+   "instr": [
+    "Type your name, tap it, then use the buttons to change it.",
+    "Écris ton prénom, touche-le, puis utilise les boutons pour le changer.",
+    "Tippe deinen Namen, tippe ihn an und ändere ihn mit den Tasten.",
+    "Tipp däin Numm, tipp en un an änner en mat de Knäppercher."
+   ],
+   "tools": [
+    "text"
+   ],
+   "type": "studio"
+  }
+ ],
+ "can": [
+  [
+   "I can scan a QR code to log in to Seesaw.",
+   "Je sais scanner un QR code pour me connecter à Seesaw.",
+   "Ich kann einen QR-Code scannen, um mich bei Seesaw anzumelden.",
+   "Ech kann e QR-Code scannen, fir mech bei Seesaw unzemellen."
+  ],
+  [
+   "I can find the activity to respond to.",
+   "Je sais trouver l'activité à laquelle répondre.",
+   "Ich kann die Aktivität finden, auf die ich antworten soll.",
+   "Ech kann d'Aktivitéit fannen, op déi ech äntwere soll."
+  ],
+  [
+   "I can type my name and change the font, size and colour.",
+   "Je sais écrire mon prénom et changer la police, la taille et la couleur.",
+   "Ich kann meinen Namen tippen und Schriftart, Größe und Farbe ändern.",
+   "Ech kann mäin Numm tippen a Schrëft, Gréisst a Faarf änneren."
+  ]
+ ],
+ "goal": [
+  "To add text and change its font, size and colour.",
+  "Ajouter du texte et changer sa police, sa taille et sa couleur.",
+  "Text hinzufügen und Schriftart, Größe und Farbe ändern.",
+  "Text derbäisetzen a Schrëft, Gréisst a Faarf änneren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The text tool lets us type words on our work.",
+   "L'outil texte permet d'écrire des mots sur notre travail.",
+   "Mit dem Text-Werkzeug können wir Wörter auf unsere Arbeit schreiben.",
+   "Mam Text-Geschir kënne mir Wierder op eis Aarbecht schreiwen."
+  ],
+  [
+   "Tap the shift key (⇧) once to make the capital letter at the start of your name.",
+   "Touche une fois la touche majuscule (⇧) pour écrire la majuscule au début de ton prénom.",
+   "Tippe einmal auf die Umschalttaste (⇧) für den Großbuchstaben am Anfang deines Namens.",
+   "Tipp eng Kéier op d'Shift-Tast (⇧) fir de Groussbuschtaf um Ufank vun dengem Numm."
+  ],
+  [
+   "A font is a style of letters. We can also change the size and the colour.",
+   "Une police est un style de lettres. On peut aussi changer la taille et la couleur.",
+   "Eine Schriftart ist ein Stil von Buchstaben. Wir können auch Größe und Farbe ändern.",
+   "Eng Schrëft ass e Stil vu Buschtawen. Mir kënnen och d'Gréisst an d'Faarf änneren."
+  ]
+ ],
+ "n": "1.1.5",
+ "next": {
+  "t": [
+   "Adding shapes",
+   "Ajouter des formes",
+   "Formen hinzufügen",
+   "Forme derbäisetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-6-adding-shapes/"
+ },
+ "prev": {
+  "t": [
+   "Responding with a voice recording",
+   "Répondre avec un enregistrement audio",
+   "Mit einer Sprachaufnahme antworten",
+   "Mat enger Stëmmopnam äntweren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-4-responding-with-a-voice-recording/"
+ },
+ "share": [
+  "Which font and colour make your name easiest to read? Why?",
+  "Quelle police et quelle couleur rendent ton prénom le plus facile à lire ? Pourquoi ?",
+  "Mit welcher Schriftart und Farbe ist dein Name am besten zu lesen? Warum?",
+  "Mat wéi enger Schrëft a Faarf ass däin Numm am beschten ze liesen? Firwat?"
+ ],
+ "slug": "yr2-term-1-1-5-adding-text",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11"
+  ],
+  "d": [
+   "1-DL3",
+   "1-CA1"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.b"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Adding text",
+  "Ajouter du texte",
+  "Text hinzufügen",
+  "Text derbäisetzen"
+ ],
+ "task": [
+  [
+   "Scan the class QR code and log in to Seesaw.",
+   "Scanne le QR code de la classe et connecte-toi à Seesaw.",
+   "Scanne den QR-Code der Klasse und melde dich bei Seesaw an.",
+   "Scann de QR-Code vun der Klass a mell dech bei Seesaw un."
+  ],
+  [
+   "Find today's activity.",
+   "Trouve l'activité du jour.",
+   "Finde die heutige Aktivität.",
+   "Fann d'Aktivitéit vun haut."
+  ],
+  [
+   "Do the four challenges: name big, name small, a new font and two colours.",
+   "Fais les quatre défis : prénom en grand, prénom en petit, une nouvelle police et deux couleurs.",
+   "Erledige die vier Aufgaben: Name groß, Name klein, eine neue Schriftart und zwei Farben.",
+   "Maach déi véier Challengen: Numm grouss, Numm kleng, eng nei Schrëft an zwou Faarwen."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To add text and then change the font, size and colour. Success Criteria: I can use the camera app to scan a QR code and log in. I can find the activity to respond to. I can take type my name and then change the font, size and colour.",
+  "res": null,
+  "seesaw": "https://app.seesaw.me/pages/shared_activity?prompt_id=prompt.b961167f-da2b-4fe8-a373-5205353e2146&share_token=7UKEM_jzQT2nIZbhWuBjOg",
+  "teach": "Recap: Using a class puppet or a picture of an alien (a dinosaur from the English would also be nice), get the children to explain their learning so far this half term. Can they explain: logging into seesaw finding activities how to take a photo how to make a video how to make an audio recording Quickly recap using Airplay or the visualiser any parts the children are not confident on. Main Learning: Explain that today they are going to explore how use the text function. Show the children how they would open the text function. Teach how to use caps lock for a capital letter. Explain that today they have 4 challenges: Type their name big Type their name small Type their name in different font (you will need to explain what this means Use at least two different colours. Individual Activity: Children to open seesaw, sign in and then select the activity then complete the four different challenges, these are over multiple pages on the activity for ease.",
+  "ud": "Support Support with previous skills learnt within this topic. Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. Use of capital letter on the keyboard. EAL Basic language building e.g. iPad, open, app, share, type, keys, font, size, colour Evidence of Learning Response to activity on Seesaw. Resources iPads SeeSaw activity assigned (PDF saved with the school planning)",
+  "week": "Week 6"
+ },
+ "u": "seesaw",
+ "words": [
+  "text",
+  "keyboard",
+  "capital",
+  "fontw",
+  "size",
+  "colourw"
+ ]
+}

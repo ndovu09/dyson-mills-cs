@@ -1,0 +1,425 @@
+{
+ "act": [
+  {
+   "id": "hVVlCRTjEzs",
+   "title": [
+    "Building and programming a micro:bit watering system (ideas)",
+    "Construire et programmer un système d'arrosage micro:bit (idées)",
+    "Ein micro:bit-Bewässerungssystem bauen und programmieren (Ideen)",
+    "E micro:bit-Bewässerungssystem bauen a programméieren (Iddien)"
+   ],
+   "type": "video"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🌡️",
+        "l": [
+         "comfort monitor",
+         "un moniteur de confort",
+         "ein Klimamonitor",
+         "e Klimamonitor"
+        ]
+       },
+       {
+        "e": "🔔",
+        "l": [
+         "quiz buzzer",
+         "un buzzer de quiz",
+         "ein Quiz-Buzzer",
+         "e Quiz-Buzzer"
+        ]
+       },
+       {
+        "e": "📈",
+        "l": [
+         "data logger",
+         "un enregistreur de données",
+         "ein Datenlogger",
+         "en Datelogger"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🏫",
+        "l": [
+         "our classroom",
+         "notre classe",
+         "unsere Klasse",
+         "eis Klass"
+        ]
+       },
+       {
+        "e": "📚",
+        "l": [
+         "the reading corner",
+         "le coin lecture",
+         "die Leseecke",
+         "den Liesecken"
+        ]
+       },
+       {
+        "e": "🔬",
+        "l": [
+         "a science investigation",
+         "une expérience de sciences",
+         "einen Sachkundeversuch",
+         "e Wëssenschaftsversuch"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My gadget is a {0} for {1}.",
+      "Mon gadget est {0} pour {1}.",
+      "Mein Gerät ist {0} für {1}.",
+      "Mäi Gadget ass {0} fir {1}."
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "e": "💡",
+        "l": [
+         "the light sensor",
+         "le capteur de lumière",
+         "dem Lichtsensor",
+         "dem Liichtsensor"
+        ]
+       },
+       {
+        "e": "🌡️",
+        "l": [
+         "the temperature sensor",
+         "le capteur de température",
+         "dem Temperatursensor",
+         "dem Temperatursensor"
+        ]
+       },
+       {
+        "e": "📻",
+        "l": [
+         "radio",
+         "la radio",
+         "Funk",
+         "Funk"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🔀",
+        "l": [
+         "an if/else",
+         "un si/sinon",
+         "einem Wenn/Sonst",
+         "engem Wann/Soss"
+        ]
+       },
+       {
+        "e": "🔢",
+        "l": [
+         "a variable and a threshold",
+         "une variable et un seuil",
+         "einer Variablen und einem Schwellenwert",
+         "enger Variabel an engem Grenzwäert"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "It uses {0} and decides with {1}.",
+      "Il utilise {0} et décide avec {1}.",
+      "Es nutzt {0} und entscheidet mit {1}.",
+      "Et benotzt {0} an decidéiert mat {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Plan your gadget",
+    "Planifie ton gadget",
+    "Plane dein Gerät",
+    "Plang däi Gadget"
+   ],
+   "type": "build"
+  },
+  {
+   "actions": [
+    "txt",
+    "icon",
+    "if",
+    "temp",
+    "light",
+    "log",
+    "send",
+    "rnum",
+    "tone",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "forever",
+    "a",
+    "b",
+    "recv"
+   ],
+   "goals": [
+    {
+     "id": "startIcon2",
+     "l": [
+      "On start: tell the user what the gadget does",
+      "Au démarrage : dire à l'utilisateur à quoi sert le gadget",
+      "Beim Start: dem Nutzer sagen, was das Gerät tut",
+      "Beim Start: dem Benotzer soen, wat d'Gadget mécht"
+     ]
+    },
+    {
+     "id": "ifRule",
+     "l": [
+      "A rule that uses a sensor",
+      "Une règle qui utilise un capteur",
+      "Eine Regel, die einen Sensor nutzt",
+      "Eng Reegel, déi e Sensor benotzt"
+     ]
+    },
+    {
+     "id": "ruleBoth",
+     "l": [
+      "Tested: the rule turns on and off",
+      "Testé : la règle s'active et se désactive",
+      "Getestet: Die Regel geht an und aus",
+      "Getest: D'Reegel geet un an aus"
+     ]
+    }
+   ],
+   "instr": [
+    "Try your idea here first. Use any blocks you need, then build the real version in MakeCode.",
+    "Essaie d'abord ton idée ici. Utilise tous les blocs nécessaires, puis construis la vraie version dans MakeCode.",
+    "Probiere deine Idee zuerst hier aus. Nutze alle Blöcke, die du brauchst, und baue dann die echte Version in MakeCode.",
+    "Prouf deng Iddi fir d'éischt hei aus. Benotz all d'Bléck, déi s du brauchs, a bau dann déi richteg Versioun am MakeCode."
+   ],
+   "radio": true,
+   "sensors": true,
+   "title": [
+    "Prototype in the simulator",
+    "Prototype dans le simulateur",
+    "Prototyp im Simulator",
+    "Prototyp am Simulator"
+   ],
+   "type": "microbit",
+   "usb": true
+  },
+  {
+   "items": [
+    [
+     "My pseudocode plan is in my book or OneNote",
+     "Mon plan en pseudo-code est dans mon cahier ou OneNote",
+     "Mein Pseudocode-Plan steht im Heft oder in OneNote",
+     "Mäi Pseudocode-Plang ass a mengem Heft oder am OneNote"
+    ],
+    [
+     "It uses at least one sensor and an if/else",
+     "Il utilise au moins un capteur et un si/sinon",
+     "Es nutzt mindestens einen Sensor und ein Wenn/Sonst",
+     "Et benotzt mindestens ee Sensor an e Wann/Soss"
+    ],
+    [
+     "It also uses radio or logs data",
+     "Il utilise aussi la radio ou enregistre des données",
+     "Es nutzt auch Funk oder zeichnet Daten auf",
+     "Et benotzt och Funk oder hëlt Donnéeën op"
+    ],
+    [
+     "I tested it and fixed at least one bug",
+     "Je l'ai testé et corrigé au moins un bug",
+     "Ich habe getestet und mindestens einen Fehler behoben",
+     "Ech hunn et getest a mindestens ee Feeler gefléckt"
+    ],
+    [
+     "I credited any code I borrowed",
+     "J'ai cité tout code emprunté",
+     "Ich habe übernommenen Code mit Quelle angegeben",
+     "Ech hunn d'Quell vu geléintem Code uginn"
+    ],
+    [
+     "I saved it in micro:bit classroom",
+     "Je l'ai enregistré dans micro:bit classroom",
+     "Ich habe es in micro:bit classroom gespeichert",
+     "Ech hunn et am micro:bit classroom gespäichert"
+    ]
+   ],
+   "title": [
+    "Gadget checklist",
+    "Liste du gadget",
+    "Geräte-Checkliste",
+    "Gadget-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can plan my gadget with pseudocode.",
+   "Je sais planifier mon gadget en pseudo-code.",
+   "Ich kann mein Gerät mit Pseudocode planen.",
+   "Ech kann mäi Gadget mat Pseudocode plangen."
+  ],
+  [
+   "I can combine ideas from earlier lessons.",
+   "Je sais combiner des idées des cours précédents.",
+   "Ich kann Ideen aus früheren Stunden verbinden.",
+   "Ech kann Iddien aus fréiere Coursen verbannen."
+  ],
+  [
+   "I can debug and explain my program.",
+   "Je sais déboguer et expliquer mon programme.",
+   "Ich kann mein Programm debuggen und erklären.",
+   "Ech kann mäi Programm debuggen an erklären."
+  ]
+ ],
+ "goal": [
+  "To design, build, test and share a useful micro:bit gadget that combines sensors, selection and radio or data.",
+  "Concevoir, construire, tester et partager un gadget micro:bit utile qui combine capteurs, conditions et radio ou données.",
+  "Ein nützliches micro:bit-Gerät entwerfen, bauen, testen und teilen, das Sensoren, Verzweigungen und Funk oder Daten verbindet.",
+  "En nëtzlecht micro:bit-Gadget entwerfen, bauen, testen an deelen, dat Sensoren, Bedingungen a Funk oder Donnéeë verbënnt."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Good gadgets solve a real problem. Because ours stay plugged into a computer, choose something useful at a desk: a classroom comfort monitor, a quiet-reading light, a quiz buzzer by radio, or a data logger for a science question.",
+   "Les bons gadgets résolvent un vrai problème. Comme les nôtres restent branchés à un ordinateur, choisis quelque chose d'utile sur une table : un moniteur de confort de la classe, une lampe de lecture, un buzzer de quiz par radio ou un enregistreur de données pour une question de sciences.",
+   "Gute Geräte lösen ein echtes Problem. Weil unsere am Computer eingesteckt bleiben, wähle etwas, das am Tisch nützlich ist: ein Klassenraum-Klimamonitor, ein Leselicht, ein Quiz-Buzzer per Funk oder ein Datenlogger für eine Sachkundefrage.",
+   "Gutt Gadgete léisen e richtege Problem. Well eis um Computer ugestach bleiwen, wiel eppes, wat um Dësch nëtzlech ass: e Klimamonitor fir d'Klass, eng Liesluucht, e Quiz-Buzzer iwwer Funk oder en Datelogger fir eng Wëssenschaftsfro."
+  ],
+  [
+   "Plan in pseudocode, build in small steps, test after each step, and credit any code idea you borrowed.",
+   "Planifie en pseudo-code, construis par petites étapes, teste après chaque étape et cite toute idée de code empruntée.",
+   "Plane in Pseudocode, baue in kleinen Schritten, teste nach jedem Schritt und nenne die Quelle jeder übernommenen Code-Idee.",
+   "Plang a Pseudocode, bau a klenge Schrëtt, test no all Schrëtt a gëff d'Quell vun all Code-Iddi un, déi s du iwwerholl hues."
+  ]
+ ],
+ "n": "1.2.12",
+ "next": {
+  "t": [
+   "My digital life",
+   "Ma vie numérique",
+   "Mein digitales Leben",
+   "Mäin digitaalt Liewen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-13-my-digital-life/"
+ },
+ "prev": {
+  "t": [
+   "Radio messages",
+   "Messages radio",
+   "Funknachrichten",
+   "Funkmessagen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-11-radio-messages/"
+ },
+ "share": [
+  "What was the hardest bug, and how did you find it?",
+  "Quel a été le bug le plus difficile, et comment l'as-tu trouvé ?",
+  "Was war der schwierigste Fehler, und wie hast du ihn gefunden?",
+  "Wat war dee schwéierste Feeler, a wéi hues du en fonnt?"
+ ],
+ "slug": "y6-1-2-12-my-usb-gadget-project",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-PRO-TR-08",
+   "MS-PRO-PD-14"
+  ],
+  "d": [
+   "AP7",
+   "CA5"
+  ],
+  "i": [
+   "1.4.a",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "My USB gadget project",
+  "Mon projet de gadget USB",
+  "Mein USB-Gadget-Projekt",
+  "Mäi USB-Gadget-Projet"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom (MakeCode) and join your teacher's session.",
+    "Ouvre micro:bit classroom (MakeCode) et rejoins la session de ton enseignant.",
+    "Öffne micro:bit classroom (MakeCode) und tritt der Sitzung deiner Lehrkraft bei.",
+    "Maach micro:bit classroom (MakeCode) op a mell dech bei der Sessioun vun dengem Enseignant un."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Plug your micro:bit into the computer with the USB cable. In MakeCode choose “Connect device” so each Download goes straight onto it. The cable powers it, so no battery pack is needed.",
+   "Branche ton micro:bit à l'ordinateur avec le câble USB. Dans MakeCode, choisis « Connecter l'appareil » pour que chaque téléchargement aille directement dessus. Le câble l'alimente : pas besoin de boîtier de piles.",
+   "Stecke deinen micro:bit mit dem USB-Kabel an den Computer. Wähle in MakeCode „Gerät verbinden“, damit jeder Download direkt darauf landet. Das Kabel versorgt ihn mit Strom, du brauchst also kein Batteriepack.",
+   "Stéiss däi micro:bit mam USB-Kabel un de Computer. Wiel am MakeCode „Apparat verbannen“, fir datt all Download direkt drop geet. De Kabel gëtt him Stroum, du brauchs also kee Batteriepak."
+  ],
+  [
+   "Plan your gadget in pseudocode, then build it in small steps, downloading and testing after each step.",
+   "Planifie ton gadget en pseudo-code, puis construis-le par petites étapes en téléchargeant et testant après chaque étape.",
+   "Plane dein Gerät in Pseudocode und baue es dann in kleinen Schritten; nach jedem Schritt herunterladen und testen.",
+   "Plang däi Gadget a Pseudocode a bau en dann a klenge Schrëtt; no all Schrëtt eroflueden an testen."
+  ],
+  [
+   "Gallery walk: leave your gadget running with a card explaining it. Test two others and leave feedback.",
+   "Visite de galerie : laisse ton gadget fonctionner avec une carte qui l'explique. Teste deux autres gadgets et laisse un retour.",
+   "Galerierundgang: Lass dein Gerät mit einer Erklärkarte laufen. Teste zwei andere und gib Feedback.",
+   "Galerie-Tour: Looss däi Gadget mat enger Kaart lafen, déi en erkläert. Test zwee aner a looss Feedback do."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nIndependent USB gadget project combining sensors, selection and radio or data; gallery walk.",
+  "kq": "What useful problem can a desk-based micro:bit gadget solve? How do we plan, test and debug it?",
+  "res": null,
+  "resT": "Lesson page\nmicro:bits and USB cables\nExplanation cards",
+  "teach": "Starter: typing warm-up.\n\nMain: pupils choose a gadget, plan it with the sentence builder and pseudocode, prototype in the simulator, then build and test on the real micro:bit in small steps. Gallery walk: gadgets running with explanation cards; pupils test two others and leave feedback.\n\nPlenary: hardest bug and how it was found.",
+  "ud": "Gadget idea cards with starter pseudocode; more able pupils combine radio and data logging (e.g. one micro:bit logs data sent by another).",
+  "week": "12 (new lesson, December 2026)"
+ },
+ "u": "microbit",
+ "words": [
+  "prototype",
+  "algorithm",
+  "debug",
+  "test"
+ ]
+}

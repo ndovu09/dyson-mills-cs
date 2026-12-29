@@ -1,0 +1,233 @@
+{
+ "cans": [
+  [
+   "I can explain what HTML and CSS do.",
+   "Je sais expliquer ce que font HTML et CSS.",
+   "Ich kann erklären, was HTML und CSS machen.",
+   "Ech kann erklären, wat HTML a CSS maachen."
+  ],
+  [
+   "I can use tags for headings, paragraphs, lists, images and links.",
+   "Je sais utiliser les balises de titres, paragraphes, listes, images et liens.",
+   "Ich kann Tags für Überschriften, Absätze, Listen, Bilder und Links benutzen.",
+   "Ech kann Tags fir Iwwerschrëften, Abschnitter, Lëschten, Biller a Linke benotzen."
+  ],
+  [
+   "I can link a style sheet and change styles.",
+   "Je sais relier une feuille de style et changer les styles.",
+   "Ich kann ein Stylesheet verknüpfen und Stile ändern.",
+   "Ech kann e Stylesheet verlinken a Stiler änneren."
+  ],
+  [
+   "I can find and fix errors in my code.",
+   "Je sais trouver et corriger les erreurs de mon code.",
+   "Ich kann Fehler in meinem Code finden und beheben.",
+   "Ech kann Feeler a mengem Code fannen a verbesseren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Meet Python: the Shell and maths",
+   "Découvrir Python : le Shell et les calculs",
+   "Python kennenlernen: die Shell und Rechnen",
+   "De Python kennen léieren: d'Shell a rechnen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-1-meet-python/"
+ },
+ "prev": {
+  "t": [
+   "Testing and presenting our sites",
+   "Tester et présenter nos sites",
+   "Unsere Websites testen und präsentieren",
+   "Eis Websäiten testen a presentéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-6-testing-and-presenting-our-sites/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "Gives a web page its structure and content",
+     "Donne à la page sa structure et son contenu",
+     "Gibt einer Webseite Struktur und Inhalt",
+     "Gëtt enger Websäit Struktur an Inhalt"
+    ],
+    [
+     "Makes the computer faster",
+     "Rend l'ordinateur plus rapide",
+     "Macht den Computer schneller",
+     "Mécht de Computer méi séier"
+    ]
+   ],
+   "pic": "🏷️",
+   "q": [
+    "What does HTML do?",
+    "À quoi sert le HTML ?",
+    "Wofür ist HTML da?",
+    "Fir wat ass HTML do?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Controls how the page looks: colours, fonts, layout",
+     "Contrôle l'apparence : couleurs, polices, mise en page",
+     "Bestimmt das Aussehen: Farben, Schriften, Layout",
+     "Bestëmmt de Look: Faarwen, Schrëften, Layout"
+    ],
+    [
+     "Stores passwords",
+     "Stocke les mots de passe",
+     "Speichert Passwörter",
+     "Späichert Passwierder"
+    ]
+   ],
+   "pic": "🎨",
+   "q": [
+    "What does CSS do?",
+    "À quoi sert le CSS ?",
+    "Wofür ist CSS da?",
+    "Fir wat ass CSS do?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "<ul> and <li>",
+     "<ul> et <li>",
+     "<ul> und <li>",
+     "<ul> an <li>"
+    ],
+    [
+     "<h1> and <p>",
+     "<h1> et <p>",
+     "<h1> und <p>",
+     "<h1> an <p>"
+    ]
+   ],
+   "pic": "📋",
+   "q": [
+    "Which tags make a bullet-point list?",
+    "Quelles balises créent une liste à puces ?",
+    "Welche Tags ergeben eine Aufzählung?",
+    "Wéi eng Tags maachen eng Lëscht mat Punkten?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "<a href=\"…\">",
+     "<a href=\"…\">",
+     "<a href=\"…\">",
+     "<a href=\"…\">"
+    ],
+    [
+     "<img src=\"…\">",
+     "<img src=\"…\">",
+     "<img src=\"…\">",
+     "<img src=\"…\">"
+    ]
+   ],
+   "pic": "🔗",
+   "q": [
+    "Which tag makes a link?",
+    "Quelle balise crée un lien ?",
+    "Welches Tag erstellt einen Link?",
+    "Wéi en Tag mécht e Link?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So screen readers can describe it, and it shows if the image fails",
+     "Pour que les lecteurs d'écran la décrivent, et il s'affiche si l'image ne charge pas",
+     "Damit Bildschirmleser es beschreiben können und er erscheint, wenn das Bild fehlt",
+     "Fir datt Bildschiermlieser et beschreiwe kënnen, an en erschéngt, wann d'Bild feelt"
+    ],
+    [
+     "To make the page longer",
+     "Pour allonger la page",
+     "Damit die Seite länger wird",
+     "Fir datt d'Säit méi laang gëtt"
+    ]
+   ],
+   "pic": "🖼️",
+   "q": [
+    "Why should every image have alt text?",
+    "Pourquoi chaque image doit-elle avoir un texte alternatif ?",
+    "Warum braucht jedes Bild einen Alternativtext?",
+    "Firwat brauch all Bild en Alternativtext?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "A missing closing tag </h1>",
+     "Une balise fermante </h1> manquante",
+     "Ein fehlendes schließendes Tag </h1>",
+     "En zoumaachenden Tag </h1> feelt"
+    ],
+    [
+     "Too many pictures",
+     "Trop d'images",
+     "Zu viele Bilder",
+     "Ze vill Biller"
+    ]
+   ],
+   "pic": "🐞",
+   "q": [
+    "Your whole page has turned into a giant heading. What is the most likely bug?",
+    "Toute ta page est devenue un énorme titre. Quel est le bug le plus probable ?",
+    "Deine ganze Seite ist eine riesige Überschrift geworden. Was ist der wahrscheinlichste Fehler?",
+    "Deng ganz Säit ass eng rieseg Iwwerschrëft ginn. Wat ass de méiglechste Feeler?"
+   ]
+  }
+ ],
+ "slug": "y5-2-2-building-a-website-with-html-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E3-PRO-RD-07",
+   "E3-SOC-HU-18",
+   "E3-SYS-NT-14",
+   "E4-ALG-PS-01",
+   "E5-PRO-TR-08"
+  ],
+  "d": [
+   "AP3",
+   "AP7",
+   "CA2",
+   "CA3",
+   "CA5",
+   "DL2",
+   "DL6"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.2.c",
+   "1.3.a",
+   "1.4.c",
+   "1.6.a",
+   "1.6.b",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.3",
+   "KS2.5",
+   "KS2.6",
+   "KS2.7",
+   "KS3.3"
+  ]
+ },
+ "u": "html"
+}

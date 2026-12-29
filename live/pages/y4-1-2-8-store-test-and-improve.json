@@ -1,0 +1,303 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "🟧",
+     "l": [
+      "Make a variable called “count”",
+      "Crée une variable appelée « compteur »",
+      "Lege eine Variable namens „Zähler“ an",
+      "Maach eng Variabel mam Numm „Zieler“"
+     ]
+    },
+    {
+     "e": "🏁",
+     "l": [
+      "When green flag clicked: set count to 0",
+      "Quand le drapeau vert est cliqué : mettre compteur à 0",
+      "Wenn die grüne Fahne angeklickt: setze Zähler auf 0",
+      "Wann de grénge Fändel ugeklickt gëtt: Zieler op 0 setzen"
+     ]
+    },
+    {
+     "e": "🖱️",
+     "l": [
+      "When this sprite clicked: change count by 1",
+      "Quand ce sprite est cliqué : ajouter 1 à compteur",
+      "Wenn diese Figur angeklickt: ändere Zähler um 1",
+      "Wann dës Figur ugeklickt gëtt: Zieler ëm 1 änneren"
+     ]
+    },
+    {
+     "e": "💬",
+     "l": [
+      "Say the value of count",
+      "Dire la valeur de compteur",
+      "Sage den Wert von Zähler",
+      "Soen de Wäert vum Zieler"
+     ]
+    },
+    {
+     "e": "🧪",
+     "l": [
+      "Click several times to test it",
+      "Clique plusieurs fois pour tester",
+      "Klicke mehrmals, um zu testen",
+      "Klick e puer Mol, fir ze testen"
+     ]
+    }
+   ],
+   "title": [
+    "Make a counter in Scratch",
+    "Crée un compteur dans Scratch",
+    "Baue einen Zähler in Scratch",
+    "Bau en Zieler am Scratch"
+   ],
+   "type": "order"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Write down where they got stuck",
+       "Noter où il a bloqué",
+       "Notieren, wo er hängen geblieben ist",
+       "Opschreiwen, wou e stieche bliwwen ass"
+      ],
+      [
+       "Take the mouse and do it for them",
+       "Prendre la souris et le faire à sa place",
+       "Die Maus nehmen und es für ihn machen",
+       "D'Maus huelen an et fir hie maachen"
+      ]
+     ],
+     "pic": "🙊",
+     "q": [
+      "Your tester is stuck. What should you do first?",
+      "Ton testeur est bloqué. Que fais-tu d'abord ?",
+      "Dein Tester kommt nicht weiter. Was machst du zuerst?",
+      "Däin Tester kënnt net weider. Wat méchs du fir d'éischt?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "“set score to 0” when the green flag is clicked",
+       "« mettre score à 0 » quand le drapeau vert est cliqué",
+       "„setze Punkte auf 0“, wenn die grüne Fahne angeklickt wird",
+       "„Punkten op 0 setzen“, wann de grénge Fändel ugeklickt gëtt"
+      ],
+      [
+       "A new backdrop",
+       "Un nouvel arrière-plan",
+       "Ein neues Bühnenbild",
+       "En neien Hannergrond"
+      ]
+     ],
+     "pic": "🔢",
+     "q": [
+      "The score goes up but never starts again at 0. What is missing?",
+      "Le score augmente mais ne repart jamais à 0. Que manque-t-il ?",
+      "Der Punktestand steigt, beginnt aber nie wieder bei 0. Was fehlt?",
+      "De Punktestand klëmmt, fänkt awer ni méi bei 0 un. Wat feelt?"
+     ]
+    }
+   ],
+   "title": [
+    "Testing like a designer",
+    "Tester comme un concepteur",
+    "Testen wie Designer",
+    "Teste wéi en Designer"
+   ],
+   "type": "quiz"
+  },
+  {
+   "items": [
+    [
+     "Star 1: something that worked well for the user",
+     "Étoile 1 : quelque chose qui a bien marché pour l'utilisateur",
+     "Stern 1: etwas, das für den Nutzer gut funktioniert hat",
+     "Stär 1: eppes, wat fir de Benotzer gutt funktionéiert huet"
+    ],
+    [
+     "Star 2: a clever input, output or variable",
+     "Étoile 2 : une entrée, une sortie ou une variable astucieuse",
+     "Stern 2: eine clevere Eingabe, Ausgabe oder Variable",
+     "Stär 2: e cleveren Input, Output oder eng clever Variabel"
+    ],
+    [
+     "Wish: one thing to improve",
+     "Souhait : une chose à améliorer",
+     "Wunsch: eine Sache zum Verbessern",
+     "Wonsch: eng Saach fir ze verbesseren"
+    ],
+    [
+     "I made the improvement and tested again",
+     "J'ai fait l'amélioration et testé à nouveau",
+     "Ich habe die Verbesserung gemacht und neu getestet",
+     "Ech hunn d'Verbesserung gemaach an nach eng Kéier getest"
+    ]
+   ],
+   "title": [
+    "Two stars and a wish",
+    "Deux étoiles et un souhait",
+    "Zwei Sterne und ein Wunsch",
+    "Zwee Stären an ee Wonsch"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can make a variable and change it.",
+   "Je sais créer une variable et la modifier.",
+   "Ich kann eine Variable anlegen und verändern.",
+   "Ech kann eng Variabel maachen an änneren."
+  ],
+  [
+   "I can test my prototype with a partner.",
+   "Je sais faire tester mon prototype par un camarade.",
+   "Ich kann meinen Prototyp mit einem Partner testen.",
+   "Ech kann mäi Prototyp mat engem Partner testen."
+  ],
+  [
+   "I can use feedback to improve it.",
+   "Je sais utiliser les retours pour l'améliorer.",
+   "Ich kann Feedback nutzen, um ihn zu verbessern.",
+   "Ech kann Feedback notzen, fir en ze verbesseren."
+  ]
+ ],
+ "goal": [
+  "To use a variable to store data in my prototype, then test it with a user and improve it.",
+  "Utiliser une variable pour stocker des données dans mon prototype, puis le faire tester par un utilisateur et l'améliorer.",
+  "Mit einer Variablen Daten in meinem Prototyp speichern, ihn dann mit jemandem testen und verbessern.",
+  "Mat enger Variabel Donnéeën a mengem Prototyp späicheren, en dann mat engem Benotzer testen a verbesseren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A variable is a named box in memory that stores data the program can change, such as a score, a counter or the user's answer.",
+   "Une variable est une boîte nommée dans la mémoire qui stocke une donnée que le programme peut changer : un score, un compteur ou la réponse de l'utilisateur.",
+   "Eine Variable ist eine benannte Box im Speicher, die Daten speichert, die das Programm ändern kann: Punktestand, Zähler oder die Antwort des Nutzers.",
+   "Eng Variabel ass eng Këscht mat engem Numm am Späicher, déi Donnéeë späichert, déi de Programm ännere kann: e Punktestand, en Zieler oder d'Äntwert vum Benotzer."
+  ],
+  [
+   "Testers try the app as a real user would. Watch without helping, note what confused them, then fix the most important thing first.",
+   "Les testeurs essaient l'appli comme un vrai utilisateur. Observe sans aider, note ce qui les a gênés, puis corrige d'abord le plus important.",
+   "Tester probieren die App wie echte Nutzer aus. Schau zu, ohne zu helfen, notiere, was sie verwirrt hat, und behebe zuerst das Wichtigste.",
+   "Tester probéieren d'App aus wéi e richtege Benotzer. Kuck no, ouni ze hëllefen, schreif op, wat se duerchernee bruecht huet, a fléck fir d'éischt dat Wichtegst."
+  ]
+ ],
+ "n": "1.2.8",
+ "next": {
+  "t": [
+   "Healthy and unhealthy attention",
+   "Attention saine et malsaine",
+   "Gesunde und ungesunde Aufmerksamkeit",
+   "Gesond an ongesond Opmierksamkeet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-9-healthy-and-unhealthy-attention/"
+ },
+ "prev": {
+  "t": [
+   "Computers all around us",
+   "Des ordinateurs partout autour de nous",
+   "Computer überall um uns herum",
+   "Computeren iwwerall ronderëm eis"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-7-computers-all-around-us/"
+ },
+ "share": [
+  "What did your tester do that you did not expect?",
+  "Qu'a fait ton testeur que tu n'avais pas prévu ?",
+  "Was hat dein Tester gemacht, womit du nicht gerechnet hast?",
+  "Wat huet däin Tester gemaach, mat deem s du net gerechent hues?"
+ ],
+ "slug": "y4-1-2-8-store-test-and-improve",
+ "std": {
+  "c": [
+   "E3-PRO-VD-06",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "AP6",
+   "AP7",
+   "CA5"
+  ],
+  "i": [
+   "1.4.c",
+   "1.1.c"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Store, test and improve",
+  "Stocker, tester et améliorer",
+  "Speichern, testen und verbessern",
+  "Späicheren, testen a verbesseren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Scratch and sign in to your class account.",
+    "Ouvre Scratch et connecte-toi au compte de ta classe.",
+    "Öffne Scratch und melde dich mit deinem Klassenkonto an.",
+    "Maach Scratch op a mell dech mam Kont vun denger Klass un."
+   ],
+   "link": "Scratch",
+   "url": "https://scratch.mit.edu/"
+  },
+  [
+   "Add a variable to your prototype (a score, a counter or the user's name).",
+   "Ajoute une variable à ton prototype (un score, un compteur ou le prénom de l'utilisateur).",
+   "Füge deinem Prototyp eine Variable hinzu (Punkte, Zähler oder den Namen des Nutzers).",
+   "Setz eng Variabel an däi Prototyp (Punkten, en Zieler oder den Numm vum Benotzer)."
+  ],
+  [
+   "Swap with a partner: test each other's app, give two stars and a wish, then improve yours.",
+   "Échange avec un camarade : testez vos applis, donnez deux étoiles et un souhait, puis améliore la tienne.",
+   "Tauscht mit einem Partner: Testet eure Apps, gebt zwei Sterne und einen Wunsch und verbessert dann eure eigene.",
+   "Tauscht mat engem Partner: Test d'Appe vun deenen aneren, gitt zwee Stären an ee Wonsch, a verbessert dann är eege."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nStore data with a variable; test with a user; improve.",
+  "kq": "How does a variable store data? How do we test with a real user?",
+  "res": null,
+  "resT": "Lesson page\nScratch accounts\nTwo stars and a wish slips",
+  "teach": "Starter: typing warm-up.\n\nMain: model a counter variable. Pupils add a variable to their prototype. Paired user testing: the tester uses the app without help while the designer takes notes. Two stars and a wish; improve and retest.\n\nPlenary: what surprised you about your tester?",
+  "ud": "Worked counter example on the board; more able pupils use the answer from an ask block to personalise the app.",
+  "week": "12 (new lesson, December 2026)"
+ },
+ "u": "esafety",
+ "words": [
+  "variable",
+  "storage",
+  "test",
+  "feedback"
+ ]
+}

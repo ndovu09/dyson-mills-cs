@@ -1,0 +1,300 @@
+{
+ "act": [
+  {
+   "hot": null,
+   "intro": [
+    "Level up your gear skills! Use the same pattern as last lesson to build a second gear that will mesh with the first.",
+    "Améliore tes compétences ! Utilise le même motif que la dernière fois pour construire un deuxième engrenage qui s'emboîte avec le premier.",
+    "Verbessere deine Zahnrad-Fähigkeiten! Baue mit demselben Muster wie letztes Mal ein zweites Zahnrad, das in das erste greift.",
+    "Verbesser deng Zännrad-Fäegkeeten! Bau mat deem selwechte Muster wéi déi leschte Kéier en zweet Zännrad, dat an dat éischt gräift."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image.png",
+     "l": [
+      "Your blueprint: this is what you are making today.",
+      "Ton plan : voici ce que tu fabriques aujourd'hui.",
+      "Dein Bauplan: Das baust du heute.",
+      "Däi Bauplang: Dat baus du haut."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-1.png",
+     "l": [
+      "At the start of the lesson your workplane should look like this.",
+      "Au début de la leçon, ton plan de travail devrait ressembler à ceci.",
+      "Zu Beginn der Stunde sollte deine Arbeitsebene so aussehen.",
+      "Am Ufank vun der Stonn sollt deng Aarbechtsebene esou ausgesinn."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-2.png",
+     "l": [
+      "Put a cylinder in the bottom left corner: 80 mm × 80 mm and 6 mm high.",
+      "Place un cylindre en bas à gauche : 80 mm × 80 mm et 6 mm de haut.",
+      "Setze unten links einen Zylinder hin: 80 mm × 80 mm und 6 mm hoch.",
+      "Setz ënne lénks en Zylinder: 80 mm × 80 mm an 6 mm héich."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-3.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-4.png",
+     "l": [
+      "Add the first tooth on the edge and use Align to centre it.",
+      "Ajoute la première dent au bord et utilise Align pour la centrer.",
+      "Setze den ersten Zahn an den Rand und richte ihn mit Align mittig aus.",
+      "Setz den éischten Zant un de Rand a riicht en mat Align an der Mëtt aus."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-5.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-6.png",
+     "l": [
+      "Ctrl+D, move the copy to the opposite side, then check from the side that both teeth line up with the dotted line.",
+      "Ctrl+D, déplace la copie de l'autre côté, puis vérifie de côté que les deux dents sont alignées sur la ligne pointillée.",
+      "Strg+D, schiebe die Kopie auf die andere Seite und prüfe von der Seite, dass beide Zähne an der gestrichelten Linie liegen.",
+      "Ctrl+D, réck d'Kopie op déi aner Säit a kontrolléier vun der Säit, datt allen zwee Zänn op der gestréchelter Linn leien."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-7.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-8.png",
+     "l": [
+      "Select both teeth, press Ctrl+D and turn by 20 degrees. Keep pressing Ctrl+D until they go all the way round.",
+      "Sélectionne les deux dents, Ctrl+D et tourne de 20 degrés. Continue Ctrl+D jusqu'à faire tout le tour.",
+      "Wähle beide Zähne aus, Strg+D und um 20 Grad drehen. Drücke weiter Strg+D, bis es ganz herum geht.",
+      "Wiel allen zwee Zänn aus, Ctrl+D an ëm 20 Grad dréinen. Dréck weider op Ctrl+D, bis et ganz ronderëm geet."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-9.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-10.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-11.png",
+     "l": [
+      "Select all of it and merge it. It should now look like this.",
+      "Sélectionne tout et fusionne. Cela devrait maintenant ressembler à ceci.",
+      "Wähle alles aus und füge es zusammen. Jetzt sollte es so aussehen.",
+      "Wiel alles aus a fusionéier et. Elo sollt et esou ausgesinn."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-12.png",
+     "l": [
+      "Add your name near the edge as a hole set into the gear.",
+      "Ajoute ton prénom près du bord, comme un trou dans l'engrenage.",
+      "Füge deinen Namen nahe am Rand als Loch ins Zahnrad ein.",
+      "Setz däin Numm no beim Rand als Lach an d'Zännrad."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: the second gear",
+    "Étape par étape : le deuxième engrenage",
+    "Schritt für Schritt: das zweite Zahnrad",
+    "Schrëtt fir Schrëtt: dat zweet Zännrad"
+   ],
+   "type": "guide"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Anticlockwise",
+       "Dans le sens inverse",
+       "Gegen den Uhrzeigersinn",
+       "Géint d'Auer"
+      ],
+      [
+       "Clockwise",
+       "Dans le même sens",
+       "Im Uhrzeigersinn",
+       "Mat der Auer"
+      ]
+     ],
+     "pic": "⚙️",
+     "q": [
+      "Gear A turns clockwise. Which way does the gear it meshes with turn?",
+      "L'engrenage A tourne dans le sens des aiguilles d'une montre. Dans quel sens tourne celui qui est emboîté ?",
+      "Zahnrad A dreht sich im Uhrzeigersinn. In welche Richtung dreht sich das Zahnrad, das hineingreift?",
+      "Zännrad A dréint sech mat der Auer. A wéi eng Richtung dréint sech dat Zännrad, dat dran gräift?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "9",
+       "9",
+       "9",
+       "9"
+      ],
+      [
+       "20",
+       "20",
+       "20",
+       "20"
+      ]
+     ],
+     "pic": "🔁",
+     "q": [
+      "Each Ctrl+D turns the pair of teeth by 20°. How many presses go halfway round (180°)?",
+      "Chaque Ctrl+D tourne la paire de dents de 20°. Combien d'appuis pour faire un demi-tour (180°) ?",
+      "Jedes Strg+D dreht das Zahnpaar um 20°. Wie oft musst du drücken für eine halbe Drehung (180°)?",
+      "All Ctrl+D dréint d'Zännpaar ëm 20°. Wéi dacks muss de drécken fir eng hallef Dréiung (180°)?"
+     ]
+    }
+   ],
+   "title": [
+    "Gears together",
+    "Engrenages ensemble",
+    "Zahnräder zusammen",
+    "Zännrieder zesummen"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can reuse a pattern (an algorithm) to build a new part.",
+   "Je sais réutiliser un motif (un algorithme) pour construire une nouvelle pièce.",
+   "Ich kann ein Muster (einen Algorithmus) wiederverwenden, um ein neues Teil zu bauen.",
+   "Ech kann e Muster (en Algorithmus) nees benotzen, fir en neit Deel ze bauen."
+  ],
+  [
+   "I can explain why two meshing gears turn in opposite directions.",
+   "Je sais expliquer pourquoi deux engrenages emboîtés tournent en sens contraire.",
+   "Ich kann erklären, warum sich zwei ineinandergreifende Zahnräder gegenläufig drehen.",
+   "Ech kann erklären, firwat zwee Zännrieder, déi aneneen gräifen, sech an entgéintgesate Richtungen dréinen."
+  ],
+  [
+   "I can label my part with my name as a hole.",
+   "Je sais marquer ma pièce avec mon prénom en trou.",
+   "Ich kann mein Teil mit meinem Namen als Loch beschriften.",
+   "Ech kann mäin Deel mat mengem Numm als Lach beschrëften."
+  ]
+ ],
+ "goal": [
+  "To build a second gear that meshes with the first, using the same duplicate-and-repeat pattern.",
+  "Construire un deuxième engrenage qui s'emboîte avec le premier, avec le même motif dupliquer-répéter.",
+  "Ein zweites Zahnrad bauen, das in das erste greift, mit demselben Duplizieren-und-Wiederholen-Muster.",
+  "En zweet Zännrad bauen, dat an dat éischt gräift, mat deem selwechten Duplizéieren-a-Widderhuelen-Muster."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "When two gears mesh, their teeth push each other, so they turn in opposite directions. Hugo's clock uses this to pass movement from the key to the hand.",
+   "Quand deux engrenages s'emboîtent, leurs dents se poussent, alors ils tournent en sens contraire. L'horloge de Hugo s'en sert pour transmettre le mouvement de la clé à l'aiguille.",
+   "Wenn zwei Zahnräder ineinandergreifen, schieben sich ihre Zähne gegenseitig, deshalb drehen sie sich gegenläufig. Hugos Uhr nutzt das, um die Bewegung vom Schlüssel zum Zeiger zu übertragen.",
+   "Wann zwee Zännrieder aneneen gräifen, drécken hir Zänn sech géigesäiteg, dofir dréine se sech an entgéintgesate Richtungen. Dem Hugo seng Auer benotzt dat, fir d'Beweegung vum Schlëssel op den Zeiger ze bréngen."
+  ],
+  [
+   "Last lesson's steps are an algorithm: following the same steps again gives an identical gear, quickly and without mistakes.",
+   "Les étapes de la dernière leçon forment un algorithme : refaire les mêmes étapes donne un engrenage identique, vite et sans erreur.",
+   "Die Schritte der letzten Stunde sind ein Algorithmus: Wenn du sie wiederholst, entsteht schnell und fehlerfrei ein gleiches Zahnrad.",
+   "D'Schrëtt vun der leschter Stonn sinn en Algorithmus: Wann s du se widderhëls, entsteet séier an ouni Feeler en identescht Zännrad."
+  ]
+ ],
+ "n": "3.1.5",
+ "next": {
+  "t": [
+   "The automaton's key: tolerances",
+   "La clé de l'automate : les tolérances",
+   "Der Schlüssel des Automaten: Toleranzen",
+   "De Schlëssel vum Automat: Toleranzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-6-the-automatons-key/"
+ },
+ "prev": {
+  "t": [
+   "The magic of mechanisms: gears",
+   "La magie des mécanismes : les engrenages",
+   "Die Magie der Mechanik: Zahnräder",
+   "D'Magie vun der Mechanik: Zahnrieder"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-4-magic-of-mechanisms-gears/"
+ },
+ "share": [
+  "How did knowing the steps from last lesson help you today?",
+  "Comment le fait de connaître les étapes de la dernière leçon t'a-t-il aidé aujourd'hui ?",
+  "Wie hat dir das Wissen über die Schritte der letzten Stunde heute geholfen?",
+  "Wéi huet et dir haut gehollef, d'Schrëtt vun der leschter Stonn ze kennen?"
+ ],
+ "slug": "y4-3-1-5-master-of-gears-the-second-gear",
+ "std": {
+  "c": [
+   "E3-ALG-PS-01",
+   "E3-PRO-PD-04"
+  ],
+  "d": [
+   "AP4",
+   "CA2"
+  ],
+  "i": [
+   "1.5.d",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Master of gears: the second gear",
+  "Maître des engrenages : le deuxième engrenage",
+  "Meister der Zahnräder: das zweite Zahnrad",
+  "Meeschter vun den Zännrieder: dat zweet Zännrad"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Follow the guide to build your second gear: 80 mm × 80 mm and 6 mm high.",
+   "Suis le guide pour construire ton deuxième engrenage : 80 mm × 80 mm et 6 mm de haut.",
+   "Baue mit der Anleitung dein zweites Zahnrad: 80 mm × 80 mm und 6 mm hoch.",
+   "Bau mat der Uleedung däin zweet Zännrad: 80 mm × 80 mm an 6 mm héich."
+  ],
+  [
+   "Check both gears have your name, then save.",
+   "Vérifie que les deux engrenages portent ton prénom, puis enregistre.",
+   "Prüfe, dass beide Zahnräder deinen Namen tragen, und speichere dann.",
+   "Kontrolléier, datt allen zwee Zännrieder däin Numm hunn, a späicher dann."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.b (Innovative Designer) - Designing with constraints (creating uniform gear teeth).\n\nCSTA: 1B-AP-15 (Algorithms & Programming) - Using algorithmic thinking via the Duplicate & Repeat function to execute a pattern.\n\nUK NC: D&T (Technical Knowledge) - Understanding and designing mechanical systems (gears).",
+  "kq": "Stretch Question 1: The computer algorithm copied your exact rotation to make the gear teeth. If we wanted fewer teeth on our gear, how would we need to change the angle of our very first rotation?\n\nStretch Question 2: Why must the hole in the centre of our gear be perfectly aligned in the middle? What would happen to the automaton's movement if the hole was even 2mm off-centre?",
+  "res": null,
+  "resT": "Physical Prop (Highly Recommended): A physical gear, a wind-up clockwork toy, or an old mechanical clock to pass around so students can physically see how gear teeth mesh together.",
+  "teach": "Week 4: The Magic of Mechanisms\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): Duplicate and Repeat. Discuss Hugo's notebook and how gears work. The teacher demonstrates the Duplicate & Repeat tool (Ctrl+D / Cmd+D) combined with rotation. Task (Final Project Part 2): Students design a functional Gear with evenly spaced teeth and a perfectly centered hole cut out of the middle.\n\nPlenary (10 mins): Spotlight on Algorithmic Design. The teacher highlights a student who mastered the Duplicate & Repeat tool, showing the class how the computer remembers the pattern to create perfectly spaced gear teeth.",
+  "ud": "Support: The Ctrl+D (Duplicate & Repeat) function requires holding keys and dragging simultaneously, which is a high cognitive load. The TA should run a mini-clinic on this. To simplify the task, have them make a simple 4-tooth gear (creating a cross shape) rather than a complex 12-tooth gear.\n\nStretch: Introduce these students to a Compound Gear (a small gear stacked precisely on top of a larger gear). They must group both gears and ensure the centre hole cuts cleanly through both layers.",
+  "week": "4 (the second gear, from the original Term 3.5 page)"
+ },
+ "u": "hugo",
+ "words": [
+  "gear",
+  "duplicate",
+  "angle"
+ ]
+}

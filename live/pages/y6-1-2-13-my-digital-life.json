@@ -1,0 +1,200 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "📼",
+     "id": "b",
+     "l": [
+      "Before",
+      "Avant",
+      "Vorher",
+      "Virdrun"
+     ]
+    },
+    {
+     "e": "📱",
+     "id": "a",
+     "l": [
+      "After",
+      "Après",
+      "Nachher",
+      "Duerno"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "b",
+     "e": "🗺️",
+     "l": [
+      "Finding the way with a paper map",
+      "Trouver son chemin avec une carte papier",
+      "Den Weg mit einer Papierkarte finden",
+      "De Wee mat enger Pabeierkaart fannen"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "📞",
+     "l": [
+      "Calling friends from the house phone",
+      "Appeler ses amis depuis le téléphone fixe",
+      "Freunde vom Festnetz aus anrufen",
+      "Frënn vum Festnetz aus uruffen"
+     ]
+    },
+    {
+     "bin": "a",
+     "e": "🧭",
+     "l": [
+      "Live maps and directions in your pocket",
+      "Des cartes en direct dans la poche",
+      "Live-Karten und Navigation in der Tasche",
+      "Live-Kaarten an Navigatioun an der Täsch"
+     ]
+    },
+    {
+     "bin": "a",
+     "e": "📹",
+     "l": [
+      "Video calling family abroad for free",
+      "Appeler sa famille à l'étranger en vidéo gratuitement",
+      "Kostenlose Videoanrufe mit Familie im Ausland",
+      "Gratis Videoappeller mat der Famill am Ausland"
+     ]
+    }
+   ],
+   "title": [
+    "Before or after the smartphone?",
+    "Avant ou après le smartphone ?",
+    "Vor oder nach dem Smartphone?",
+    "Virun oder nom Smartphone?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can describe how technology has changed daily life.",
+   "Je sais décrire comment la technologie a changé la vie quotidienne.",
+   "Ich kann beschreiben, wie Technik den Alltag verändert hat.",
+   "Ech kann beschreiwen, wéi Technik den Alldag geännert huet."
+  ],
+  [
+   "I can name benefits and challenges of being online.",
+   "Je sais nommer les avantages et les difficultés d'être en ligne.",
+   "Ich kann Vorteile und Herausforderungen des Online-Seins nennen.",
+   "Ech kann Virdeeler an Erausfuerderunge vum Online-Sinn nennen."
+  ],
+  [
+   "I can reflect on my own digital life.",
+   "Je sais réfléchir à ma propre vie numérique.",
+   "Ich kann über mein eigenes digitales Leben nachdenken.",
+   "Ech kann iwwer mäi digitaalt Liewen nodenken."
+  ]
+ ],
+ "goal": [
+  "To compare how people live and work before and after new computing technology.",
+  "Comparer la vie et le travail avant et après une nouvelle technologie informatique.",
+  "Vergleichen, wie Menschen vor und nach neuer Computertechnik leben und arbeiten.",
+  "Vergläichen, wéi d'Leit virun an no neier Computertechnik liewen a schaffen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Technology changes how we learn, play, shop and talk. Every change brings benefits and challenges.",
+   "La technologie change notre façon d'apprendre, de jouer, d'acheter et de parler. Chaque changement apporte des avantages et des difficultés.",
+   "Technik verändert, wie wir lernen, spielen, einkaufen und reden. Jede Veränderung bringt Vorteile und Herausforderungen.",
+   "Technik ännert, wéi mir léieren, spillen, akafen a schwätzen. All Ännerung bréngt Virdeeler an Erausfuerderungen."
+  ]
+ ],
+ "n": "1.2.13",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Digital life, computational thinking and the micro:bit",
+   "Évaluation de fin d'unité: Vie numérique, pensée informatique et micro:bit",
+   "Abschlusstest der Einheit: Digitales Leben, informatisches Denken und der micro:bit",
+   "Evaluatioun um Enn vun der Eenheet: Digitaalt Liewen, informatescht Denken an de micro:bit"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-digital-life-and-the-microbit-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "My USB gadget project",
+   "Mon projet de gadget USB",
+   "Mein USB-Gadget-Projekt",
+   "Mäi USB-Gadget-Projet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-12-my-usb-gadget-project/"
+ },
+ "share": [
+  "What is one way technology has made life better, and one way it has made it harder?",
+  "Cite une façon dont la technologie a amélioré la vie, et une façon dont elle l'a rendue plus difficile.",
+  "Nenne einen Weg, wie Technik das Leben besser gemacht hat, und einen, wie sie es schwerer gemacht hat.",
+  "Nenn ee Wee, wéi Technik d'Liewe besser gemaach huet, an een, wéi se et méi schwéier gemaach huet."
+ ],
+ "slug": "y6-1-2-13-my-digital-life",
+ "std": {
+  "c": [
+   "E5-SYS-IM-15",
+   "E4-SOC-ET-17"
+  ],
+  "d": [
+   "DL1",
+   "DL4"
+  ],
+  "i": [
+   "1.2.a",
+   "1.7.a"
+  ],
+  "n": [
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "My digital life",
+  "Ma vie numérique",
+  "Mein digitales Leben",
+  "Mäin digitaalt Liewen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Read the essay “A Challenge”, then work through the “My Digital life…” page in your area of the Class Notebook.",
+   "Lis l'essai « A Challenge », puis complète la page « My Digital life… » dans ton espace du bloc-notes.",
+   "Lies den Aufsatz „A Challenge“ und bearbeite dann die Seite „My Digital life…“ in deinem Bereich des Kursnotizbuchs.",
+   "Lies den Essay „A Challenge“ a maach dann d'Säit „My Digital life…“ an dengem Beräich vum Klassennotizbuch."
+  ]
+ ],
+ "tn": {
+  "goal": "1A-IC-16 - \nCompare how people live and work before and after the implementation or adoption of new computing technology.",
+  "kq": "",
+  "res": null,
+  "resT": "OneNote.\nICT room",
+  "teach": "Starter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nMain:\n\nAsk the children to read through the essay ‘A Challenge’:\n\nThey then need to work through the ‘My Digital life..’ page – this is in their own area where they can edit it and also in the ‘content library’ where they can see it but not edit it. Teachers may choose to make this a verbal discussion or a written exercise at their own discretion. Either way the children need to reflect on the similarities and differences between the experience in ‘A challenge’ and their own lives. Use the questions on the sheet to stimulate either written answers or discussion.\n\nPlenary:\n\nWhat have we thought about today? What issues or areas for discussion have come up?\n\nAllow children time to explore their issues and feelings.",
+  "ud": "HA should work more independently and support LA.\n\nTeachers focus should be primarily on LA with HA and MA expected to use the OneNote documents to guide their learning.",
+  "week": "1"
+ },
+ "u": "microbit",
+ "words": [
+  "internet",
+  "screentime"
+ ]
+}

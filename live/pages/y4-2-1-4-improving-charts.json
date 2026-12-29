@@ -1,0 +1,257 @@
+{
+ "act": [
+  {
+   "id": "NXZsZYaRIvY",
+   "title": [
+    "Personalising our graphs in Excel",
+    "Personnaliser nos graphiques dans Excel",
+    "Unsere Diagramme in Excel gestalten",
+    "Eis Diagrammer an Excel gestalten"
+   ],
+   "type": "video"
+  },
+  {
+   "items": [
+    [
+     "A clear title",
+     "Un titre clair",
+     "Ein klarer Titel",
+     "En däitlechen Titel"
+    ],
+    [
+     "Axis labels with units",
+     "Des étiquettes d'axes avec les unités",
+     "Achsenbeschriftungen mit Einheiten",
+     "Achsebeschrëftunge mat Eenheeten"
+    ],
+    [
+     "Data labels on the bars",
+     "Des valeurs sur les barres",
+     "Datenbeschriftungen auf den Balken",
+     "Datebeschrëftungen op de Balken"
+    ],
+    [
+     "Colours that are easy to tell apart",
+     "Des couleurs faciles à distinguer",
+     "Farben, die man gut unterscheiden kann",
+     "Faarwen, déi een einfach ënnerscheede kann"
+    ],
+    [
+     "The source of the data",
+     "La source des données",
+     "Die Quelle der Daten",
+     "D'Quell vun den Donnéeën"
+    ]
+   ],
+   "title": [
+    "Chart checklist",
+    "Liste pour les graphiques",
+    "Diagramm-Checkliste",
+    "Grafik-Checklëscht"
+   ],
+   "type": "check"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Nobody knows what it shows",
+       "Personne ne sait ce qu'il montre",
+       "Niemand weiß, was es zeigt",
+       "Keen weess, wat se weist"
+      ],
+      [
+       "Nothing",
+       "Rien",
+       "Nichts",
+       "Näischt"
+      ]
+     ],
+     "pic": "📊",
+     "q": [
+      "A chart has no title and no labels. What's the problem?",
+      "Un graphique n'a ni titre ni étiquettes. Quel est le problème ?",
+      "Ein Diagramm hat keinen Titel und keine Beschriftungen. Was ist das Problem?",
+      "Eng Grafik huet keen Titel a keng Beschrëftungen. Wat ass de Problem?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "misleading",
+       "trompeur",
+       "irreführend",
+       "irféierend"
+      ],
+      [
+       "perfect",
+       "parfait",
+       "perfekt",
+       "perfekt"
+      ]
+     ],
+     "pic": "📏",
+     "q": [
+      "The bars start at 900 instead of 0, so a small difference looks huge. This chart is…",
+      "Les barres commencent à 900 au lieu de 0 : une petite différence semble énorme. Ce graphique est…",
+      "Die Balken beginnen bei 900 statt 0, so wirkt ein kleiner Unterschied riesig. Dieses Diagramm ist…",
+      "D'Balke fänke bei 900 amplaz 0 un, sou gesäit e klengen Ënnerscheed rieseg aus. Dës Grafik ass…"
+     ]
+    }
+   ],
+   "title": [
+    "Spot the problem",
+    "Repère le problème",
+    "Finde das Problem",
+    "Fann de Problem"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add a title, labels and data labels.",
+   "Je sais ajouter un titre, des étiquettes et des valeurs.",
+   "Ich kann Titel, Beschriftungen und Datenbeschriftungen hinzufügen.",
+   "Ech kann Titel, Beschrëftungen an Datebeschrëftungen derbäisetzen."
+  ],
+  [
+   "I can use Ctrl to select only some data.",
+   "Je sais utiliser Ctrl pour ne sélectionner qu'une partie des données.",
+   "Ich kann mit Strg nur bestimmte Daten auswählen.",
+   "Ech kann mat Ctrl nëmme bestëmmten Donnéeën auswielen."
+  ],
+  [
+   "I can spot a misleading chart.",
+   "Je sais repérer un graphique trompeur.",
+   "Ich kann ein irreführendes Diagramm erkennen.",
+   "Ech kann eng irféierend Grafik erkennen."
+  ]
+ ],
+ "goal": [
+  "To improve a chart for its audience and fix chart errors.",
+  "Améliorer un graphique pour son public et corriger ses erreurs.",
+  "Ein Diagramm für seine Zielgruppe verbessern und Fehler beheben.",
+  "Eng Grafik fir hire Publikum verbesseren a Feeler verbesseren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Hold Ctrl and click to select data that isn't next to each other, like the country names and only the population column.",
+   "Maintiens Ctrl et clique pour sélectionner des données éloignées, comme les noms des pays et seulement la population.",
+   "Halte Strg gedrückt und klicke, um Daten auszuwählen, die nicht nebeneinander liegen, z. B. Ländernamen und nur die Bevölkerung.",
+   "Hal Ctrl gedréckt a klick, fir Donnéeën auszewielen, déi net niewentenee leien, z. B. d'Nimm vun de Länner an nëmmen d'Bevëlkerung."
+  ],
+  [
+   "Think about your audience: bigger labels and clear colours help younger readers.",
+   "Pense à ton public : des étiquettes plus grandes et des couleurs claires aident les plus jeunes.",
+   "Denk an deine Zielgruppe: Größere Beschriftungen und klare Farben helfen jüngeren Lesern.",
+   "Denk un däi Publikum: Méi grouss Beschrëftungen a kloer Faarwen hëllefe méi jonke Lieser."
+  ]
+ ],
+ "n": "2.1.4",
+ "next": {
+  "t": [
+   "Making maps from data",
+   "Créer des cartes à partir de données",
+   "Karten aus Daten erstellen",
+   "Kaarten aus Donnéeë maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-5-making-maps-from-data/"
+ },
+ "prev": {
+  "t": [
+   "Making charts",
+   "Créer des graphiques",
+   "Diagramme erstellen",
+   "Grafike maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-3-making-charts/"
+ },
+ "share": [
+  "If this chart were on a poster for younger children, what would you change?",
+  "Si ce graphique était sur une affiche pour des plus jeunes, que changerais-tu ?",
+  "Wenn dieses Diagramm auf einem Plakat für jüngere Kinder wäre, was würdest du ändern?",
+  "Wann dës Grafik op engem Plakat fir méi jonk Kanner wier, wat géifs du änneren?"
+ ],
+ "slug": "y4-2-1-4-improving-charts",
+ "std": {
+  "c": [
+   "E3-DAT-DC-09",
+   "E3-DAT-DI-10"
+  ],
+  "d": [
+   "DA4",
+   "CA3",
+   "CA6"
+  ],
+  "i": [
+   "1.6.d",
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Improving charts",
+  "Améliorer des graphiques",
+  "Diagramme verbessern",
+  "Grafike verbesseren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Add data labels, change colours and use Ctrl to chart only some columns.",
+   "Ajoute des valeurs, change les couleurs et utilise Ctrl pour ne représenter que certaines colonnes.",
+   "Füge Datenbeschriftungen hinzu, ändere Farben und stelle mit Strg nur einige Spalten dar.",
+   "Setz Datebeschrëftungen derbäi, änner d'Faarwen a weis mat Ctrl nëmmen e puer Kolonnen."
+  ],
+  [
+   "Swap with a partner and use the checklist.",
+   "Échange avec un camarade et utilise la liste.",
+   "Tausche mit einem Partner und benutze die Checkliste.",
+   "Tausch mat engem Partner a benotz d'Checklëscht."
+  ],
+  [
+   "Save your spreadsheet in OneDrive.",
+   "Enregistre ton tableur dans OneDrive.",
+   "Speichere deine Tabelle in OneDrive.",
+   "Späicher deng Tabell op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA (Lev 1B)1B-AP-15: Test and debug (identify and fix errors) a program or algorithm [in this case, the spreadsheet formula/graph setup] to ensure it runs as intended.\n\nISTE1.6.d (Creative Communicator): Publish or present content that customizes the message and medium for their intended audiences.\n\nUK Nat. Cur.\"Select, use and combine a variety of software... to design and create a range of programs, systems and content.\"",
+  "kq": " Audience Design: \"If we were putting this graph on a poster for younger children, what changes would we make to the labels or colours?\" (Addresses ISTE 1.6.d—customizing message for audience ).\n Clarity: \"Does adding more colors make the graph easier to read or more confusing?\"\n Inquiry: \"What happens to our graph if we select only the top 5 countries? Does that tell a different story?\" (Focuses on filtering data to support a specific claim—CSTA 1B-DA-06 ).",
+  "res": null,
+  "resT": "Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook.",
+  "teach": "Learning to modify the graphs\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nAs in the previous lessons judge sessions may be ahead or behind depending on the speed of your class. However, once they have finished creating their graphs they should use the OneNote and video instructions to look at how to personalise their graphs.\n\nAudience Focus: Frame the lesson around readability. \"If you print this in black and white, will the colors still make sense?\" \"Is the font too small for a poster?\"\n\nAdvanced Skill: Introduce filtering/sorting (e.g., \"Show me only countries with populations over 1 million\"). This aligns with 1B-DA-06 (Organizing data).\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "4"
+ },
+ "u": "sheets",
+ "words": [
+  "chart",
+  "test",
+  "evaluate"
+ ]
+}

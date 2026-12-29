@@ -1,0 +1,265 @@
+{
+ "cans": [
+  [
+   "I can use blocks to move a sprite in ScratchJr.",
+   "Je sais utiliser des blocs pour déplacer un lutin dans ScratchJr.",
+   "Ich kann Blöcke nutzen, um eine Figur in ScratchJr zu bewegen.",
+   "Ech kann Bléck benotzen, fir eng Figur am ScratchJr ze beweegen."
+  ],
+  [
+   "I can use start and end blocks.",
+   "Je sais utiliser les blocs de début et de fin.",
+   "Ich kann Start- und Endblöcke verwenden.",
+   "Ech kann Start- an Ennbléck benotzen."
+  ],
+  [
+   "I can change a value to change what happens.",
+   "Je sais modifier une valeur pour changer ce qui se passe.",
+   "Ich kann einen Wert ändern, um zu ändern, was passiert.",
+   "Ech kann e Wäert änneren, fir z'änneren, wat geschitt."
+  ],
+  [
+   "I can design, build and test an animation.",
+   "Je sais concevoir, créer et tester une animation.",
+   "Ich kann eine Animation planen, bauen und testen.",
+   "Ech kann eng Animatioun plangen, bauen an testen."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "How music makes us feel",
+   "Ce que la musique nous fait ressentir",
+   "Wie Musik uns fühlen lässt",
+   "Wéi Musek eis spiere léisst"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-1-how-music-makes-us-feel/"
+ },
+ "prev": {
+  "t": [
+   "Building and testing the space race",
+   "Réaliser et tester la course spatiale",
+   "Das Weltraumrennen bauen und testen",
+   "D'Weltraumrennen bauen an testen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-6-building-and-testing-the-space-race/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A character we program",
+     "Un personnage que l'on programme",
+     "Eine Figur, die wir programmieren",
+     "Eng Figur, déi mir programméieren"
+    ],
+    [
+     "A drink",
+     "Une boisson",
+     "Ein Getränk",
+     "E Gedrénks"
+    ],
+    [
+     "A background",
+     "Un fond",
+     "Ein Hintergrund",
+     "En Hannergrond"
+    ]
+   ],
+   "pic": "🐱",
+   "q": [
+    "What is a sprite?",
+    "Qu'est-ce qu'un lutin (sprite) ?",
+    "Was ist eine Figur (Sprite)?",
+    "Wat ass eng Figur (Sprite)?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The green flag start block",
+     "Le bloc de départ drapeau vert",
+     "Der Startblock mit der grünen Flagge",
+     "De Startblock mam gréngen Fändel"
+    ],
+    [
+     "The red end block",
+     "Le bloc de fin rouge",
+     "Der rote Endblock",
+     "De roude Ennblock"
+    ],
+    [
+     "The pink sound block",
+     "Le bloc de son rose",
+     "Der rosa Tonblock",
+     "De rosa Toun-Block"
+    ]
+   ],
+   "pic": "🟩",
+   "q": [
+    "Which block starts a program when you tap the green flag?",
+    "Quel bloc lance le programme quand on touche le drapeau vert ?",
+    "Welcher Block startet ein Programm, wenn man die grüne Flagge antippt?",
+    "Wéi e Block start e Programm, wann een de gréngen Fändel ubitzt?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The sprite moves further",
+     "Le lutin va plus loin",
+     "Die Figur bewegt sich weiter",
+     "D'Figur beweegt sech méi wäit"
+    ],
+    [
+     "The sprite moves less",
+     "Le lutin va moins loin",
+     "Die Figur bewegt sich weniger",
+     "D'Figur beweegt sech manner"
+    ],
+    [
+     "Nothing changes",
+     "Rien ne change",
+     "Nichts ändert sich",
+     "Näischt ännert sech"
+    ]
+   ],
+   "pic": "🔢",
+   "q": [
+    "A move block has the number 2. You change it to 5. What happens?",
+    "Un bloc de déplacement indique 2. Tu le changes en 5. Que se passe-t-il ?",
+    "Ein Bewegungsblock zeigt 2. Du änderst es auf 5. Was passiert?",
+    "E Beweegungsblock weist 2. Du ännerst et op 5. Wat geschitt?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "At the end of the program",
+     "À la fin du programme",
+     "Ans Ende des Programms",
+     "Un d'Enn vum Programm"
+    ],
+    [
+     "At the start",
+     "Au début",
+     "An den Anfang",
+     "Un den Ufank"
+    ],
+    [
+     "In the background",
+     "Dans le fond",
+     "In den Hintergrund",
+     "An den Hannergrond"
+    ]
+   ],
+   "pic": "🏁",
+   "q": [
+    "Where does the end block go?",
+    "Où va le bloc de fin ?",
+    "Wohin kommt der Endblock?",
+    "Wou kënnt den Ennblock hin?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Test, change a value and test again",
+     "Tester, changer une valeur et tester à nouveau",
+     "Testen, einen Wert ändern und neu testen",
+     "Testen, e Wäert änneren an nach eng Kéier testen"
+    ],
+    [
+     "Give up",
+     "Abandonner",
+     "Aufgeben",
+     "Opginn"
+    ],
+    [
+     "Delete the rocket",
+     "Supprimer la fusée",
+     "Die Rakete löschen",
+     "D'Rakéit läschen"
+    ]
+   ],
+   "pic": "🚀",
+   "q": [
+    "Your rocket does not reach the moon. What do you do?",
+    "Ta fusée n'atteint pas la Lune. Que fais-tu ?",
+    "Deine Rakete erreicht den Mond nicht. Was tust du?",
+    "Deng Rakéit kënnt net bis bei de Mound. Wat méchs du?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So we know what blocks we need",
+     "Pour savoir de quels blocs on a besoin",
+     "Damit wir wissen, welche Blöcke wir brauchen",
+     "Fir ze wëssen, wéi eng Bléck mir brauchen"
+    ],
+    [
+     "To waste time",
+     "Pour perdre du temps",
+     "Um Zeit zu verschwenden",
+     "Fir Zäit ze verléieren"
+    ],
+    [
+     "Because the tablet says so",
+     "Parce que la tablette le dit",
+     "Weil das Tablet es sagt",
+     "Well den Tablet et seet"
+    ]
+   ],
+   "pic": "📝",
+   "q": [
+    "Why do we design an animation before we build it?",
+    "Pourquoi concevoir une animation avant de la créer ?",
+    "Warum planen wir eine Animation, bevor wir sie bauen?",
+    "Firwat plange mir eng Animatioun, ier mir se bauen?"
+   ]
+  }
+ ],
+ "slug": "yr2-term-2-2-programming-animations-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E1-ALG-PS-01",
+   "E1-PRO-PD-04",
+   "E1-PRO-RD-06",
+   "E1-PRO-TR-07",
+   "E1-PRO-VD-05"
+  ],
+  "d": [
+   "1-AP1",
+   "1-AP2",
+   "1-AP3",
+   "1-AP4",
+   "1-CA1"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.4.a",
+   "1.4.c",
+   "1.5.c",
+   "1.5.d",
+   "1.6.a",
+   "1.6.b",
+   "1.6.d"
+  ],
+  "n": [
+   "KS1.1",
+   "KS1.2",
+   "KS1.3",
+   "KS1.4"
+  ]
+ },
+ "u": "anim"
+}

@@ -1,0 +1,294 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "It found a pattern that looked like its lion pictures",
+       "Elle a trouvé un motif qui ressemblait à ses images de lion",
+       "Sie hat ein Muster gefunden, das wie ihre Löwenbilder aussah",
+       "Si huet e Muster fonnt, dat wéi hir Léiwebiller ausgesinn huet"
+      ],
+      [
+       "It wanted to trick you",
+       "Elle voulait te piéger",
+       "Sie wollte dich reinlegen",
+       "Si wollt dech an d'Fal lackelen"
+      ]
+     ],
+     "pic": "✏️",
+     "q": [
+      "You drew a cat but the AI says “lion!”. Why?",
+      "Tu as dessiné un chat mais l'IA dit « lion ! ». Pourquoi ?",
+      "Du hast eine Katze gemalt, aber die KI sagt „Löwe!“. Warum?",
+      "Du hues eng Kaz gemoolt, mee d'KI seet „Léiw!“. Firwat?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Check with a grown-up or a book",
+       "Vérifier avec un adulte ou dans un livre",
+       "Bei einem Erwachsenen oder in einem Buch nachprüfen",
+       "Bei engem Erwuessenen oder an engem Buch nokucken"
+      ],
+      [
+       "Believe it: computers are always right",
+       "Le croire : les ordinateurs ont toujours raison",
+       "Es glauben: Computer haben immer recht",
+       "Et gleewen: Computeren hunn ëmmer Recht"
+      ]
+     ],
+     "pic": "🗣️",
+     "q": [
+      "A voice assistant tells you something surprising. What should you do?",
+      "Un assistant vocal te dit quelque chose de surprenant. Que fais-tu ?",
+      "Ein Sprachassistent sagt dir etwas Überraschendes. Was tust du?",
+      "E Sproochassistent seet dir eppes Iwwerraschendes. Wat méchs du?"
+     ]
+    }
+   ],
+   "title": [
+    "When AI gets it wrong",
+    "Quand l'IA se trompe",
+    "Wenn KI sich irrt",
+    "Wann KI sech iert"
+   ],
+   "type": "quiz"
+  },
+  {
+   "bins": [
+    {
+     "e": "📱",
+     "id": "t",
+     "l": [
+      "Good time for technology",
+      "Bon moment pour la technologie",
+      "Gute Zeit für Technik",
+      "Gudde Moment fir Technik"
+     ]
+    },
+    {
+     "e": "🌳",
+     "id": "o",
+     "l": [
+      "Better without",
+      "Mieux sans",
+      "Besser ohne",
+      "Besser ouni"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "t",
+     "e": "👵",
+     "l": [
+      "Video call to Grandma in another country",
+      "Appel vidéo à Mamie dans un autre pays",
+      "Videoanruf mit Oma in einem anderen Land",
+      "Videoappell mat der Bomi an engem anere Land"
+     ]
+    },
+    {
+     "bin": "t",
+     "e": "🚌",
+     "l": [
+      "Checking when the next bus comes",
+      "Vérifier quand arrive le prochain bus",
+      "Nachschauen, wann der nächste Bus kommt",
+      "Nokucken, wéini den nächste Bus kënnt"
+     ]
+    },
+    {
+     "bin": "t",
+     "e": "🎶",
+     "l": [
+      "Making music in class",
+      "Faire de la musique en classe",
+      "In der Klasse Musik machen",
+      "An der Klass Musek maachen"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🍝",
+     "l": [
+      "Eating dinner with your family",
+      "Dîner en famille",
+      "Mit der Familie zu Abend essen",
+      "Mat der Famill z'Owes iessen"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🛏️",
+     "l": [
+      "Bedtime",
+      "L'heure du coucher",
+      "Schlafenszeit",
+      "Schlofenszäit"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "⚽",
+     "l": [
+      "Playing tag in the park",
+      "Jouer à chat au parc",
+      "Fangen spielen im Park",
+      "Fänkes spillen am Park"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🤗",
+     "l": [
+      "A friend is sad and needs you",
+      "Un ami est triste et a besoin de toi",
+      "Ein Freund ist traurig und braucht dich",
+      "E Frënd ass traureg a brauch dech"
+     ]
+    }
+   ],
+   "title": [
+    "Technology time or better without?",
+    "Moment pour la technologie ou mieux sans ?",
+    "Technikzeit oder besser ohne?",
+    "Techniksmoment oder besser ouni?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "can": [
+  [
+   "I can explain that AI can be wrong even when it sounds sure.",
+   "Je sais expliquer que l'IA peut se tromper même quand elle a l'air sûre.",
+   "Ich kann erklären, dass KI sich irren kann, auch wenn sie sicher klingt.",
+   "Ech kann erklären, datt KI sech ka iren, och wa se sécher kléngt."
+  ],
+  [
+   "I know to check with a grown-up or a book.",
+   "Je sais vérifier auprès d'un adulte ou dans un livre.",
+   "Ich weiß, dass ich bei einem Erwachsenen oder in einem Buch nachprüfe.",
+   "Ech weess, datt ech bei engem Erwuessenen oder an engem Buch nokucken."
+  ],
+  [
+   "I can say when it is better not to use technology.",
+   "Je sais dire quand il vaut mieux ne pas utiliser la technologie.",
+   "Ich kann sagen, wann es besser ist, keine Technik zu nutzen.",
+   "Ech ka soen, wéini et besser ass, keng Technik ze benotzen."
+  ]
+ ],
+ "goal": [
+  "To understand that AI can give wrong answers, and to recognise when and when not to use technology.",
+  "Comprendre que l'IA peut donner de mauvaises réponses, et savoir quand utiliser ou non la technologie.",
+  "Verstehen, dass KI falsche Antworten geben kann, und erkennen, wann man Technik nutzt und wann nicht.",
+  "Verstoen, datt KI falsch Äntwerte ka ginn, an erkennen, wéini een Technik benotzt a wéini net."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "AI can make mistakes: it can mishear you, guess the wrong drawing or translate a word badly, even when it sounds very sure. Always check important things with a grown-up or another source.",
+   "L'IA peut se tromper : elle peut mal t'entendre, deviner le mauvais dessin ou mal traduire un mot, même quand elle a l'air très sûre. Vérifie toujours les choses importantes avec un adulte ou une autre source.",
+   "KI kann Fehler machen: Sie kann dich falsch verstehen, die falsche Zeichnung raten oder ein Wort schlecht übersetzen, auch wenn sie sehr sicher klingt. Prüfe wichtige Dinge immer bei einem Erwachsenen oder einer anderen Quelle.",
+   "KI ka Feeler maachen: Si ka dech falsch héieren, déi falsch Zeechnung roden oder e Wuert schlecht iwwersetzen, och wa se ganz sécher kléngt. Kontrolléier wichteg Saachen ëmmer bei engem Erwuessenen oder enger anerer Quell."
+  ],
+  [
+   "Technology is great for some jobs, like a video call to family far away. Other times are better without it: family meals, playing outside, bedtime, or when a friend needs a hug.",
+   "La technologie est super pour certaines choses, comme un appel vidéo avec la famille au loin. D'autres moments sont mieux sans : les repas en famille, jouer dehors, l'heure du coucher, ou quand un ami a besoin d'un câlin.",
+   "Technik ist toll für manche Dinge, zum Beispiel einen Videoanruf mit Familie weit weg. Andere Momente sind ohne besser: Familienessen, draußen spielen, Schlafenszeit oder wenn ein Freund eine Umarmung braucht.",
+   "Technik ass super fir verschidde Saachen, zum Beispill en Videoappell mat der Famill, déi wäit ewech ass. Aner Momenter si besser ouni: Familljeniessen, dobausse spillen, Schlofenszäit oder wann e Frënd e Knuddel brauch."
+  ]
+ ],
+ "n": "3.3.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Clever machines? Exploring AI",
+   "Évaluation de fin d'unité: Des machines intelligentes ? Découvrir l'IA",
+   "Abschlusstest der Einheit: Schlaue Maschinen? KI entdecken",
+   "Evaluatioun um Enn vun der Eenheet: Schlau Maschinnen? KI entdecken"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-clever-machines-exploring-ai-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Will it guess right?",
+   "Va-t-il deviner juste ?",
+   "Rät er richtig?",
+   "Rifft en richteg?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-5-will-it-guess-right/"
+ },
+ "share": [
+  "When will you choose to switch technology off this week?",
+  "Quand choisiras-tu d'éteindre la technologie cette semaine ?",
+  "Wann wirst du diese Woche die Technik ausschalten?",
+  "Wéini wäerts du dës Woch d'Technik ausschalten?"
+ ],
+ "slug": "yr2-term-3-3-6-ai-can-be-wrong",
+ "std": {
+  "c": [
+   "E1-SYS-IM-13",
+   "E1-SOC-HU-15"
+  ],
+  "d": [
+   "1-AI6",
+   "1-DL2"
+  ],
+  "i": [
+   "1.2.c",
+   "1.3.b"
+  ],
+  "n": [
+   "KS1.6"
+  ]
+ },
+ "t": [
+  "AI can be wrong, and when to switch off",
+  "L'IA peut se tromper, et quand éteindre",
+  "KI kann sich irren, und wann man ausschaltet",
+  "KI ka sech iren, a wéini een ausschalt"
+ ],
+ "task": [
+  {
+   "l": [
+    "Play Quick, Draw! together on the board.",
+    "Jouez ensemble à Quick, Draw! au tableau.",
+    "Spielt zusammen Quick, Draw! an der Tafel.",
+    "Spillt zesummen Quick, Draw! um Tableau."
+   ],
+   "link": "Quick, Draw!",
+   "url": "https://quickdraw.withgoogle.com/"
+  },
+  [
+   "Count: how many drawings did the AI guess right? When it was wrong, why do you think it guessed that?",
+   "Compte : combien de dessins l'IA a-t-elle devinés ? Quand elle s'est trompée, pourquoi a-t-elle deviné ça, à ton avis ?",
+   "Zählt: Wie viele Zeichnungen hat die KI richtig erraten? Warum hat sie sich wohl geirrt?",
+   "Zielt: Wéi vill Zeechnungen huet d'KI richteg geroden? Firwat huet se sech wuel geiert?"
+  ],
+  [
+   "Make a class poster in Seesaw: “Tech time” and “No-tech time”.",
+   "Faites une affiche de classe dans Seesaw : « Moment tech » et « Moment sans tech ».",
+   "Macht in Seesaw ein Klassenplakat: „Technikzeit“ und „Zeit ohne Technik“.",
+   "Maacht am Seesaw e Klasseplakat: „Techniksmoment“ a „Moment ouni Technik“."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026; NOT part of Louise Firth's planning. Draft KS1 1-AI6 (AI may be incorrect or misleading) and 1-DL2 (when and when not to use digital technology).",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: Quick, Draw! on the board (teacher or children take turns drawing; no login, and note drawings may be kept by Google, so no names or personal details). Count right and wrong guesses; discuss why it guessed wrong.\n\nMain: 'When AI gets it wrong' quiz – check with a grown-up or a book. Then 'Tech time or better without?' sort and a class Seesaw poster.\n\nPlenary: when will you choose to switch off this week?",
+  "ud": "Picture prompts for the poster; more able children give a reason for each choice.",
+  "week": "Lesson 6 (new, December 2026)"
+ },
+ "u": "ai",
+ "words": [
+  "ai",
+  "technology"
+ ]
+}

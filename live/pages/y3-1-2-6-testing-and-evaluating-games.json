@@ -1,0 +1,283 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "The wall colour in the sensing block doesn't match",
+       "La couleur du mur dans le bloc de détection ne correspond pas",
+       "Die Wandfarbe im Fühlen-Block stimmt nicht",
+       "D'Maierfaarf am Detektiounsblock stëmmt net"
+      ],
+      [
+       "The backdrop is too pretty",
+       "L'arrière-plan est trop joli",
+       "Das Bühnenbild ist zu schön",
+       "Den Hannergrond ass ze schéin"
+      ]
+     ],
+     "pic": "🐱",
+     "q": [
+      "The sprite walks through walls. What is the most likely bug?",
+      "Le lutin traverse les murs. Quel est le bug le plus probable ?",
+      "Die Figur läuft durch Wände. Was ist der wahrscheinlichste Fehler?",
+      "D'Figur leeft duerch d'Maueren. Wat ass de méiglechste Feeler?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "“Set lives to 3” under the green flag",
+       "« Mettre vies à 3 » sous le drapeau vert",
+       "„Setze Leben auf 3“ unter der grünen Flagge",
+       "„Setz d'Liewen op 3“ ënner dem gréngen Fändel"
+      ],
+      [
+       "A new sprite",
+       "Un nouveau lutin",
+       "Eine neue Figur",
+       "Eng nei Figur"
+      ]
+     ],
+     "pic": "❤️",
+     "q": [
+      "Lives don't reset when the game restarts. What is missing?",
+      "Les vies ne se remettent pas à zéro au redémarrage. Que manque-t-il ?",
+      "Die Leben werden beim Neustart nicht zurückgesetzt. Was fehlt?",
+      "D'Liewe ginn beim Neistart net zréckgesat. Wat feelt?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "The direction in that script (should be -90)",
+       "La direction dans ce script (devrait être -90)",
+       "Die Richtung in diesem Skript (sollte -90 sein)",
+       "D'Richtung an deem Script (misst -90 sinn)"
+      ],
+      [
+       "The volume",
+       "Le volume",
+       "Die Lautstärke",
+       "De Volume"
+      ]
+     ],
+     "pic": "⬅️",
+     "q": [
+      "The left arrow moves the sprite right. What do you check?",
+      "La flèche gauche fait aller le lutin à droite. Que vérifies-tu ?",
+      "Der Pfeil nach links bewegt die Figur nach rechts. Was prüfst du?",
+      "D'Feil no lénks beweegt d'Figur no riets. Wat préifs du?"
+     ]
+    }
+   ],
+   "title": [
+    "Bug hunt",
+    "Chasse aux bugs",
+    "Fehlersuche",
+    "Feelersich"
+   ],
+   "type": "quiz"
+  },
+  {
+   "items": [
+    [
+     "The goal was clear",
+     "Le but était clair",
+     "Das Ziel war klar",
+     "D'Zil war kloer"
+    ],
+    [
+     "The arrow keys worked",
+     "Les flèches fonctionnaient",
+     "Die Pfeiltasten funktionierten",
+     "D'Feiltaste funktionéiert hunn"
+    ],
+    [
+     "Touching a wall lost a life",
+     "Toucher un mur faisait perdre une vie",
+     "Eine Wand zu berühren kostete ein Leben",
+     "Eng Mauer ze beréiere kascht e Liewen"
+    ],
+    [
+     "There was a way to win",
+     "Il y avait un moyen de gagner",
+     "Man konnte gewinnen",
+     "Et konnt ee gewannen"
+    ],
+    [
+     "I gave one star and one wish",
+     "J'ai donné une étoile et un souhait",
+     "Ich habe einen Stern und einen Wunsch gegeben",
+     "Ech hunn e Stär an e Wonsch ginn"
+    ]
+   ],
+   "title": [
+    "Evaluate a partner's game",
+    "Évalue le jeu d'un camarade",
+    "Bewerte das Spiel deines Partners",
+    "Bewäert d'Spill vun dengem Partner"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can test a game and find bugs.",
+   "Je sais tester un jeu et trouver des bugs.",
+   "Ich kann ein Spiel testen und Fehler finden.",
+   "Ech kann e Spill testen a Feeler fannen."
+  ],
+  [
+   "I can give kind, useful feedback.",
+   "Je sais donner un retour gentil et utile.",
+   "Ich kann freundliche, hilfreiche Rückmeldungen geben.",
+   "Ech kann frëndlecht, nëtzlecht Feedback ginn."
+  ],
+  [
+   "I can use feedback to improve my game.",
+   "Je sais utiliser un retour pour améliorer mon jeu.",
+   "Ich kann Rückmeldungen nutzen, um mein Spiel zu verbessern.",
+   "Ech kann Feedback benotzen, fir mäi Spill ze verbesseren."
+  ]
+ ],
+ "goal": [
+  "To test, debug and evaluate maze games, including my own.",
+  "Tester, déboguer et évaluer des jeux de labyrinthe, y compris le mien.",
+  "Labyrinthspiele testen, Fehler finden und bewerten, auch mein eigenes.",
+  "Labyrinthspiller testen, Feeler fannen a bewäerten, och mäi eegent."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A computer does exactly what the code says, which is not always what we wanted. Testing shows the difference.",
+   "Un ordinateur fait exactement ce que dit le code, pas toujours ce qu'on voulait. Les tests montrent la différence.",
+   "Ein Computer tut genau, was der Code sagt, nicht immer das, was wir wollten. Testen zeigt den Unterschied.",
+   "E Computer mécht exakt dat, wat de Code seet, net ëmmer dat, wat mir wollten. Testen weist den Ënnerscheed."
+  ],
+  [
+   "Our Scratch feedback page checks which coding ideas you used, but not how creative or fun your game is. People judge that!",
+   "Notre page de retour Scratch vérifie les notions de code utilisées, mais pas la créativité ni le plaisir. Ça, ce sont les gens qui en jugent !",
+   "Unsere Scratch-Feedbackseite prüft, welche Programmierideen du benutzt hast, aber nicht, wie kreativ oder lustig dein Spiel ist. Das beurteilen Menschen!",
+   "Eis Scratch-Feedbacksäit préift, wéi eng Programméierkonzepter s du benotzt hues, mee net, wéi kreativ oder lëschteg däi Spill ass. Dat beurteelen d'Leit!"
+  ]
+ ],
+ "n": "1.2.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Programming a maze game in Scratch",
+   "Évaluation de fin d'unité: Programmer un jeu de labyrinthe dans Scratch",
+   "Abschlusstest der Einheit: Ein Labyrinthspiel in Scratch programmieren",
+   "Evaluatioun um Enn vun der Eenheet: E Labyrinthspill am Scratch programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-1-2-maze-game-in-scratch-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Improving and personalising the game",
+   "Améliorer et personnaliser le jeu",
+   "Das Spiel verbessern und gestalten",
+   "D'Spill verbesseren a gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-1-2-5-improving-and-personalising-the-game/"
+ },
+ "share": [
+  "What was the hardest bug you fixed in this unit?",
+  "Quel a été le bug le plus difficile que tu as corrigé ?",
+  "Was war der schwierigste Fehler, den du in dieser Einheit behoben hast?",
+  "Wat war dee schwéierste Feeler, deen s du an dëser Eenheet verbessert hues?"
+ ],
+ "slug": "y3-1-2-6-testing-and-evaluating-games",
+ "std": {
+  "c": [
+   "E2-PRO-TR-07",
+   "E3-PRO-PD-05",
+   "E2-PRO-RD-06"
+  ],
+  "d": [
+   "AP7",
+   "CA5",
+   "CA4"
+  ],
+  "i": [
+   "1.4.c",
+   "1.7.b"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Testing and evaluating games",
+  "Tester et évaluer des jeux",
+  "Spiele testen und bewerten",
+  "Spiller testen a bewäerten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: home keys, correct fingers, eyes on the screen.",
+    "Échauffement de frappe : rangée de base, bons doigts, yeux sur l'écran.",
+    "Tipp-Aufwärmen: Grundreihe, richtige Finger, Augen auf dem Bildschirm.",
+    "Tipp-Opwiermen: Grondrei, richteg Fangeren, Aen um Bildschierm."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Finish your game and save it (File > Save to your computer). Then open our Scratch feedback page, add your game and look at your score. Your game stays on your computer.",
+    "Termine ton jeu et enregistre-le (Fichier > Sauvegarder sur ton ordinateur). Puis ouvre notre page de retour Scratch, ajoute ton jeu et regarde ton score. Ton jeu reste sur ton ordinateur.",
+    "Beende dein Spiel und speichere es (Datei > Auf deinem Computer speichern). Öffne dann unsere Scratch-Feedbackseite, füge dein Spiel hinzu und sieh dir deine Punkte an. Dein Spiel bleibt auf deinem Computer.",
+    "Maach däi Spill fäerdeg a späicher et (Fichier > Op dengem Computer späicheren). Maach dann eis Scratch-Feedbacksäit op, setz däi Spill derbäi a kuck deng Punkten. Däi Spill bleift op dengem Computer."
+   ],
+   "link": [
+    "Scratch feedback",
+    "Retour sur ton projet Scratch",
+    "Rückmeldung zu deinem Scratch-Projekt",
+    "Feedback zu dengem Scratch-Projet"
+   ],
+   "url": "https://ndovu.org.uk/scratch/"
+  },
+  [
+   "Play two other games and give each one a star and a wish.",
+   "Joue à deux autres jeux et donne à chacun une étoile et un souhait.",
+   "Spiele zwei andere Spiele und gib jedem einen Stern und einen Wunsch.",
+   "Spill zwee aner Spiller a gëff all engem e Stär an e Wonsch."
+  ],
+  [
+   "Fix one thing in your game using the feedback.",
+   "Corrige une chose dans ton jeu grâce aux retours.",
+   "Verbessere mit der Rückmeldung eine Sache in deinem Spiel.",
+   "Verbesser mam Feedback eng Saach an dengem Spill."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA 1B-AP-15: Test and debug... to ensure it runs as intended. \n\nUK KS2: Detect and correct errors.",
+  "kq": "* \"Did the game do exactly what the code told it to do? Or did it do what you wanted it to do?\" (Logic)\n\n* \"How can we make this game easier or harder for the player?\"\n\n* \"What was the hardest bug you fixed today?\"",
+  "res": null,
+  "resT": "Scratch app (installed on the computers)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Class Notebook / Content Library / 2.Scratch)\n\nICT Room",
+  "teach": "Comparing games.\nStarter:\nBegin the session with children logging in and continuing their work on the typing app (ndovu.org.uk/type) a large focus on using their fingers correctly.\n\nMain:\nThis lesson can be used to mark the projects. Give children a few minutes to finish off the projects and then open the school's Scratch feedback page (https://ndovu.org.uk/scratch/) and add the saved projects; it will then mark them on the use of key programming concepts which they should share with you. They could then look back at their project and see if there are any of those elements they can fix – for instance sprites which are missing names.\nThe feedback page (like Dr. Scratch, which the plan originally used) doesn’t take into account effort or creativity so its worth pointing that out to the children first – it only checks their main elements are properly used.\nUse the remainder of the lesson to let children play each others games and offer supportive feedback, this will give the children a much better set of personalised feedback and allow children to see what is possible.\n\nPlenary\nThe end of the lesson ask children to reflect on their project and this piece of work – how did it go? What would you have done differently? What could the teachers do differently to support you further next time. (I’d appreciate any feedback you get sent to me at james.dyson@st-georges.lu there is no formal method for this I think class discussion is likely to be the best and most open method).",
+  "ud": "LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support LA.\nHA can also be pushed onto the next set of instructions as when the maze is completed and programmed there is a lot of room for further extension.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "6"
+ },
+ "u": "scratch",
+ "words": [
+  "test",
+  "debug",
+  "evaluate",
+  "feedback"
+ ]
+}

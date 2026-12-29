@@ -1,0 +1,323 @@
+{
+ "act": [
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🌌",
+        "l": [
+         "outer space",
+         "l'espace",
+         "das Weltall",
+         "de Weltall"
+        ]
+       },
+       {
+        "e": "🌕",
+        "l": [
+         "the Moon",
+         "la Lune",
+         "der Mond",
+         "de Mound"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My background will be {0}.",
+      "Mon arrière-plan sera {0}.",
+      "Mein Hintergrund wird {0}.",
+      "Mäin Hannergrond gëtt {0}."
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "e": "🔴",
+        "l": [
+         "red",
+         "rouge",
+         "rot",
+         "rout"
+        ]
+       },
+       {
+        "e": "🟢",
+        "l": [
+         "green",
+         "verte",
+         "grün",
+         "gréng"
+        ]
+       },
+       {
+        "e": "🔵",
+        "l": [
+         "blue",
+         "bleue",
+         "blau",
+         "blo"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🟠",
+        "l": [
+         "orange",
+         "orange",
+         "orange",
+         "orange"
+        ]
+       },
+       {
+        "e": "🟣",
+        "l": [
+         "purple",
+         "violette",
+         "lila",
+         "mof"
+        ]
+       },
+       {
+        "e": "🟡",
+        "l": [
+         "yellow",
+         "jaune",
+         "gelb",
+         "giel"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "Rocket 1 will be {0} and rocket 2 will be {1}.",
+      "La fusée 1 sera {0} et la fusée 2 sera {1}.",
+      "Rakete 1 wird {0} und Rakete 2 wird {1}.",
+      "Rakéit 1 gëtt {0} a Rakéit 2 gëtt {1}."
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "l": [
+         "right 6",
+         "6 à droite",
+         "6 nach rechts",
+         "6 no riets"
+        ]
+       },
+       {
+        "l": [
+         "right 3, then right 3",
+         "3 à droite, puis 3 à droite",
+         "3 nach rechts, dann 3 nach rechts",
+         "3 no riets, dann 3 no riets"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "up 1, then right 6",
+         "1 en haut, puis 6 à droite",
+         "1 nach oben, dann 6 nach rechts",
+         "1 no uewen, dann 6 no riets"
+        ]
+       },
+       {
+        "l": [
+         "right 2, three times",
+         "2 à droite, trois fois",
+         "dreimal 2 nach rechts",
+         "dräimol 2 no riets"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "Rocket 1 will move {0}. Rocket 2 will move {1}.",
+      "La fusée 1 ira {0}. La fusée 2 ira {1}.",
+      "Rakete 1 fährt {0}. Rakete 2 fährt {1}.",
+      "Rakéit 1 fiert {0}. Rakéit 2 fiert {1}."
+     ]
+    }
+   ],
+   "title": [
+    "My space race plan",
+    "Le plan de ma course spatiale",
+    "Mein Weltraumrennen-Plan",
+    "Mäi Weltraumrennen-Plang"
+   ],
+   "type": "build"
+  },
+  {
+   "items": [
+    [
+     "🖼 I chose a background.",
+     "🖼 J'ai choisi un arrière-plan.",
+     "🖼 Ich habe einen Hintergrund gewählt.",
+     "🖼 Ech hunn en Hannergrond gewielt."
+    ],
+    [
+     "🎨 I chose a colour for each rocket.",
+     "🎨 J'ai choisi une couleur pour chaque fusée.",
+     "🎨 Ich habe für jede Rakete eine Farbe gewählt.",
+     "🎨 Ech hunn fir all Rakéit eng Faarf gewielt."
+    ],
+    [
+     "➡️ I planned how each rocket moves.",
+     "➡️ J'ai prévu comment chaque fusée bouge.",
+     "➡️ Ich habe geplant, wie sich jede Rakete bewegt.",
+     "➡️ Ech hunn geplangt, wéi all Rakéit sech beweegt."
+    ],
+    [
+     "🧩 I wrote an algorithm with start and end blocks.",
+     "🧩 J'ai écrit un algorithme avec blocs de départ et de fin.",
+     "🧩 Ich habe einen Algorithmus mit Start- und Endblock geschrieben.",
+     "🧩 Ech hunn en Algorithmus mat Start- an Ennblock geschriwwen."
+    ]
+   ],
+   "title": [
+    "Is my plan ready?",
+    "Mon plan est-il prêt ?",
+    "Ist mein Plan fertig?",
+    "Ass mäi Plang fäerdeg?"
+   ],
+   "type": "check"
+  }
+ ],
+ "can": [
+  [
+   "I can choose artwork for my project.",
+   "Je sais choisir les images de mon projet.",
+   "Ich kann Bilder für mein Projekt auswählen.",
+   "Ech kann Biller fir mäi Projet auswielen."
+  ],
+  [
+   "I can decide how each sprite will move.",
+   "Je sais décider comment chaque lutin va bouger.",
+   "Ich kann entscheiden, wie sich jede Figur bewegt.",
+   "Ech kann decidéieren, wéi all Figur sech beweegt."
+  ],
+  [
+   "I can write an algorithm for each sprite.",
+   "Je sais écrire un algorithme pour chaque lutin.",
+   "Ich kann für jede Figur einen Algorithmus schreiben.",
+   "Ech kann fir all Figur en Algorithmus schreiwen."
+  ]
+ ],
+ "goal": [
+  "To design the parts of a project.",
+  "Concevoir les parties d'un projet.",
+  "Die Teile eines Projekts entwerfen.",
+  "D'Deeler vun engem Projet entwerfen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Be a Tiny Teacher: can you explain how to open ScratchJr, add and join blocks, use start and end blocks, change a value and change the background?",
+   "Joue au petit professeur : sais-tu expliquer comment ouvrir ScratchJr, ajouter et assembler des blocs, utiliser les blocs de départ et de fin, changer une valeur et l'arrière-plan ?",
+   "Sei eine kleine Lehrkraft: Kannst du erklären, wie man ScratchJr öffnet, Blöcke hinzufügt und verbindet, Start- und Endblöcke nutzt, einen Wert und den Hintergrund ändert?",
+   "Sief e klengen Enseignant: Kanns du erklären, wéi een ScratchJr opmécht, Bléck derbäisetzt an zesummesetzt, Start- an Ennbléck benotzt, e Wäert an den Hannergrond ännert?"
+  ],
+  [
+   "Today is the design stage only. We plan on paper; next lesson we build it in ScratchJr.",
+   "Aujourd'hui, nous faisons seulement le plan, sur papier. La prochaine fois, nous le réaliserons dans ScratchJr.",
+   "Heute ist nur die Planungsphase. Wir planen auf Papier, nächstes Mal bauen wir es in ScratchJr.",
+   "Haut ass just d'Planungsphas. Mir plangen op Pabeier, déi nächst Kéier baue mir et am ScratchJr."
+  ],
+  [
+   "Plan the background, the colour of each rocket, how it moves, and its algorithm.",
+   "Prévois l'arrière-plan, la couleur de chaque fusée, sa façon de bouger et son algorithme.",
+   "Plane den Hintergrund, die Farbe jeder Rakete, wie sie sich bewegt und ihren Algorithmus.",
+   "Plang den Hannergrond, d'Faarf vun all Rakéit, wéi se sech beweegt an hiren Algorithmus."
+  ]
+ ],
+ "n": "2.2.5",
+ "next": {
+  "t": [
+   "Building and testing the space race",
+   "Réaliser et tester la course spatiale",
+   "Das Weltraumrennen bauen und testen",
+   "D'Weltraumrennen bauen an testen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-6-building-and-testing-the-space-race/"
+ },
+ "prev": {
+  "t": [
+   "Changing values",
+   "Changer les valeurs",
+   "Werte ändern",
+   "Wäerter änneren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-4-changing-values/"
+ },
+ "share": [
+  "Why do programmers plan before they start coding?",
+  "Pourquoi les programmeurs font-ils un plan avant de coder ?",
+  "Warum planen Programmierer, bevor sie programmieren?",
+  "Firwat plange Programméierer, ier se programméieren?"
+ ],
+ "slug": "yr2-term-2-2-5-designing-a-space-race",
+ "std": {
+  "c": [
+   "E1-ALG-PS-01"
+  ],
+  "d": [
+   "1-AP1"
+  ],
+  "i": [
+   "1.4.a"
+  ],
+  "n": [
+   "KS1.1"
+  ]
+ },
+ "t": [
+  "Designing a space race",
+  "Concevoir une course spatiale",
+  "Ein Weltraumrennen entwerfen",
+  "E Weltraumrennen entwerfen"
+ ],
+ "task": [
+  [
+   "Complete your planning sheet: background, sprite colours and movements.",
+   "Remplis ta fiche de préparation : arrière-plan, couleurs des lutins et mouvements.",
+   "Fülle dein Planungsblatt aus: Hintergrund, Farben und Bewegungen der Figuren.",
+   "Fëll däi Planungsblat aus: Hannergrond, Faarwen a Beweegunge vun de Figuren."
+  ],
+  [
+   "Draw the algorithm for each rocket using start, move and end blocks.",
+   "Dessine l'algorithme de chaque fusée avec des blocs de départ, de mouvement et de fin.",
+   "Zeichne den Algorithmus jeder Rakete mit Start-, Bewegungs- und Endblöcken.",
+   "Zeechen den Algorithmus vun all Rakéit mat Start-, Beweegungs- an Ennbléck."
+  ],
+  [
+   "Share your plan in a gallery walk.",
+   "Montre ton plan lors d'une exposition.",
+   "Zeig deinen Plan bei einem Galerierundgang.",
+   "Weis däi Plang bei engem Galerieronn."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Objective: To design the parts of a project Success Criteria: I can choose appropriate artwork for my project I can decide how each sprite will move I can create an algorithm for each sprite",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter Recap the learning so far this term. Allow the children be Tiny Teachers and teach a classroom puppet or alien how to: Open ScratchJr Adding blocks Adding a start and finish block Changing the value of a block Changing the background Running the programme Main Learning: Tell the children that today they will be designing a ‘Space race’ project, which they will create in ScratchJr next lesson. Reinforce that this lesson is purely the ‘design’ stage of the project, and that all work on ScratchJr will be done next lesson, using the designs as a guide. Work through the slides and stop to allow the children to complete the different parts of their plan for their space projects on paper. This includes: choosing a background (from 2) Selecting colour of the sprites. The movement of the sprites Planning the algorithm. Plenary Gallery walk to share the different programmes that have been created.",
+  "ud": "Support Use colour-coded crib sheet so children know: green = start blue = movement red = end Greater Depth Encourage them to choose to consider more movements and blocks. EAL Provide picture-supported cards for key terms: background (image of scenery) sprite (picture of the rocket) start block (green flag icon) end block (stop icon) move (arrow symbol) Resources iPads with ScratchJr installed PowerPoint Planning Sheet",
+  "week": "Week 5"
+ },
+ "u": "anim",
+ "words": [
+  "design",
+  "algorithm",
+  "sprite",
+  "backgroundw"
+ ]
+}

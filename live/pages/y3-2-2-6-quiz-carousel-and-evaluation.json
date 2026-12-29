@@ -1,0 +1,207 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "👍",
+     "id": "y",
+     "l": [
+      "Helpful",
+      "Utile",
+      "Hilfreich",
+      "Nëtzlech"
+     ]
+    },
+    {
+     "e": "👎",
+     "id": "n",
+     "l": [
+      "Not helpful",
+      "Pas utile",
+      "Nicht hilfreich",
+      "Net nëtzlech"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "⭐",
+     "l": [
+      "Your buttons were easy to find.",
+      "Tes boutons étaient faciles à trouver.",
+      "Deine Knöpfe waren leicht zu finden.",
+      "Deng Knäppercher ware liicht ze fannen."
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "💡",
+     "l": [
+      "Question 2's try-again button went to question 3.",
+      "Le bouton « réessaie » de la question 2 menait à la question 3.",
+      "Der Nochmal-Knopf bei Frage 2 führte zu Frage 3.",
+      "Den Nach-eng-Kéier-Knäppchen bei der Fro 2 huet op d'Fro 3 gefouert."
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "😒",
+     "l": [
+      "It's bad.",
+      "C'est nul.",
+      "Das ist schlecht.",
+      "Dat ass schlecht."
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🤷",
+     "l": [
+      "OK.",
+      "Bof.",
+      "Okay.",
+      "OK."
+     ]
+    }
+   ],
+   "title": [
+    "Helpful feedback?",
+    "Retour utile ?",
+    "Hilfreiche Rückmeldung?",
+    "Nëtzlecht Feedback?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can test other people's quizzes.",
+   "Je sais tester les quiz des autres.",
+   "Ich kann die Quizze anderer testen.",
+   "Ech kann d'Quizze vun aneren testen."
+  ],
+  [
+   "I can give a star and a wish.",
+   "Je sais donner une étoile et un souhait.",
+   "Ich kann einen Stern und einen Wunsch geben.",
+   "Ech kann e Stär an e Wonsch ginn."
+  ],
+  [
+   "I can say what I would improve next time.",
+   "Je sais dire ce que j'améliorerais la prochaine fois.",
+   "Ich kann sagen, was ich nächstes Mal verbessern würde.",
+   "Ech kann soen, wat ech déi nächste Kéier géif verbesseren."
+  ]
+ ],
+ "goal": [
+  "To try each other's quizzes and give and use feedback.",
+  "Essayer les quiz des autres et donner et utiliser des retours.",
+  "Die Quizze der anderen ausprobieren und Rückmeldungen geben und nutzen.",
+  "D'Quizze vun deenen aneren ausprobéieren a Feedback ginn a benotzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Good feedback is kind, specific and helpful: “I liked… Next time you could…”.",
+   "Un bon retour est gentil, précis et utile : « J'ai aimé… La prochaine fois, tu pourrais… ».",
+   "Gute Rückmeldung ist freundlich, genau und hilfreich: „Mir gefiel… Nächstes Mal könntest du…“.",
+   "Gutt Feedback ass frëndlech, genee an nëtzlech: „Mir huet gefall… Déi nächste Kéier kéints du…“."
+  ]
+ ],
+ "n": "2.2.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: An interactive quiz in PowerPoint kiosk mode",
+   "Évaluation de fin d'unité: Un quiz interactif en mode kiosque dans PowerPoint",
+   "Abschlusstest der Einheit: Ein interaktives Quiz im PowerPoint-Kioskmodus",
+   "Evaluatioun um Enn vun der Eenheet: En interaktive Quiz am PowerPoint-Kiosk-Modus"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-interactive-quiz-in-kiosk-mode-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Finishing and improving the quiz",
+   "Terminer et améliorer le quiz",
+   "Das Quiz fertigstellen und verbessern",
+   "De Quiz fäerdeg maachen a verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-5-finishing-and-improving-the-quiz/"
+ },
+ "share": [
+  "What is the coolest feature you saw in someone else's quiz that you wish you had added?",
+  "Quelle est la meilleure idée vue dans le quiz d'un autre que tu aurais aimé ajouter ?",
+  "Was war die coolste Idee in einem anderen Quiz, die du gern auch gehabt hättest?",
+  "Wat war déi coolst Iddi an engem anere Quiz, déi s du och gär gehat hätts?"
+ ],
+ "slug": "y3-2-2-6-quiz-carousel-and-evaluation",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E2-PRO-TR-07"
+  ],
+  "d": [
+   "CA4",
+   "CA5"
+  ],
+  "i": [
+   "1.4.c",
+   "1.7.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Quiz carousel and evaluation",
+  "Tour des quiz et évaluation",
+  "Quiz-Rundgang und Bewertung",
+  "Quiz-Rondgang a Bewäertung"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Finish and test your quiz, save it in kiosk mode and leave it open.",
+   "Termine et teste ton quiz, enregistre-le en mode kiosque et laisse-le ouvert.",
+   "Stelle dein Quiz fertig, teste es, speichere es im Kioskmodus und lass es offen.",
+   "Maach däi Quiz fäerdeg, test en, späicher en am Kiosk-Modus a looss en op."
+  ],
+  [
+   "Move around the room and try at least three quizzes. Leave a star and a wish for each.",
+   "Fais le tour de la classe et essaie au moins trois quiz. Laisse une étoile et un souhait à chacun.",
+   "Geh durch den Raum und probiere mindestens drei Quizze. Hinterlasse jeweils einen Stern und einen Wunsch.",
+   "Gëff duerch de Sall a probéier mindestens dräi Quizzen. Looss bei all engem e Stär an e Wonsch."
+  ]
+ ],
+ "tn": {
+  "goal": "UK NC: \"Evaluate and apply information technology.\"\nISTE: 1.7 (Global Collaborator - working with others/feedback).\nCSTA: 1B-IC-20 (Seek diverse perspectives).",
+  "kq": "Evaluation: \"When you played your partner's quiz, was there ever a time you didn't know what to click? Why was that?\"\nReflection: \"What is the 'coolest' feature you saw in someone else's quiz that you wish you had added to yours?\"\nSystem Design: \"Did Kiosk mode work on everyone's computer? If someone could still use the arrow keys, what setting did they forget to change?\"",
+  "res": null,
+  "resT": "ICT room / PowerPoint",
+  "teach": "Completing any outstanding work and setting their quiz so children can rotate around the classroom and try them out.\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis lesson the children will be given some time to finish and test their quiz. They will then save the PowerPoint and leave it in Kiosk mode (press play slide show of F5). Children will rotate around the classroom trying each others PowerPoints. Do they work correctly? Was kiosk mode setup correctly? (check arrow keys) - allow them to reflect on the most interesting Presentation – what was it that made that one such a success?\n\n(If there are any great presentations ask the child to send it to you so we can use it as an example next year).\n\nPlenary:\nReflect on what we have learnt, PowerPoint, use of images, creative commons and safe searches are some of the topics we have covered.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "6"
+ },
+ "u": "kiosk",
+ "words": [
+  "evaluate",
+  "feedback",
+  "test"
+ ]
+}

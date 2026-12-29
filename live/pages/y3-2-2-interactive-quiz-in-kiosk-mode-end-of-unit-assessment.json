@@ -1,0 +1,245 @@
+{
+ "cans": [
+  [
+   "I can link slides with action buttons.",
+   "Je sais relier des diapositives avec des boutons d'action.",
+   "Ich kann Folien mit interaktiven Knöpfen verbinden.",
+   "Ech kann Folien mat Aktiounsknäppercher verbannen."
+  ],
+  [
+   "I can explain what kiosk mode does.",
+   "Je sais expliquer ce que fait le mode kiosque.",
+   "Ich kann erklären, was der Kioskmodus macht.",
+   "Ech kann erklären, wat de Kiosk-Modus mécht."
+  ],
+  [
+   "I can research safely and respect copyright.",
+   "Je sais faire des recherches en sécurité et respecter le droit d'auteur.",
+   "Ich kann sicher recherchieren und das Urheberrecht beachten.",
+   "Ech kann sécher recherchéieren an d'Urheberrecht respektéieren."
+  ],
+  [
+   "I can test my quiz and fix broken links.",
+   "Je sais tester mon quiz et réparer les liens cassés.",
+   "Ich kann mein Quiz testen und kaputte Links reparieren.",
+   "Ech kann mäi Quiz testen a futtis Linke reparéieren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Creating a new world",
+   "Créer un nouveau monde",
+   "Eine neue Welt erstellen",
+   "Eng nei Welt erstellen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-1-creating-a-new-world/"
+ },
+ "prev": {
+  "t": [
+   "Quiz carousel and evaluation",
+   "Tour des quiz et évaluation",
+   "Quiz-Rundgang und Bewertung",
+   "Quiz-Rondgang a Bewäertung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-6-quiz-carousel-and-evaluation/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "Takes you to another slide when clicked",
+     "Mène à une autre diapositive quand on clique",
+     "Bringt dich beim Klicken zu einer anderen Folie",
+     "Bréngt dech beim Klicken op eng aner Folie"
+    ],
+    [
+     "Changes the font",
+     "Change la police",
+     "Ändert die Schrift",
+     "Ännert d'Schrëft"
+    ],
+    [
+     "Prints the slide",
+     "Imprime la diapositive",
+     "Druckt die Folie",
+     "Dréckt d'Folie"
+    ]
+   ],
+   "pic": "🔘",
+   "q": [
+    "What does an action button do?",
+    "Que fait un bouton d'action ?",
+    "Was macht ein interaktiver Knopf?",
+    "Wat mécht en Aktiounsknäppchen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So people can only move by clicking our buttons",
+     "Pour qu'on ne puisse avancer qu'avec nos boutons",
+     "Damit man nur mit unseren Knöpfen weiterkommt",
+     "Fir datt ee just mat eise Knäppercher weiderkënnt"
+    ],
+    [
+     "To make the slides bigger",
+     "Pour agrandir les diapositives",
+     "Um die Folien größer zu machen",
+     "Fir d'Folien méi grouss ze maachen"
+    ]
+   ],
+   "pic": "🖥️",
+   "q": [
+    "Why do we use kiosk mode?",
+    "Pourquoi utiliser le mode kiosque ?",
+    "Warum benutzen wir den Kioskmodus?",
+    "Firwat benotze mir de Kiosk-Modus?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "To a “try again” slide",
+     "À une diapositive « réessaie »",
+     "Zu einer „Versuch es noch einmal“-Folie",
+     "Op eng „Prouf nach eng Kéier“-Folie"
+    ],
+    [
+     "To the next question",
+     "À la question suivante",
+     "Zur nächsten Frage",
+     "Op déi nächst Fro"
+    ]
+   ],
+   "pic": "❌",
+   "q": [
+    "A player clicks the wrong answer. Where should the button take them?",
+    "Un joueur clique sur la mauvaise réponse. Où le bouton doit-il le mener ?",
+    "Ein Spieler klickt die falsche Antwort. Wohin soll der Knopf führen?",
+    "E Spiller klickt op déi falsch Äntwert. Wouhi soll de Knäppchen féieren?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Whether we are allowed to use it (copyright)",
+     "Si on a le droit de l'utiliser (droit d'auteur)",
+     "Ob wir es benutzen dürfen (Urheberrecht)",
+     "Ob mir et benotzen däerfen (Urheberrecht)"
+    ],
+    [
+     "Nothing, everything online is free",
+     "Rien, tout est gratuit en ligne",
+     "Nichts, alles im Internet ist frei",
+     "Näischt, alles um Internet ass fräi"
+    ]
+   ],
+   "pic": "🖼️",
+   "q": [
+    "You find a great picture online. What should you check?",
+    "Tu trouves une belle image en ligne. Que dois-tu vérifier ?",
+    "Du findest online ein tolles Bild. Was solltest du prüfen?",
+    "Du fënns online e super Bild. Wat solls du préiwen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Find it on another trusted website",
+     "La retrouver sur un autre site fiable",
+     "Sie auf einer anderen vertrauenswürdigen Website finden",
+     "Se op enger anerer zouverlässeger Websäit fannen"
+    ],
+    [
+     "Believe the first website",
+     "Croire le premier site",
+     "Der ersten Website glauben",
+     "Der éischter Websäit gleewen"
+    ]
+   ],
+   "pic": "🔎",
+   "q": [
+    "How can you check a fact you found online?",
+    "Comment vérifier une information trouvée en ligne ?",
+    "Wie kannst du eine Information aus dem Internet prüfen?",
+    "Wéi kanns du eng Informatioun aus dem Internet préiwen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Find problems so they can be fixed",
+     "Trouver des problèmes pour les corriger",
+     "Probleme finden, damit man sie beheben kann",
+     "Problemer fannen, fir datt een se verbessere kann"
+    ],
+    [
+     "Delete someone's work",
+     "Supprimer le travail de quelqu'un",
+     "Die Arbeit von jemandem löschen",
+     "D'Aarbecht vun engem läschen"
+    ]
+   ],
+   "pic": "🐞",
+   "q": [
+    "In a bug hunt, what are we trying to do?",
+    "Dans une chasse aux bugs, que cherche-t-on à faire ?",
+    "Was wollen wir bei einer Fehlersuche erreichen?",
+    "Wat wëlle mir bei enger Feelersich erreechen?"
+   ]
+  }
+ ],
+ "slug": "y3-2-2-interactive-quiz-in-kiosk-mode-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-PRO-PD-04",
+   "E2-PRO-TR-07",
+   "E2-SYS-IM-13",
+   "E2-SYS-SE-12",
+   "E3-ALG-PS-01",
+   "E3-PRO-PD-05",
+   "E3-SYS-NT-14"
+  ],
+  "d": [
+   "AP2",
+   "AP5",
+   "AP7",
+   "CA1",
+   "CA2",
+   "CA3",
+   "CA4",
+   "CA5",
+   "DL2",
+   "DL6"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.2.c",
+   "1.3.a",
+   "1.3.b",
+   "1.4.c",
+   "1.5.c",
+   "1.5.d",
+   "1.6.a",
+   "1.6.b",
+   "1.7.b"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.3",
+   "KS2.5",
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "u": "kiosk"
+}

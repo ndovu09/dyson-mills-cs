@@ -1,0 +1,371 @@
+{
+ "cans": [
+  [
+   "I can explain what the internet is.",
+   "Je sais expliquer ce qu'est Internet.",
+   "Ich kann erklären, was das Internet ist.",
+   "Ech kann erklären, wat den Internet ass."
+  ],
+  [
+   "I can describe LANs, WANs and how data travels in packets.",
+   "Je sais décrire les LAN, les WAN et comment les données voyagent en paquets.",
+   "Ich kann LAN, WAN und Datenpakete beschreiben.",
+   "Ech kann LAN, WAN an Datepäck beschreiwen."
+  ],
+  [
+   "I can explain how browsers and search engines work.",
+   "Je sais expliquer comment fonctionnent navigateurs et moteurs de recherche.",
+   "Ich kann erklären, wie Browser und Suchmaschinen funktionieren.",
+   "Ech kann erklären, wéi Browser a Sichmaschinne funktionéieren."
+  ],
+  [
+   "I can tell the internet and the World Wide Web apart.",
+   "Je sais distinguer Internet et le World Wide Web.",
+   "Ich kann Internet und World Wide Web unterscheiden.",
+   "Ech kann den Internet an de World Wide Web ënnerscheeden."
+  ],
+  [
+   "I can design slides that are clear for my audience.",
+   "Je sais concevoir des diapositives claires pour mon public.",
+   "Ich kann Folien gestalten, die für mein Publikum klar sind.",
+   "Ech kann Folie gestalten, déi fir mäi Publikum kloer sinn."
+  ],
+  [
+   "I can use diagrams, animation and links to explain how the internet works.",
+   "Je sais utiliser des schémas, des animations et des liens pour expliquer le fonctionnement d'Internet.",
+   "Ich kann mit Diagrammen, Animationen und Links erklären, wie das Internet funktioniert.",
+   "Ech kann mat Diagrammer, Animatiounen a Linken erklären, wéi den Internet funktionéiert."
+  ],
+  [
+   "I can present confidently using speaker notes.",
+   "Je sais présenter avec assurance en utilisant les notes du présentateur.",
+   "Ich kann mit Notizen sicher präsentieren.",
+   "Ech kann mat Notizen sécher presentéieren."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "Presenting like a professional",
+   "Présenter comme un professionnel",
+   "Präsentieren wie Profis",
+   "Presentéiere wéi Profien"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-13-presenting-like-a-professional/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A worldwide network of connected computers",
+     "Un réseau mondial d'ordinateurs connectés",
+     "Ein weltweites Netzwerk verbundener Computer",
+     "E weltwäit Netzwierk vu verbonnene Computeren"
+    ],
+    [
+     "A single website",
+     "Un seul site web",
+     "Eine einzige Website",
+     "Eng eenzeg Websäit"
+    ],
+    [
+     "A type of browser",
+     "Un type de navigateur",
+     "Eine Art Browser",
+     "Eng Zort Browser"
+    ]
+   ],
+   "pic": "🌐",
+   "q": [
+    "What is the internet?",
+    "Qu'est-ce qu'Internet ?",
+    "Was ist das Internet?",
+    "Wat ass den Internet?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "LAN",
+     "LAN",
+     "LAN",
+     "LAN"
+    ],
+    [
+     "WAN",
+     "WAN",
+     "WAN",
+     "WAN"
+    ]
+   ],
+   "pic": "🏫",
+   "q": [
+    "The computers in our school are connected in a…",
+    "Les ordinateurs de notre école sont reliés en…",
+    "Die Computer in unserer Schule sind verbunden in einem…",
+    "D'Computeren an eiser Schoul si verbonnen an engem…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "In small packets that can take different routes",
+     "En petits paquets qui peuvent prendre des chemins différents",
+     "In kleinen Paketen, die verschiedene Wege nehmen können",
+     "A klenge Päck, déi verschidde Weeër kënnen huelen"
+    ],
+    [
+     "All in one piece along one cable",
+     "D'un seul bloc par un seul câble",
+     "Am Stück durch ein einziges Kabel",
+     "An engem Stéck duerch ee Kabel"
+    ]
+   ],
+   "pic": "📦",
+   "q": [
+    "How does data travel across the internet?",
+    "Comment les données voyagent-elles sur Internet ?",
+    "Wie reisen Daten durch das Internet?",
+    "Wéi reesen Donnéeën duerch den Internet?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Firefox",
+     "Firefox",
+     "Firefox",
+     "Firefox"
+    ],
+    [
+     "PowerPoint",
+     "PowerPoint",
+     "PowerPoint",
+     "PowerPoint"
+    ],
+    [
+     "Excel",
+     "Excel",
+     "Excel",
+     "Excel"
+    ]
+   ],
+   "pic": "🧭",
+   "q": [
+    "Which of these is a web browser?",
+    "Lequel est un navigateur web ?",
+    "Was davon ist ein Webbrowser?",
+    "Wat dovun ass e Webbrowser?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "its index of pages it collected earlier",
+     "son index de pages collectées à l'avance",
+     "ihren Index mit vorher gesammelten Seiten",
+     "hiren Index vu Säiten, déi se virdru gesammelt huet"
+    ],
+    [
+     "every page on the internet live",
+     "toutes les pages d'Internet en direct",
+     "jede Seite im Internet live",
+     "all Säit um Internet live"
+    ]
+   ],
+   "pic": "🔍",
+   "q": [
+    "When you search, the search engine looks through…",
+    "Quand tu cherches, le moteur de recherche fouille…",
+    "Wenn du suchst, durchsucht die Suchmaschine…",
+    "Wann s du sichs, duerchsicht d'Sichmaschinn…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "web pages linked together, which we reach using the internet",
+     "des pages web liées entre elles, accessibles grâce à Internet",
+     "miteinander verlinkte Webseiten, die wir über das Internet erreichen",
+     "matenee verlinkte Websäiten, déi mir iwwer den Internet erreechen"
+    ],
+    [
+     "another name for the internet",
+     "un autre nom pour Internet",
+     "ein anderer Name für das Internet",
+     "en aneren Numm fir den Internet"
+    ]
+   ],
+   "pic": "🕸️",
+   "q": [
+    "The World Wide Web is…",
+    "Le World Wide Web est…",
+    "Das World Wide Web ist…",
+    "De World Wide Web ass…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Dark text on a light background, 28 pt, four short points",
+     "Texte foncé sur fond clair, 28 pt, quatre points courts",
+     "Dunkler Text auf hellem Hintergrund, 28 pt, vier kurze Punkte",
+     "Donkelen Text op hellem Hannergrond, 28 pt, véier kuerz Punkten"
+    ],
+    [
+     "Yellow text on white, 12 pt, ten long sentences",
+     "Texte jaune sur fond blanc, 12 pt, dix longues phrases",
+     "Gelber Text auf Weiß, 12 pt, zehn lange Sätze",
+     "Gielen Text op Wäiss, 12 pt, zéng laang Sätz"
+    ]
+   ],
+   "pic": "🎨",
+   "q": [
+    "Which slide is easiest to read?",
+    "Quelle diapositive est la plus facile à lire ?",
+    "Welche Folie ist am leichtesten zu lesen?",
+    "Wéi eng Folie ass am einfachsten ze liesen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "People using a screen reader",
+     "Aux personnes qui utilisent un lecteur d'écran",
+     "Menschen, die einen Bildschirmleser nutzen",
+     "Leit, déi e Bildschierm-Lieser benotzen"
+    ],
+    [
+     "Nobody, it is just decoration",
+     "À personne, c'est juste décoratif",
+     "Niemandem, es ist nur Dekoration",
+     "Kengem, et ass just Dekoratioun"
+    ]
+   ],
+   "pic": "🦻",
+   "q": [
+    "Who is helped most by alt text on a picture?",
+    "À qui le texte de remplacement d'une image aide-t-il le plus ?",
+    "Wem hilft der Alternativtext eines Bildes am meisten?",
+    "Wiem hëlleft den Alternativtext vun engem Bild am meeschten?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "When it shows how something works, step by step",
+     "Quand elle montre comment quelque chose fonctionne, étape par étape",
+     "Wenn sie Schritt für Schritt zeigt, wie etwas funktioniert",
+     "Wann se Schrëtt fir Schrëtt weist, wéi eppes funktionéiert"
+    ],
+    [
+     "On every word, so it looks exciting",
+     "Sur chaque mot, pour faire joli",
+     "Bei jedem Wort, damit es spannend aussieht",
+     "Op all Wuert, fir datt et spannend ausgesäit"
+    ]
+   ],
+   "pic": "🎞️",
+   "q": [
+    "When is an animation a good idea?",
+    "Quand une animation est-elle une bonne idée ?",
+    "Wann ist eine Animation eine gute Idee?",
+    "Wéini ass eng Animatioun eng gutt Iddi?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "a “try again” slide that links back to the question",
+     "une diapositive « réessaie » qui renvoie à la question",
+     "einer „Nochmal“-Folie, die zur Frage zurückführt",
+     "enger „Nach eng Kéier“-Folie, déi zréck op d'Fro féiert"
+    ],
+    [
+     "the last slide",
+     "la dernière diapositive",
+     "der letzten Folie",
+     "der leschter Folie"
+    ]
+   ],
+   "pic": "🔗",
+   "q": [
+    "In an interactive quiz, a wrong answer button should link to…",
+    "Dans un quiz interactif, le bouton d'une mauvaise réponse doit renvoyer vers…",
+    "In einem interaktiven Quiz sollte der Knopf einer falschen Antwort verlinken zu…",
+    "An engem interaktive Quiz soll de Knäppchen vun enger falscher Äntwert verlinke mat…"
+   ]
+  }
+ ],
+ "slug": "y5-1-2-how-the-internet-works-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E3-ALG-IM-03",
+   "E3-PRO-PD-05",
+   "E3-SOC-HI-16",
+   "E3-SYS-HW-12",
+   "E3-SYS-NT-14",
+   "E4-ALG-ML-02",
+   "E4-ALG-PS-01",
+   "E4-SOC-ET-17",
+   "E4-SOC-HI-16",
+   "E4-SOC-HU-18",
+   "E4-SYS-NT-14",
+   "E5-SOC-CE-19",
+   "E5-SYS-IM-15",
+   "E5-SYS-NT-14",
+   "MS-PRO-PD-14",
+   "MS-SYS-NT-34"
+  ],
+  "d": [
+   "AI1",
+   "AI2",
+   "AI6",
+   "AP1",
+   "AP7",
+   "CA2",
+   "CA3",
+   "CA4",
+   "CA5",
+   "CS4",
+   "DL2",
+   "DL3",
+   "DL6"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.c",
+   "1.1.d",
+   "1.2.a",
+   "1.3.a",
+   "1.3.b",
+   "1.3.c",
+   "1.5.c",
+   "1.6.a",
+   "1.6.b",
+   "1.6.c",
+   "1.6.d",
+   "1.7.b"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.4",
+   "KS2.5",
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "u": "internet"
+}

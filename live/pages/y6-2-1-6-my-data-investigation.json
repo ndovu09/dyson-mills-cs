@@ -1,0 +1,275 @@
+{
+ "act": [
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "l": [
+         "Which village in our data was richest per household?",
+         "Quel village de nos données était le plus riche par foyer ?",
+         "Welches Dorf war pro Haushalt am reichsten?",
+         "Wéi en Duerf war pro Stot am räichsten?"
+        ]
+       },
+       {
+        "l": [
+         "Which country in the world factbook has the most people per km²?",
+         "Quel pays du world factbook a le plus d'habitants par km² ?",
+         "Welches Land im World Factbook hat die meisten Menschen pro km²?",
+         "Wéi e Land am World Factbook huet déi meescht Leit pro km²?"
+        ]
+       },
+       {
+        "l": [
+         "What is our class's favourite sport?",
+         "Quel est le sport préféré de notre classe ?",
+         "Was ist der Lieblingssport unserer Klasse?",
+         "Wat ass de Léiwlingssport vun eiser Klass?"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "a formula and a bar chart",
+         "une formule et un diagramme en barres",
+         "eine Formel und ein Balkendiagramm",
+         "eng Formel an e Balkendiagramm"
+        ]
+       },
+       {
+        "l": [
+         "AVERAGE and a pie chart",
+         "AVERAGE et un diagramme circulaire",
+         "AVERAGE und ein Kreisdiagramm",
+         "AVERAGE an e Kreesdiagramm"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My question: {0} I will use {1}.",
+      "Ma question : {0} J'utiliserai {1}.",
+      "Meine Frage: {0} Ich benutze {1}.",
+      "Meng Fro: {0} Ech benotzen {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Plan your investigation",
+    "Planifie ton enquête",
+    "Plane deine Untersuchung",
+    "Plang deng Ënnersichung"
+   ],
+   "type": "build"
+  },
+  {
+   "items": [
+    [
+     "A clear question",
+     "Une question claire",
+     "Eine klare Frage",
+     "Eng kloer Fro"
+    ],
+    [
+     "Data organised in a table with headings",
+     "Données organisées avec des titres",
+     "Daten in einer Tabelle mit Überschriften",
+     "Donnéeën an enger Tabell mat Iwwerschrëften"
+    ],
+    [
+     "At least one formula",
+     "Au moins une formule",
+     "Mindestens eine Formel",
+     "Mindestens eng Formel"
+    ],
+    [
+     "A labelled chart",
+     "Un graphique légendé",
+     "Ein beschriftetes Diagramm",
+     "Eng beschrëfte Grafik"
+    ],
+    [
+     "A conclusion with numbers",
+     "Une conclusion avec des chiffres",
+     "Ein Ergebnis mit Zahlen",
+     "Eng Conclusioun mat Zuelen"
+    ],
+    [
+     "A comment on how reliable the data is",
+     "Un commentaire sur la fiabilité des données",
+     "Ein Kommentar zur Zuverlässigkeit der Daten",
+     "E Kommentar zur Zouverlässegkeet vun den Donnéeën"
+    ]
+   ],
+   "title": [
+    "Investigation checklist",
+    "Liste de l'enquête",
+    "Untersuchungs-Checkliste",
+    "Ënnersichungs-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can organise my own data.",
+   "Je sais organiser mes propres données.",
+   "Ich kann meine eigenen Daten ordnen.",
+   "Ech kann meng eegen Donnéeën uerdnen."
+  ],
+  [
+   "I can use formulas and charts to answer a question.",
+   "Je sais utiliser formules et graphiques pour répondre à une question.",
+   "Ich kann Formeln und Diagramme nutzen, um eine Frage zu beantworten.",
+   "Ech kann Formelen a Grafike benotzen, fir eng Fro ze beäntweren."
+  ],
+  [
+   "I can evaluate how reliable my data is.",
+   "Je sais évaluer la fiabilité de mes données.",
+   "Ich kann bewerten, wie zuverlässig meine Daten sind.",
+   "Ech kann bewäerten, wéi zouverlässeg meng Donnéeë sinn."
+  ]
+ ],
+ "goal": [
+  "To design and present a data investigation.",
+  "Concevoir et présenter une enquête de données.",
+  "Eine Datenuntersuchung planen und präsentieren.",
+  "Eng Donnéeënënnersichung plangen a presentéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A good investigation starts with a clear question, uses reliable data, and ends with a conclusion backed by numbers.",
+   "Une bonne enquête commence par une question claire, utilise des données fiables et finit par une conclusion appuyée par des chiffres.",
+   "Eine gute Untersuchung beginnt mit einer klaren Frage, nutzt zuverlässige Daten und endet mit einem Schluss, der durch Zahlen belegt ist.",
+   "Eng gutt Ënnersichung fänkt mat enger kloerer Fro un, benotzt zouverlässeg Donnéeën an hält op mat enger Conclusioun, déi mat Zuele beluecht ass."
+  ]
+ ],
+ "n": "2.1.6",
+ "next": {
+  "t": [
+   "Data that trains AI",
+   "Les données qui entraînent l'IA",
+   "Daten, die KI trainieren",
+   "Donnéeën, déi KI trainéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-7-data-that-trains-ai/"
+ },
+ "prev": {
+  "t": [
+   "Classifying data and averages",
+   "Classer des données et moyennes",
+   "Daten klassifizieren und Durchschnitte",
+   "Donnéeë klasséieren an Duerchschnëtter"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-5-classifying-data-and-averages/"
+ },
+ "share": [
+  "How reliable is your data? What would make it more reliable?",
+  "Tes données sont-elles fiables ? Qu'est-ce qui les rendrait plus fiables ?",
+  "Wie zuverlässig sind deine Daten? Was würde sie zuverlässiger machen?",
+  "Wéi zouverlässeg sinn deng Donnéeën? Wat géif se méi zouverlässeg maachen?"
+ ],
+ "slug": "y6-2-1-6-my-data-investigation",
+ "std": {
+  "c": [
+   "E5-DAT-DI-10",
+   "E4-DAT-IM-11"
+  ],
+  "d": [
+   "DA1",
+   "DA5",
+   "DA6"
+  ],
+  "i": [
+   "1.5.a",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "My data investigation",
+  "Mon enquête de données",
+  "Meine Datenuntersuchung",
+  "Meng Donnéeënënnersichung"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open this lesson in the Class Notebook and Excel.",
+   "Ouvre ce cours dans le bloc-notes et dans Excel.",
+   "Öffne diese Stunde im Kursnotizbuch und in Excel.",
+   "Maach dës Stonn am Klassennotizbuch an am Excel op."
+  ],
+  {
+   "l": [
+    "Need data? You can use the Dyson-Mills world factbook (countries, populations, areas and more). Copy the figures into Excel and note where they came from.",
+    "Besoin de données ? Tu peux utiliser le world factbook Dyson-Mills (pays, populations, superficies, etc.). Recopie les chiffres dans Excel et note d'où ils viennent.",
+    "Brauchst du Daten? Du kannst das Dyson-Mills World Factbook nutzen (Länder, Bevölkerung, Fläche und mehr). Übertrage die Zahlen in Excel und notiere die Quelle.",
+    "Brauchs du Donnéeën? Du kanns de Dyson-Mills World Factbook benotzen (Länner, Populatioun, Fläch a méi). Dréi d'Zuelen an Excel an a schreif op, wou se hierkommen."
+   ],
+   "link": [
+    "Dyson-Mills World Factbook",
+    "Dyson-Mills World Factbook (faits sur les pays)",
+    "Dyson-Mills World Factbook (Länderfakten)",
+    "Dyson-Mills World Factbook (Lännerfakten)"
+   ],
+   "url": "https://worldfactbook.ovh/"
+  },
+  [
+   "Choose an investigation and use the planning template.",
+   "Choisis une enquête et utilise le modèle de planification.",
+   "Wähle eine Untersuchung und benutze die Planungsvorlage.",
+   "Wiel eng Ënnersichung a benotz d'Planungsvirlag."
+  ],
+  [
+   "Build your spreadsheet, then share your findings with the class.",
+   "Construis ton tableur, puis présente tes résultats à la classe.",
+   "Erstelle deine Tabelle und stelle deine Ergebnisse der Klasse vor.",
+   "Maach deng Tabell a presentéier deng Resultater der Klass."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Lesson 6\nLG: To design and present a data investigation.\nSuccess Criteria:\n• Organise data independently\n• Use formulas and charts appropriately",
+  "kq": "",
+  "res": null,
+  "resT": "Excel / Google Sheets, investigation planning template",
+  "teach": "Starter: Recap key spreadsheet skills learned in the unit.\nMain: Explain investigation options and expectations.\nPlenary: Pupils share findings and reflect on learning.",
+  "ud": "Choice of topic and planning template.\nChallenge: Evaluate the reliability of data used.",
+  "week": "Lesson 6 LG:"
+ },
+ "u": "sheets",
+ "words": [
+  "data",
+  "datasource",
+  "chart",
+  "evaluate"
+ ]
+}

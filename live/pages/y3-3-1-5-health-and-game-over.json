@@ -1,0 +1,347 @@
+{
+ "act": [
+  {
+   "id": "Bi_M2_ajNEo",
+   "title": [
+    "Adding health bars to Kodu and ending the game",
+    "Ajouter des barres de vie dans Kodu et terminer le jeu",
+    "Lebensbalken in Kodu hinzufügen und das Spiel beenden",
+    "Liewensbalken am Kodu derbäisetzen an d'Spill ofschléissen"
+   ],
+   "type": "video"
+  },
+  {
+   "intro": [
+    "Here is a whole game program. Read it rule by rule, then build your own version.",
+    "Voici le programme d'un jeu entier. Lis-le règle par règle, puis construis ta propre version.",
+    "Hier ist das Programm für ein ganzes Spiel. Lies es Regel für Regel und baue dann deine eigene Version.",
+    "Hei ass de Programm fir e ganzt Spill. Liess e Reegel fir Reegel a bau dann deng eege Versioun."
+   ],
+   "steps": [
+    {
+     "l": [
+      "Rules 1 and 2: Kodu moves toward the apples and eats them.",
+      "Règles 1 et 2 : Kodu avance vers les pommes et les mange.",
+      "Regeln 1 und 2: Kodu bewegt sich zu den Äpfeln und frisst sie.",
+      "Reegelen 1 an 2: De Kodu beweegt sech bei d'Äppel an ësst se."
+     ]
+    },
+    {
+     "l": [
+      "Rule 3: WHEN bumped octopus, DO damage me 5 points. The octopus takes away Kodu's health.",
+      "Règle 3 : WHEN bumped octopus, DO damage me 5 points. La pieuvre enlève de la santé à Kodu.",
+      "Regel 3: WHEN bumped octopus, DO damage me 5 points. Der Krake nimmt Kodu Gesundheit weg.",
+      "Reegel 3: WHEN bumped octopus, DO damage me 5 points. De Kraken hëlt dem Kodu Gesondheet ewech."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-full-program.webp",
+     "l": [
+      "Rule 4: WHEN health <= 0 points, DO boom me. When the health runs out, the game is over.",
+      "Règle 4 : WHEN health <= 0 points, DO boom me. Quand il n'y a plus de santé, la partie est finie.",
+      "Regel 4: WHEN health <= 0 points, DO boom me. Wenn die Gesundheit aufgebraucht ist, ist das Spiel vorbei.",
+      "Reegel 4: WHEN health <= 0 points, DO boom me. Wann d'Gesondheet op ass, ass d'Spill eriwwer."
+     ]
+    },
+    {
+     "l": [
+      "Test it: how many bumps from the octopus does it take before Kodu goes boom?",
+      "Teste : combien de fois la pieuvre doit-elle toucher Kodu avant qu'il explose ?",
+      "Teste es: Wie oft muss der Krake Kodu berühren, bis er explodiert?",
+      "Test et: Wéi dacks muss de Kraken de Kodu beréieren, bis en explodéiert?"
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: health and game over",
+    "Étape par étape : la santé et la fin de partie",
+    "Schritt für Schritt: Gesundheit und Spielende",
+    "Schrëtt fir Schrëtt: Gesondheet a Spillenn"
+   ],
+   "type": "guide"
+  },
+  {
+   "steps": [
+    {
+     "e": "❤️",
+     "l": [
+      "The game starts with health 3",
+      "Le jeu commence avec 3 vies",
+      "Das Spiel startet mit 3 Leben",
+      "D'Spill start mat 3 Liewen"
+     ]
+    },
+    {
+     "e": "💥",
+     "l": [
+      "Kodu bumps a spiky enemy: health 2",
+      "Kodu touche un ennemi piquant : 2 vies",
+      "Kodu stößt an einen stacheligen Gegner: 2 Leben",
+      "De Kodu stéisst un e stachelege Géigner: 2 Liewen"
+     ]
+    },
+    {
+     "e": "🍎",
+     "l": [
+      "Kodu eats an apple: health 3",
+      "Kodu mange une pomme : 3 vies",
+      "Kodu isst einen Apfel: 3 Leben",
+      "De Kodu ësst en Apel: 3 Liewen"
+     ]
+    },
+    {
+     "e": "💥",
+     "l": [
+      "Three more bumps: health 0",
+      "Encore trois chocs : 0 vie",
+      "Noch drei Zusammenstöße: 0 Leben",
+      "Nach dräi Zesummestéiss: 0 Liewen"
+     ]
+    },
+    {
+     "e": "🛑",
+     "l": [
+      "Game over!",
+      "Fin de partie !",
+      "Spiel vorbei!",
+      "Spill eriwwer!"
+     ]
+    }
+   ],
+   "title": [
+    "What happens in order?",
+    "Que se passe-t-il dans l'ordre ?",
+    "Was passiert der Reihe nach?",
+    "Wat geschitt no der Rei?"
+   ],
+   "type": "order"
+  },
+  {
+   "bins": [
+    {
+     "e": "🏆",
+     "id": "w",
+     "l": [
+      "Win",
+      "Gagner",
+      "Gewinnen",
+      "Gewannen"
+     ]
+    },
+    {
+     "e": "🛑",
+     "id": "l",
+     "l": [
+      "Lose",
+      "Perdre",
+      "Verlieren",
+      "Verléieren"
+     ]
+    },
+    {
+     "e": "➖",
+     "id": "n",
+     "l": [
+      "Neither",
+      "Ni l'un ni l'autre",
+      "Keins",
+      "Keent"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "w",
+     "e": "🏆",
+     "l": [
+      "Score reaches 50",
+      "Le score atteint 50",
+      "Punkte erreichen 50",
+      "Punkten erreechen 50"
+     ]
+    },
+    {
+     "bin": "l",
+     "e": "❤️",
+     "l": [
+      "Health reaches 0",
+      "Les vies tombent à 0",
+      "Energie erreicht 0",
+      "Energie erreecht 0"
+     ]
+    },
+    {
+     "bin": "l",
+     "e": "⏱️",
+     "l": [
+      "Time runs out",
+      "Le temps est écoulé",
+      "Die Zeit ist um",
+      "D'Zäit ass eriwwer"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🎥",
+     "l": [
+      "The camera turns",
+      "La caméra tourne",
+      "Die Kamera dreht sich",
+      "D'Kamera dréit sech"
+     ]
+    }
+   ],
+   "title": [
+    "Win, lose or neither?",
+    "Gagner, perdre ou ni l'un ni l'autre ?",
+    "Gewinnen, verlieren oder keins?",
+    "Gewannen, verléieren oder keent?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add a health bar.",
+   "Je sais ajouter une barre de vie.",
+   "Ich kann eine Lebensleiste hinzufügen.",
+   "Ech kann eng Liewensbar derbäisetzen."
+  ],
+  [
+   "I can make objects that take away or give back health.",
+   "Je sais créer des objets qui enlèvent ou rendent des vies.",
+   "Ich kann Objekte bauen, die Energie abziehen oder zurückgeben.",
+   "Ech kann Objete bauen, déi Energie ewechhuelen oder zréckginn."
+  ],
+  [
+   "I can explain the rule for game over.",
+   "Je sais expliquer la règle de fin de partie.",
+   "Ich kann die Regel für „Spiel vorbei“ erklären.",
+   "Ech kann d'Reegel fir „Spill eriwwer“ erklären."
+  ]
+ ],
+ "goal": [
+  "To add health and clear rules for winning and losing.",
+  "Ajouter des points de vie et des règles claires pour gagner et perdre.",
+  "Lebensenergie und klare Regeln für Gewinnen und Verlieren einbauen.",
+  "Liewensenergie a kloer Reegele fir Gewannen a Verléieren abauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Health is another variable. When it reaches 0, the game is over. That is a condition.",
+   "Les points de vie sont une autre variable. À 0, la partie est finie. C'est une condition.",
+   "Lebensenergie ist eine weitere Variable. Wenn sie 0 erreicht, ist das Spiel vorbei. Das ist eine Bedingung.",
+   "Liewensenergie ass eng weider Variabel. Wann se 0 erreecht, ass d'Spill eriwwer. Dat ass eng Bedingung."
+  ],
+  [
+   "Test your game: is it too easy, too hard, or just right? Move objects to balance it.",
+   "Teste ton jeu : trop facile, trop dur ou juste bien ? Déplace des objets pour l'équilibrer.",
+   "Teste dein Spiel: zu leicht, zu schwer oder genau richtig? Verschiebe Objekte, um es auszugleichen.",
+   "Test däi Spill: ze liicht, ze schwéier oder genee richteg? Réck Objeten, fir et auszegläichen."
+  ]
+ ],
+ "n": "3.1.5",
+ "next": {
+  "t": [
+   "Completing and sharing our games",
+   "Terminer et partager nos jeux",
+   "Unsere Spiele fertigstellen und teilen",
+   "Eis Spiller fäerdeg maachen an deelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-6-completing-and-sharing/"
+ },
+ "prev": {
+  "t": [
+   "Scores and variables",
+   "Scores et variables",
+   "Punkte und Variablen",
+   "Punkten a Variabelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-4-scores-and-variables/"
+ },
+ "share": [
+  "What creates the rule for “game over”? Health at zero or time running out?",
+  "Qu'est-ce qui crée la règle de fin de partie ? Vies à zéro ou temps écoulé ?",
+  "Was ist die Regel für „Spiel vorbei“? Energie bei null oder Zeit abgelaufen?",
+  "Wat ass d'Reegel fir „Spill eriwwer“? Energie op null oder d'Zäit eriwwer?"
+ ],
+ "slug": "y3-3-1-5-health-and-game-over",
+ "std": {
+  "c": [
+   "E3-ALG-PS-01",
+   "E3-PRO-VD-06",
+   "E2-PRO-TR-07"
+  ],
+  "d": [
+   "AP5",
+   "AP7"
+  ],
+  "i": [
+   "1.5.d",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Health, winning and losing",
+  "Points de vie, gagner et perdre",
+  "Lebensenergie, Gewinnen und Verlieren",
+  "Liewensenergie, Gewannen a Verléieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accuracy first, then speed.",
+    "Échauffement de frappe : précision d'abord, puis vitesse.",
+    "Tipp-Aufwärmen: zuerst genau, dann schnell.",
+    "Tipp-Opwiermen: fir d'éischt genee, dann séier."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Add a health bar and objects that take away health.",
+   "Ajoute une barre de vie et des objets qui enlèvent des vies.",
+   "Füge eine Lebensleiste und Objekte hinzu, die Energie abziehen.",
+   "Setz eng Liewensbar an Objeten derbäi, déi Energie ewechhuelen."
+  ],
+  [
+   "Add something that gives health back, then test and balance your game.",
+   "Ajoute quelque chose qui rend des vies, puis teste et équilibre ton jeu.",
+   "Füge etwas hinzu, das Energie zurückgibt, und teste und balanciere dann dein Spiel.",
+   "Setz eppes derbäi, dat Energie zréckgëtt, an test an equilibréier dann däi Spill."
+  ],
+  [
+   "Save your world with a clear name.",
+   "Enregistre ton monde avec un nom clair.",
+   "Speichere deine Welt mit einem klaren Namen.",
+   "Späicher deng Welt mat engem däitlechen Numm."
+  ]
+ ],
+ "tn": {
+  "goal": "UK Nat. Curr.\"Use logical reasoning to explain how some simple algorithms work and to detect and correct errors in algorithms and programs.\"\n\nCSTA (L1B)1B-AP-15: Test and debug (identify and fix errors) a program or algorithm to ensure it runs as intended.\n\nISTE1.4.c (Innovative Designer): Develop, test and refine prototypes as part of a cyclical design process.",
+  "kq": "Focus: Game States (Win/Loss) & Logical Reasoning\nLogical Reasoning: \"What creates the rule for 'Game Over'? Is it when health equals zero or when time runs out?\" (Aligns with CSTA 1B-AP-15: Testing and refining ).\nSystem Thinking: \"If you have a 'Heal' object and a 'Damage' object, how do they balance each other out in the game?\"\nTesting: \"How many times did you have to play-test your level to make sure the health bar actually went down?\" (Promotes iterative testing ).",
+  "res": null,
+  "resT": "ICT room / Kodu",
+  "teach": "Health and multiple levels\n\nStarter\n\nStart with the typing app (ndovu.org.uk/type) continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nThe key part in this section is the ability to lose the game. The children need to master the health bar and adding objects that deduct health from them. They can counter this by adding other objects that replace some or all of their health. \n\nThey may want to redesign some of the land so its easier or harder to find damaging or rewarding objects in the game. \n\nThe following lesson will be the final one, so encourage children to develop their games as far as they can. They can also look ‘9: speech and response’ to add an extra element to the game play.\n\nRefinement: Ask students to play-test their game specifically to check if the game ends correctly (Win/Loss conditions).\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "5"
+ },
+ "u": "kodu",
+ "words": [
+  "health",
+  "variable",
+  "test"
+ ]
+}

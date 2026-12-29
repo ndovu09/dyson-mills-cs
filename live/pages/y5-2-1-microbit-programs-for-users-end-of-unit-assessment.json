@@ -1,0 +1,203 @@
+{
+ "cans": [
+  [
+   "I can name the micro:bit's hardware and what it does.",
+   "Je sais nommer le matériel du micro:bit et son rôle.",
+   "Ich kann die Hardware des micro:bit und ihre Aufgaben nennen.",
+   "Ech kann d'Hardware vum micro:bit an hir Aufgabe nennen."
+  ],
+  [
+   "I can adapt a program for a user.",
+   "Je sais adapter un programme pour un utilisateur.",
+   "Ich kann ein Programm für einen Nutzer anpassen.",
+   "Ech kann e Programm fir e Benotzer upassen."
+  ],
+  [
+   "I can use a variable as a counter.",
+   "Je sais utiliser une variable comme compteur.",
+   "Ich kann eine Variable als Zähler benutzen.",
+   "Ech kann eng Variabel als Zieler benotzen."
+  ],
+  [
+   "I can test and debug my program.",
+   "Je sais tester et déboguer mon programme.",
+   "Ich kann mein Programm testen und Fehler beheben.",
+   "Ech kann mäi Programm testen a Feeler verbesseren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Introducing HTML and CSS",
+   "Découvrir HTML et CSS",
+   "HTML und CSS kennenlernen",
+   "HTML a CSS kenne léieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-1-introducing-html-and-css/"
+ },
+ "prev": {
+  "t": [
+   "A step counter or a music program",
+   "Un podomètre ou un programme musical",
+   "Ein Schrittzähler oder ein Musikprogramm",
+   "E Schrëttzieler oder e Musekprogramm"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-1-3-step-counter-or-music/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "The compass",
+     "La boussole",
+     "Der Kompass",
+     "De Kompass"
+    ],
+    [
+     "The LEDs",
+     "Les LED",
+     "Die LEDs",
+     "D'LEDen"
+    ]
+   ],
+   "pic": "🧭",
+   "q": [
+    "Which micro:bit part could tell which way you are facing?",
+    "Quelle partie du micro:bit peut indiquer ta direction ?",
+    "Welches micro:bit-Teil kann zeigen, in welche Richtung du schaust?",
+    "Wéi en Deel vum micro:bit kann uginn, an wéi eng Richtung s du kucks?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "It goes up by 1",
+     "Elle augmente de 1",
+     "Sie steigt um 1",
+     "Si klëmmt ëm 1"
+    ],
+    [
+     "It resets to 0",
+     "Elle revient à 0",
+     "Sie wird 0",
+     "Si gëtt 0"
+    ]
+   ],
+   "pic": "👟",
+   "q": [
+    "In a step counter, what happens to the steps variable each time you shake?",
+    "Dans un podomètre, que devient la variable « pas » à chaque secousse ?",
+    "Was passiert bei einem Schrittzähler bei jedem Schütteln mit der Variablen „Schritte“?",
+    "Wat geschitt bei engem Schrëttzieler bei all Rëselen mat der Variabel „Schrëtt“?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Make it slower and use simple pictures",
+     "Le ralentir et utiliser des images simples",
+     "Es langsamer machen und einfache Bilder nutzen",
+     "Et méi lues maachen an einfach Biller benotzen"
+    ],
+    [
+     "Make it impossible to win",
+     "Le rendre impossible à gagner",
+     "Es unschlagbar machen",
+     "Et onméiglech ze gewanne maachen"
+    ]
+   ],
+   "pic": "🧒",
+   "q": [
+    "You adapt a game for a younger child. What might you change?",
+    "Tu adaptes un jeu pour un plus jeune. Que pourrais-tu changer ?",
+    "Du passt ein Spiel für ein jüngeres Kind an. Was könntest du ändern?",
+    "Du passs e Spill fir e méi jonkt Kand un. Wat kéints du änneren?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The “change score by 1” block is missing or in the wrong event",
+     "Le bloc « ajouter 1 au score » manque ou est dans le mauvais événement",
+     "Der Block „ändere Punkte um 1“ fehlt oder ist im falschen Ereignis",
+     "De Block „Punkten ëm 1 änneren“ feelt oder ass am falschen Event"
+    ],
+    [
+     "The battery is too new",
+     "La pile est trop neuve",
+     "Die Batterie ist zu neu",
+     "D'Batterie ass ze nei"
+    ]
+   ],
+   "pic": "🐞",
+   "q": [
+    "Your score never goes up. What is the most likely bug?",
+    "Ton score n'augmente jamais. Quel est le bug le plus probable ?",
+    "Dein Punktestand steigt nie. Was ist der wahrscheinlichste Fehler?",
+    "Däi Punktestand klëmmt ni. Wat ass de méiglechste Feeler?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "headphones or a speaker connected with crocodile clips",
+     "un casque ou un haut-parleur relié avec des pinces crocodile",
+     "Kopfhörer oder einen Lautsprecher mit Krokodilklemmen",
+     "Kopfhörer oder e Lautsprecher mat Krokodilklemmen"
+    ],
+    [
+     "nothing at all",
+     "rien du tout",
+     "gar nichts",
+     "guer näischt"
+    ]
+   ],
+   "pic": "🔊",
+   "q": [
+    "To hear music from the micro:bit v1 you need…",
+    "Pour entendre la musique d'un micro:bit v1, il faut…",
+    "Um Musik vom micro:bit v1 zu hören, braucht man…",
+    "Fir Musek vum micro:bit v1 ze héieren, brauch een…"
+   ]
+  }
+ ],
+ "slug": "y5-2-1-microbit-programs-for-users-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-SYS-HW-11",
+   "E4-ALG-PS-01",
+   "E5-PRO-PD-04",
+   "E5-PRO-TR-08",
+   "E5-PRO-VD-06",
+   "E5-SYS-HW-12"
+  ],
+  "d": [
+   "AP3",
+   "AP6",
+   "AP7",
+   "CA5",
+   "CS2",
+   "CS3"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.4.a",
+   "1.4.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "u": "microbit"
+}

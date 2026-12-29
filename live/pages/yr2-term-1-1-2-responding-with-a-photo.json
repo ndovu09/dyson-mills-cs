@@ -1,0 +1,392 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ],
+      [
+       "🔤 Text",
+       "🔤 Texte",
+       "🔤 Text",
+       "🔤 Text"
+      ]
+     ],
+     "pic": "🎨",
+     "q": [
+      "You want to show your drawing.",
+      "Tu veux montrer ton dessin.",
+      "Du willst deine Zeichnung zeigen.",
+      "Du wëlls deng Zeechnung weisen."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ],
+      [
+       "🔷 Shapes",
+       "🔷 Formes",
+       "🔷 Formen",
+       "🔷 Formen"
+      ]
+     ],
+     "pic": "🦖",
+     "q": [
+      "You want to say a dinosaur fact out loud.",
+      "Tu veux dire à voix haute une information sur un dinosaure.",
+      "Du willst eine Dinosaurier-Information laut sagen.",
+      "Du wëlls eng Informatioun iwwer en Dinosaurier haart soen."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎥 Video",
+       "🎥 Vidéo",
+       "🎥 Video",
+       "🎥 Video"
+      ],
+      [
+       "🔤 Text",
+       "🔤 Texte",
+       "🔤 Text",
+       "🔤 Text"
+      ]
+     ],
+     "pic": "🤸",
+     "q": [
+      "You want to show a friend jumping.",
+      "Tu veux montrer un ami en train de sauter.",
+      "Du willst zeigen, wie ein Freund springt.",
+      "Du wëlls weisen, wéi e Frënd spréngt."
+     ]
+    },
+    {
+     "a": 2,
+     "o": [
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ],
+      [
+       "🎥 Video",
+       "🎥 Vidéo",
+       "🎥 Video",
+       "🎥 Video"
+      ],
+      [
+       "🔤 Text",
+       "🔤 Texte",
+       "🔤 Text",
+       "🔤 Text"
+      ]
+     ],
+     "pic": "✍️",
+     "q": [
+      "You want to write your name.",
+      "Tu veux écrire ton prénom.",
+      "Du willst deinen Namen schreiben.",
+      "Du wëlls däin Numm schreiwen."
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "🔷 Shapes",
+       "🔷 Formes",
+       "🔷 Formen",
+       "🔷 Formen"
+      ],
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ]
+     ],
+     "pic": "💬",
+     "q": [
+      "You want to add a speech bubble.",
+      "Tu veux ajouter une bulle.",
+      "Du willst eine Sprechblase hinzufügen.",
+      "Du wëlls eng Sproochblos derbäisetzen."
+     ]
+    }
+   ],
+   "title": [
+    "Which tool would you use?",
+    "Quel outil choisirais-tu ?",
+    "Welches Werkzeug würdest du nehmen?",
+    "Wéi e Geschir géifs du huelen?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "bins": [
+    {
+     "e": "👍",
+     "id": "ok",
+     "l": [
+      "I can just take it",
+      "Je peux la prendre",
+      "Ich darf es einfach",
+      "Ech kann et einfach"
+     ]
+    },
+    {
+     "e": "🙋",
+     "id": "ask",
+     "l": [
+      "Ask first",
+      "Je demande d'abord",
+      "Zuerst fragen",
+      "Fir d'éischt froen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "ok",
+     "e": "🎨",
+     "l": [
+      "A photo of my drawing",
+      "Une photo de mon dessin",
+      "Ein Foto meiner Zeichnung",
+      "Eng Foto vu menger Zeechnung"
+     ]
+    },
+    {
+     "bin": "ask",
+     "e": "🧒",
+     "l": [
+      "A photo of my friend",
+      "Une photo de mon ami",
+      "Ein Foto meines Freundes",
+      "Eng Foto vu mengem Frënd"
+     ]
+    },
+    {
+     "bin": "ok",
+     "e": "🪴",
+     "l": [
+      "A photo of the class plant",
+      "Une photo de la plante de la classe",
+      "Ein Foto der Klassenpflanze",
+      "Eng Foto vun der Planz vun der Klass"
+     ]
+    },
+    {
+     "bin": "ask",
+     "e": "🎥",
+     "l": [
+      "A video of a classmate",
+      "Une vidéo d'un camarade",
+      "Ein Video von einem Mitschüler",
+      "E Video vun engem Klassekomerod"
+     ]
+    },
+    {
+     "bin": "ok",
+     "e": "🧱",
+     "l": [
+      "A photo of my model",
+      "Une photo de ma construction",
+      "Ein Foto meines Modells",
+      "Eng Foto vu mengem Modell"
+     ]
+    },
+    {
+     "bin": "ask",
+     "e": "👩‍🏫",
+     "l": [
+      "A photo of a teacher",
+      "Une photo d'un enseignant",
+      "Ein Foto einer Lehrkraft",
+      "Eng Foto vun engem Enseignant"
+     ]
+    }
+   ],
+   "title": [
+    "Ask first?",
+    "Demander d'abord ?",
+    "Zuerst fragen?",
+    "Fir d'éischt froen?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "can": [
+  [
+   "I can scan a QR code to log in to Seesaw.",
+   "Je sais scanner un QR code pour me connecter à Seesaw.",
+   "Ich kann einen QR-Code scannen, um mich bei Seesaw anzumelden.",
+   "Ech kann e QR-Code scannen, fir mech bei Seesaw unzemellen."
+  ],
+  [
+   "I can find the photo tool in Seesaw.",
+   "Je sais trouver l'outil photo dans Seesaw.",
+   "Ich kann das Foto-Werkzeug in Seesaw finden.",
+   "Ech kann d'Foto-Geschir am Seesaw fannen."
+  ],
+  [
+   "I can respond to an activity with a photo.",
+   "Je sais répondre à une activité avec une photo.",
+   "Ich kann auf eine Aktivität mit einem Foto antworten.",
+   "Ech kann op eng Aktivitéit mat enger Foto äntweren."
+  ]
+ ],
+ "goal": [
+  "To respond to a Seesaw activity by taking a photo.",
+  "Répondre à une activité Seesaw en prenant une photo.",
+  "Auf eine Seesaw-Aktivität mit einem Foto antworten.",
+  "Op eng Seesaw-Aktivitéit mat enger Foto äntweren."
+ ],
+ "kind": "lesson",
+ "learn": [
+  [
+   "We record our learning in Seesaw. Our teacher gives us activities to respond to.",
+   "Nous gardons une trace de nos apprentissages dans Seesaw. L'enseignant nous donne des activités auxquelles répondre.",
+   "Wir halten unser Lernen in Seesaw fest. Die Lehrkraft gibt uns Aktivitäten, auf die wir antworten.",
+   "Mir halen eist Léieren am Seesaw fest. Den Enseignant gëtt eis Aktivitéiten, op déi mir äntweren."
+  ],
+  [
+   "Each button in Seesaw does a different job: photo, video, microphone, text and shapes.",
+   "Chaque bouton de Seesaw a un rôle : photo, vidéo, micro, texte et formes.",
+   "Jede Taste in Seesaw hat eine Aufgabe: Foto, Video, Mikrofon, Text und Formen.",
+   "All Knäppchen am Seesaw huet eng Aufgab: Foto, Video, Mikro, Text a Formen."
+  ],
+  [
+   "Always ask before you take a photo of someone. Everyone can say no.",
+   "Demande toujours avant de photographier quelqu'un. Chacun peut dire non.",
+   "Frag immer, bevor du jemanden fotografierst. Jeder darf Nein sagen.",
+   "Fro ëmmer, ier s du een fotograféiers. Jidderee kann nee soen."
+  ]
+ ],
+ "n": "1.1.2",
+ "next": {
+  "t": [
+   "Responding with a video",
+   "Répondre avec une vidéo",
+   "Mit einem Video antworten",
+   "Mat engem Video äntweren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-3-responding-with-a-video/"
+ },
+ "prev": {
+  "t": [
+   "Scanning QR codes",
+   "Scanner des QR codes",
+   "QR-Codes scannen",
+   "QR-Codes scannen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-1-scanning-qr-codes/"
+ },
+ "share": [
+  "Why do we ask before we take someone's photo?",
+  "Pourquoi demandons-nous avant de prendre quelqu'un en photo ?",
+  "Warum fragen wir, bevor wir jemanden fotografieren?",
+  "Firwat froe mir, ier mir een fotograféieren?"
+ ],
+ "slug": "yr2-term-1-1-2-responding-with-a-photo",
+ "std": {
+  "c": [
+   "E1-SYS-SE-12",
+   "E1-SYS-HW-11"
+  ],
+  "d": [
+   "1-CA1",
+   "1-DL5",
+   "1-DL3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.2.d"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.6"
+  ]
+ },
+ "t": [
+  "Responding with a photo",
+  "Répondre avec une photo",
+  "Mit einem Foto antworten",
+  "Mat enger Foto äntweren"
+ ],
+ "task": [
+  [
+   "Scan the class QR code and log in to Seesaw.",
+   "Scanne le QR code de la classe et connecte-toi à Seesaw.",
+   "Scanne den QR-Code der Klasse und melde dich bei Seesaw an.",
+   "Scann de QR-Code vun der Klass a mell dech bei Seesaw un."
+  ],
+  [
+   "Find today's activity.",
+   "Trouve l'activité du jour.",
+   "Finde die heutige Aktivität.",
+   "Fann d'Aktivitéit vun haut."
+  ],
+  [
+   "Ask a friend if you can take their photo. Then take it with your friend in the middle.",
+   "Demande à un ami si tu peux le prendre en photo. Puis prends-la avec ton ami au milieu.",
+   "Frag einen Freund, ob du ihn fotografieren darfst. Mach dann das Foto mit ihm in der Mitte.",
+   "Fro e Frënd, ob s du hie fotograféiere däerfs. Maach dann d'Foto mat him an der Mëtt."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To respond to an activity in Seesaw by taking a photo. Success Criteria: I can use the camera to scan a QR code and log in. I can find the photo function within Seesaw and take a photo. I can respond to Seesaw Activity with a photo.",
+  "res": null,
+  "seesaw": "https://app.seesaw.me/pages/shared_activity?prompt_id=prompt.04628abc-681c-48f5-87c8-e8147d244753&share_token=kQ_bn9PbRfueEJl6xKlplQ",
+  "teach": "Main Learning: Ask the children how we log in to seesaw. Can they remember? Recap this as appropriate. Explain that one of the main ways we record our learning is on seesaw and that to do this we need to respond to an activity by taking a photo Using Apple Airplay or the visualizer, show the children how to access the activities that have been assigned. Then, model how to take a photo by tapping on the photo icon. At this point it is a good idea to show the children how to focus the camera on what they are taking a photo of (although this is not the focus of the lesson.) Individual Activity: Children to take a photo of a friend, ensuring that they are responding to the appropriate activity and that the friend is broadly in the frame.",
+  "ud": "Support The children may need help to access the correct area within Seesaw. Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. EAL Basic language building e.g iPad, open, app, share Evidence of Learning Activity on Seesaw has been responded to. Resources iPads seesaw activity assigned (PDF saved with the school planning)",
+  "week": "Week 3"
+ },
+ "u": "seesaw",
+ "words": [
+  "seesaw",
+  "login",
+  "activity",
+  "photo",
+  "permission"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "👀",
+     "l": [
+      "Watch the whole film one last time",
+      "Regarder tout le film une dernière fois",
+      "Den ganzen Film ein letztes Mal ansehen",
+      "De ganze Film eng lescht Kéier kucken"
+     ]
+    },
+    {
+     "e": "📤",
+     "l": [
+      "Export Video and save it in OneDrive",
+      "Export Video et l'enregistrer dans OneDrive",
+      "Export Video und in OneDrive speichern",
+      "Export Video an an OneDrive späicheren"
+     ]
+    },
+    {
+     "e": "🙋",
+     "l": [
+      "Show it to everyone in it and ask again",
+      "Le montrer à chaque personne filmée et redemander",
+      "Allen im Film zeigen und noch einmal fragen",
+      "Jidderengem am Film weisen an nach eng Kéier froen"
+     ]
+    },
+    {
+     "e": "🍿",
+     "l": [
+      "Premiere for our audience",
+      "Avant-première pour notre public",
+      "Premiere für unser Publikum",
+      "Premiere fir eist Publikum"
+     ]
+    },
+    {
+     "e": "⭐",
+     "l": [
+      "Collect a star and a wish",
+      "Recueillir une étoile et un souhait",
+      "Einen Stern und einen Wunsch sammeln",
+      "E Stär an e Wonsch sammelen"
+     ]
+    },
+    {
+     "e": "🗑️",
+     "l": [
+      "Teacher deletes unused clips from the iPads",
+      "L'enseignant supprime les clips inutilisés des iPad",
+      "Die Lehrkraft löscht ungenutzte Clips von den iPads",
+      "Den Enseignant läscht net benotzte Clippen vun den iPaden"
+     ]
+    }
+   ],
+   "title": [
+    "From project to premiere",
+    "Du projet à l'avant-première",
+    "Vom Projekt zur Premiere",
+    "Vum Projet zur Premiere"
+   ],
+   "type": "order"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "It changes the meaning: that is not honest",
+       "Cela change le sens : ce n'est pas honnête",
+       "Die Bedeutung ändert sich: Das ist nicht ehrlich",
+       "D'Bedeitung ännert sech: Dat ass net éierlech"
+      ],
+      [
+       "Nothing: it is just a shorter clip",
+       "Rien : c'est juste un clip plus court",
+       "Nichts: Der Clip ist nur kürzer",
+       "Näischt: De Clip ass just méi kuerz"
+      ]
+     ],
+     "pic": "✂️",
+     "q": [
+      "Your presenter said: “I don't think recycling is boring.” You cut out “don't think”. What happens?",
+      "Ton présentateur a dit : « Je ne pense pas que le recyclage soit ennuyeux. » Tu coupes « ne pense pas ». Que se passe-t-il ?",
+      "Dein Moderator sagt: „Ich finde Recycling nicht langweilig.“ Du schneidest „nicht“ heraus. Was passiert?",
+      "Däi Presentateur seet: „Ech fannen Recycling net langweileg.“ Du schneits „net“ eraus. Wat geschitt?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Remove it and export again before the premiere",
+       "L'enlever et exporter à nouveau avant l'avant-première",
+       "Sie herausnehmen und vor der Premiere neu exportieren",
+       "Se eraushuelen an nach virun der Premiere nei exportéieren"
+      ],
+      [
+       "Show the film anyway: it is finished",
+       "Montrer le film quand même : il est fini",
+       "Den Film trotzdem zeigen: Er ist fertig",
+       "De Film trotzdeem weisen: E ass fäerdeg"
+      ]
+     ],
+     "pic": "🙋",
+     "q": [
+      "At the final check, one actor asks for their shot to be removed. What do you do?",
+      "Lors de la dernière vérification, un acteur demande qu'on enlève son plan. Que fais-tu ?",
+      "Beim letzten Check bittet ein Schauspieler, seine Einstellung herauszunehmen. Was tust du?",
+      "Beim leschte Check freet e Schauspiller, seng Astellung erauszehuelen. Wat méchs du?"
+     ]
+    }
+   ],
+   "title": [
+    "Honest editing",
+    "Un montage honnête",
+    "Ehrliches Schneiden",
+    "Éierlecht Schneiden"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can export my project as a video file.",
+   "Je sais exporter mon projet en fichier vidéo.",
+   "Ich kann mein Projekt als Videodatei exportieren.",
+   "Ech kann mäi Projet als Videofichier exportéieren."
+  ],
+  [
+   "I can ask everyone in our film again before it is shown.",
+   "Je sais redemander à toutes les personnes du film avant qu'il soit montré.",
+   "Ich kann alle im Film noch einmal fragen, bevor er gezeigt wird.",
+   "Ech kann jiddereen am Film nach eng Kéier froen, ier e gewise gëtt."
+  ],
+  [
+   "I can give and use feedback about purpose and quality.",
+   "Je sais donner et utiliser un retour sur le but et la qualité.",
+   "Ich kann Rückmeldung zu Zweck und Qualität geben und nutzen.",
+   "Ech kann Feedback zu Zweck a Qualitéit ginn a benotzen."
+  ]
+ ],
+ "goal": [
+  "To export our finished film, check consent again, then show it to our audience and evaluate it.",
+  "Exporter notre film terminé, revérifier le consentement, puis le montrer à notre public et l'évaluer.",
+  "Unseren fertigen Film exportieren, das Einverständnis erneut prüfen, ihn dann unserem Publikum zeigen und bewerten.",
+  "Eise fäerdege Film exportéieren, d'Averständnis nach eng Kéier préiwen, en dann eisem Publikum weisen a bewäerten."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Exporting turns the OpenShot project into one video file that plays on any computer. Click Export Video (or File > Export Project > Export Video), give the file a name, keep the settings on the Simple tab and click Export Video. Save it in your group's OneDrive folder.",
+   "Exporter transforme le projet OpenShot en un seul fichier vidéo lisible sur n'importe quel ordinateur. Clique sur Export Video (ou File > Export Project > Export Video), donne un nom au fichier, garde les réglages de l'onglet Simple et clique sur Export Video. Enregistre-le dans le dossier OneDrive du groupe.",
+   "Beim Exportieren wird aus dem OpenShot-Projekt eine Videodatei, die auf jedem Computer läuft. Klicke auf Export Video (oder File > Export Project > Export Video), gib der Datei einen Namen, lass die Einstellungen im Reiter Simple und klicke auf Export Video. Speichere sie im OneDrive-Ordner der Gruppe.",
+   "Beim Exportéieren gëtt aus dem OpenShot-Projet ee Videofichier, deen op all Computer leeft. Klick op Export Video (oder File > Export Project > Export Video), gëff dem Fichier en Numm, loss d'Astellungen am Tab Simple a klick op Export Video. Späicher en am OneDrive-Dossier vun der Grupp."
+  ],
+  [
+   "Before the premiere, the consent manager shows the finished film to everyone who appears in it and asks: “Are you happy for this to be shown to our audience?” If anyone says no, we cut their shots first.",
+   "Avant l'avant-première, le responsable du consentement montre le film terminé à toutes les personnes qui y apparaissent et demande : « Es-tu d'accord pour qu'il soit montré à notre public ? » Si quelqu'un dit non, nous coupons d'abord ses plans.",
+   "Vor der Premiere zeigt die oder der Einverständnis-Verantwortliche den fertigen Film allen, die darin vorkommen, und fragt: „Bist du einverstanden, dass er unserem Publikum gezeigt wird?“ Wenn jemand Nein sagt, schneiden wir seine Einstellungen zuerst heraus.",
+   "Virun der Premiere weist de Responsabel fir d'Averständnis de fäerdege Film jidderengem, deen dran ass, a freet: „Bass du d'accord, datt e eisem Publikum gewise gëtt?“ Wann een nee seet, schneide mir als éischt seng Astellungen eraus."
+  ],
+  [
+   "Editing can change what a film seems to show: cutting words out or putting clips in a different order can change the meaning. Honest film-makers keep the real meaning of what people said.",
+   "Le montage peut changer ce qu'un film semble montrer : couper des mots ou changer l'ordre des clips peut changer le sens. Les cinéastes honnêtes gardent le vrai sens de ce que les gens ont dit.",
+   "Schneiden kann verändern, was ein Film zu zeigen scheint: Wörter herausschneiden oder Clips umstellen kann die Bedeutung ändern. Ehrliche Filmemacher behalten die wahre Bedeutung dessen, was jemand gesagt hat.",
+   "Schneiden kann änneren, wat e Film schéngt ze weisen: Wierder erausschneiden oder Clippen ëmstellen kann d'Bedeitung änneren. Éierlech Filmemaacher behalen déi richteg Bedeitung vun deem, wat een gesot huet."
+  ]
+ ],
+ "n": "3.2.7",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Making a short film",
+   "Évaluation de fin d'unité: Réaliser un court métrage",
+   "Abschlusstest der Einheit: Einen Kurzfilm drehen",
+   "Evaluatioun um Enn vun der Eenheet: E Kuerzfilm maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-making-a-short-film-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Titles, transitions and music",
+   "Titres, transitions et musique",
+   "Titel, Übergänge und Musik",
+   "Titelen, Iwwergäng a Musek"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-6-titles-transitions-and-music/"
+ },
+ "share": [
+  "Did your film do what you planned for your audience? What would you change next time?",
+  "Ton film a-t-il fait ce que tu avais prévu pour ton public ? Que changerais-tu la prochaine fois ?",
+  "Hat euer Film beim Publikum das erreicht, was ihr geplant hattet? Was würdet ihr nächstes Mal ändern?",
+  "Huet äre Film beim Publikum dat erreecht, wat dir geplangt hat? Wat géift dir déi nächste Kéier änneren?"
+ ],
+ "slug": "y5-3-2-7-export-final-consent-check-and-premiere",
+ "std": {
+  "c": [
+   "E5-SOC-CE-19",
+   "E4-DAT-IM-11"
+  ],
+  "d": [
+   "CA4",
+   "CA5",
+   "CA6"
+  ],
+  "i": [
+   "1.1.c",
+   "1.2.a",
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Export, final consent check and premiere",
+  "Exporter, dernière vérification du consentement et avant-première",
+  "Exportieren, letzter Einverständnis-Check und Premiere",
+  "Exportéieren, leschten Averständnis-Check a Premiere"
+ ],
+ "task": [
+  [
+   "Open OpenShot on the computer and open your group's folder in OneDrive.",
+   "Ouvre OpenShot sur l'ordinateur et ouvre le dossier de ton groupe dans OneDrive.",
+   "Öffne OpenShot am Computer und öffne den Ordner deiner Gruppe in OneDrive.",
+   "Maach OpenShot um Computer op a maach den Dossier vun denger Grupp op OneDrive op."
+  ],
+  [
+   "Watch your film one last time and fix any small problems. Then export it and save it in your group's OneDrive folder.",
+   "Regarde ton film une dernière fois et corrige les petits problèmes. Puis exporte-le et enregistre-le dans le dossier OneDrive du groupe.",
+   "Seht euch den Film ein letztes Mal an und behebt kleine Fehler. Exportiert ihn dann und speichert ihn im OneDrive-Ordner der Gruppe.",
+   "Kuckt äre Film eng lescht Kéier a flécht kleng Feeler. Exportéiert en dann a späichert en am OneDrive-Dossier vun der Grupp."
+  ],
+  [
+   "Final consent check: show the finished film to everyone who appears in it and ask if they are happy for it to be shown. Remove any shot if someone says no.",
+   "Dernière vérification du consentement : montre le film terminé à chaque personne qui y apparaît et demande-lui si elle est d'accord pour qu'il soit montré. Enlève un plan si quelqu'un dit non.",
+   "Letzter Einverständnis-Check: Zeigt den fertigen Film allen, die darin vorkommen, und fragt, ob sie mit dem Zeigen einverstanden sind. Nehmt Einstellungen heraus, wenn jemand Nein sagt.",
+   "Leschten Averständnis-Check: Weist de fäerdege Film jidderengem, deen dran ass, a frot, ob se d'accord sinn, datt e gewise gëtt. Huelt Astellungen eraus, wann een nee seet."
+  ],
+  [
+   "Premiere: watch the films together. For each one, give a star (something that worked for the audience) and a wish (one thing to improve).",
+   "Avant-première : regardez les films ensemble. Pour chacun, donne une étoile (ce qui a marché pour le public) et un souhait (une chose à améliorer).",
+   "Premiere: Seht euch die Filme gemeinsam an. Gebt zu jedem einen Stern (was beim Publikum gut ankam) und einen Wunsch (eine Sache zum Verbessern).",
+   "Premiere: Kuckt d'Filmer zesummen. Gitt fir all Film e Stär (wat beim Publikum gutt ukomm ass) an e Wonsch (eng Saach fir ze verbesseren)."
+  ]
+ ],
+ "tn": {
+  "goal": "I can export our finished film, check consent again, show it to our audience and evaluate it.\n\nSC\nI can export my project as a video file.\nI can ask everyone in our film again before it is shown.\nI can give and use feedback about purpose and quality.",
+  "kq": "What does exporting do? Why do we ask for consent again before the premiere? How can editing change what a film seems to say? Did the film work for its audience?",
+  "res": null,
+  "resT": "Lesson page\nOpenShot\nProjector for the premiere\nStar and wish feedback slips",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: show an example of a quote cut so that it means the opposite. Is that honest?\n10–20 min · Model: Export Video (File > Export Project > Export Video), name the file, keep the Simple tab defaults, click Export Video, save in OneDrive. Then the final consent check: show the finished film to everyone in it and ask again; remove shots if anyone says no.\n20–35 min · Groups export and complete their final consent check.\n35–55 min · Premiere: show the films to the audience (the class, or the planned audience such as Year 1). Each viewer gives a star and a wish.\n55–60 min · Plenary: did the film do what you planned? What would you change next time?\n\nAfter the unit: delete unused clips from the iPads. Keep finished films in school storage only; any film shared beyond the class needs the school's usual permission process.",
+  "ud": "Support: an adult helps with the export settings.\nChallenge: write a short evaluation of your film against its purpose and audience, using the feedback.",
+  "week": "7"
+ },
+ "u": "video",
+ "words": [
+  "export",
+  "consent",
+  "feedback"
+ ]
+}

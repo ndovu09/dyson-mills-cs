@@ -1,0 +1,234 @@
+{
+ "act": [
+  {
+   "bg": "space",
+   "bgs": [
+    "space",
+    "moon"
+   ],
+   "colours": 1,
+   "end": 1,
+   "finish": 6,
+   "goals": [
+    {
+     "id": "colour",
+     "l": [
+      "Give a rocket a colour",
+      "Donne une couleur à une fusée",
+      "Gib einer Rakete eine Farbe",
+      "Gëff enger Rakéit eng Faarf"
+     ]
+    },
+    {
+     "id": "race",
+     "l": [
+      "Both rockets cross the finish line",
+      "Les deux fusées passent la ligne d'arrivée",
+      "Beide Raketen kommen über die Ziellinie",
+      "Béid Rakéite kommen iwwer d'Zillinn"
+     ]
+    }
+   ],
+   "instr": [
+    "Choose a rocket at the top, build its program, then do the same for the other rocket. Press Run to race both.",
+    "Choisis une fusée en haut, crée son programme, puis fais pareil pour l'autre. Appuie sur Lancer pour faire la course.",
+    "Wähle oben eine Rakete, baue ihr Programm und mach dasselbe für die andere. Drück auf Starten für das Rennen.",
+    "Wiel uewen eng Rakéit, bau hire Programm a maach datselwecht fir déi aner. Dréck op Starten fir d'Rennen."
+   ],
+   "sprites": [
+    {
+     "e": "🚀",
+     "l": [
+      "Rocket 1",
+      "Fusée 1",
+      "Rakete 1",
+      "Rakéit 1"
+     ],
+     "x": 0,
+     "y": 1
+    },
+    {
+     "e": "🚀",
+     "l": [
+      "Rocket 2",
+      "Fusée 2",
+      "Rakete 2",
+      "Rakéit 2"
+     ],
+     "x": 0,
+     "y": 3
+    }
+   ],
+   "title": [
+    "Space race",
+    "Course spatiale",
+    "Weltraumrennen",
+    "Weltraumrennen"
+   ],
+   "type": "scratch",
+   "values": 1
+  },
+  {
+   "items": [
+    [
+     "Did the program do what I wanted?",
+     "Le programme a-t-il fait ce que je voulais ?",
+     "Hat das Programm gemacht, was ich wollte?",
+     "Huet de Programm gemaach, wat ech wollt?"
+    ],
+    [
+     "Did I find and fix any bugs?",
+     "Ai-je trouvé et corrigé des bugs ?",
+     "Habe ich Fehler gefunden und behoben?",
+     "Hunn ech Feeler fonnt a behuewen?"
+    ],
+    [
+     "Does it match my design?",
+     "Est-ce conforme à mon plan ?",
+     "Passt es zu meinem Entwurf?",
+     "Passt et zu mengem Entworf?"
+    ]
+   ],
+   "title": [
+    "Testing my program",
+    "Je teste mon programme",
+    "Mein Programm testen",
+    "Mäi Programm testen"
+   ],
+   "type": "check"
+  }
+ ],
+ "can": [
+  [
+   "I can use sprites that match my design.",
+   "Je sais utiliser des lutins conformes à mon plan.",
+   "Ich kann Figuren nutzen, die zu meinem Entwurf passen.",
+   "Ech kann Figure benotzen, déi zu mengem Entworf passen."
+  ],
+  [
+   "I can add programming blocks based on my algorithm.",
+   "Je sais ajouter des blocs d'après mon algorithme.",
+   "Ich kann Blöcke nach meinem Algorithmus hinzufügen.",
+   "Ech kann Bléck no mengem Algorithmus derbäisetzen."
+  ],
+  [
+   "I can test my programs and fix bugs.",
+   "Je sais tester mes programmes et corriger les bugs.",
+   "Ich kann meine Programme testen und Fehler beheben.",
+   "Ech kann meng Programmer testen a Feeler behiewen."
+  ]
+ ],
+ "goal": [
+  "To use my algorithm to create a program.",
+  "Utiliser mon algorithme pour créer un programme.",
+  "Mit meinem Algorithmus ein Programm erstellen.",
+  "Mat mengem Algorithmus e Programm erstellen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Be a Tiny Teacher: can you explain how to open ScratchJr, add and join blocks, use start and end blocks, change a value and change the background?",
+   "Joue au petit professeur : sais-tu expliquer comment ouvrir ScratchJr, ajouter et assembler des blocs, utiliser les blocs de départ et de fin, changer une valeur et l'arrière-plan ?",
+   "Sei eine kleine Lehrkraft: Kannst du erklären, wie man ScratchJr öffnet, Blöcke hinzufügt und verbindet, Start- und Endblöcke nutzt, einen Wert und den Hintergrund ändert?",
+   "Sief e klengen Enseignant: Kanns du erklären, wéi een ScratchJr opmécht, Bléck derbäisetzt an zesummesetzt, Start- an Ennbléck benotzt, e Wäert an den Hannergrond ännert?"
+  ],
+  [
+   "Follow your plan: build the program for each rocket one at a time.",
+   "Suis ton plan : programme chaque fusée l'une après l'autre.",
+   "Folge deinem Plan: Programmiere eine Rakete nach der anderen.",
+   "Befolleg däi Plang: Programméier eng Rakéit no der anerer."
+  ],
+  [
+   "Test it. Did it do what you wanted? If not, find the bug and fix it. The undo button helps.",
+   "Teste. A-t-il fait ce que tu voulais ? Sinon, trouve le bug et corrige-le. Le bouton annuler aide.",
+   "Teste es. Hat es gemacht, was du wolltest? Wenn nicht, finde den Fehler und behebe ihn. Die Rückgängig-Taste hilft.",
+   "Test et. Huet et gemaach, wat s du wollts? Wann net, fann de Feeler a behief en. De Réckgängeg-Knäppchen hëlleft."
+  ]
+ ],
+ "n": "2.2.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Programming animations",
+   "Évaluation de fin d'unité: Programmer des animations",
+   "Abschlusstest der Einheit: Animationen programmieren",
+   "Evaluatioun um Enn vun der Eenheet: Animatioune programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-programming-animations-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Designing a space race",
+   "Concevoir une course spatiale",
+   "Ein Weltraumrennen entwerfen",
+   "E Weltraumrennen entwerfen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-5-designing-a-space-race/"
+ },
+ "share": [
+  "Did your program work the first time? What did you change?",
+  "Ton programme a-t-il marché du premier coup ? Qu'as-tu changé ?",
+  "Hat dein Programm beim ersten Mal funktioniert? Was hast du geändert?",
+  "Huet däi Programm beim éischte Mol funktionéiert? Wat hues du geännert?"
+ ],
+ "slug": "yr2-term-2-2-6-building-and-testing-the-space-race",
+ "std": {
+  "c": [
+   "E1-PRO-TR-07",
+   "E1-PRO-PD-04"
+  ],
+  "d": [
+   "1-AP3",
+   "1-AP2"
+  ],
+  "i": [
+   "1.4.c",
+   "1.6.b"
+  ],
+  "n": [
+   "KS1.2",
+   "KS1.3"
+  ]
+ },
+ "t": [
+  "Building and testing the space race",
+  "Réaliser et tester la course spatiale",
+  "Das Weltraumrennen bauen und testen",
+  "D'Weltraumrennen bauen an testen"
+ ],
+ "task": [
+  [
+   "Open ScratchJr and choose the background from your plan.",
+   "Ouvre ScratchJr et choisis l'arrière-plan de ton plan.",
+   "Öffne ScratchJr und wähle den Hintergrund aus deinem Plan.",
+   "Maach ScratchJr op a wiel den Hannergrond aus dengem Plang."
+  ],
+  [
+   "Add your rockets and colour them as you planned.",
+   "Ajoute tes fusées et colorie-les comme prévu.",
+   "Füge deine Raketen hinzu und färbe sie wie geplant.",
+   "Setz deng Rakéiten derbäi a fierf se wéi geplangt."
+  ],
+  [
+   "Build each algorithm with blocks, then test and debug.",
+   "Construis chaque algorithme avec des blocs, puis teste et corrige.",
+   "Baue jeden Algorithmus mit Blöcken, teste dann und behebe Fehler.",
+   "Bau all Algorithmus mat Bléck, test dann a behief Feeler."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Objective: To use my algorithm to create a program Success Criteria: I can use sprites that match my design I can add programming blocks based on my algorithm I can test the programs I have created Learning Outcomes: CSTA Level 1A 1A-AP-08: “Model daily processes by creating and following algorithms (sets of step-by-step instructions) to complete tasks.” 1A-AP-11: “Decompose (break down) the steps needed to solve a problem into a precise sequence of instructions.” 1A-AP-14: “Debug (identify and fix) errors in an algorithm or program…” (fixing incorrect turns) ISTE Student Standards 1.4.a Innovative Designer: “Know and use a deliberate design process for generating ideas, testing theories, creating innovative artifacts or solving authentic problems.” (experimenting with turn blocks) 1.6.b Creative Communicator: “Create original works or responsibly repurpose or remix digital resources into new creations.” (creating new programs using turn) UK KS1 National Curriculum “understand what algorithms are…” “create and debug simple programs” “use logical reasoning to predict the behaviour of simple programs”",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter Recap the learning so far this term. Allow the children be Tiny Teachers and teach a classroom puppet or alien how to: Open ScratchJr Adding blocks Adding a start and finish block Changing the value of a block Changing the background Running the programme Main Learning Work through the slides and stop to allow the children to complete the different parts of their plan for their space projects on ScratchJr (there are videos embedded to model how to change things). This includes: choosing a background Selecting colour of the sprites. The movement of the sprites Planning the algorithm. Plenary Gallery walk to share the different programmes that have been created.",
+  "ud": "Support Adults demonstrate on screen, then children copy step-by-step on iPads. Focus first on one turn only (e.g. just turning right). Greater Depth Children to indefinity any bugs in the program by identifying the problem fixing the problem EAL Children copy the pattern first, then try their own. Resources iPads with ScratchJr installed PowerPoint Completed Planning Sheet.",
+  "week": "Week 6"
+ },
+ "u": "anim",
+ "words": [
+  "test",
+  "debug",
+  "programw",
+  "algorithm"
+ ]
+}

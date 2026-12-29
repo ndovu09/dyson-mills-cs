@@ -1,0 +1,248 @@
+{
+ "act": [
+  {
+   "id": "NxhAayNcXkg",
+   "title": [
+    "Formatting our text in Excel",
+    "Mettre en forme notre texte dans Excel",
+    "Unseren Text in Excel formatieren",
+    "Eisen Text an Excel formatéieren"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "Wcbxd3cexqQ",
+   "title": [
+    "Double-click to space the columns in Excel",
+    "Double-cliquer pour ajuster les colonnes dans Excel",
+    "Doppelklicken, um die Spalten in Excel anzupassen",
+    "Duebelklicken, fir d'Kolonnen an Excel unzepassen"
+   ],
+   "type": "video"
+  },
+  {
+   "steps": [
+    {
+     "e": "👑",
+     "l": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ]
+    },
+    {
+     "e": "🏰",
+     "l": [
+      "Barons and bishops",
+      "Barons et évêques",
+      "Barone und Bischöfe",
+      "Baronen a Bëscheef"
+     ]
+    },
+    {
+     "e": "⚔️",
+     "l": [
+      "Knights",
+      "Chevaliers",
+      "Ritter",
+      "Ritter"
+     ]
+    },
+    {
+     "e": "🌾",
+     "l": [
+      "Peasants (villeins and serfs)",
+      "Paysans (vilains et serfs)",
+      "Bauern (Hörige und Leibeigene)",
+      "Baueren (Hörig a Leibegen)"
+     ]
+    }
+   ],
+   "title": [
+    "The feudal system (top to bottom)",
+    "Le système féodal (du haut vers le bas)",
+    "Das Lehnswesen (von oben nach unten)",
+    "De Feudalsystem (vun uewen no ënnen)"
+   ],
+   "type": "order"
+  },
+  {
+   "items": [
+    [
+     "Headings in bold",
+     "Titres en gras",
+     "Überschriften fett",
+     "Iwwerschrëften fett"
+    ],
+    [
+     "Borders around the table",
+     "Bordures autour du tableau",
+     "Rahmen um die Tabelle",
+     "Rummen ëm d'Tabell"
+    ],
+    [
+     "A colour key that explains what each colour means",
+     "Une légende qui explique chaque couleur",
+     "Eine Legende, die jede Farbe erklärt",
+     "Eng Legend, déi all Faarf erkläert"
+    ],
+    [
+     "Numbers aligned to the right",
+     "Nombres alignés à droite",
+     "Zahlen rechtsbündig",
+     "Zuelen riets ausgeriicht"
+    ],
+    [
+     "Challenge: conditional formatting",
+     "Défi : mise en forme conditionnelle",
+     "Aufgabe: bedingte Formatierung",
+     "Challenge: bedingt Formatéierung"
+    ]
+   ],
+   "title": [
+    "Formatting checklist",
+    "Liste de mise en forme",
+    "Formatierungs-Checkliste",
+    "Formatéierungs-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can format headings and data cells.",
+   "Je sais mettre en forme les titres et les cellules.",
+   "Ich kann Überschriften und Datenzellen formatieren.",
+   "Ech kann Iwwerschrëften an Datenzellen formatéieren."
+  ],
+  [
+   "I can use colour, borders and shading with purpose.",
+   "Je sais utiliser couleur, bordures et trames avec un but.",
+   "Ich kann Farbe, Rahmen und Schattierung gezielt einsetzen.",
+   "Ech kann Faarf, Rummen a Schattéierung geziilt asetzen."
+  ],
+  [
+   "I can explain how formatting helps the reader.",
+   "Je sais expliquer comment la mise en forme aide le lecteur.",
+   "Ich kann erklären, wie Formatierung dem Leser hilft.",
+   "Ech kann erklären, wéi Formatéierung dem Lieser hëlleft."
+  ]
+ ],
+ "goal": [
+  "To format and structure data clearly.",
+  "Mettre en forme et structurer les données clairement.",
+  "Daten klar formatieren und strukturieren.",
+  "Donnéeë kloer formatéieren a strukturéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Formatting is not just decoration: bold headings, borders and a colour key help readers understand the data quickly, for example showing each level of the feudal system in a different colour.",
+   "La mise en forme n'est pas que décorative : titres en gras, bordures et légende de couleurs aident à comprendre vite, par exemple une couleur par niveau du système féodal.",
+   "Formatierung ist nicht nur Schmuck: Fette Überschriften, Rahmen und eine Farblegende helfen beim schnellen Verstehen, z. B. eine Farbe pro Stufe des Lehnswesens.",
+   "Formatéierung ass net nëmme Schmuck: Fett Iwwerschrëften, Rummen an eng Faarflegend hëllefen, séier ze verstoen, z. B. eng Faarf fir all Stuf vum Feudalsystem."
+  ]
+ ],
+ "n": "2.1.2",
+ "next": {
+  "t": [
+   "Formulas and totals",
+   "Formules et totaux",
+   "Formeln und Summen",
+   "Formelen a Zommen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-3-formulas-and-totals/"
+ },
+ "prev": {
+  "t": [
+   "What is data? The Domesday Book",
+   "Qu'est-ce que les données ? Le Domesday Book",
+   "Was sind Daten? Das Domesday Book",
+   "Wat sinn Donnéeën? Den Domesday Book"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-1-what-is-data/"
+ },
+ "share": [
+  "How does your formatting help someone understand the data?",
+  "Comment ta mise en forme aide-t-elle à comprendre les données ?",
+  "Wie hilft deine Formatierung, die Daten zu verstehen?",
+  "Wéi hëlleft deng Formatéierung, d'Donnéeën ze verstoen?"
+ ],
+ "slug": "y6-2-1-2-formatting-data",
+ "std": {
+  "c": [
+   "E4-DAT-DC-09",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "DA2",
+   "DA4",
+   "CA3"
+  ],
+  "i": [
+   "1.6.c",
+   "1.6.a"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Formatting and structuring data",
+  "Mettre en forme et structurer les données",
+  "Daten formatieren und strukturieren",
+  "Donnéeë formatéieren a strukturéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open this lesson in the Class Notebook and Excel.",
+   "Ouvre ce cours dans le bloc-notes et dans Excel.",
+   "Öffne diese Stunde im Kursnotizbuch und in Excel.",
+   "Maach dës Stonn am Klassennotizbuch an am Excel op."
+  ],
+  [
+   "Recap the feudal hierarchy. Format your table so importance is shown visually, with a colour key.",
+   "Revois la hiérarchie féodale. Mets ton tableau en forme pour montrer l'importance, avec une légende.",
+   "Wiederhole die Lehnspyramide. Formatiere deine Tabelle so, dass die Bedeutung sichtbar wird, mit Legende.",
+   "Widderhuel d'Feudalpyramid. Formatéier deng Tabell esou, datt d'Wichtegkeet ze gesinn ass, mat Legend."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Lesson 2\nLG: To format and structure data clearly.\nSuccess Criteria:\n• Format headings and data cells\n• Use colour, borders and alignment appropriately",
+  "kq": "",
+  "res": null,
+  "resT": "Resources: Excel / Google Sheets, feudal system reference",
+  "teach": "Lessons on class notebook\n\nStarter: Recap the feudal hierarchy and discuss how importance could be shown visually.\nMain: Demonstrate formatting tools such as bold text, shading and borders.\nPlenary: Pupils explain how their formatting helps the reader understand the data.",
+  "ud": "Colour keys and checklists provided.\nChallenge: Use conditional formatting to highlight hierarchy.",
+  "week": "Lesson 2 LG:"
+ },
+ "u": "sheets",
+ "words": [
+  "cell",
+  "data"
+ ]
+}

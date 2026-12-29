@@ -1,0 +1,468 @@
+{
+ "act": [
+  {
+   "id": "04FBPY0R7OY",
+   "title": [
+    "Using Python Turtle to make basic shapes",
+    "Dessiner des formes simples avec Python turtle",
+    "Einfache Formen mit Python turtle zeichnen",
+    "Einfach Formen mat Python turtle zeechnen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "EigXuli0wts",
+   "title": [
+    "Using Python turtle to make regular polygons",
+    "Dessiner des polygones réguliers avec Python turtle",
+    "Regelmäßige Vielecke mit Python turtle zeichnen",
+    "Regelméisseg Polygoner mat Python turtle zeechnen"
+   ],
+   "type": "video"
+  },
+  {
+   "instr": [
+    "Type one command at a time and watch the turtle window. Can you draw the outline of a car or a house?",
+    "Tape une commande à la fois et regarde la fenêtre de la tortue. Sauras-tu dessiner le contour d'une voiture ou d'une maison ?",
+    "Tippe einen Befehl nach dem anderen und beobachte das Turtle-Fenster. Schaffst du den Umriss eines Autos oder Hauses?",
+    "Tipp ee Befeel nom aneren a kuck d'Turtle-Fënster. Kriss du d'Kontur vun engem Auto oder engem Haus hin?"
+   ],
+   "tasks": [
+    {
+     "in": "^\\s*import\\s+turtle",
+     "l": [
+      "Type import turtle",
+      "Tape import turtle",
+      "Tippe import turtle",
+      "Tipp import turtle"
+     ]
+    },
+    {
+     "in": "turtle\\.(fd|forward)\\(",
+     "l": [
+      "Move forward",
+      "Avance",
+      "Geh vorwärts",
+      "Géi no vir"
+     ]
+    },
+    {
+     "in": "turtle\\.(rt|right|lt|left)\\(",
+     "l": [
+      "Turn",
+      "Tourne",
+      "Dreh dich",
+      "Dréi dech"
+     ]
+    },
+    {
+     "in": "turtle\\.(pu|penup|up)\\(",
+     "l": [
+      "Lift the pen and move without drawing",
+      "Lève le crayon et avance sans dessiner",
+      "Heb den Stift und geh, ohne zu zeichnen",
+      "Hief de Bläistëft a géi, ouni ze zeechnen"
+     ]
+    }
+   ],
+   "title": [
+    "Drive the turtle",
+    "Pilote la tortue",
+    "Steuere die Schildkröte",
+    "Stéier d'Schildkröt"
+   ],
+   "type": "pyshell"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "🔺",
+      "l": [
+       "Triangle",
+       "Triangle",
+       "Dreieck",
+       "Dräieck"
+      ]
+     },
+     [
+      "turn 120°",
+      "tourner de 120°",
+      "120° drehen",
+      "120° dréinen"
+     ]
+    ],
+    [
+     {
+      "e": "🟥",
+      "l": [
+       "Square",
+       "Carré",
+       "Quadrat",
+       "Quadrat"
+      ]
+     },
+     [
+      "turn 90°",
+      "tourner de 90°",
+      "90° drehen",
+      "90° dréinen"
+     ]
+    ],
+    [
+     {
+      "e": "⬟",
+      "l": [
+       "Pentagon",
+       "Pentagone",
+       "Fünfeck",
+       "Fënnefeck"
+      ]
+     },
+     [
+      "turn 72°",
+      "tourner de 72°",
+      "72° drehen",
+      "72° dréinen"
+     ]
+    ],
+    [
+     {
+      "e": "⬢",
+      "l": [
+       "Hexagon",
+       "Hexagone",
+       "Sechseck",
+       "Sechseck"
+      ]
+     },
+     [
+      "turn 60°",
+      "tourner de 60°",
+      "60° drehen",
+      "60° dréinen"
+     ]
+    ],
+    [
+     {
+      "e": "🛑",
+      "l": [
+       "Octagon",
+       "Octogone",
+       "Achteck",
+       "Aachteck"
+      ]
+     },
+     [
+      "turn 45°",
+      "tourner de 45°",
+      "45° drehen",
+      "45° dréinen"
+     ]
+    ],
+    [
+     {
+      "e": "🔟",
+      "l": [
+       "Decagon",
+       "Décagone",
+       "Zehneck",
+       "Zéngeck"
+      ]
+     },
+     [
+      "turn 36°",
+      "tourner de 36°",
+      "36° drehen",
+      "36° dréinen"
+     ]
+    ]
+   ],
+   "title": [
+    "Shape and turn",
+    "Forme et rotation",
+    "Form und Drehung",
+    "Form an Dréiung"
+   ],
+   "type": "match"
+  },
+  {
+   "code": "import turtle\n\nnumber = 0\n\nwhile number < 4:     # 4 is the number of sides\n    turtle.fd(100)    # how far forward\n    turtle.rt(90)     # the angle of the turn\n    number = number + 1\n",
+   "instr": [
+    "Run the square. Then change only the numbers to make a pentagon, a hexagon and an octagon. Last, write the loop again with for i in range( ).",
+    "Lance le carré. Puis change seulement les nombres pour faire un pentagone, un hexagone et un octogone. Enfin, réécris la boucle avec for i in range( ).",
+    "Starte das Quadrat. Ändere dann nur die Zahlen für ein Fünfeck, Sechseck und Achteck. Schreibe zum Schluss die Schleife mit for i in range( ) neu.",
+    "Start de Quadrat. Änner dann nëmmen d'Zuele fir e Fënnefeck, e Sechseck an en Aachteck. Schreif zum Schluss d'Schleef mat for i in range( ) nei."
+   ],
+   "tasks": [
+    {
+     "code": "(rt|right|lt|left)\\s*\\(\\s*(72|60|45|36|360\\s*/)",
+     "l": [
+      "Draw a polygon with 5 or more sides",
+      "Dessine un polygone d'au moins 5 côtés",
+      "Zeichne ein Vieleck mit 5 oder mehr Seiten",
+      "Zeechen e Polygon mat 5 oder méi Säiten"
+     ]
+    },
+    {
+     "code": "for\\s+\\w+\\s+in\\s+range\\s*\\(",
+     "l": [
+      "Use for i in range( ) instead of while",
+      "Utilise for i in range( ) au lieu de while",
+      "Benutze for i in range( ) statt while",
+      "Benotz for i in range( ) amplaz while"
+     ]
+    },
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "From a square to any polygon",
+    "Du carré à n'importe quel polygone",
+    "Vom Quadrat zu jedem Vieleck",
+    "Vum Quadrat zu all Polygon"
+   ],
+   "type": "python"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "A triangle",
+       "Un triangle",
+       "Ein Dreieck",
+       "En Dräieck"
+      ],
+      [
+       "A square",
+       "Un carré",
+       "Ein Quadrat",
+       "E Quadrat"
+      ],
+      [
+       "A straight line",
+       "Une ligne droite",
+       "Eine gerade Linie",
+       "Eng riicht Linn"
+      ]
+     ],
+     "pic": "🔺",
+     "q": [
+      "for i in range(3): with turtle.fd(100) and turtle.rt(120) indented inside. What does it draw?",
+      "for i in range(3): avec turtle.fd(100) et turtle.rt(120) en retrait dedans. Que dessine-t-il ?",
+      "for i in range(3): mit turtle.fd(100) und turtle.rt(120) eingerückt darin. Was wird gezeichnet?",
+      "for i in range(3): mat turtle.fd(100) an turtle.rt(120) agerréckt dobannen. Wat gëtt gezeechent?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "turtle.rt(60)",
+       "turtle.rt(60)",
+       "turtle.rt(60)",
+       "turtle.rt(60)"
+      ],
+      [
+       "turtle.rt(6)",
+       "turtle.rt(6)",
+       "turtle.rt(6)",
+       "turtle.rt(6)"
+      ],
+      [
+       "turtle.rt(90)",
+       "turtle.rt(90)",
+       "turtle.rt(90)",
+       "turtle.rt(90)"
+      ]
+     ],
+     "pic": "⬢",
+     "q": [
+      "Which turn draws a hexagon (6 sides)?",
+      "Quelle rotation dessine un hexagone (6 côtés) ?",
+      "Welche Drehung zeichnet ein Sechseck (6 Seiten)?",
+      "Wéi eng Dréiung zeechent e Sechseck (6 Säiten)?"
+     ]
+    }
+   ],
+   "title": [
+    "Predict the drawing",
+    "Prédis le dessin",
+    "Sag die Zeichnung voraus",
+    "Sot d'Zeechnung viraus"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use turtle commands to draw lines and turn.",
+   "Je sais utiliser les commandes turtle pour tracer des lignes et tourner.",
+   "Ich kann mit turtle-Befehlen Linien zeichnen und drehen.",
+   "Ech kann mat turtle-Befeeler Linnen zeechnen an dréinen."
+  ],
+  [
+   "I can use a loop to repeat code instead of copying it.",
+   "Je sais utiliser une boucle pour répéter du code au lieu de le recopier.",
+   "Ich kann eine Schleife benutzen, statt Code zu kopieren.",
+   "Ech kann eng Schleef benotzen, amplaz Code ze kopéieren."
+  ],
+  [
+   "I can work out the turn for a regular polygon: 360 ÷ number of sides.",
+   "Je sais calculer la rotation d'un polygone régulier : 360 ÷ nombre de côtés.",
+   "Ich kann die Drehung für ein regelmäßiges Vieleck berechnen: 360 ÷ Anzahl der Seiten.",
+   "Ech kann d'Dréiung fir e regelméissegt Polygon ausrechnen: 360 ÷ Zuel vun de Säiten."
+  ]
+ ],
+ "goal": [
+  "To give a turtle commands in Python and use a loop to draw regular polygons.",
+  "Donner des ordres à une tortue en Python et utiliser une boucle pour dessiner des polygones réguliers.",
+  "Einer Schildkröte in Python Befehle geben und mit einer Schleife regelmäßige Vielecke zeichnen.",
+  "Enger Schildkröt am Python Befeeler ginn a mat enger Schleef regelméisseg Polygoner zeechnen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Turtle graphics come from Logo, a language made for children in the 1960s. import turtle gives Python a turtle with a pen: turtle.fd(100) moves forward 100 steps, turtle.rt(90) and turtle.lt(90) turn right and left, turtle.pu() lifts the pen and turtle.pd() puts it down again.",
+   "Les graphiques tortue viennent de Logo, un langage créé pour les enfants dans les années 1960. import turtle donne à Python une tortue avec un crayon : turtle.fd(100) avance de 100 pas, turtle.rt(90) et turtle.lt(90) tournent à droite et à gauche, turtle.pu() lève le crayon et turtle.pd() le repose.",
+   "Turtle-Grafik stammt von Logo, einer Sprache, die in den 1960er-Jahren für Kinder entwickelt wurde. import turtle gibt Python eine Schildkröte mit Stift: turtle.fd(100) geht 100 Schritte vorwärts, turtle.rt(90) und turtle.lt(90) drehen nach rechts und links, turtle.pu() hebt den Stift und turtle.pd() setzt ihn wieder ab.",
+   "Turtle-Grafik kënnt vu Logo, enger Sprooch, déi an den 1960er Joren fir Kanner gemaach gouf. import turtle gëtt dem Python eng Schildkröt mat engem Bläistëft: turtle.fd(100) geet 100 Schrëtt no vir, turtle.rt(90) an turtle.lt(90) dréien no riets a lénks, turtle.pu() hieft de Bläistëft an turtle.pd() setzt en erëm erof."
+  ],
+  [
+   "Try commands in the Shell, then write programs in a file. Instead of typing fd and rt four times, a loop repeats them: after for i in range(4): the indented lines run 4 times. A while loop with a counter (number = number + 1) can do the same job.",
+   "Essaie les commandes dans le Shell, puis écris tes programmes dans un fichier. Au lieu de taper fd et rt quatre fois, une boucle les répète : après for i in range(4): les lignes en retrait s'exécutent 4 fois. Une boucle while avec un compteur (number = number + 1) peut faire la même chose.",
+   "Probiere Befehle in der Shell aus und schreibe Programme dann in eine Datei. Statt fd und rt viermal zu tippen, wiederholt eine Schleife sie: Nach for i in range(4): laufen die eingerückten Zeilen 4-mal. Eine while-Schleife mit Zähler (number = number + 1) kann dasselbe.",
+   "Prouf Befeeler an der Shell aus a schreif Programmer dann an e Fichier. Amplaz fd an rt véiermol ze tippen, widderhëlt eng Schleef se: No for i in range(4): lafen déi agerréckt Zeile 4 Mol. Eng while-Schleef mat engem Zieler (number = number + 1) kann datselwecht."
+  ],
+  [
+   "To get back to where it started, the turtle turns 360° in total. So each turn of a regular polygon is 360 ÷ sides: 90 for a square, 72 for a pentagon, 60 for a hexagon.",
+   "Pour revenir à son point de départ, la tortue tourne de 360° en tout. Chaque rotation d'un polygone régulier vaut donc 360 ÷ côtés : 90 pour un carré, 72 pour un pentagone, 60 pour un hexagone.",
+   "Um wieder am Start anzukommen, dreht sich die Schildkröte insgesamt um 360°. Jede Drehung eines regelmäßigen Vielecks ist also 360 ÷ Seiten: 90 beim Quadrat, 72 beim Fünfeck, 60 beim Sechseck.",
+   "Fir erëm um Start unzekommen, dréit d'Schildkröt sech am Ganzen ëm 360°. All Dréiung vun engem regelméissege Polygon ass also 360 ÷ Säiten: 90 beim Quadrat, 72 beim Fënnefeck, 60 beim Sechseck."
+  ]
+ ],
+ "n": "3.1.4",
+ "next": {
+  "t": [
+   "Turtle patterns: nested loops, variables and input",
+   "Motifs de tortue : boucles imbriquées, variables et input",
+   "Turtle-Muster: verschachtelte Schleifen, Variablen und input",
+   "Turtle-Musteren: verschachtelt Schleefen, Variabelen an input"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-5-turtle-patterns-nested-loops-and-input/"
+ },
+ "prev": {
+  "t": [
+   "Variables and comments",
+   "Variables et commentaires",
+   "Variablen und Kommentare",
+   "Variabelen a Kommentaren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-3-variables-and-comments/"
+ },
+ "share": [
+  "Why is a loop better than typing the same two lines again and again?",
+  "Pourquoi une boucle vaut-elle mieux que de retaper sans cesse les deux mêmes lignes ?",
+  "Warum ist eine Schleife besser, als dieselben zwei Zeilen immer wieder zu tippen?",
+  "Firwat ass eng Schleef besser, wéi déiselwecht zwou Zeilen ëmmer erëm ze tippen?"
+ ],
+ "slug": "y5-3-1-4-python-turtle-shapes-and-loops",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04"
+  ],
+  "d": [
+   "AP4",
+   "AP5"
+  ],
+  "i": [
+   "1.5.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Python turtle: shapes and loops",
+  "Python turtle : formes et boucles",
+  "Python-Turtle: Formen und Schleifen",
+  "Python-Turtle: Formen a Schleefen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): type import turtle, then turtle.fd(100), turtle.lt(90), turtle.pu() and turtle.pd() to draw a shape of your own.",
+   "🐚 Fenêtre Shell (interactive) : tape import turtle, puis turtle.fd(100), turtle.lt(90), turtle.pu() et turtle.pd() pour dessiner ta propre forme.",
+   "🐚 Shell-Fenster (interaktiv): tippe import turtle, dann turtle.fd(100), turtle.lt(90), turtle.pu() und turtle.pd(), um eine eigene Form zu zeichnen.",
+   "🐚 Shell-Fënster (interaktiv): tipp import turtle, dann turtle.fd(100), turtle.lt(90), turtle.pu() an turtle.pd(), fir eng eege Form ze zeechnen."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save a file called shape.py. Make a pentagon (5 sides, 72°), hexagon (6, 60°), octagon (8, 45°) and decagon (10, 36°) by changing only the numbers.",
+   "Enregistre un fichier shape.py. Fais un pentagone (5 côtés, 72°), un hexagone (6, 60°), un octogone (8, 45°) et un décagone (10, 36°) en changeant seulement les nombres.",
+   "Speichere eine Datei shape.py. Zeichne ein Fünfeck (5 Seiten, 72°), Sechseck (6, 60°), Achteck (8, 45°) und Zehneck (10, 36°), indem du nur die Zahlen änderst.",
+   "Späicher e Fichier shape.py. Maach e Fënnefeck (5 Säiten, 72°), e Sechseck (6, 60°), en Aachteck (8, 45°) an en Zéngeck (10, 36°), andeems du nëmmen d'Zuelen änners."
+  ],
+  [
+   "Take a screenshot of each drawing and put it in your Word document in OneDrive: you add to it every lesson of this unit.",
+   "Fais une capture d'écran de chaque dessin et mets-la dans ton document Word sur OneDrive : tu le complètes à chaque leçon de cette unité.",
+   "Mach von jeder Zeichnung einen Screenshot und füge ihn in dein Word-Dokument in OneDrive ein: Du ergänzt es in jeder Stunde dieser Einheit.",
+   "Maach vun all Zeechnung e Screenshot a setz en an däin Word-Dokument op OneDrive: Du ergänz et an all Stonn vun dëser Eenheet."
+  ]
+ ],
+ "tn": {
+  "goal": "I can give a turtle commands in Python and use a loop to draw regular polygons.\n\nSC\nI can use turtle commands to draw lines and turn.\nI can use a loop to repeat code instead of copying it.\nI can work out the turn for a regular polygon: 360 ÷ number of sides.",
+  "kq": "Why does the turtle turn 72° for a pentagon? What is the same about every regular polygon program?",
+  "res": null,
+  "resT": "Lesson page (Shell, editor and turtle window)\nIDLE\nWord document in OneDrive for screenshots\nVideos: Using Python Turtle to make basic shapes; Using Python turtle to make regular polygons",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; a pupil walks a square in the classroom while the class gives commands (forward 3 steps, turn right 90).\n10–20 min · Teach: import turtle in the Shell, fd, rt, lt, pu and pd (video: Using Python Turtle to make basic shapes). Pupils try to draw the outline of a car or house.\n20–30 min · Teach: File > New File; the square with a while loop and a counter, then the same loop with for i in range(4) (video: Using Python turtle to make regular polygons).\n30–50 min · Pupils match shapes to turns on the lesson page, then make the pentagon, hexagon, octagon and decagon in shape.py by changing only the numbers, taking a screenshot of each for their Word document in OneDrive.\n50–60 min · Plenary: why is the turn always 360 ÷ sides? Why is a loop better than copying lines?",
+  "ud": "Support: start from the square on the lesson page and change one number at a time; use the shape and turn table.\nChallenge: draw a five-pointed star (turn 144°) or a circle made of 36 short lines.",
+  "week": "4"
+ },
+ "u": "python",
+ "words": [
+  "turtle",
+  "loop",
+  "angle",
+  "python"
+ ]
+}

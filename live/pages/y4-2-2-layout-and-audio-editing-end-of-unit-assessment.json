@@ -1,0 +1,224 @@
+{
+ "cans": [
+  [
+   "I can lay out a page with text boxes, shapes and layers.",
+   "Je sais mettre en page avec des zones de texte, des formes et des calques.",
+   "Ich kann eine Seite mit Textfeldern, Formen und Ebenen gestalten.",
+   "Ech kann eng Säit mat Textfelder, Formen an Ebene gestalten."
+  ],
+  [
+   "I can find media I am allowed to use and credit it.",
+   "Je sais trouver des médias que j'ai le droit d'utiliser et les citer.",
+   "Ich kann Medien finden, die ich benutzen darf, und sie nennen.",
+   "Ech kann Medie fannen, déi ech benotzen däerf, a se nennen."
+  ],
+  [
+   "I can combine and edit audio tracks.",
+   "Je sais combiner et modifier des pistes audio.",
+   "Ich kann Audiospuren kombinieren und bearbeiten.",
+   "Ech kann Audiospueren kombinéieren a beaarbechten."
+  ],
+  [
+   "I can export a finished audio file.",
+   "Je sais exporter un fichier audio terminé.",
+   "Ich kann eine fertige Audiodatei exportieren.",
+   "Ech kann e fäerdegen Audiofichier exportéieren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Welcome to the station: a luggage tag",
+   "Bienvenue à la gare : une étiquette de bagage",
+   "Willkommen am Bahnhof: ein Kofferanhänger",
+   "Wëllkomm op der Gare: e Kofferschëld"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-1-welcome-to-the-station-luggage-tag/"
+ },
+ "prev": {
+  "t": [
+   "Mixing and exporting audio",
+   "Mixer et exporter de l'audio",
+   "Audio mischen und exportieren",
+   "Audio mixen an exportéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-4-mixing-and-exporting-audio/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "Send the shape backward",
+     "Mettre la forme en arrière-plan",
+     "Die Form nach hinten stellen",
+     "D'Form no hanne stellen"
+    ],
+    [
+     "Delete the text",
+     "Supprimer le texte",
+     "Den Text löschen",
+     "Den Text läschen"
+    ]
+   ],
+   "pic": "🗂️",
+   "q": [
+    "A shape is hiding your text. What do you do?",
+    "Une forme cache ton texte. Que fais-tu ?",
+    "Eine Form verdeckt deinen Text. Was tust du?",
+    "Eng Form verdeckt däin Text. Wat méchs du?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Music marked Creative Commons, with credit",
+     "Une musique Creative Commons, avec la source",
+     "Creative-Commons-Musik, mit Quellenangabe",
+     "Creative-Commons-Musek, mat Quellenugab"
+    ],
+    [
+     "Any song from the radio",
+     "N'importe quelle chanson de la radio",
+     "Jedes Lied aus dem Radio",
+     "All Lidd aus der Radio"
+    ]
+   ],
+   "pic": "🆓",
+   "q": [
+    "Which music can you use in your project?",
+    "Quelle musique peux-tu utiliser dans ton projet ?",
+    "Welche Musik darfst du in deinem Projekt benutzen?",
+    "Wéi eng Musek däerfs du an dengem Projet benotzen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Reads typed words aloud",
+     "Il lit à voix haute les mots tapés",
+     "Sie liest getippte Wörter vor",
+     "Si liest getippte Wierder vir"
+    ],
+    [
+     "Translates pictures",
+     "Il traduit des images",
+     "Sie übersetzt Bilder",
+     "Si iwwersetzt Biller"
+    ]
+   ],
+   "pic": "🗣️",
+   "q": [
+    "What does text-to-speech software do?",
+    "Que fait un logiciel de synthèse vocale ?",
+    "Was macht Text-zu-Sprache-Software?",
+    "Wat mécht Text-zu-Sprooch-Software?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Turn down the music track's volume",
+     "Baisser le volume de la piste musicale",
+     "Die Lautstärke der Musikspur senken",
+     "De Volume vun der Musekspuer erofsetzen"
+    ],
+    [
+     "Delete the poem",
+     "Supprimer le poème",
+     "Das Gedicht löschen",
+     "D'Gedicht läschen"
+    ]
+   ],
+   "pic": "🎚️",
+   "q": [
+    "The music is louder than your poem. What do you change?",
+    "La musique est plus forte que ton poème. Que changes-tu ?",
+    "Die Musik ist lauter als dein Gedicht. Was änderst du?",
+    "D'Musek ass méi haart wéi däi Gedicht. Wat ännere s du?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So it plays on other devices and apps",
+     "Pour qu'il soit lisible sur d'autres appareils et applis",
+     "Damit sie auf anderen Geräten und Apps läuft",
+     "Fir datt en op aneren Apparater an Appe leeft"
+    ],
+    [
+     "To delete the tracks",
+     "Pour supprimer les pistes",
+     "Um die Spuren zu löschen",
+     "Fir d'Spueren ze läschen"
+    ]
+   ],
+   "pic": "📤",
+   "q": [
+    "Why do we export as MP3 at the end?",
+    "Pourquoi exporter en MP3 à la fin ?",
+    "Warum exportieren wir am Ende als MP3?",
+    "Firwat exportéiere mir um Enn als MP3?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "the creator decides how their work is used",
+     "le créateur décide comment son œuvre est utilisée",
+     "der Urheber entscheidet, wie sein Werk benutzt wird",
+     "de Schëpfer entscheet, wéi säi Wierk benotzt gëtt"
+    ],
+    [
+     "everything online is free",
+     "tout est gratuit en ligne",
+     "alles im Internet ist frei",
+     "alles um Internet ass fräi"
+    ]
+   ],
+   "pic": "©️",
+   "q": [
+    "Copyright means…",
+    "Le droit d'auteur signifie…",
+    "Urheberrecht bedeutet…",
+    "Urheberrecht bedeit…"
+   ]
+  }
+ ],
+ "slug": "y4-2-2-layout-and-audio-editing-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-SYS-SE-12",
+   "E3-PRO-PD-05",
+   "E3-SOC-ET-17",
+   "E3-SOC-HU-18",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "CA1",
+   "CA2",
+   "CA3",
+   "CA4",
+   "DL6"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.2.c",
+   "1.3.a",
+   "1.6.a",
+   "1.6.b",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "u": "audio"
+}

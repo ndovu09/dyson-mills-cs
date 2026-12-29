@@ -1,0 +1,300 @@
+{
+ "act": [
+  {
+   "id": "wo7iS_8nXfY",
+   "title": [
+    "Introduction to OpenShot",
+    "Découvrir OpenShot",
+    "Einführung in OpenShot",
+    "Aféierung an OpenShot"
+   ],
+   "type": "video"
+  },
+  {
+   "steps": [
+    {
+     "e": "📂",
+     "l": [
+      "Import the clips into Project Files",
+      "Importer les clips dans Project Files",
+      "Die Clips in Project Files importieren",
+      "D'Clippen an d'Project Files importéieren"
+     ]
+    },
+    {
+     "e": "🖱️",
+     "l": [
+      "Drag the clips onto the timeline in storyboard order",
+      "Glisser les clips sur la ligne de temps dans l'ordre du storyboard",
+      "Die Clips in Storyboard-Reihenfolge auf die Zeitleiste ziehen",
+      "D'Clippen an der Reiefolleg vum Storyboard op d'Zäitlinn zéien"
+     ]
+    },
+    {
+     "e": "✂️",
+     "l": [
+      "Trim the 3 spare seconds at each end",
+      "Couper les 3 secondes en trop à chaque bout",
+      "Die 3 Extrasekunden an jedem Ende kürzen",
+      "Déi 3 Extrasekonnen un all Enn kierzen"
+     ]
+    },
+    {
+     "e": "🔪",
+     "l": [
+      "Slice out any mistakes in the middle",
+      "Couper les erreurs au milieu",
+      "Fehler in der Mitte herausschneiden",
+      "Feeler an der Mëtt erausschneiden"
+     ]
+    },
+    {
+     "e": "▶️",
+     "l": [
+      "Play it in the Preview window",
+      "Le lire dans la fenêtre Preview",
+      "Im Preview-Fenster abspielen",
+      "An der Preview-Fënster ofspillen"
+     ]
+    },
+    {
+     "e": "💾",
+     "l": [
+      "Save the project",
+      "Enregistrer le projet",
+      "Das Projekt speichern",
+      "De Projet späicheren"
+     ]
+    }
+   ],
+   "title": [
+    "From clips to a first cut",
+    "Des clips au premier montage",
+    "Von den Clips zum Rohschnitt",
+    "Vun de Clippen zum éischte Schnëtt"
+   ],
+   "type": "order"
+  },
+  {
+   "pairs": [
+    [
+     [
+      "Drag a clip's edge",
+      "Tirer le bord d'un clip",
+      "Den Rand eines Clips ziehen",
+      "De Rand vun engem Clip zéien"
+     ],
+     [
+      "makes the clip shorter (trim)",
+      "raccourcit le clip",
+      "macht den Clip kürzer (kürzen)",
+      "mécht de Clip méi kuerz (kierzen)"
+     ]
+    ],
+    [
+     [
+      "Slice > Keep Both (Ctrl+K)",
+      "Slice > Keep Both (Ctrl+K)",
+      "Slice > Keep Both (Strg+K)",
+      "Slice > Keep Both (Ctrl+K)"
+     ],
+     [
+      "cuts the clip in two at the play-head",
+      "coupe le clip en deux à la tête de lecture",
+      "teilt den Clip am Abspielkopf in zwei",
+      "deelt de Clip um Spillkapp an zwee"
+     ]
+    ],
+    [
+     [
+      "Drag a clip along the track",
+      "Glisser un clip le long de la piste",
+      "Einen Clip entlang der Spur ziehen",
+      "E Clip laanscht d'Spuer zéien"
+     ],
+     [
+      "changes when it plays",
+      "change le moment où il est joué",
+      "ändert, wann er abgespielt wird",
+      "ännert, wéini e gespillt gëtt"
+     ]
+    ],
+    [
+     [
+      "File > Save (Ctrl+S)",
+      "File > Save (Ctrl+S)",
+      "File > Save (Strg+S)",
+      "File > Save (Ctrl+S)"
+     ],
+     [
+      "keeps your editing work",
+      "garde ton travail de montage",
+      "speichert deine Schnittarbeit",
+      "späichert deng Schnëttaarbecht"
+     ]
+    ]
+   ],
+   "title": [
+    "Match the OpenShot action to what it does",
+    "Associe l'action d'OpenShot à ce qu'elle fait",
+    "Ordne die OpenShot-Aktion zu",
+    "Ordnen d'OpenShot-Aktioun zou"
+   ],
+   "type": "match"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can import clips and drag them onto the timeline in order.",
+   "Je sais importer des clips et les glisser dans l'ordre sur la ligne de temps.",
+   "Ich kann Clips importieren und der Reihe nach auf die Zeitleiste ziehen.",
+   "Ech kann Clippen importéieren an der Rei no op d'Zäitlinn zéien."
+  ],
+  [
+   "I can trim a clip by dragging its edge.",
+   "Je sais raccourcir un clip en tirant son bord.",
+   "Ich kann einen Clip kürzen, indem ich seinen Rand ziehe.",
+   "Ech kann e Clip kierzen, andeems ech säi Rand zéien."
+  ],
+  [
+   "I can slice a clip in two and delete the part I do not need.",
+   "Je sais couper un clip en deux et supprimer la partie inutile.",
+   "Ich kann einen Clip teilen und den Teil löschen, den ich nicht brauche.",
+   "Ech kann e Clip deelen an deen Deel läschen, deen ech net brauch."
+  ]
+ ],
+ "goal": [
+  "To import our clips into OpenShot and put them in order on the timeline, trimming and slicing them.",
+  "Importer nos clips dans OpenShot et les placer dans l'ordre sur la ligne de temps, en les raccourcissant et en les coupant.",
+  "Unsere Clips in OpenShot importieren und auf der Zeitleiste ordnen, kürzen und teilen.",
+  "Eis Clippen an OpenShot importéieren an op der Zäitlinn uerdnen, kierzen an deelen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "OpenShot is free video-editing software. Project Files (top left) holds our clips, the Preview window shows the film, and the timeline at the bottom holds clips on tracks, in the order they play.",
+   "OpenShot est un logiciel de montage vidéo gratuit. Project Files (en haut à gauche) contient nos clips, la fenêtre Preview montre le film, et la ligne de temps en bas contient les clips sur des pistes, dans l'ordre de lecture.",
+   "OpenShot ist kostenlose Videoschnitt-Software. In Project Files (oben links) liegen unsere Clips, das Preview-Fenster zeigt den Film, und auf der Zeitleiste unten liegen die Clips auf Spuren, in der Abspielreihenfolge.",
+   "OpenShot ass gratis Software fir Videoen ze schneiden. An de Project Files (uewe lénks) leien eis Clippen, d'Preview-Fënster weist de Film, an op der Zäitlinn ënnen leien d'Clippen op Spueren, an der Reiefolleg, an där se spillen."
+  ],
+  [
+   "Import: File > Import Files, or drag the clips from your OneDrive folder into Project Files. Then drag each clip onto a track on the timeline.",
+   "Importer : File > Import Files, ou glisse les clips de ton dossier OneDrive dans Project Files. Puis glisse chaque clip sur une piste de la ligne de temps.",
+   "Importieren: File > Import Files oder die Clips aus dem OneDrive-Ordner in Project Files ziehen. Dann jeden Clip auf eine Spur der Zeitleiste ziehen.",
+   "Importéieren: File > Import Files, oder zéi d'Clippen aus dem OneDrive-Dossier an d'Project Files. Dann zéi all Clip op eng Spuer op der Zäitlinn."
+  ],
+  [
+   "Trim: drag the left or right edge of a clip to cut off the start or end. Slice: move the play-head to where you want to cut, right-click the clip and choose Slice > Keep Both (or press Ctrl+K). Select the part you do not want and press Delete.",
+   "Raccourcir : tire le bord gauche ou droit d'un clip pour couper le début ou la fin. Couper : place la tête de lecture là où tu veux couper, clic droit sur le clip puis Slice > Keep Both (ou Ctrl+K). Sélectionne la partie inutile et appuie sur Suppr.",
+   "Kürzen: Ziehe den linken oder rechten Rand eines Clips, um Anfang oder Ende abzuschneiden. Teilen: Setze den Abspielkopf an die Schnittstelle, Rechtsklick auf den Clip, dann Slice > Keep Both (oder Strg+K). Wähle den Teil, den du nicht willst, und drücke Entf.",
+   "Kierzen: Zéi de lénksen oder rietse Rand vun engem Clip, fir den Ufank oder d'Enn ofzeschneiden. Deelen: Setz de Spillkapp op d'Plaz, wou s du schneide wëlls, klick riets op de Clip an dann Slice > Keep Both (oder Ctrl+K). Wiel deen Deel, deen s du net wëlls, an dréck op Delete."
+  ]
+ ],
+ "n": "3.2.5",
+ "next": {
+  "t": [
+   "Titles, transitions and music",
+   "Titres, transitions et musique",
+   "Titel, Übergänge und Musik",
+   "Titelen, Iwwergäng a Musek"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-6-titles-transitions-and-music/"
+ },
+ "prev": {
+  "t": [
+   "Filming on the iPad",
+   "Filmer avec l'iPad",
+   "Mit dem iPad filmen",
+   "Mam iPad filmen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-4-filming-on-the-ipad/"
+ },
+ "share": [
+  "What was the hardest cut to make, and how did you decide where to cut?",
+  "Quelle coupe a été la plus difficile, et comment avez-vous choisi où couper ?",
+  "Welcher Schnitt war am schwierigsten, und wie habt ihr entschieden, wo ihr schneidet?",
+  "Wéi e Schnëtt war am schwéiersten, a wéi hutt dir decidéiert, wou dir schneit?"
+ ],
+ "slug": "y5-3-2-5-editing-in-openshot-import-trim-and-slice",
+ "std": {
+  "c": [
+   "E5-SYS-HW-12"
+  ],
+  "d": [
+   "CA1",
+   "CA2",
+   "CA3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Editing in OpenShot: import, trim and slice",
+  "Monter dans OpenShot : importer, raccourcir et couper",
+  "Schneiden in OpenShot: importieren, kürzen und teilen",
+  "Schneiden an OpenShot: importéieren, kierzen an deelen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you will type titles and credits today.",
+    "Échauffement de frappe : aujourd'hui, tu vas taper des titres et des crédits.",
+    "Tipp-Aufwärmen: Heute tippst du Titel und Abspann.",
+    "Tipp-Opwiermen: Haut tipps du Titelen an de Generik."
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open OpenShot on the computer and open your group's folder in OneDrive.",
+   "Ouvre OpenShot sur l'ordinateur et ouvre le dossier de ton groupe dans OneDrive.",
+   "Öffne OpenShot am Computer und öffne den Ordner deiner Gruppe in OneDrive.",
+   "Maach OpenShot um Computer op a maach den Dossier vun denger Grupp op OneDrive op."
+  ],
+  [
+   "Watch your teacher's demonstration, or the help video on this page, then import your group's clips.",
+   "Regarde la démonstration de ton enseignant ou la vidéo d'aide sur cette page, puis importe les clips de ton groupe.",
+   "Sieh dir die Vorführung der Lehrkraft oder das Hilfevideo auf dieser Seite an und importiere dann die Clips deiner Gruppe.",
+   "Kuck d'Virféierung vum Enseignant oder den Hëllefsvideo op dëser Säit an importéier dann d'Clippe vun denger Grupp."
+  ],
+  [
+   "Build your first cut: all shots in storyboard order, spare seconds trimmed, mistakes sliced out. Take turns with the mouse.",
+   "Fais ton premier montage : tous les plans dans l'ordre du storyboard, secondes en trop coupées, erreurs enlevées. Passez-vous la souris à tour de rôle.",
+   "Erstellt euren Rohschnitt: alle Einstellungen in Storyboard-Reihenfolge, Extrasekunden gekürzt, Fehler herausgeschnitten. Wechselt euch mit der Maus ab.",
+   "Maacht äre Rohschnëtt: all Astellungen an der Reiefolleg vum Storyboard, Extrasekonne gekierzt, Feeler erausgeschnidden. Wiesselt iech mat der Maus of."
+  ],
+  [
+   "Save your project (File > Save, or Ctrl+S) in your group's OneDrive folder. Keep the video files in the same folder so OpenShot can find them.",
+   "Enregistre ton projet (Fichier > Enregistrer, ou Ctrl+S) dans le dossier OneDrive de ton groupe. Garde les vidéos dans le même dossier pour qu'OpenShot les retrouve.",
+   "Speichere dein Projekt (Datei > Speichern oder Strg+S) im OneDrive-Ordner deiner Gruppe. Lass die Videodateien im selben Ordner, damit OpenShot sie findet.",
+   "Späicher däi Projet (Fichier > Späicheren oder Ctrl+S) am OneDrive-Dossier vun denger Grupp. Loss d'Videofichieren am selwechten Dossier, sou datt OpenShot se fënnt."
+  ]
+ ],
+ "tn": {
+  "goal": "I can import our clips into OpenShot and put them in order on the timeline, trimming and slicing them.\n\nSC\nI can import clips and drag them onto the timeline in order.\nI can trim a clip by dragging its edge.\nI can slice a clip in two and delete the part I do not need.",
+  "kq": "What does the timeline show? How is trimming different from slicing? Why do we keep the video files in the same folder as the project?",
+  "res": null,
+  "resT": "Lesson page (help video: Introduction to OpenShot, Dyson-Fereday Education)\nOpenShot (installed on the computers)\nEach group's OneDrive folder with its clips",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice, then open OpenShot and the group's OneDrive folder.\n10–25 min · Model on the board: import (File > Import Files or drag into Project Files), drag clips onto a track in storyboard order, trim by dragging an edge, slice with the play-head and right-click > Slice > Keep Both (Ctrl+K), delete the unwanted part, preview, and save the project (Ctrl+S) in the same OneDrive folder as the clips. The help video \"Introduction to OpenShot\" on the lesson page shows the same steps.\n25–50 min · Groups build their first cut. Pupils take turns with the mouse every 5–10 minutes.\n50–60 min · Plenary: play two first cuts. Which cut made the biggest difference?\n\nTip: if OpenShot reports missing files, the clips have been moved. Keep each group's clips and project together in one folder.",
+  "ud": "Support: a help card with the four actions (import, drag, trim, slice).\nChallenge: use the Razor tool and keyboard shortcuts (Ctrl+K, Ctrl+J, Ctrl+L).",
+  "week": "5"
+ },
+ "u": "video",
+ "words": [
+  "timeline",
+  "trim",
+  "footage"
+ ]
+}

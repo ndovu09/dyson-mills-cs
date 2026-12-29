@@ -1,0 +1,358 @@
+{
+ "act": [
+  {
+   "pairs": [
+    [
+     [
+      "Wide shot",
+      "Plan d'ensemble",
+      "Totale",
+      "Totale"
+     ],
+     [
+      "the whole playground and where we are",
+      "toute la cour et où nous sommes",
+      "den ganzen Schulhof und wo wir sind",
+      "de ganze Schoulhaff a wou mir sinn"
+     ]
+    ],
+    [
+     [
+      "Medium shot",
+      "Plan moyen",
+      "Halbtotale",
+      "Hallwtotale"
+     ],
+     [
+      "a presenter from the waist up, talking",
+      "un présentateur à partir de la taille, qui parle",
+      "einen Moderator ab der Hüfte, der spricht",
+      "e Presentateur vun der Hëft u, dee schwätzt"
+     ]
+    ],
+    [
+     [
+      "Close-up",
+      "Gros plan",
+      "Nahaufnahme",
+      "Noaufnam"
+     ],
+     [
+      "hands planting a seed",
+      "des mains qui plantent une graine",
+      "Hände, die einen Samen pflanzen",
+      "Hänn, déi e Som planzen"
+     ]
+    ],
+    [
+     [
+      "Low angle",
+      "Contre-plongée",
+      "Froschperspektive",
+      "Fräschperspektiv"
+     ],
+     [
+      "a tower that looks huge and powerful",
+      "une tour qui paraît immense et puissante",
+      "einen Turm, der riesig und mächtig wirkt",
+      "en Tuerm, dee riseg a mächteg wierkt"
+     ]
+    ]
+   ],
+   "title": [
+    "Match the shot to what it shows",
+    "Associe le plan à ce qu'il montre",
+    "Ordne die Einstellung zu",
+    "Ordnen d'Astellung zou"
+   ],
+   "type": "match"
+  },
+  {
+   "bins": [
+    {
+     "e": "📰",
+     "id": "i",
+     "l": [
+      "Inform",
+      "Informer",
+      "Informieren",
+      "Informéieren"
+     ]
+    },
+    {
+     "e": "🧑‍🏫",
+     "id": "e",
+     "l": [
+      "Explain how",
+      "Expliquer comment",
+      "Erklären, wie",
+      "Erklären, wéi"
+     ]
+    },
+    {
+     "e": "📣",
+     "id": "p",
+     "l": [
+      "Persuade",
+      "Convaincre",
+      "Überzeugen",
+      "Iwwerzeegen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "i",
+     "e": "🗞️",
+     "l": [
+      "A school news report about sports day",
+      "Un journal de l'école sur la journée sportive",
+      "Ein Schulbericht über das Sportfest",
+      "E Schoulbericht iwwer de Sportdag"
+     ]
+    },
+    {
+     "bin": "e",
+     "e": "🌱",
+     "l": [
+      "How to plant a sunflower seed",
+      "Comment planter une graine de tournesol",
+      "Wie man einen Sonnenblumensamen pflanzt",
+      "Wéi een e Sonneblummesom planzt"
+     ]
+    },
+    {
+     "bin": "p",
+     "e": "🍎",
+     "l": [
+      "An advert to get everyone to eat more fruit",
+      "Une publicité pour que tout le monde mange plus de fruits",
+      "Eine Werbung, damit alle mehr Obst essen",
+      "Eng Reklamm, fir datt jiddereen méi Uebst iesst"
+     ]
+    },
+    {
+     "bin": "i",
+     "e": "🏫",
+     "l": [
+      "A tour of our school for new pupils",
+      "Une visite de l'école pour les nouveaux élèves",
+      "Eine Schulführung für neue Kinder",
+      "E Rondgang duerch d'Schoul fir nei Kanner"
+     ]
+    },
+    {
+     "bin": "p",
+     "e": "♻️",
+     "l": [
+      "Why we should recycle at school",
+      "Pourquoi recycler à l'école",
+      "Warum wir in der Schule recyceln sollten",
+      "Firwat mir an der Schoul recycléiere sollen"
+     ]
+    },
+    {
+     "bin": "e",
+     "e": "🧩",
+     "l": [
+      "How to solve a puzzle step by step",
+      "Comment résoudre un puzzle étape par étape",
+      "Wie man ein Rätsel Schritt für Schritt löst",
+      "Wéi een e Rätsel Schrëtt fir Schrëtt léist"
+     ]
+    }
+   ],
+   "title": [
+    "Inform, explain or persuade?",
+    "Informer, expliquer ou convaincre ?",
+    "Informieren, erklären oder überzeugen?",
+    "Informéieren, erklären oder iwwerzeegen?"
+   ],
+   "type": "sort"
+  },
+  {
+   "intro": [
+    "Film-makers choose who is in front of the camera and whose voice we hear. Think about that for the film you watched and for your own film.",
+    "Les réalisateurs choisissent qui est devant la caméra et quelle voix nous entendons. Réfléchis-y pour le film que tu as regardé et pour ton propre film.",
+    "Filmemacher entscheiden, wer vor der Kamera steht und wessen Stimme wir hören. Denk darüber für den Film, den du gesehen hast, und für deinen eigenen Film nach.",
+    "Filmemaacher entscheeden, wien virun der Kamera steet a wiem seng Stëmm mir héieren. Denk doriwwer no fir de Film, deen s du gekuckt hues, a fir däin eegene Film."
+   ],
+   "steps": [
+    {
+     "l": [
+      "Who did we see in the film? Who did we hear speaking?",
+      "Qui avons-nous vu dans le film ? Qui avons-nous entendu parler ?",
+      "Wen haben wir im Film gesehen? Wen haben wir sprechen gehört?",
+      "Wien hu mir am Film gesinn? Wien hu mir héiere schwätzen?"
+     ]
+    },
+    {
+     "l": [
+      "Whose voices were missing? How might the film change if they were included?",
+      "Quelles voix manquaient ? Comment le film changerait-il si elles étaient incluses ?",
+      "Wessen Stimmen haben gefehlt? Wie würde sich der Film ändern, wenn sie dabei wären?",
+      "Wiem seng Stëmme hu gefeelt? Wéi géif de Film sech änneren, wa se derbäi wieren?"
+     ]
+    },
+    {
+     "l": [
+      "For your own film: how can everyone in your group have a part, in front of or behind the camera?",
+      "Pour ton propre film : comment chacun dans ton groupe peut-il avoir un rôle, devant ou derrière la caméra ?",
+      "Für deinen eigenen Film: Wie kann jedes Kind in deiner Gruppe eine Rolle haben, vor oder hinter der Kamera?",
+      "Fir däin eegene Film: Wéi kann all Kand an denger Grupp eng Roll hunn, virun oder hannert der Kamera?"
+     ]
+    },
+    {
+     "l": [
+      "Remember: anyone who appears or is heard must give consent first (next lesson).",
+      "Rappel : toute personne qui apparaît ou qu'on entend doit d'abord donner son accord (prochaine leçon).",
+      "Denk daran: Wer zu sehen oder zu hören ist, muss vorher einverstanden sein (nächste Stunde).",
+      "Denk drun: Wien ze gesinn oder ze héieren ass, muss virdrun averstan sinn (nächst Lektioun)."
+     ]
+    }
+   ],
+   "title": [
+    "Whose voices do we see and hear?",
+    "Quelles voix voit-on et entend-on ?",
+    "Wessen Stimmen sehen und hören wir?",
+    "Wiem seng Stëmme gesi an héiere mir?"
+   ],
+   "type": "guide"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can name a wide shot, a medium shot and a close-up.",
+   "Je sais nommer un plan d'ensemble, un plan moyen et un gros plan.",
+   "Ich kann Totale, Halbtotale und Nahaufnahme benennen.",
+   "Ech kann Totale, Hallwtotale an Noaufnam nennen."
+  ],
+  [
+   "I can explain what a high or low camera angle makes us feel.",
+   "Je sais expliquer ce qu'un angle de caméra haut ou bas nous fait ressentir.",
+   "Ich kann erklären, welches Gefühl ein hoher oder tiefer Kamerawinkel auslöst.",
+   "Ech kann erklären, wat fir e Gefill en héijen oder déiwe Kamerawénkel ausléist."
+  ],
+  [
+   "I can say who a film is for and what it is for.",
+   "Je sais dire pour qui est un film et à quoi il sert.",
+   "Ich kann sagen, für wen ein Film ist und wozu er dient.",
+   "Ech kann soen, fir wien e Film ass a fir wat en do ass."
+  ]
+ ],
+ "goal": [
+  "To explain how film-makers use shots, angles and sound for a purpose and an audience.",
+  "Expliquer comment les cinéastes utilisent les plans, les angles et le son pour un but et un public.",
+  "Erklären, wie Filmemacher Einstellungen, Winkel und Ton für einen Zweck und ein Publikum einsetzen.",
+  "Erklären, wéi Filmemaacher Astellungen, Wénkelen an Toun fir en Zweck an e Publikum asetzen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A shot is one piece of film from when the camera starts to when it stops. A wide shot shows where we are, a medium shot shows a person from the waist up, and a close-up shows a face or a detail.",
+   "Un plan est un morceau de film entre le moment où la caméra démarre et celui où elle s'arrête. Le plan d'ensemble montre où nous sommes, le plan moyen montre une personne à partir de la taille, et le gros plan montre un visage ou un détail.",
+   "Eine Einstellung ist ein Stück Film vom Start bis zum Stopp der Kamera. Die Totale zeigt, wo wir sind, die Halbtotale zeigt eine Person ab der Hüfte, und die Nahaufnahme zeigt ein Gesicht oder ein Detail.",
+   "Eng Astellung ass e Stéck Film vum Start bis zum Stopp vun der Kamera. D'Totale weist, wou mir sinn, d'Hallwtotale weist eng Persoun vun der Hëft u, an d'Noaufnam weist e Gesiicht oder en Detail."
+  ],
+  [
+   "Filming from low down makes someone look big and strong; filming from high up makes them look small. Music and sound change the mood too.",
+   "Filmer d'en bas fait paraître quelqu'un grand et fort ; filmer d'en haut le fait paraître petit. La musique et le son changent aussi l'ambiance.",
+   "Von unten gefilmt wirkt jemand groß und stark, von oben gefilmt wirkt er klein. Auch Musik und Ton verändern die Stimmung.",
+   "Vun ënnen gefilmt wierkt een grouss a staark, vun uewen gefilmt wierkt e kleng. Och Musek an Toun änneren d'Stëmmung."
+  ],
+  [
+   "Good film-makers decide first who the film is for (the audience) and what it should do (the purpose), for example inform, explain or persuade.",
+   "Les bons cinéastes décident d'abord pour qui est le film (le public) et ce qu'il doit faire (le but), par exemple informer, expliquer ou convaincre.",
+   "Gute Filmemacher entscheiden zuerst, für wen der Film ist (Publikum) und was er bewirken soll (Zweck), zum Beispiel informieren, erklären oder überzeugen.",
+   "Gutt Filmemaacher entscheeden als éischt, fir wien de Film ass (Publikum) a wat e soll maachen (Zweck), zum Beispill informéieren, erklären oder iwwerzeegen."
+  ]
+ ],
+ "n": "3.2.1",
+ "next": {
+  "t": [
+   "Consent: asking before we film",
+   "Le consentement : demander avant de filmer",
+   "Einverständnis: fragen, bevor wir filmen",
+   "Averständnis: froen, ier mir filmen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-2-consent-asking-before-we-film/"
+ },
+ "prev": null,
+ "share": [
+  "Which shot from today's films would you like to copy, and why?",
+  "Quel plan des films d'aujourd'hui aimerais-tu reprendre, et pourquoi ?",
+  "Welche Einstellung aus den heutigen Filmen würdest du gern nachmachen, und warum?",
+  "Wéi eng Astellung aus de Filmer vun haut géifs du gären nomaachen, a firwat?"
+ ],
+ "slug": "y5-3-2-1-reading-a-film-shots-angles-and-sound",
+ "std": {
+  "c": [
+   "E5-SYS-IM-15"
+  ],
+  "d": [
+   "CA5",
+   "CA6"
+  ],
+  "i": [
+   "1.3.b",
+   "1.6.c",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Reading a film: shots, angles and sound",
+  "Lire un film : plans, angles et son",
+  "Filme lesen: Einstellungen, Winkel und Ton",
+  "E Film liesen: Astellungen, Wénkelen an Toun"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you will type titles and credits today.",
+    "Échauffement de frappe : aujourd'hui, tu vas taper des titres et des crédits.",
+    "Tipp-Aufwärmen: Heute tippst du Titel und Abspann.",
+    "Tipp-Opwiermen: Haut tipps du Titelen an de Generik."
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Watch the short films your teacher shows. For each one, write the audience, the purpose and one shot that worked well.",
+   "Regarde les courts films que ton enseignant montre. Pour chacun, note le public, le but et un plan réussi.",
+   "Sieh dir die kurzen Filme an, die deine Lehrkraft zeigt. Notiere zu jedem das Publikum, den Zweck und eine gelungene Einstellung.",
+   "Kuck déi kuerz Filmer, déi däin Enseignant weist. Schreif fir all Film d'Publikum, den Zweck an eng gelonge Astellung op."
+  ],
+  [
+   "In your group, choose your film idea, audience and purpose with your teacher. Films last 1–2 minutes.",
+   "Dans ton groupe, choisis avec ton enseignant l'idée de ton film, son public et son but. Les films durent 1 à 2 minutes.",
+   "Wählt in eurer Gruppe mit eurer Lehrkraft Filmidee, Publikum und Zweck. Die Filme dauern 1–2 Minuten.",
+   "Wielt an ärer Grupp mat ärem Enseignant d'Iddi, d'Publikum an den Zweck vum Film. D'Filmer daueren 1–2 Minutten."
+  ]
+ ],
+ "tn": {
+  "goal": "I can explain how film-makers use shots, angles and sound for a purpose and an audience.\n\nSC\nI can name a wide shot, a medium shot and a close-up.\nI can explain what a high or low camera angle makes us feel.\nI can say who a film is for and what it is for.",
+  "kq": "What does each shot type show? How does a low angle change how we see someone? Who is this film for, and what should it do?",
+  "res": null,
+  "resT": "Lesson page\nTwo or three short example films (school-appropriate, about 1 minute each)\nThe school's photo and video consent list (teacher only)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice at ndovu.org.uk/type, then show a 30-second clip with the sound off, then on. What changed?\n10–25 min · Teach: wide, medium and close-up shots; high and low angles; how music sets the mood. Pause two or three short school-appropriate clips and ask pupils to name the shot.\n25–40 min · Pupils do the matching and sorting activities on the lesson page, then note audience, purpose and one good shot for each clip you show.\n40–55 min · Agree groups of 3–4 and each group's film idea (1–2 minutes), audience and purpose. Suggested ideas: a guide to the school for new pupils, how to look after the class plants, a news report about a school event, an advert for healthy snacks.\n55–60 min · Plenary: which shot would you copy, and why?\n\nTeacher preparation for the unit: check the school's photo and video consent list now, and plan groups and roles so that pupils without consent can work behind the camera, as a voice or as \"hands only\" without being singled out.\n\nNEW (December 2026), teachers must discuss this with the class after watching the example films: Whose voices do we see and hear? Whose are missing, and how might the film change if they were included? How will everyone in each group have a role, in front of or behind the camera? Link it to consent (next lesson). Use the \"Whose voices do we see and hear?\" guide on the lesson page.",
+  "ud": "Support: a picture card of the three shot types to keep on the desk.\nChallenge: spot a camera movement (pan or tracking shot) and explain why the film-maker used it.",
+  "week": "1"
+ },
+ "u": "video",
+ "words": [
+  "shot",
+  "angle",
+  "footage"
+ ]
+}

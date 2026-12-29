@@ -1,0 +1,201 @@
+{
+ "act": [
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🇫🇷",
+        "l": [
+         "France has the most people",
+         "la France a le plus d'habitants",
+         "Frankreich die meisten Einwohner hat",
+         "Frankräich déi meeschten Awunner huet"
+        ]
+       },
+       {
+        "e": "🇱🇺",
+        "l": [
+         "Luxembourg is the smallest",
+         "le Luxembourg est le plus petit",
+         "Luxemburg am kleinsten ist",
+         "Lëtzebuerg dat klengst ass"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "📊",
+        "l": [
+         "its bar is the tallest",
+         "sa barre est la plus haute",
+         "sein Balken am höchsten ist",
+         "säi Balken am héchsten ass"
+        ]
+       },
+       {
+        "e": "🔢",
+        "l": [
+         "its number is the lowest",
+         "son nombre est le plus petit",
+         "seine Zahl am kleinsten ist",
+         "seng Zuel déi klengst ass"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My chart shows that {0}. I know because {1}.",
+      "Mon graphique montre que {0}. Je le sais parce que {1}.",
+      "Mein Diagramm zeigt, dass {0}. Ich weiß das, weil {1}.",
+      "Meng Grafik weist, datt {0}. Ech weess dat, well {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Write a claim with evidence",
+    "Écris une affirmation avec une preuve",
+    "Schreibe eine Aussage mit Beweis",
+    "Schreif eng Aussoe mat Beweis"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can copy charts and maps into Word with a title.",
+   "Je sais copier graphiques et cartes dans Word avec un titre.",
+   "Ich kann Diagramme und Karten mit Titel in Word einfügen.",
+   "Ech kann Grafiken a Kaarte mat Titel an Word asetzen."
+  ],
+  [
+   "I can write an observation using the data.",
+   "Je sais écrire une observation à partir des données.",
+   "Ich kann eine Beobachtung mit den Daten aufschreiben.",
+   "Ech kann eng Observatioun mat den Donnéeën opschreiwen."
+  ],
+  [
+   "I can explain how data helps us understand the world.",
+   "Je sais expliquer comment les données nous aident à comprendre le monde.",
+   "Ich kann erklären, wie Daten uns helfen, die Welt zu verstehen.",
+   "Ech kann erklären, wéi Donnéeën eis hëllefen, d'Welt ze verstoen."
+  ]
+ ],
+ "goal": [
+  "To present my maps and charts with observations that are backed up by data.",
+  "Présenter mes cartes et graphiques avec des observations appuyées par les données.",
+  "Meine Karten und Diagramme mit Beobachtungen präsentieren, die durch Daten belegt sind.",
+  "Meng Kaarten a Grafike mat Observatiounen presentéieren, déi duerch Donnéeë beluecht sinn."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A claim is stronger when you show the evidence: “France has more people than Belgium: 68 million compared with 12 million.”",
+   "Une affirmation est plus forte avec des preuves : « La France a plus d'habitants que la Belgique : 68 millions contre 12 millions. »",
+   "Eine Aussage ist stärker mit Beweisen: „Frankreich hat mehr Einwohner als Belgien: 68 Millionen gegenüber 12 Millionen.“",
+   "Eng Aussoen ass méi staark mat Beweiser: „Frankräich huet méi Awunner wéi d'Belsch: 68 Milliounen par rapport zu 12 Milliounen.“"
+  ]
+ ],
+ "n": "2.1.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Spreadsheets, charts and maps",
+   "Évaluation de fin d'unité: Tableurs, graphiques et cartes",
+   "Abschlusstest der Einheit: Tabellen, Diagramme und Karten",
+   "Evaluatioun um Enn vun der Eenheet: Tabellen, Grafiken a Kaarten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-spreadsheets-charts-and-maps-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Making maps from data",
+   "Créer des cartes à partir de données",
+   "Karten aus Daten erstellen",
+   "Kaarten aus Donnéeë maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-5-making-maps-from-data/"
+ },
+ "share": [
+  "Based on your data, what is the most surprising fact you found?",
+  "D'après tes données, quel est le fait le plus surprenant ?",
+  "Was ist laut deinen Daten die überraschendste Tatsache?",
+  "Wat ass laut denge Donnéeën déi iwwerraschendst Tatsaach?"
+ ],
+ "slug": "y4-2-1-6-what-does-the-data-show",
+ "std": {
+  "c": [
+   "E3-DAT-DI-10",
+   "E3-SOC-CE-19"
+  ],
+  "d": [
+   "DA1",
+   "DA5"
+  ],
+  "i": [
+   "1.6.d",
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "What does the data show?",
+  "Que montrent les données ?",
+  "Was zeigen die Daten?",
+  "Wat weisen d'Donnéeën?"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Finish your maps, copy them into Word and give each one a title.",
+   "Termine tes cartes, copie-les dans Word et donne un titre à chacune.",
+   "Stelle deine Karten fertig, kopiere sie in Word und gib jeder einen Titel.",
+   "Maach deng Kaarte fäerdeg, kopéier se an Word a gëff all Kaart en Titel."
+  ],
+  [
+   "Write two observations. Each must include a number from your data.",
+   "Écris deux observations, chacune avec un nombre tiré de tes données.",
+   "Schreibe zwei Beobachtungen, jede mit einer Zahl aus deinen Daten.",
+   "Schreif zwou Observatiounen, all eng mat enger Zuel aus denge Donnéeën."
+  ],
+  [
+   "Save your spreadsheet in OneDrive.",
+   "Enregistre ton tableur dans OneDrive.",
+   "Speichere deine Tabelle in OneDrive.",
+   "Späicher deng Tabell op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA (Lev 1B)1B-IC-18: Discuss computing technologies that have changed the world... (Reflecting on how data helps us understand the world).\n\nISTE1.6.d (Creative Communicator): Publish or present content that customizes the message and medium for their intended audiences.\n\nUK Nat. Cur.\"...presenting data and information.\"",
+  "kq": " Synthesis: \"Based on your data, what is the most surprising fact you found about these countries?\" (Moves from collecting to interpreting).\n Claim & Support: \"Can you use your graph to prove to me that [Country A] is larger than [Country B]?\" (Addresses CSTA 1B-DA-06—supporting a claim ).\n Reflection: \"If we had to do this project again, what other data would be useful to collect to understand these countries better?\" (Addresses ISTE 1.1.a—reflecting on the learning process ).",
+  "res": null,
+  "resT": "Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook.",
+  "teach": "Collecting data for our Spreadsheet.\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nThe priority this lesson is to complete the piece of work they are on. Ideally, they should then look at copying some of the graphs and maps across to Microsoft Word, under the graphs they can then produce a couple of short sentences to show what they can find out from the graph. Examples could include this graph shows that Luxembourg has the biggest percentage of solar power….\n\nSynthesis: Instead of just copying the map, the observation text must include a data-driven claim (e.g., \"My map proves that...\").\n\nCross-Curricular: Link explicitly to Geography. \"How does the climate data you mapped explain why people live where they live?\"\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "6"
+ },
+ "u": "sheets",
+ "words": [
+  "data",
+  "chart",
+  "evaluate"
+ ]
+}

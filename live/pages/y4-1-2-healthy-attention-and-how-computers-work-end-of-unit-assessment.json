@@ -1,0 +1,393 @@
+{
+ "cans": [
+  [
+   "I can tell healthy from unhealthy attention.",
+   "Je sais distinguer l'attention saine de l'attention malsaine.",
+   "Ich kann gesunde von ungesunder Aufmerksamkeit unterscheiden.",
+   "Ech kann gesond vun ongesonder Opmierksamkeet ënnerscheeden."
+  ],
+  [
+   "I know how to get help if attention online worries me.",
+   "Je sais où trouver de l'aide si une attention en ligne m'inquiète.",
+   "Ich weiß, wie ich Hilfe bekomme, wenn mir Aufmerksamkeit online Sorgen macht.",
+   "Ech weess, wéi ech Hëllef kréien, wann Opmierksamkeet online mir Suerge mécht."
+  ],
+  [
+   "I can explain input, process, storage and output.",
+   "Je sais expliquer entrée, traitement, stockage et sortie.",
+   "Ich kann Eingabe, Verarbeitung, Speicher und Ausgabe erklären.",
+   "Ech kann Input, Veraarbechtung, Späicher an Output erklären."
+  ],
+  [
+   "I can design an app for an audience.",
+   "Je sais concevoir une appli pour un public.",
+   "Ich kann eine App für eine Zielgruppe entwerfen.",
+   "Ech kann eng App fir e Publikum entwerfen."
+  ],
+  [
+   "I can name the main parts inside a computer and say what they do.",
+   "Je sais nommer les principales pièces d'un ordinateur et dire à quoi elles servent.",
+   "Ich kann die wichtigsten Teile in einem Computer nennen und sagen, was sie tun.",
+   "Ech kann déi wichtegst Deeler an engem Computer nennen a soen, wat se maachen."
+  ],
+  [
+   "I can explain what an operating system does.",
+   "Je sais expliquer ce que fait un système d'exploitation.",
+   "Ich kann erklären, was ein Betriebssystem tut.",
+   "Ech kann erklären, wat e Betribssystem mécht."
+  ],
+  [
+   "I can build and test a Scratch prototype with inputs, outputs and a variable.",
+   "Je sais construire et tester un prototype Scratch avec des entrées, des sorties et une variable.",
+   "Ich kann einen Scratch-Prototyp mit Eingaben, Ausgaben und einer Variablen bauen und testen.",
+   "Ech kann e Scratch-Prototyp mat Inputen, Outputen an enger Variabel bauen an testen."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "Attention from people online",
+   "L'attention des gens en ligne",
+   "Aufmerksamkeit von Menschen im Netz",
+   "Opmierksamkeet vu Leit online"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-11-attention-from-people-online/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A friend says well done for your drawing",
+     "Un ami te félicite pour ton dessin",
+     "Ein Freund lobt dein Bild",
+     "E Frënd lueft däi Bild"
+    ],
+    [
+     "A stranger online keeps asking for photos of you",
+     "Un inconnu en ligne te demande sans cesse des photos de toi",
+     "Ein Fremder online fragt immer wieder nach Fotos von dir",
+     "E Friemen online freet ëmmer erëm no Fotoe vun dir"
+    ]
+   ],
+   "pic": "💚",
+   "q": [
+    "Which is healthy attention?",
+    "Laquelle est une attention saine ?",
+    "Was ist gesunde Aufmerksamkeit?",
+    "Wat ass gesond Opmierksamkeet?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "Keep the secret",
+     "Garder le secret",
+     "Das Geheimnis halten",
+     "D'Geheimnis halen"
+    ],
+    [
+     "Tell a trusted adult",
+     "En parler à un adulte de confiance",
+     "Es einer Vertrauensperson erzählen",
+     "Et engem Erwuessenen soen, deem s du vertraus"
+    ]
+   ],
+   "pic": "🎮",
+   "q": [
+    "Someone you only know from a game says “Keep our chats secret”. What should you do?",
+    "Quelqu'un que tu ne connais que par un jeu dit « Garde nos discussions secrètes ». Que fais-tu ?",
+    "Jemand, den du nur aus einem Spiel kennst, sagt: „Halte unsere Chats geheim“. Was tust du?",
+    "Een, deen s du nëmmen aus engem Spill kenns, seet: „Hal eis Chats geheim“. Wat méchs du?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "an input device",
+     "un périphérique d'entrée",
+     "ein Eingabegerät",
+     "en Input-Apparat"
+    ],
+    [
+     "an output device",
+     "un périphérique de sortie",
+     "ein Ausgabegerät",
+     "en Output-Apparat"
+    ],
+    [
+     "storage",
+     "du stockage",
+     "Speicher",
+     "Späicher"
+    ]
+   ],
+   "pic": "⌨️",
+   "q": [
+    "A keyboard is an example of…",
+    "Un clavier est un exemple de…",
+    "Eine Tastatur ist ein Beispiel für…",
+    "Eng Tastatur ass e Beispill fir…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Follows instructions to work on the data",
+     "Il suit des instructions pour traiter les données",
+     "Er befolgt Anweisungen, um die Daten zu verarbeiten",
+     "E befollegt Uweisungen, fir d'Donnéeën ze veraarbechten"
+    ],
+    [
+     "Shows pictures",
+     "Il affiche des images",
+     "Er zeigt Bilder",
+     "E weist Biller"
+    ],
+    [
+     "Plays sound",
+     "Il joue du son",
+     "Er spielt Töne",
+     "E spillt Téin"
+    ]
+   ],
+   "pic": "🧠",
+   "q": [
+    "What does the processor do?",
+    "Que fait le processeur ?",
+    "Was macht der Prozessor?",
+    "Wat mécht de Prozessor?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "To keep data for later, like a high score",
+     "Pour garder des données, comme un meilleur score",
+     "Um Daten für später zu behalten, wie einen Highscore",
+     "Fir Donnéeë fir spéider ze halen, wéi en Highscore"
+    ],
+    [
+     "To make the screen brighter",
+     "Pour rendre l'écran plus lumineux",
+     "Um den Bildschirm heller zu machen",
+     "Fir de Bildschierm méi hell ze maachen"
+    ]
+   ],
+   "pic": "💾",
+   "q": [
+    "Why do apps need storage?",
+    "Pourquoi les applis ont-elles besoin de stockage ?",
+    "Warum brauchen Apps Speicher?",
+    "Firwat brauchen Appen Späicher?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Who will use it and what they need",
+     "Qui l'utilisera et de quoi ils ont besoin",
+     "Wer sie benutzt und was diese Personen brauchen",
+     "Wien se benotzt a wat déi Leit brauchen"
+    ],
+    [
+     "Only the colour of the icon",
+     "Seulement la couleur de l'icône",
+     "Nur die Farbe des Symbols",
+     "Nëmmen d'Faarf vum Symbol"
+    ]
+   ],
+   "pic": "📱",
+   "q": [
+    "When designing an app, what should you think about first?",
+    "Quand on conçoit une appli, à quoi faut-il penser d'abord ?",
+    "Woran solltest du beim Entwerfen einer App zuerst denken?",
+    "Un wat solls du beim Entwerfe vun enger App fir d'éischt denken?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The processor (CPU)",
+     "Le processeur (CPU)",
+     "Der Prozessor (CPU)",
+     "De Prozessor (CPU)"
+    ],
+    [
+     "The power cable",
+     "Le câble d'alimentation",
+     "Das Stromkabel",
+     "De Stroumkabel"
+    ],
+    [
+     "The screen",
+     "L'écran",
+     "Der Bildschirm",
+     "De Bildschierm"
+    ]
+   ],
+   "pic": "🧠",
+   "q": [
+    "Which part follows the program's instructions, millions of times a second?",
+    "Quelle pièce suit les instructions du programme, des millions de fois par seconde ?",
+    "Welches Teil befolgt die Anweisungen des Programms, millionenfach pro Sekunde?",
+    "Wéi een Deel follegt d'Instruktioune vum Programm, Milliounen Mol pro Sekonn?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Storage (like the SSD)",
+     "Le stockage (comme le SSD)",
+     "Der Speicher (wie die SSD)",
+     "De Späicher (wéi d'SSD)"
+    ],
+    [
+     "Memory (RAM)",
+     "La mémoire vive (RAM)",
+     "Der Arbeitsspeicher (RAM)",
+     "D'Aarbechtsspäicher (RAM)"
+    ]
+   ],
+   "pic": "💾",
+   "q": [
+    "You switch off the laptop. What keeps your saved work?",
+    "Tu éteins l'ordinateur portable. Qu'est-ce qui garde ton travail enregistré ?",
+    "Du schaltest den Laptop aus. Was behält deine gespeicherte Arbeit?",
+    "Du mëss de Laptop aus. Wat behält deng gespäichert Aarbecht?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "operating systems",
+     "systèmes d'exploitation",
+     "Betriebssysteme",
+     "Betribssystemer"
+    ],
+    [
+     "web browsers",
+     "navigateurs web",
+     "Webbrowser",
+     "Webbrowser"
+    ]
+   ],
+   "pic": "🪟",
+   "q": [
+    "Windows, iPadOS and Android are all…",
+    "Windows, iPadOS et Android sont tous des…",
+    "Windows, iPadOS und Android sind alle…",
+    "Windows, iPadOS an Android sinn all…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "an embedded computer",
+     "un ordinateur embarqué",
+     "ein eingebetteter Computer",
+     "en agebauten Computer"
+    ],
+    [
+     "not a computer at all",
+     "pas du tout un ordinateur",
+     "gar kein Computer",
+     "guer kee Computer"
+    ]
+   ],
+   "pic": "🚦",
+   "q": [
+    "A traffic light that changes when a sensor detects a car is…",
+    "Un feu qui change quand un capteur détecte une voiture est…",
+    "Eine Ampel, die umschaltet, wenn ein Sensor ein Auto erkennt, ist…",
+    "E Verkéiersluucht, déi ëmschalt, wann e Sensor en Auto erkennt, ass…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "A variable, like “score”",
+     "Une variable, comme « score »",
+     "Eine Variable, wie „Punkte“",
+     "Eng Variabel, wéi „Punkten“"
+    ],
+    [
+     "“say Hello!”",
+     "« dire Bonjour ! »",
+     "„sage Hallo!“",
+     "„so Moien!“"
+    ]
+   ],
+   "pic": "🐱",
+   "q": [
+    "In Scratch, which block stores data the program can change?",
+    "Dans Scratch, quel bloc stocke des données que le programme peut changer ?",
+    "Welcher Scratch-Block speichert Daten, die das Programm ändern kann?",
+    "Wéi e Scratch-Block späichert Donnéeën, déi de Programm ännere kann?"
+   ]
+  }
+ ],
+ "slug": "y4-1-2-healthy-attention-and-how-computers-work-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-SYS-HW-11",
+   "E2-SYS-SE-12",
+   "E3-PRO-PD-04",
+   "E3-PRO-PD-05",
+   "E3-PRO-VD-06",
+   "E3-SOC-ET-17",
+   "E3-SOC-HU-18",
+   "E3-SYS-HW-12",
+   "E3-SYS-SE-13",
+   "E5-SYS-HW-12"
+  ],
+  "d": [
+   "AP6",
+   "AP7",
+   "CA2",
+   "CA5",
+   "CS1",
+   "CS2",
+   "CS3",
+   "DL3",
+   "DL4",
+   "DL5",
+   "DL7"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.c",
+   "1.1.d",
+   "1.2.a",
+   "1.2.b",
+   "1.2.c",
+   "1.2.d",
+   "1.3.d",
+   "1.4.a",
+   "1.4.c",
+   "1.5.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS2.4",
+   "KS2.6",
+   "KS2.7",
+   "KS3.5"
+  ]
+ },
+ "u": "esafety"
+}

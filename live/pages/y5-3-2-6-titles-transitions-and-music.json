@@ -1,0 +1,298 @@
+{
+ "act": [
+  {
+   "id": "wo7iS_8nXfY",
+   "title": [
+    "Introduction to OpenShot (titles and layering)",
+    "Découvrir OpenShot (titres et calques)",
+    "Einführung in OpenShot (Titel und Ebenen)",
+    "Aféierung an OpenShot (Titelen an Ebenen)"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "lUURJF88mEk",
+   "title": [
+    "Finding background sound from Bensound",
+    "Trouver une musique de fond sur Bensound",
+    "Hintergrundmusik bei Bensound finden",
+    "Hannergrondmusek op Bensound fannen"
+   ],
+   "type": "video"
+  },
+  {
+   "bins": [
+    {
+     "e": "✅",
+     "id": "y",
+     "l": [
+      "Yes, with a credit",
+      "Oui, en citant la source",
+      "Ja, mit Quellenangabe",
+      "Jo, mat Quellenugab"
+     ]
+    },
+    {
+     "e": "🚫",
+     "id": "n",
+     "l": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "🎵",
+     "l": [
+      "A free track from a music library whose licence allows school videos",
+      "Un morceau gratuit d'une bibliothèque musicale dont la licence permet les vidéos scolaires",
+      "Ein kostenloses Stück aus einer Musikbibliothek, deren Lizenz Schulvideos erlaubt",
+      "E gratis Stéck aus enger Musekbibliothéik, där hir Lizenz Schoulvideoen erlaabt"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "📻",
+     "l": [
+      "The latest pop hit, copied from a video website",
+      "Le dernier tube pop, copié d'un site de vidéos",
+      "Der neueste Pophit, von einer Video-Website kopiert",
+      "Den neiste Pop-Hit, vun enger Video-Websäit kopéiert"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🥁",
+     "l": [
+      "A beat our own group recorded in music class",
+      "Un rythme enregistré par notre groupe en cours de musique",
+      "Ein Rhythmus, den unsere Gruppe im Musikunterricht aufgenommen hat",
+      "E Rhythmus, deen eis Grupp am Museksunterrecht opgeholl huet"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🎤",
+     "l": [
+      "A recording of another class singing, without asking them",
+      "Un enregistrement d'une autre classe qui chante, sans lui demander",
+      "Eine Aufnahme einer anderen Klasse beim Singen, ohne zu fragen",
+      "Eng Opnam vun enger anerer Klass beim Sangen, ouni ze froen"
+     ]
+    }
+   ],
+   "title": [
+    "Can we use it in our film?",
+    "Pouvons-nous l'utiliser dans notre film ?",
+    "Dürfen wir das in unserem Film benutzen?",
+    "Däerfe mir dat an eisem Film benotzen?"
+   ],
+   "type": "sort"
+  },
+  {
+   "items": [
+    [
+     "A title at the start says what the film is about",
+     "Un titre au début dit de quoi parle le film",
+     "Ein Titel am Anfang sagt, worum es im Film geht",
+     "En Titel um Ufank seet, ëm wat et am Film geet"
+    ],
+    [
+     "Text is big enough and stays on screen long enough to read",
+     "Le texte est assez grand et reste assez longtemps pour être lu",
+     "Der Text ist groß genug und lange genug zu sehen",
+     "Den Text ass grouss genuch a laang genuch ze gesinn"
+    ],
+    [
+     "Transitions are simple and help the story",
+     "Les transitions sont simples et aident l'histoire",
+     "Die Übergänge sind einfach und helfen der Geschichte",
+     "D'Iwwergäng sinn einfach an hëllefen der Geschicht"
+    ],
+    [
+     "Music is quieter than the voices and fades out at the end",
+     "La musique est moins forte que les voix et s'estompe à la fin",
+     "Die Musik ist leiser als die Stimmen und wird am Ende ausgeblendet",
+     "D'Musek ass méi lues wéi d'Stëmmen a gëtt um Enn ausgeblent"
+    ],
+    [
+     "Credits name our crew (first names or initials) and the music",
+     "Les crédits nomment notre équipe (prénoms ou initiales) et la musique",
+     "Der Abspann nennt unser Team (Vornamen oder Initialen) und die Musik",
+     "De Generik nennt eis Equipe (Virnimm oder Initialen) an d'Musek"
+    ]
+   ],
+   "title": [
+    "Polish checklist",
+    "Liste de finition",
+    "Checkliste für den Feinschliff",
+    "Checklëscht fir de Fäinschlëff"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add a title and credits from the Title menu.",
+   "Je sais ajouter un titre et des crédits depuis le menu Title.",
+   "Ich kann Titel und Abspann über das Menü Title einfügen.",
+   "Ech kann Titel a Generik iwwer de Menü Title asetzen."
+  ],
+  [
+   "I can add a transition between two clips.",
+   "Je sais ajouter une transition entre deux clips.",
+   "Ich kann einen Übergang zwischen zwei Clips einfügen.",
+   "Ech kann en Iwwergang tëscht zwee Clippen asetzen."
+  ],
+  [
+   "I can add music, set its volume and credit it.",
+   "Je sais ajouter de la musique, régler son volume et la citer.",
+   "Ich kann Musik einfügen, die Lautstärke einstellen und sie angeben.",
+   "Ech kann Musek asetzen, de Volume astellen an se uginn."
+  ]
+ ],
+ "goal": [
+  "To improve our film with titles, transitions and music we are allowed to use.",
+  "Améliorer notre film avec des titres, des transitions et une musique que nous avons le droit d'utiliser.",
+  "Unseren Film mit Titeln, Übergängen und erlaubter Musik verbessern.",
+  "Eise Film mat Titelen, Iwwergäng an erlaabter Musek verbesseren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Titles: choose Title > Title (Ctrl+T), pick a template, type your text and press Save. Drag the title onto a track above your video so the film shows through behind it. Use the same steps for the credits at the end.",
+   "Titres : choisis Title > Title (Ctrl+T), un modèle, tape ton texte et clique sur Save. Glisse le titre sur une piste au-dessus de ta vidéo pour que le film se voie derrière. Fais de même pour les crédits à la fin.",
+   "Titel: Wähle Title > Title (Strg+T), eine Vorlage, tippe deinen Text und klicke auf Save. Ziehe den Titel auf eine Spur über dem Video, damit der Film dahinter zu sehen ist. Den Abspann machst du genauso.",
+   "Titelen: Wiel Title > Title (Ctrl+T), eng Virlag, tipp däin Text a klick op Save. Zéi den Titel op eng Spuer iwwer dem Video, sou datt de Film dohannert ze gesinn ass. De Generik méchs du d'selwecht."
+  ],
+  [
+   "Transitions: if two clips on the same track overlap a little, OpenShot fades from one to the other. You can also drag a transition from the Transitions tab onto the overlap. One or two simple transitions are better than lots of flashy ones.",
+   "Transitions : si deux clips de la même piste se chevauchent un peu, OpenShot fait un fondu de l'un à l'autre. Tu peux aussi glisser une transition de l'onglet Transitions sur le chevauchement. Une ou deux transitions simples valent mieux que beaucoup de transitions tape-à-l'œil.",
+   "Übergänge: Wenn sich zwei Clips auf derselben Spur etwas überlappen, blendet OpenShot von einem zum anderen über. Du kannst auch einen Übergang aus dem Reiter Transitions auf die Überlappung ziehen. Ein oder zwei einfache Übergänge sind besser als viele auffällige.",
+   "Iwwergäng: Wann zwee Clippen op der selwechter Spuer sech e bëssen iwwerlappen, blent OpenShot vun engem op deen aneren iwwer. Du kanns och en Iwwergang aus dem Tab Transitions op d'Iwwerlappung zéien. Een oder zwee einfach Iwwergäng si besser wéi vill opfälleger."
+  ],
+  [
+   "Music: put music on its own track. Right-click it and use Audio > Volume > Level so voices can still be heard, and Fade to fade it in and out. Only use music whose licence allows it, and credit the creator in your credits. Music is someone's work, so using it needs their permission too.",
+   "Musique : place la musique sur sa propre piste. Clic droit, puis Audio > Volume > Level pour qu'on entende encore les voix, et Fade pour l'estomper au début et à la fin. N'utilise que de la musique dont la licence le permet, et cite son créateur dans les crédits. La musique est le travail de quelqu'un : l'utiliser demande aussi sa permission.",
+   "Musik: Lege die Musik auf eine eigene Spur. Rechtsklick, dann Audio > Volume > Level, damit man die Stimmen noch hört, und Fade zum Ein- und Ausblenden. Benutze nur Musik, deren Lizenz es erlaubt, und nenne den Urheber im Abspann. Musik ist die Arbeit von jemandem, also brauchst du auch dafür eine Erlaubnis.",
+   "Musek: Leeë d'Musek op eng eege Spuer. Klick riets an dann Audio > Volume > Level, sou datt een d'Stëmmen nach héiert, a Fade fir an- an auszeblennen. Benotz nëmme Musek, där hir Lizenz et erlaabt, a nenn de Schëpfer am Generik. Musek ass d'Aarbecht vun engem, also brauchs du och dofir eng Erlaabnis."
+  ]
+ ],
+ "n": "3.2.6",
+ "next": {
+  "t": [
+   "Export, final consent check and premiere",
+   "Exporter, dernière vérification du consentement et avant-première",
+   "Exportieren, letzter Einverständnis-Check und Premiere",
+   "Exportéieren, leschten Averständnis-Check a Premiere"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-7-export-final-consent-check-and-premiere/"
+ },
+ "prev": {
+  "t": [
+   "Editing in OpenShot: import, trim and slice",
+   "Monter dans OpenShot : importer, raccourcir et couper",
+   "Schneiden in OpenShot: importieren, kürzen und teilen",
+   "Schneiden an OpenShot: importéieren, kierzen an deelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-5-editing-in-openshot-import-trim-and-slice/"
+ },
+ "share": [
+  "How did the music change the feeling of your film?",
+  "Comment la musique a-t-elle changé l'ambiance de ton film ?",
+  "Wie hat die Musik die Stimmung eures Films verändert?",
+  "Wéi huet d'Musek d'Stëmmung vun ärem Film geännert?"
+ ],
+ "slug": "y5-3-2-6-titles-transitions-and-music",
+ "std": {
+  "c": [
+   "E5-SOC-HU-18",
+   "MS-PRO-PD-14"
+  ],
+  "d": [
+   "CA3",
+   "DL6"
+  ],
+  "i": [
+   "1.6.b",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Titles, transitions and music",
+  "Titres, transitions et musique",
+  "Titel, Übergänge und Musik",
+  "Titelen, Iwwergäng a Musek"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you will type titles and credits today.",
+    "Échauffement de frappe : aujourd'hui, tu vas taper des titres et des crédits.",
+    "Tipp-Aufwärmen: Heute tippst du Titel und Abspann.",
+    "Tipp-Opwiermen: Haut tipps du Titelen an de Generik."
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open OpenShot on the computer and open your group's folder in OneDrive.",
+   "Ouvre OpenShot sur l'ordinateur et ouvre le dossier de ton groupe dans OneDrive.",
+   "Öffne OpenShot am Computer und öffne den Ordner deiner Gruppe in OneDrive.",
+   "Maach OpenShot um Computer op a maach den Dossier vun denger Grupp op OneDrive op."
+  ],
+  [
+   "Add a title at the start and credits at the end. In the credits use first names or initials only.",
+   "Ajoute un titre au début et des crédits à la fin. Dans les crédits, n'utilise que les prénoms ou les initiales.",
+   "Füge am Anfang einen Titel und am Ende einen Abspann ein. Im Abspann stehen nur Vornamen oder Initialen.",
+   "Setz um Ufank en Titel an um Enn e Generik. Am Generik stinn nëmme Virnimm oder Initialen."
+  ],
+  [
+   "Add one or two transitions where the film moves to a new place or idea.",
+   "Ajoute une ou deux transitions quand le film change de lieu ou d'idée.",
+   "Füge ein oder zwei Übergänge ein, wo der Film zu einem neuen Ort oder einer neuen Idee wechselt.",
+   "Setz een oder zwee Iwwergäng do, wou de Film op eng nei Plaz oder eng nei Iddi wiesselt."
+  ],
+  [
+   "Choose music from the library your teacher shows you, set the volume, fade it out and write the credit.",
+   "Choisis une musique dans la bibliothèque que ton enseignant te montre, règle le volume, fais un fondu à la fin et écris la source.",
+   "Wähle Musik aus der Bibliothek, die deine Lehrkraft zeigt, stelle die Lautstärke ein, blende sie aus und schreibe die Quellenangabe.",
+   "Wiel Musek aus der Bibliothéik, déi däin Enseignant weist, stell de Volume an, blend se aus a schreif d'Quellenugab."
+  ],
+  [
+   "Save your project (File > Save, or Ctrl+S) in your group's OneDrive folder. Keep the video files in the same folder so OpenShot can find them.",
+   "Enregistre ton projet (Fichier > Enregistrer, ou Ctrl+S) dans le dossier OneDrive de ton groupe. Garde les vidéos dans le même dossier pour qu'OpenShot les retrouve.",
+   "Speichere dein Projekt (Datei > Speichern oder Strg+S) im OneDrive-Ordner deiner Gruppe. Lass die Videodateien im selben Ordner, damit OpenShot sie findet.",
+   "Späicher däi Projet (Fichier > Späicheren oder Ctrl+S) am OneDrive-Dossier vun denger Grupp. Loss d'Videofichieren am selwechten Dossier, sou datt OpenShot se fënnt."
+  ]
+ ],
+ "tn": {
+  "goal": "I can improve our film with titles, transitions and music we are allowed to use.\n\nSC\nI can add a title and credits from the Title menu.\nI can add a transition between two clips.\nI can add music, set its volume and credit it.",
+  "kq": "What does a good title tell the audience? When does a transition help, and when does it get in the way? Which music are we allowed to use, and how do we credit it?",
+  "res": null,
+  "resT": "Lesson page (help videos: Introduction to OpenShot; Finding background sound from Bensound)\nOpenShot\nA music library whose licence allows use in school videos",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; recap the Year 4 lesson on Creative Commons and backing tracks.\n10–25 min · Model: Title > Title (Ctrl+T), choose a template, edit the text, Save, and drag it onto a track above the video; credits the same way (first names or initials only). Overlap two clips for a fade, or drag a transition from the Transitions tab. Music on its own track: right-click > Audio > Volume > Level and Fade. Show the music library you have chosen (for example the one in the help video \"Finding background sound from Bensound\") and how to write the credit, following its licence.\n25–50 min · Groups add titles, credits, one or two transitions and music, using the polish checklist on the lesson page.\n50–60 min · Swap with another group: one thing that works, one thing to change.",
+  "ud": "Support: give groups a short list of pre-checked music tracks with the credit already written.\nChallenge: add a lower-third caption with the presenter's first name and role.",
+  "week": "6"
+ },
+ "u": "video",
+ "words": [
+  "transition",
+  "copyright",
+  "creativecommons"
+ ]
+}

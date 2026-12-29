@@ -1,0 +1,210 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Check it on another trusted website",
+       "Le vérifier sur un autre site fiable",
+       "Auf einer anderen vertrauenswürdigen Website prüfen",
+       "Op enger anerer zouverlässeger Websäit préiwen"
+      ],
+      [
+       "Copy it straight away",
+       "Le copier tout de suite",
+       "Es sofort abschreiben",
+       "Et direkt ofschreiwen"
+      ]
+     ],
+     "pic": "🔎",
+     "q": [
+      "One website says owls can turn their heads all the way round. What do you do?",
+      "Un site dit que les hiboux peuvent tourner la tête complètement. Que fais-tu ?",
+      "Eine Website sagt, Eulen können den Kopf ganz herumdrehen. Was tust du?",
+      "Eng Websäit seet, Eile kënnen de Kapp ganz ronderëm dréinen. Wat méchs du?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "A museum or encyclopedia website",
+       "Un site de musée ou d'encyclopédie",
+       "Eine Museums- oder Lexikon-Website",
+       "Eng Musée- oder Enzyklopedie-Websäit"
+      ],
+      [
+       "A random comment in a game chat",
+       "Un commentaire au hasard dans un chat de jeu",
+       "Ein zufälliger Kommentar im Spielchat",
+       "En zoufällege Kommentar am Spillchat"
+      ]
+     ],
+     "pic": "📰",
+     "q": [
+      "Which is usually more trustworthy for facts?",
+      "Lequel est en général plus fiable ?",
+      "Was ist meist vertrauenswürdiger für Fakten?",
+      "Wat ass meeschtens méi zouverlässeg fir Fakten?"
+     ]
+    }
+   ],
+   "title": [
+    "Can we trust it?",
+    "Peut-on s'y fier ?",
+    "Können wir dem trauen?",
+    "Kënne mer deem trauen?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use a child-friendly search engine.",
+   "Je sais utiliser un moteur de recherche pour enfants.",
+   "Ich kann eine kindgerechte Suchmaschine benutzen.",
+   "Ech kann eng Sichmaschinn fir Kanner benotzen."
+  ],
+  [
+   "I can check a fact on more than one website.",
+   "Je sais vérifier une information sur plusieurs sites.",
+   "Ich kann eine Information auf mehr als einer Website prüfen.",
+   "Ech kann eng Informatioun op méi wéi enger Websäit préiwen."
+  ],
+  [
+   "I can write facts in my own words.",
+   "Je sais écrire les informations avec mes propres mots.",
+   "Ich kann Informationen in eigenen Worten schreiben.",
+   "Ech kann Informatiounen a mengen eegene Wierder schreiwen."
+  ]
+ ],
+ "goal": [
+  "To research my topic safely and make an information page.",
+  "Faire des recherches en sécurité sur mon sujet et créer une page d'information.",
+  "Mein Thema sicher recherchieren und eine Infoseite gestalten.",
+  "Mäin Thema sécher recherchéieren an eng Infosäit maachen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Not everything online is true. Check a fact on at least two trusted websites before you use it.",
+   "Tout n'est pas vrai en ligne. Vérifie une information sur au moins deux sites fiables avant de l'utiliser.",
+   "Nicht alles im Internet stimmt. Prüfe eine Information auf mindestens zwei vertrauenswürdigen Websites.",
+   "Net alles um Internet stëmmt. Préif eng Informatioun op mindestens zwou zouverlässege Websäiten."
+  ],
+  [
+   "Write facts in your own words. Copying someone else's sentences is not fair to the person who wrote them.",
+   "Écris les informations avec tes mots. Copier les phrases de quelqu'un n'est pas juste pour son auteur.",
+   "Schreibe Informationen in eigenen Worten. Fremde Sätze abzuschreiben ist dem Autor gegenüber nicht fair.",
+   "Schreif Informatiounen an dengen eegene Wierder. Frieme Sätz ofzeschreiwen ass dem Auteur géintiwwer net fair."
+  ]
+ ],
+ "n": "2.2.3",
+ "next": {
+  "t": [
+   "Quiz pages and bug hunt",
+   "Pages de quiz et chasse aux bugs",
+   "Quizseiten und Fehlersuche",
+   "Quizsäiten a Feelersich"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-4-quiz-pages-and-bug-hunt/"
+ },
+ "prev": {
+  "t": [
+   "Action buttons and kiosk mode",
+   "Boutons d'action et mode kiosque",
+   "Interaktive Knöpfe und Kioskmodus",
+   "Aktiounsknäppercher a Kiosk-Modus"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-2-action-buttons-and-kiosk-mode/"
+ },
+ "share": [
+  "How do we know the information we find is true? Can we trust just one website?",
+  "Comment savoir si une information est vraie ? Peut-on se fier à un seul site ?",
+  "Woher wissen wir, dass eine Information stimmt? Reicht eine Website?",
+  "Wéi wësse mir, ob eng Informatioun stëmmt? Duer eng Websäit?"
+ ],
+ "slug": "y3-2-2-3-researching-and-information-pages",
+ "std": {
+  "c": [
+   "E3-SYS-NT-14",
+   "E2-SYS-IM-13"
+  ],
+  "d": [
+   "DL2",
+   "CA2"
+  ],
+  "i": [
+   "1.3.a",
+   "1.3.b"
+  ],
+  "n": [
+   "KS2.5",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Researching and information pages",
+  "Recherches et pages d'information",
+  "Recherchieren und Infoseiten",
+  "Recherchéieren an Infosäiten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Search for facts about your topic with Kiddle.",
+    "Cherche des informations sur ton sujet avec Kiddle.",
+    "Suche mit Kiddle nach Informationen zu deinem Thema.",
+    "Sich mat Kiddle no Informatiounen iwwer däin Thema."
+   ],
+   "link": "Kiddle",
+   "url": "https://www.kiddle.co/"
+  },
+  [
+   "Make your extra slides and your first information page, in your own words.",
+   "Crée tes diapositives supplémentaires et ta première page d'information, avec tes mots.",
+   "Erstelle deine weiteren Folien und deine erste Infoseite in eigenen Worten.",
+   "Maach deng weider Folien an deng éischt Infosäit an dengen eegene Wierder."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "UK NC: \"Use search technologies effectively... be discerning in evaluating digital content.\"\nISTE: 1.3.a (Knowledge Constructor - effective research).\nCSTA: 1B-DA-06 (Organize and present collected data).",
+  "kq": "Digital Literacy: \"When we use Kiddle (or Koddle), how do we know the information we find is true? Can we trust just one website?\"\nData Structure: \"You are making a 'dichotomous diagram' in Science. How is your quiz similar? Does it split into two paths (Right answer vs. Wrong answer)?\"\nContent Creation: \"You have pasted information onto your slide. Is that enough, or do we need to rewrite it so a Year 3 student can actually understand it?\"",
+  "res": null,
+  "resT": "ICT room / PowerPoint",
+  "teach": "Adding extra pages and creating the first information page.\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nAs in previous lessons recap the learning in the last lesson and check on progress. Children may be ahead but most are likely to be working on creating the extra pages and then starting to make them into information pages. \nDepending on progress in lessons the information can come from their class exercise books or carefully selected websites. There is a link on the information page to Kiddle which they can use. \n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "3"
+ },
+ "u": "kiosk",
+ "words": [
+  "research",
+  "copyright",
+  "slide"
+ ]
+}

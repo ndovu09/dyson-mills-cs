@@ -1,0 +1,323 @@
+{
+ "act": [
+  {
+   "hot": [
+    [
+     "W",
+     [
+      "the Workplane tool",
+      "l'outil Workplane",
+      "das Workplane-Werkzeug",
+      "den Workplane-Tool"
+     ]
+    ],
+    [
+     "H",
+     [
+      "turns a shape into a hole",
+      "transforme une forme en trou",
+      "macht eine Form zum Loch",
+      "mécht eng Form zu engem Lach"
+     ]
+    ],
+    [
+     "Ctrl+Z",
+     [
+      "undo a mistake",
+      "annuler une erreur",
+      "einen Fehler rückgängig machen",
+      "e Feeler réckgängeg maachen"
+     ]
+    ]
+   ],
+   "intro": [
+    "The missing piece! The key looks complex, but it is just basic shapes (a heart handle, a cylinder shaft and a square hole) combined into one object.",
+    "La pièce manquante ! La clé a l'air compliquée, mais ce sont juste des formes simples (une poignée en cœur, une tige en cylindre et un trou carré) réunies en un seul objet.",
+    "Das fehlende Teil! Der Schlüssel sieht kompliziert aus, besteht aber nur aus einfachen Formen (Herzgriff, Zylinderschaft und quadratisches Loch), die zu einem Objekt verbunden sind.",
+    "Dat feelend Stéck! De Schlëssel gesäit komplizéiert aus, mee et sinn nëmmen einfach Formen (en Häerzgrëff, en Zylinderschaft an e véiereckegt Lach), déi zu engem Objet verbonne sinn."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-13.png",
+     "l": [
+      "Your blueprint: this is what you are making today.",
+      "Ton plan : voici ce que tu fabriques aujourd'hui.",
+      "Dein Bauplan: Das baust du heute.",
+      "Däi Bauplang: Dat baus du haut."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-14.png",
+     "l": [
+      "Start with a heart shape.",
+      "Commence avec une forme de cœur.",
+      "Beginne mit einer Herzform.",
+      "Fänk mat enger Häerzform un."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-15.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-16.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-17.png",
+     "l": [
+      "Add a smaller heart in the middle as a hole (use Align to centre it), then merge them.",
+      "Ajoute un cœur plus petit au milieu comme trou (centre-le avec Align), puis fusionne.",
+      "Setze ein kleineres Herz als Loch in die Mitte (mit Align zentrieren) und füge alles zusammen.",
+      "Setz e méi klengt Häerz als Lach an d'Mëtt (mat Align zentréieren) a fusionéier alles."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-18.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-19.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-20.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-21.png",
+     "l": [
+      "Add the shaft with a cylinder. Resize and move it to match the heart at the top of the key.",
+      "Ajoute la tige avec un cylindre. Ajuste sa taille et sa place pour qu'elle corresponde au cœur en haut de la clé.",
+      "Füge mit einem Zylinder den Schaft hinzu. Passe Größe und Position an das Herz oben am Schlüssel an.",
+      "Setz mat engem Zylinder de Schaft derbäi. Pass Gréisst a Positioun un d'Häerz uewen um Schlëssel un."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-22.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-23.png",
+     "l": [
+      "Add a box as a hole in the end of the shaft, so the key can turn a square peg. Merge again.",
+      "Ajoute une boîte comme trou au bout de la tige, pour que la clé tourne un axe carré. Fusionne encore.",
+      "Setze eine Box als Loch ans Ende des Schafts, damit der Schlüssel einen quadratischen Zapfen drehen kann. Füge wieder zusammen.",
+      "Setz eng Box als Lach un d'Enn vum Schaft, fir datt de Schlëssel e véiereckegen Zapen dréine kann. Fusionéier nach eng Kéier."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-24.png",
+     "l": [
+      "Don't forget your name.",
+      "N'oublie pas ton prénom.",
+      "Vergiss deinen Namen nicht.",
+      "Vergiess däin Numm net."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-25.png",
+     "l": [
+      "Most of your parts should now be ready.",
+      "La plupart de tes pièces devraient maintenant être prêtes.",
+      "Die meisten Teile sollten jetzt fertig sein.",
+      "Déi meescht Deeler sollten elo fäerdeg sinn."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: the automaton's key",
+    "Étape par étape : la clé de l'automate",
+    "Schritt für Schritt: der Schlüssel des Automaten",
+    "Schrëtt fir Schrëtt: de Schlëssel vum Automat"
+   ],
+   "type": "guide"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "5.5 mm",
+       "5,5 mm",
+       "5,5 mm",
+       "5,5 mm"
+      ],
+      [
+       "6 mm",
+       "6 mm",
+       "6 mm",
+       "6 mm"
+      ],
+      [
+       "1 mm",
+       "1 mm",
+       "1 mm",
+       "1 mm"
+      ]
+     ],
+     "pic": "🔑",
+     "q": [
+      "The hole is 6 mm. Which shaft will fit and turn best?",
+      "Le trou fait 6 mm. Quelle tige entrera et tournera le mieux ?",
+      "Das Loch ist 6 mm groß. Welcher Schaft passt und dreht sich am besten?",
+      "D'Lach ass 6 mm. Wéi e Schaft passt an dréint sech am beschten?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Too loose: it would wobble and not turn the gear",
+       "Trop lâche : elle bougerait et ne ferait pas tourner l'engrenage",
+       "Zu locker: Er würde wackeln und das Zahnrad nicht drehen",
+       "Ze lass: E géif wackelen an d'Zahnrad net dréinen"
+      ],
+      [
+       "Perfect fit",
+       "Parfait",
+       "Perfekt",
+       "Perfekt"
+      ]
+     ],
+     "pic": "🔩",
+     "q": [
+      "What would happen if the shaft were 5 mm smaller than the hole?",
+      "Que se passerait-il si la tige était 5 mm plus petite que le trou ?",
+      "Was passiert, wenn der Schaft 5 mm kleiner als das Loch ist?",
+      "Wat géif geschéien, wann de Schaft 5 mm méi kleng wéi d'Lach wier?"
+     ]
+    }
+   ],
+   "title": [
+    "Will it fit?",
+    "Est-ce que ça rentre ?",
+    "Passt es?",
+    "Passt et?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can combine shapes to make a complex shape.",
+   "Je sais combiner des formes pour en créer une complexe.",
+   "Ich kann Formen zu einer komplexen Form kombinieren.",
+   "Ech kann Formen zu enger komplexer Form kombinéieren."
+  ],
+  [
+   "I can measure sizes so parts fit.",
+   "Je sais mesurer pour que les pièces s'emboîtent.",
+   "Ich kann Größen messen, damit Teile passen.",
+   "Ech kann Gréissten moossen, fir datt d'Deeler passen."
+  ],
+  [
+   "I can explain tolerance.",
+   "Je sais expliquer la tolérance.",
+   "Ich kann Toleranz erklären.",
+   "Ech kann Toleranz erklären."
+  ]
+ ],
+ "goal": [
+  "To design a key that fits the gear, leaving a small gap (tolerance).",
+  "Concevoir une clé qui s'emboîte dans l'engrenage avec un petit jeu (tolérance).",
+  "Einen Schlüssel entwerfen, der ins Zahnrad passt, mit kleinem Spiel (Toleranz).",
+  "E Schlëssel entwerfen, deen an d'Zahnrad passt, mat e bësse Spill (Toleranz)."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Printed plastic is never perfectly exact. If the shaft is exactly the same size as the hole, it won't fit. Make it a little smaller, about 0.5 mm.",
+   "Le plastique imprimé n'est jamais parfaitement exact. Si la tige a exactement la taille du trou, elle n'entrera pas. Fais-la un peu plus petite, environ 0,5 mm.",
+   "Gedruckter Kunststoff ist nie ganz genau. Ist der Schaft genau so groß wie das Loch, passt er nicht. Mach ihn etwas kleiner, etwa 0,5 mm.",
+   "Gedréckte Plastik ass ni ganz genee. Wann de Schaft genee sou grouss ass wéi d'Lach, passt en net. Maach en e bësse méi kleng, ongeféier 0,5 mm."
+  ],
+  [
+   "In the story, a missing heart-shaped key brings the automaton to life.",
+   "Dans l'histoire, une clé en forme de cœur qui manquait donne vie à l'automate.",
+   "In der Geschichte erweckt ein fehlender herzförmiger Schlüssel den Automaten zum Leben.",
+   "An der Geschicht bréngt e feelende häerzfërmege Schlëssel den Automat zum Liewen."
+  ]
+ ],
+ "n": "3.1.6",
+ "next": {
+  "t": [
+   "Bringing the machine together",
+   "Assembler la machine",
+   "Die Maschine zusammenbauen",
+   "D'Maschinn zesummebauen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-7-bringing-the-machine-together/"
+ },
+ "prev": {
+  "t": [
+   "Master of gears: the second gear",
+   "Maître des engrenages : le deuxième engrenage",
+   "Meister der Zahnräder: das zweite Zahnrad",
+   "Meeschter vun den Zännrieder: dat zweet Zännrad"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-5-master-of-gears-the-second-gear/"
+ },
+ "share": [
+  "What would happen if you made the shaft exactly the same size as the hole?",
+  "Que se passerait-il si la tige avait exactement la taille du trou ?",
+  "Was würde passieren, wenn der Schaft genau so groß wäre wie das Loch?",
+  "Wat géif geschéien, wann de Schaft genee sou grouss wier wéi d'Lach?"
+ ],
+ "slug": "y4-3-1-6-the-automatons-key",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E3-SOC-CE-19"
+  ],
+  "d": [
+   "CA3"
+  ],
+  "i": [
+   "1.4.c",
+   "1.5.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "The automaton's key: tolerances",
+  "La clé de l'automate : les tolérances",
+  "Der Schlüssel des Automaten: Toleranzen",
+  "De Schlëssel vum Automat: Toleranzen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Design a winding key: a handle made of combined shapes and a shaft 0.5 mm smaller than your gear's hole.",
+   "Conçois une clé : une poignée faite de formes combinées et une tige 0,5 mm plus petite que le trou de l'engrenage.",
+   "Entwirf einen Aufziehschlüssel: einen Griff aus kombinierten Formen und einen Schaft, der 0,5 mm kleiner ist als das Loch im Zahnrad.",
+   "Entwerf e Schlëssel: e Grëff aus kombinéierte Formen an e Schaft, deen 0,5 mm méi kleng ass wéi d'Lach am Zahnrad."
+  ],
+  [
+   "Name your design clearly (for example “2B-Sam-ClockFace”) so you can find it again.",
+   "Nomme ton modèle clairement (par exemple « 2B-Sam-Cadran ») pour le retrouver.",
+   "Benenne dein Design eindeutig (zum Beispiel „2B-Sam-Zifferblatt“), damit du es wiederfindest.",
+   "Gëff dengem Design en däitlechen Numm (z. B. „2B-Sam-Zifferblat“), fir datt s du en erëmfënns."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.c (Innovative Designer) - Developing the prototype by considering physical interactions.\n\nISTE: 1.5.b (Computational Thinker) - Using digital tools to analyze mathematical data (calculating millimeter tolerances for the key shaft).\n\nUK NC: D&T (Technical Knowledge) - Understanding interlocking mechanical systems.",
+  "kq": "Stretch Question 1: We made the key shaft slightly smaller than the gear hole so it would fit. What would happen in the real world if we made it exactly the same size? What if we made it 5mm smaller?\n\nStretch Question 2: Look at the complex shape you built for the key handle. How will the 3D printer build the parts of the handle that hang over empty space? (This gets them thinking about gravity and 3D printing supports!)",
+  "res": null,
+  "resT": "Teacher Note: Have your specific key shaft dimensions ready to write clearly on the whiteboard (e.g., \"Gear hole = 10mm, Key shaft must = 8mm!\").",
+  "teach": "Week 5: The Automaton's Key\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): Complex Shapes & Tolerances. Discuss the missing heart-shaped key that brings the automaton to life. The teacher shows how to combine basic shapes (cylinders, boxes) to make complex ones (a key handle). Task (Final Project Part 3): Students design a Winding Key. They must ensure the shaft is slightly smaller (by 1-2mm) than the hole in their gear to account for physical tolerance.\n\nPlenary (10 mins): Spotlight on Engineering Thinking. The teacher shares the work of a student who creatively combined basic shapes for their key handle and, crucially, can confidently explain the mathematical tolerance they used for their key shaft.",
+  "ud": "Support: Write the exact millimetre dimensions required for the key shaft on the whiteboard so they don't have to calculate the tolerance gap themselves. Let them build a simple square or circular handle instead of a heart.\n\nStretch: Challenge them to design an ornate \"Skeleton Key\" handle. This requires them to use grouped holes to create negative space (empty gaps) inside their handle design.",
+  "week": "5"
+ },
+ "u": "hugo",
+ "words": [
+  "tolerance",
+  "prototype",
+  "design3d"
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "act": [
+  {
+   "tasks": [
+    {
+     "in": "^\\s*\\w+\\s*=\\s*\\[",
+     "l": [
+      "Make a list, e.g. pets = [\"cat\", \"dog\", \"fish\"]",
+      "Crée une liste, ex. pets = [\"cat\", \"dog\", \"fish\"]",
+      "Erstelle eine Liste, z. B. pets = [\"cat\", \"dog\", \"fish\"]",
+      "Maach eng Lëscht, z. B. pets = [\"cat\", \"dog\", \"fish\"]"
+     ]
+    },
+    {
+     "in": "\\w+\\[\\s*0\\s*\\]",
+     "l": [
+      "Get the first item with [0]",
+      "Obtiens le premier élément avec [0]",
+      "Hole das erste Element mit [0]",
+      "Kréi dat éischt Element mat [0]"
+     ]
+    },
+    {
+     "in": "len\\(",
+     "l": [
+      "Count the items with len( )",
+      "Compte les éléments avec len( )",
+      "Zähle die Elemente mit len( )",
+      "Ziel d'Elementer mat len( )"
+     ]
+    },
+    {
+     "in": "\\.append\\(",
+     "l": [
+      "Add an item with .append( ), then look at the list again",
+      "Ajoute un élément avec .append( ), puis regarde à nouveau la liste",
+      "Füge mit .append( ) ein Element hinzu und sieh dir die Liste wieder an",
+      "Setz mat .append( ) en Element derbäi a kuck d'Lëscht nach eng Kéier"
+     ]
+    },
+    {
+     "err": 1,
+     "l": [
+      "Ask for an index that doesn't exist (like [10]) and read the IndexError",
+      "Demande un indice qui n'existe pas (comme [10]) et lis l'IndexError",
+      "Frage nach einem Index, den es nicht gibt (z. B. [10]), und lies den IndexError",
+      "Fro no engem Index, deen et net gëtt (wéi [10]), a lies den IndexError"
+     ]
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "code": "import random\nanswers = [\"It is certain.\", \"Ask again later.\", \"Very doubtful.\", \"Yes, definitely!\"]\nquestion = input(\"Ask a yes/no question: \")\nnumber = random.randint(0, 3)\nprint(answers[number])\n",
+   "instr": [
+    "Compare this with your Year 5 Magic 8 Ball: no elif at all! Add at least four more answers to the list. Use len(answers) so you never need to change the random line again. Then try random.choice(answers) instead.",
+    "Compare avec ta Magic 8 Ball de Year 5 : aucun elif ! Ajoute au moins quatre réponses à la liste. Utilise len(answers) pour ne plus jamais changer la ligne random. Puis essaie random.choice(answers) à la place.",
+    "Vergleiche mit deiner Magic 8 Ball aus Year 5: gar kein elif! Füge der Liste mindestens vier Antworten hinzu. Benutze len(answers), damit du die random-Zeile nie mehr ändern musst. Probiere dann stattdessen random.choice(answers).",
+    "Vergläich mat denger Magic 8 Ball vum Year 5: guer keen elif! Setz mindestens véier Äntwerten op d'Lëscht. Benotz len(answers), fir datt s du d'random-Zeil ni méi muss änneren. Prouf dann amplaz random.choice(answers)."
+   ],
+   "tasks": [
+    {
+     "code": "answers\\s*=\\s*\\[([^\\]]*,){7}",
+     "l": [
+      "At least 8 answers in the list",
+      "Au moins 8 réponses dans la liste",
+      "Mindestens 8 Antworten in der Liste",
+      "Mindestens 8 Äntwerten an der Lëscht"
+     ]
+    },
+    {
+     "code": "len\\(\\s*answers\\s*\\)\\s*-\\s*1|random\\.choice\\(\\s*answers\\s*\\)",
+     "l": [
+      "Use len(answers) - 1 or random.choice(answers)",
+      "Utilise len(answers) - 1 ou random.choice(answers)",
+      "Benutze len(answers) - 1 oder random.choice(answers)",
+      "Benotz len(answers) - 1 oder random.choice(answers)"
+     ]
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Il fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Magic 8 Ball 2.0",
+    "Boule magique 2.0",
+    "Magische 8-Kugel 2.0",
+    "Magesch 8-Kugel 2.0"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "import random\nanswers = [\"Yes.\", \"No.\", \"Maybe.\", \"Ask again later.\"]\nquestion = input(\"Ask a question (or type quit): \")\n",
+   "instr": [
+    "Combine a list with a while loop: keep answering questions until the user types quit. Count the questions and print the count at the end.",
+    "Combine une liste avec une boucle while : réponds aux questions jusqu'à ce que l'utilisateur tape quit. Compte les questions et affiche le nombre à la fin.",
+    "Verbinde eine Liste mit einer while-Schleife: Beantworte Fragen, bis der Nutzer quit tippt. Zähle die Fragen und gib die Zahl am Ende aus.",
+    "Verbann eng Lëscht mat enger while-Schleef: Beäntwer Froen, bis de Benotzer quit tippt. Ziel d'Froen a weis d'Zuel um Enn."
+   ],
+   "tasks": [
+    {
+     "code": "while\\s+question(\\.lower\\(\\))?\\s*!=\\s*[\"']quit[\"']",
+     "l": [
+      "while question != \"quit\":",
+      "while question != \"quit\":",
+      "while question != \"quit\":",
+      "while question != \"quit\":"
+     ]
+    },
+    {
+     "code": "count\\s*(=\\s*count\\s*\\+|\\+=)\\s*1",
+     "l": [
+      "Count the questions",
+      "Compte les questions",
+      "Zähle die Fragen",
+      "Ziel d'Froen"
+     ]
+    },
+    {
+     "l": [
+      "Ask two questions, then quit",
+      "Pose deux questions, puis quitte",
+      "Stelle zwei Fragen und beende dann",
+      "Stell zwou Froen an hal dann op"
+     ],
+     "out": "quit[\\s\\S]*\\d"
+    }
+   ],
+   "title": [
+    "Keep the ball rolling",
+    "Encore une question",
+    "Weiterfragen",
+    "Weider froen"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "packing = [\"toothbrush\", \"pyjamas\", \"book\"]\n",
+   "instr": [
+    "Use a for loop to print every item, then ask what the user wants to add and append it. Check with in so nothing is added twice.",
+    "Utilise une boucle for pour afficher chaque élément, puis demande quoi ajouter et utilise append. Vérifie avec in pour ne rien ajouter deux fois.",
+    "Gib mit einer for-Schleife jedes Element aus, frag dann, was hinzukommen soll, und hänge es mit append an. Prüfe mit in, damit nichts doppelt kommt.",
+    "Weis mat enger for-Schleef all Element, fro dann, wat soll derbäikommen, a setz et mat append derbäi. Préif mat in, fir datt näischt duebel kënnt."
+   ],
+   "tasks": [
+    {
+     "code": "for\\s+\\w+\\s+in\\s+packing\\s*:",
+     "l": [
+      "for item in packing:",
+      "for item in packing:",
+      "for item in packing:",
+      "for item in packing:"
+     ]
+    },
+    {
+     "code": "\\.append\\(",
+     "l": [
+      "append the new item",
+      "ajoute le nouvel élément avec append",
+      "hänge das neue Element mit append an",
+      "setz dat neit Element mat append derbäi"
+     ]
+    },
+    {
+     "code": "\\bin\\s+packing\\s*:|not\\s+in\\s+packing",
+     "l": [
+      "Use in to check before adding",
+      "Utilise in pour vérifier avant d'ajouter",
+      "Prüfe mit in vor dem Hinzufügen",
+      "Préif mat in virum Derbäisetzen"
+     ]
+    }
+   ],
+   "title": [
+    "Packing list",
+    "Liste de bagages",
+    "Packliste",
+    "Pak-Lëscht"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can make a list and get an item with its index.",
+   "Je sais créer une liste et obtenir un élément avec son indice.",
+   "Ich kann eine Liste erstellen und ein Element über seinen Index holen.",
+   "Ech kann eng Lëscht maachen an en Element mat sengem Index kréien."
+  ],
+  [
+   "I can use len, append and in with a list.",
+   "Je sais utiliser len, append et in avec une liste.",
+   "Ich kann len, append und in mit einer Liste benutzen.",
+   "Ech kann len, append an in mat enger Lëscht benotzen."
+  ],
+  [
+   "I can explain why storing answers in a list makes a program easier to change.",
+   "Je sais expliquer pourquoi ranger les réponses dans une liste rend un programme plus facile à modifier.",
+   "Ich kann erklären, warum Antworten in einer Liste ein Programm leichter änderbar machen.",
+   "Ech kann erklären, firwat Äntwerten an enger Lëscht e Programm méi einfach z'ännere maachen."
+  ]
+ ],
+ "goal": [
+  "To store many values in a list, use indexes and loops with lists, and rebuild the Magic 8 Ball with a list.",
+  "Ranger plusieurs valeurs dans une liste, utiliser les indices et les boucles avec les listes, et refaire la Magic 8 Ball avec une liste.",
+  "Viele Werte in einer Liste speichern, Indizes und Schleifen mit Listen benutzen und die Magic 8 Ball mit einer Liste neu bauen.",
+  "Vill Wäerter an enger Lëscht späicheren, Indexen a Schleefe mat Lëschte benotzen an d'Magic 8 Ball mat enger Lëscht nei bauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A list stores many values in one variable, in square brackets: answers = [\"Yes\", \"No\", \"Maybe\"]. Each item has an index, and Python counts from 0: answers[0] is \"Yes\".",
+   "Une liste range plusieurs valeurs dans une seule variable, entre crochets : answers = [\"Yes\", \"No\", \"Maybe\"]. Chaque élément a un indice, et Python compte à partir de 0 : answers[0] vaut \"Yes\".",
+   "Eine Liste speichert viele Werte in einer Variablen, in eckigen Klammern: answers = [\"Yes\", \"No\", \"Maybe\"]. Jedes Element hat einen Index, und Python zählt ab 0: answers[0] ist \"Yes\".",
+   "Eng Lëscht späichert vill Wäerter an enger Variabel, an eckege Klameren: answers = [\"Yes\", \"No\", \"Maybe\"]. All Element huet en Index, a Python zielt vun 0 un: answers[0] ass \"Yes\"."
+  ],
+  [
+   "len(answers) tells you how many items there are, answers.append(\"Ask later\") adds one to the end, and \"Yes\" in answers checks if something is there. for a in answers: visits every item.",
+   "len(answers) donne le nombre d'éléments, answers.append(\"Ask later\") en ajoute un à la fin, et \"Yes\" in answers vérifie si quelque chose y est. for a in answers: passe par chaque élément.",
+   "len(answers) sagt, wie viele Elemente es gibt, answers.append(\"Ask later\") hängt eins an, und \"Yes\" in answers prüft, ob etwas enthalten ist. for a in answers: geht jedes Element durch.",
+   "len(answers) seet, wéi vill Elementer et ginn, answers.append(\"Ask later\") setzt eent um Enn derbäi, an \"Yes\" in answers préift, ob eppes dran ass. for a in answers: geet all Element duerch."
+  ],
+  [
+   "Big idea: in Year 5 every Magic 8 Ball answer needed its own elif. With a list, the answers are data, not code: to add an answer you only change the list, and the rest of the program stays the same. (Idea from Automate the Boring Stuff with Python by Al Sweigart.)",
+   "Grande idée : en Year 5, chaque réponse de la Magic 8 Ball demandait son elif. Avec une liste, les réponses sont des données, pas du code : pour ajouter une réponse, on change seulement la liste et le reste du programme ne bouge pas. (Idée tirée d'Automate the Boring Stuff with Python d'Al Sweigart.)",
+   "Große Idee: In Year 5 brauchte jede Antwort der Magic 8 Ball ein eigenes elif. Mit einer Liste sind die Antworten Daten, kein Code: Für eine neue Antwort änderst du nur die Liste, der Rest des Programms bleibt gleich. (Idee aus Automate the Boring Stuff with Python von Al Sweigart.)",
+   "Grouss Iddi: Am Year 5 huet all Äntwert vun der Magic 8 Ball hiren eegenen elif gebraucht. Mat enger Lëscht sinn d'Äntwerten Donnéeën, kee Code: Fir eng Äntwert derbäizesetzen, änners du just d'Lëscht, an de Rescht vum Programm bleift d'selwecht. (Iddi aus Automate the Boring Stuff with Python vum Al Sweigart.)"
+  ]
+ ],
+ "n": "3.1.5",
+ "next": {
+  "t": [
+   "Functions with parameters and return",
+   "Fonctions avec paramètres et return",
+   "Funktionen mit Parametern und return",
+   "Funktioune mat Parameteren a return"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-6-functions-with-parameters-and-return/"
+ },
+ "prev": {
+  "t": [
+   "Condition-controlled loops: while and a guessing game",
+   "Boucles conditionnelles : while et un jeu de devinettes",
+   "Bedingte Schleifen: while und ein Ratespiel",
+   "Konditiounsschleefen: while an e Rotespill"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-4-while-loops-guessing-game/"
+ },
+ "share": [
+  "Your list version is much shorter. What else is better about it?",
+  "Ta version avec liste est bien plus courte. Qu'est-ce qui est encore mieux ?",
+  "Deine Listenversion ist viel kürzer. Was ist noch besser daran?",
+  "Deng Lëschtversioun ass vill méi kuerz. Wat ass nach besser drun?"
+ ],
+ "slug": "y6-3-1-5-lists-magic-8-ball-2",
+ "std": {
+  "c": [
+   "E5-PRO-VD-06",
+   "E5-PRO-PD-04",
+   "E5-ALG-PS-01"
+  ],
+  "d": [
+   "AP6",
+   "AP4",
+   "AP3"
+  ],
+  "i": [
+   "1.5.d",
+   "1.5.c"
+  ],
+  "n": [
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Lists: Magic 8 Ball 2.0",
+  "Les listes : Magic 8 Ball 2.0",
+  "Listen: Magic 8 Ball 2.0",
+  "Lëschten: Magic 8 Ball 2.0"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): make pets = [\"cat\", \"dog\", \"fish\"]. Type pets[0], pets[2], len(pets), then pets.append(\"rabbit\") and pets. What does pets[10] do?",
+   "🐚 Fenêtre Shell (interactive) : crée pets = [\"cat\", \"dog\", \"fish\"]. Tape pets[0], pets[2], len(pets), puis pets.append(\"rabbit\") et pets. Que fait pets[10] ?",
+   "🐚 Shell-Fenster (interaktiv): erstelle pets = [\"cat\", \"dog\", \"fish\"]. Tippe pets[0], pets[2], len(pets), dann pets.append(\"rabbit\") und pets. Was macht pets[10]?",
+   "🐚 Shell-Fënster (interaktiv): maach pets = [\"cat\", \"dog\", \"fish\"]. Tipp pets[0], pets[2], len(pets), dann pets.append(\"rabbit\") a pets. Wat mécht pets[10]?"
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Open your Year 5 Magic 8 Ball (or write it again) and rebuild it with a list. Count the lines in each version.",
+   "Ouvre ta Magic 8 Ball de Year 5 (ou réécris-la) et refais-la avec une liste. Compte les lignes de chaque version.",
+   "Öffne deine Magic 8 Ball aus Year 5 (oder schreibe sie neu) und baue sie mit einer Liste neu. Zähle die Zeilen beider Versionen.",
+   "Maach deng Magic 8 Ball vum Year 5 op (oder schreif se nei) a bau se mat enger Lëscht nei. Ziel d'Zeile vu béide Versiounen."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "P6.2 I can use more than one variable within a program.\n\nSC\nI can make a list and get an item with its index.\nI can use len, append and in with a list.\nI can explain why storing answers in a list makes a program easier to change.",
+  "kq": "Why does Python count from 0? How many lines does the Year 5 Magic 8 Ball need for 20 answers, and how many does the list version need?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nTeacher reading: Automate the Boring Stuff with Python (Al Sweigart), chapter 4 Lists, the Magic 8 Ball with a list: https://automatetheboringstuff.com/2e/chapter4/",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then show a Year 5 Magic 8 Ball with lots of elif lines. How could we add 20 answers?\n10–20 min · Teach: lists in square brackets, indexes from 0, len(), append(), in, for item in list, random.choice(list). Key idea (from Automate the Boring Stuff with Python, Al Sweigart, chapter 4): with a list the answers are data, not code, so adding an answer changes only the list.\n20–30 min · Shell practice with pets = [\"cat\", \"dog\", \"fish\"], including an IndexError on purpose.\n30–50 min · Magic 8 Ball 2.0, Keep the ball rolling (list + while) and Packing list on the lesson page; then pupils rebuild their own Year 5 Magic 8 Ball with a list in IDLE and count the lines in each version.\n50–60 min · Plenary: what else is better about the list version?",
+  "ud": "Support: a list with four answers already written; pupils add answers and change randint to random.choice.\nChallenge: let the user add their own answer to the list while the program runs (append), or print all the answers with a for loop and their numbers.",
+  "week": "5"
+ },
+ "u": "python",
+ "words": [
+  "list",
+  "random",
+  "loop"
+ ]
+}

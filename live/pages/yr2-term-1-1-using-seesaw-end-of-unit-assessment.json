@@ -1,0 +1,262 @@
+{
+ "cans": [
+  [
+   "I can log in to Seesaw with my QR code.",
+   "Je sais me connecter à Seesaw avec mon code QR.",
+   "Ich kann mich mit meinem QR-Code bei Seesaw anmelden.",
+   "Ech kann mech mat mengem QR-Code bei Seesaw umellen."
+  ],
+  [
+   "I can respond with a photo, a video or my voice.",
+   "Je sais répondre avec une photo, une vidéo ou ma voix.",
+   "Ich kann mit einem Foto, einem Video oder meiner Stimme antworten.",
+   "Ech kann mat enger Foto, engem Video oder menger Stëmm äntweren."
+  ],
+  [
+   "I can add and change text, shapes and backgrounds.",
+   "Je sais ajouter et modifier du texte, des formes et des fonds.",
+   "Ich kann Text, Formen und Hintergründe hinzufügen und ändern.",
+   "Ech kann Text, Formen an Hannergrënn derbäisetzen an änneren."
+  ],
+  [
+   "I can keep my login safe.",
+   "Je sais garder ma connexion en sécurité.",
+   "Ich kann meine Anmeldung sicher halten.",
+   "Ech kann meng Umeldung sécher halen."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Robot rules",
+   "Les règles des robots",
+   "Roboter-Regeln",
+   "Roboter-Reegelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-1-robot-rules/"
+ },
+ "prev": {
+  "t": [
+   "My dinosaur project",
+   "Mon projet dinosaure",
+   "Mein Dinosaurier-Projekt",
+   "Mäin Dinosaurier-Projet"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-8-my-dinosaur-project/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A QR code",
+     "Un code QR",
+     "Einen QR-Code",
+     "E QR-Code"
+    ],
+    [
+     "A book",
+     "Un livre",
+     "Ein Buch",
+     "E Buch"
+    ],
+    [
+     "A pencil",
+     "Un crayon",
+     "Einen Bleistift",
+     "E Bläistëft"
+    ]
+   ],
+   "pic": "🔳",
+   "q": [
+    "What do we scan to log in to Seesaw?",
+    "Que scannons-nous pour nous connecter à Seesaw ?",
+    "Was scannen wir, um uns bei Seesaw anzumelden?",
+    "Wat scanne mir, fir eis bei Seesaw unzemellen?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "Anyone in the playground",
+     "N'importe qui dans la cour",
+     "Mit allen auf dem Schulhof",
+     "Mat jidderengem um Schoulhaff"
+    ],
+    [
+     "My teacher or a trusted adult",
+     "Mon enseignant ou un adulte de confiance",
+     "Meiner Lehrkraft oder einer Vertrauensperson",
+     "Mengem Enseignant oder engem Erwuessenen, deem ech vertrauen"
+    ],
+    [
+     "A stranger online",
+     "Un inconnu en ligne",
+     "Einer fremden Person im Internet",
+     "Engem Friemen um Internet"
+    ]
+   ],
+   "pic": "🔐",
+   "q": [
+    "Who can you share your QR code with?",
+    "Avec qui peux-tu partager ton code QR ?",
+    "Mit wem darfst du deinen QR-Code teilen?",
+    "Mat wiem däerfs du däi QR-Code deelen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The microphone",
+     "Le micro",
+     "Das Mikrofon",
+     "De Mikro"
+    ],
+    [
+     "The pen",
+     "Le stylo",
+     "Der Stift",
+     "De Bic"
+    ],
+    [
+     "The shapes",
+     "Les formes",
+     "Die Formen",
+     "D'Formen"
+    ]
+   ],
+   "pic": "🎤",
+   "q": [
+    "Which tool records your voice?",
+    "Quel outil enregistre ta voix ?",
+    "Welches Werkzeug nimmt deine Stimme auf?",
+    "Wéi en Tool hëlt deng Stëmm op?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Watch it back and check it",
+     "La regarder et la vérifier",
+     "Es anschauen und prüfen",
+     "Et nach eng Kéier kucken a préiwen"
+    ],
+    [
+     "Make it as long as possible",
+     "La faire la plus longue possible",
+     "Es so lang wie möglich machen",
+     "Et sou laang wéi méiglech maachen"
+    ],
+    [
+     "Nothing",
+     "Rien",
+     "Nichts",
+     "Näischt"
+    ]
+   ],
+   "pic": "🎥",
+   "q": [
+    "What should you do before you post a video?",
+    "Que dois-tu faire avant de publier une vidéo ?",
+    "Was solltest du tun, bevor du ein Video hochlädst?",
+    "Wat solls du maachen, ier s du e Video eropluess?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Press the shift (up arrow) key first",
+     "Appuyer d'abord sur la touche majuscule (flèche vers le haut)",
+     "Zuerst die Umschalttaste (Pfeil nach oben) drücken",
+     "Fir d'éischt op d'Shift-Tast (Feil no uewen) drécken"
+    ],
+    [
+     "Press the space bar twice",
+     "Appuyer deux fois sur la barre d'espace",
+     "Zweimal die Leertaste drücken",
+     "Zweemol op d'Espacetast drécken"
+    ],
+    [
+     "Shout the letter",
+     "Crier la lettre",
+     "Den Buchstaben rufen",
+     "De Buschtaf ruffen"
+    ]
+   ],
+   "pic": "🔤",
+   "q": [
+    "How do you type a capital letter?",
+    "Comment tapes-tu une majuscule ?",
+    "Wie tippst du einen Großbuchstaben?",
+    "Wéi tipps du e grousse Buschtaf?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "The font",
+     "La police",
+     "Die Schriftart",
+     "D'Schrëft"
+    ],
+    [
+     "The background",
+     "Le fond",
+     "Den Hintergrund",
+     "den Hannergrond"
+    ],
+    [
+     "The microphone",
+     "Le micro",
+     "Das Mikrofon",
+     "de Mikro"
+    ]
+   ],
+   "pic": "🦕",
+   "q": [
+    "You want your dinosaur picture to have a jungle behind it. What do you change?",
+    "Tu veux une jungle derrière ton dinosaure. Que changes-tu ?",
+    "Hinter deinem Dinosaurier soll ein Dschungel sein. Was änderst du?",
+    "Hannert dengem Dinosaurier soll en Dschungel sinn. Wat ännere s du?"
+   ]
+  }
+ ],
+ "slug": "yr2-term-1-1-using-seesaw-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E1-SOC-CE-16",
+   "E1-SYS-HW-11",
+   "E1-SYS-IM-13",
+   "E1-SYS-SE-12"
+  ],
+  "d": [
+   "1-CA1",
+   "1-CS1",
+   "1-CS3",
+   "1-DL1",
+   "1-DL3",
+   "1-DL5"
+  ],
+  "i": [
+   "1.1.d",
+   "1.2.c",
+   "1.2.d",
+   "1.4.c",
+   "1.6.a",
+   "1.6.b",
+   "1.6.c",
+   "1.6.d"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.5",
+   "KS1.6"
+  ]
+ },
+ "u": "seesaw"
+}

@@ -1,0 +1,203 @@
+{
+ "act": [
+  {
+   "pairs": [
+    [
+     {
+      "e": "🧩",
+      "l": [
+       "Decomposition",
+       "Décomposition",
+       "Zerlegung",
+       "Zerleeung"
+      ]
+     },
+     [
+      "split “make a plane” into fold steps",
+      "découper « faire un avion » en étapes de pliage",
+      "„Flieger bauen“ in Faltschritte teilen",
+      "„Fliger maachen“ a Falschrëtt opdeelen"
+     ]
+    ],
+    [
+     {
+      "e": "🔁",
+      "l": [
+       "Pattern recognition",
+       "Reconnaissance de motifs",
+       "Mustererkennung",
+       "Mustererkennung"
+      ]
+     },
+     [
+      "notice both wings are folded the same way",
+      "remarquer que les deux ailes se plient pareil",
+      "merken, dass beide Flügel gleich gefaltet werden",
+      "mierken, datt béid Flilleken d'selwecht gefale ginn"
+     ]
+    ],
+    [
+     {
+      "e": "🔍",
+      "l": [
+       "Abstraction",
+       "Abstraction",
+       "Abstraktion",
+       "Abstraktioun"
+      ]
+     },
+     [
+      "the paper colour doesn't matter",
+      "la couleur du papier n'a pas d'importance",
+      "die Papierfarbe ist egal",
+      "d'Pabeierfaarf ass egal"
+     ]
+    ],
+    [
+     {
+      "e": "📋",
+      "l": [
+       "Algorithm",
+       "Algorithme",
+       "Algorithmus",
+       "Algorithmus"
+      ]
+     },
+     [
+      "numbered folding instructions",
+      "des instructions de pliage numérotées",
+      "nummerierte Faltanleitung",
+      "nummeréiert Falinstruktiounen"
+     ]
+    ]
+   ],
+   "title": [
+    "Match the idea",
+    "Associe l'idée",
+    "Ordne die Idee zu",
+    "Ordnen d'Iddi zou"
+   ],
+   "type": "match"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can name the four parts of computational thinking.",
+   "Je sais nommer les quatre parties de la pensée informatique.",
+   "Ich kann die vier Teile des informatischen Denkens nennen.",
+   "Ech kann déi véier Deeler vum informateschen Denken nennen."
+  ],
+  [
+   "I can write precise instructions for folding a plane.",
+   "Je sais écrire des instructions précises pour plier un avion.",
+   "Ich kann genaue Anweisungen zum Falten eines Fliegers schreiben.",
+   "Ech kann genee Uweisunge fir e Fliger ze falen schreiwen."
+  ],
+  [
+   "I can test someone else's instructions.",
+   "Je sais tester les instructions d'un autre.",
+   "Ich kann die Anweisungen eines anderen testen.",
+   "Ech kann d'Uweisunge vun engem aneren testen."
+  ]
+ ],
+ "goal": [
+  "To understand computational thinking and write an accurate algorithm (offline lesson).",
+  "Comprendre la pensée informatique et écrire un algorithme précis (cours sans écran).",
+  "Informatisches Denken verstehen und einen genauen Algorithmus schreiben (Stunde ohne Bildschirm).",
+  "Informatescht Denke verstoen an en genauen Algorithmus schreiwen (Cours ouni Bildschierm)."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Computational thinking has four parts: decomposition (break it down), pattern recognition (spot what's similar), abstraction (ignore unneeded detail) and algorithms (step-by-step instructions).",
+   "La pensée informatique a quatre parties : décomposition (découper), reconnaissance de motifs (repérer ce qui se ressemble), abstraction (ignorer les détails inutiles) et algorithmes (instructions pas à pas).",
+   "Informatisches Denken hat vier Teile: Zerlegung (aufteilen), Mustererkennung (Ähnliches finden), Abstraktion (Unwichtiges weglassen) und Algorithmen (Schritt-für-Schritt-Anweisungen).",
+   "Informatescht Denken huet véier Deeler: Zerleeung (opdeelen), Mustererkennung (Ähnleches fannen), Abstraktioun (Onwichteges ewechloossen) an Algorithmen (Uweisunge Schrëtt fir Schrëtt)."
+  ]
+ ],
+ "n": "1.2.5",
+ "next": {
+  "t": [
+   "Computational thinking 2: better paper planes",
+   "Pensée informatique 2 : de meilleurs avions en papier",
+   "Informatisches Denken 2: bessere Papierflieger",
+   "Informatescht Denken 2: besser Pabeierfliger"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-6-computational-thinking-paper-planes/"
+ },
+ "prev": {
+  "t": [
+   "Conditionals and logic games",
+   "Conditions et jeux de logique",
+   "Bedingungen und Logikspiele",
+   "Konditiounen a Logikspiller"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr-6-1-2-4-conditionals-logic-games/"
+ },
+ "share": [
+  "Why must an algorithm be precise and unambiguous?",
+  "Pourquoi un algorithme doit-il être précis et sans ambiguïté ?",
+  "Warum muss ein Algorithmus genau und eindeutig sein?",
+  "Firwat muss en Algorithmus genee an eendeiteg sinn?"
+ ],
+ "slug": "y6-1-2-5-what-is-computational-thinking",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E4-ALG-PS-01"
+  ],
+  "d": [
+   "AP1",
+   "AP2"
+  ],
+  "i": [
+   "1.5.c",
+   "1.5.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "What is computational thinking?",
+  "Qu'est-ce que la pensée informatique ?",
+  "Was ist informatisches Denken?",
+  "Wat ass informatescht Denken?"
+ ],
+ "task": [
+  [
+   "Team giant aeroplane challenge: build and fly, then write instructions so another team can copy your design exactly.",
+   "Défi de l'avion géant : construisez, faites voler, puis écrivez des instructions pour qu'une autre équipe copie exactement votre modèle.",
+   "Riesenflieger-Challenge: bauen, fliegen lassen und dann eine Anleitung schreiben, mit der ein anderes Team ihn genau nachbauen kann.",
+   "Riserfliger-Challenge: bauen, fléie loossen an dann eng Uleedung schreiwen, mat där en anert Team en genee nobaue kann."
+  ],
+  [
+   "Swap instructions. Did the other team's plane match yours? Where were your instructions unclear?",
+   "Échangez les instructions. L'avion de l'autre équipe ressemblait-il au vôtre ? Où vos instructions n'étaient-elles pas claires ?",
+   "Tauscht die Anleitungen. Sah der Flieger des anderen Teams aus wie eurer? Wo war eure Anleitung unklar?",
+   "Tauscht d'Uleedungen. Huet de Fliger vum aneren Team ausgesinn wéi ären? Wou war är Uleedung onkloer?"
+  ]
+ ],
+ "tn": {
+  "goal": "1A-AP-15 - Using correct terminology, describe steps taken and choices made during the iterative process of program development.\n1B-AP-08 - Compare and refine multiple algorithms for the same task and determine which is the most appropriate.\n1B-AP-13 - Use an iterative process to plan the development of a program by including others' perspectives and considering user preferences.\n\n1.2. Digital Citizen Students recognize the responsibilities and opportunities for\ncontributing to their digital communities. \nStudents:\n1.2.a. Manage their digital identity and understand the lasting impact of their online behaviors on themselves and others and make safe, legal and ethical decisions in the digital world.\n1.2.b. Demonstrate empathetic, inclusive interactions online and use technology to responsibly contribute to their communities.\n1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online.\n1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online.",
+  "kq": "",
+  "res": null,
+  "resT": "Lesson plan, presentation, large sheets of strong poster paper and normal paper, clear tape, coloured marker pens, stickers (optional), tape measure (optional)",
+  "teach": "Offline lesson – Computational thinking:\n\nLearning objectives\nTo understand what ‘computational thinking’ is\nTo develop computational thinking skills\nTo write an accurate algorithm \n\nLesson summary approx 60 minutes\nTeam giant aeroplane challenge (15 minutes)\nFlying time (10 minutes) \nWriting instructions (10 minutes)\nSharing instructions (5 minutes)\nIntroducing computational thinking (15 minutes)\nReview & wrap up (5 minutes)\n\n1. Introduction: Team giant paper aeroplane challenge (15 minutes)\nIntroduce students to the challenge (slide 2)\nSplit the students into teams and give out large pieces of poster paper, a roll of tape, coloured marker pens and any stickers\nSet a visible timer and give teams 10 minutes to create their paper aeroplanes (adjust the time to suit your students). \nStudents may want more instructions, however emphasise that you are looking for them to use their skills of problem solving, experimentation and debugging. If any groups really struggle, you could give them the first instructions from https://www.bbc.co.uk/newsround/26050831 as a starting point. \n\n2. Testing & Flying (10 minutes)\nOnce the time is up, go to a suitable area to test the aeroplanes (awarding prizes if you wish!). \n\n3. Writing instructions (10 minutes)\nExplain that you want them to write instructions for someone else to follow to create a giant paper aeroplane (slide 3)\nGive out large pieces of paper and ask teams to write the steps for creating the paper aeroplane (encourage creativity in how they do this, just emphasising that someone else should be able to follow it). \nRemind them they may also need to make adjustments from their own aeroplane if this wasn’t very successful! \n\n4. Sharing instructions (5 minutes)\nGive teams time to share and compare their instructions with other teams. \nDiscuss how they have each approached the challenge, discussing what they noticed from comparing their instructions (eg. were they more/less detailed, which were easiest to follow etc) and highlighting there are different ways to write the instructions to meet the same goal. \n\n5. Introducing Computational thinking (15 minutes)\nIntroduce the term ‘computational thinking’ (slides 4 & 5).\nAsk students to share any knowledge and understanding they currently have around computational thinking and introduce the learning objectives if you wish (slide 6). \nUse slides 7 - 16 to explain each term to students (the first slide of each term), then asking them to consider in their teams how they used that skill (the second slide - click to reveal some examples for each concept). \n\n6. Wrap up (5 minutes)\nGive out prizes for the giant aeroplane challenge if appropriate.\nInvite students to share their learning from today, informally assessing their knowledge and understanding of computational thinking concepts covered in the lesson, revisiting the learning objectives on slide 17 if you wish. \n\nExtension ideas\nYou could extend the flying section significantly to include collecting, analysing and presenting data using spreadsheets.\nIf your students have prior experience of designing algorithms, or you wish to extend the algorithmic understanding in this lesson, ask students to progress from using natural language in their algorithm to pseudocode and/or flowcharts. \nAsk students to create an algorithm of any activity they do in their daily lives (e.g. getting dressed, walking their dog, playing their favourite game etc).",
+  "ud": "Support:\nConsider groupings carefully to enable all students to participate. \nGive students suitable support with their algorithms, encouraging them to use images and simple language if helpful, or giving them statements and/or images to sequence. \n\nStretch & challenge: \nChallenge students to create more detailed, accurate algorithms with less room for ambiguity. \nSee also extension activities. \n\nOpportunities for assessment: \nInformal assessment of students’ algorithms and answers to questions.\nInformal observation of students’ participation during the team activity and discussion.",
+  "week": "2 (Offline lesson"
+ },
+ "u": "microbit",
+ "words": [
+  "computational",
+  "decompose",
+  "pattern",
+  "abstraction",
+  "algorithm"
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "act": [
+  {
+   "bgs": [
+    "plain",
+    "jungle",
+    "sea",
+    "space",
+    "city"
+   ],
+   "end": 1,
+   "goal": {
+    "blocks": 5
+   },
+   "goals": [
+    {
+     "id": "bg",
+     "l": [
+      "Change the background",
+      "Change l'arrière-plan",
+      "Ändere den Hintergrund",
+      "Änner den Hannergrond"
+     ]
+    },
+    {
+     "id": "blocks",
+     "l": [
+      "Start block + 5 move blocks + end block",
+      "Bloc de départ + 5 blocs de mouvement + bloc de fin",
+      "Startblock + 5 Bewegungsblöcke + Endblock",
+      "Startblock + 5 Beweegungsbléck + Ennblock"
+     ]
+    }
+   ],
+   "instr": [
+    "Choose a background, then build a program with a start block, five moves and an end block.",
+    "Choisis un arrière-plan, puis crée un programme avec un bloc de départ, cinq mouvements et un bloc de fin.",
+    "Wähle einen Hintergrund und baue dann ein Programm mit Startblock, fünf Bewegungen und Endblock.",
+    "Wiel en Hannergrond a bau dann e Programm mat Startblock, fënnef Beweegungen an Ennblock."
+   ],
+   "sprites": [
+    {
+     "e": "🐱",
+     "x": 0,
+     "y": 2
+    }
+   ],
+   "title": [
+    "Story scene",
+    "Scène d'histoire",
+    "Geschichtenszene",
+    "Geschichtszeen"
+   ],
+   "type": "scratch"
+  }
+ ],
+ "can": [
+  [
+   "I can change the background.",
+   "Je sais changer l'arrière-plan.",
+   "Ich kann den Hintergrund ändern.",
+   "Ech kann den Hannergrond änneren."
+  ],
+  [
+   "I can join blocks together.",
+   "Je sais assembler des blocs.",
+   "Ich kann Blöcke verbinden.",
+   "Ech kann Bléck verbannen."
+  ],
+  [
+   "I can use a start and an end block.",
+   "Je sais utiliser un bloc de départ et un bloc de fin.",
+   "Ich kann einen Start- und einen Endblock nutzen.",
+   "Ech kann e Start- an en Ennblock benotzen."
+  ]
+ ],
+ "goal": [
+  "To add a background behind the sprite.",
+  "Ajouter un arrière-plan derrière le lutin.",
+  "Einen Hintergrund hinter die Figur setzen.",
+  "En Hannergrond hannert d'Figur setzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A plain white background is a bit boring. A background can tell the story of where the sprite is.",
+   "Un fond blanc, c'est un peu ennuyeux. L'arrière-plan peut raconter où se trouve le lutin.",
+   "Ein weißer Hintergrund ist etwas langweilig. Ein Hintergrund kann zeigen, wo die Figur ist.",
+   "E wäissen Hannergrond ass e bësse langweileg. En Hannergrond ka weisen, wou d'Figur ass."
+  ],
+  [
+   "Choose a background that matches your story: a jungle, under the sea or in space.",
+   "Choisis un arrière-plan qui va avec ton histoire : jungle, fond de la mer ou espace.",
+   "Wähle einen Hintergrund, der zu deiner Geschichte passt: Dschungel, Meer oder Weltall.",
+   "Wiel en Hannergrond, deen zu denger Geschicht passt: Dschungel, Mier oder Weltall."
+  ]
+ ],
+ "n": "2.2.3",
+ "next": {
+  "t": [
+   "Changing values",
+   "Changer les valeurs",
+   "Werte ändern",
+   "Wäerter änneren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-4-changing-values/"
+ },
+ "prev": {
+  "t": [
+   "Start and end blocks",
+   "Blocs de départ et de fin",
+   "Start- und Endblöcke",
+   "Start- an Ennbléck"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-2-start-and-end-blocks/"
+ },
+ "share": [
+  "How does your background help tell a story?",
+  "Comment ton arrière-plan aide-t-il à raconter une histoire ?",
+  "Wie hilft dein Hintergrund, eine Geschichte zu erzählen?",
+  "Wéi hëlleft däin Hannergrond, eng Geschicht ze erzielen?"
+ ],
+ "slug": "yr2-term-2-2-3-adding-a-background",
+ "std": {
+  "c": [
+   "E1-PRO-PD-04"
+  ],
+  "d": [
+   "1-CA1",
+   "1-AP3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.d"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.2"
+  ]
+ },
+ "t": [
+  "Adding a background",
+  "Ajouter un arrière-plan",
+  "Einen Hintergrund hinzufügen",
+  "En Hannergrond derbäisetzen"
+ ],
+ "task": [
+  [
+   "In pairs, choose a new background in ScratchJr.",
+   "À deux, choisissez un nouvel arrière-plan dans ScratchJr.",
+   "Wählt zu zweit einen neuen Hintergrund in ScratchJr.",
+   "Wielt zu zwee en neien Hannergrond am ScratchJr."
+  ],
+  [
+   "Build a five-step program with a start and an end block.",
+   "Créez un programme de cinq étapes avec un bloc de départ et un bloc de fin.",
+   "Baut ein Programm mit fünf Schritten, Start- und Endblock.",
+   "Baut e Programm mat fënnef Schrëtt, Start- an Ennblock."
+  ],
+  [
+   "Run it and check the sprite moves the way you planned.",
+   "Lancez-le et vérifiez que le lutin bouge comme prévu.",
+   "Startet es und prüft, ob sich die Figur wie geplant bewegt.",
+   "Start et a kuckt, ob d'Figur sech wéi geplangt beweegt."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Objective: To add a background behind the sprite. Success Criteria: I can change the background. I can join blocks together. I can use a start and end block. Learning Outcomes: CSTA Level 1A 1A-CS-01: “Select and operate appropriate software to perform a variety of tasks…” (selecting backgrounds) 1A-AP-11: “Decompose (break down) the steps needed to solve a problem into a precise sequence of instructions.” (start → motion → end → background choice) ISTE Student Standards 1.6.a Creative Communicator: “Choose the appropriate platforms and digital tools for meeting the desired objectives of their creation or communication.” (choosing backgrounds for storytelling) 1.6.d Creative Communicator: “Publish or present content that customizes the message and medium for their intended audiences.” (visual communication via background) UK KS1 National Curriculum “use technology purposefully to create, organise, store, manipulate and retrieve digital content” “create and debug simple programs”",
+  "res": null,
+  "seesaw": null,
+  "teach": "It would be useful if the children could use the iPad alongside looking at the Powerpoint, but this is left up to teacher discretion. Main Learning-work alongside the PowerPoint. Ask the children what we learnt about last week in ICT. Do they remember the start and end block? What colours are these? Where can they be found? Explain that behind the sprite (cat) looks a little bit boring. Tell the children that we can change this background to make it more interesting. Show slide 5 an explain how the background can be changed. Independent Learning Children, in pairs, to create a 5 step, Start and End block program, that also features a different background. Plenary Gallery walk to share the different programmes that have been created.",
+  "ud": "Support Use colour-coded crib sheet so children know: green = start blue = movement red = end Greater Depth Encourage them to choose a background that matches a story, such as: jungle for a jungle adventure underwater for swimming space for a moon landing EAL Provide picture-supported cards for key terms: background (image of scenery) sprite (picture of the cat) start block (green flag icon) end block (stop icon) move (arrow symbol) Resources iPads with ScratchJr installed PowerPoint",
+  "week": "Week 3"
+ },
+ "u": "anim",
+ "words": [
+  "backgroundw",
+  "sprite",
+  "startblock",
+  "endblock"
+ ]
+}

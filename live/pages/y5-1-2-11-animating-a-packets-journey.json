@@ -1,0 +1,281 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "🖼️",
+     "l": [
+      "A photo appears on Computer A",
+      "Une photo apparaît sur l'ordinateur A",
+      "Ein Foto erscheint auf Computer A",
+      "Eng Foto erschéngt um Computer A"
+     ]
+    },
+    {
+     "e": "✂️",
+     "l": [
+      "It splits into three numbered packets",
+      "Elle se divise en trois paquets numérotés",
+      "Es teilt sich in drei nummerierte Pakete",
+      "Si deelt sech an dräi nummeréiert Päck"
+     ]
+    },
+    {
+     "e": "📶",
+     "l": [
+      "The packets move to different routers",
+      "Les paquets vont vers différents routeurs",
+      "Die Pakete wandern zu verschiedenen Routern",
+      "D'Päck ginn op verschidde Router"
+     ]
+    },
+    {
+     "e": "💻",
+     "l": [
+      "They arrive at Computer B in a mixed-up order",
+      "Ils arrivent sur l'ordinateur B dans le désordre",
+      "Sie kommen durcheinander bei Computer B an",
+      "Si kommen duerchernee beim Computer B un"
+     ]
+    },
+    {
+     "e": "🧩",
+     "l": [
+      "They are put back together into the photo",
+      "Ils sont rassemblés pour refaire la photo",
+      "Sie werden wieder zum Foto zusammengesetzt",
+      "Si ginn erëm zur Foto zesummegesat"
+     ]
+    }
+   ],
+   "title": [
+    "Plan the animation order",
+    "Planifie l'ordre des animations",
+    "Plane die Reihenfolge der Animationen",
+    "Plang d'Reiefolleg vun den Animatiounen"
+   ],
+   "type": "order"
+  },
+  {
+   "bins": [
+    {
+     "e": "🎯",
+     "id": "p",
+     "l": [
+      "Has a purpose",
+      "A un but",
+      "Hat einen Zweck",
+      "Huet en Zweck"
+     ]
+    },
+    {
+     "e": "🙈",
+     "id": "d",
+     "l": [
+      "Distracting",
+      "Distrayant",
+      "Ablenkend",
+      "Oflenkend"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "p",
+     "e": "📦",
+     "l": [
+      "Packets move along a path between routers",
+      "Des paquets suivent une trajectoire entre des routeurs",
+      "Pakete bewegen sich auf einem Pfad zwischen Routern",
+      "Päck beweege sech op engem Wee tëscht Router"
+     ]
+    },
+    {
+     "bin": "p",
+     "e": "➕",
+     "l": [
+      "Each point appears as you talk about it",
+      "Chaque point apparaît quand tu en parles",
+      "Jeder Punkt erscheint, wenn du darüber sprichst",
+      "All Punkt erschéngt, wann s du driwwer schwätz"
+     ]
+    },
+    {
+     "bin": "d",
+     "e": "🎆",
+     "l": [
+      "Every word bounces in separately",
+      "Chaque mot arrive en rebondissant",
+      "Jedes Wort hüpft einzeln herein",
+      "All Wuert hëpst eenzel eran"
+     ]
+    },
+    {
+     "bin": "d",
+     "e": "🔊",
+     "l": [
+      "A car horn sound on every slide",
+      "Un bruit de klaxon sur chaque diapositive",
+      "Ein Hupgeräusch auf jeder Folie",
+      "E Gehupps op all Folie"
+     ]
+    }
+   ],
+   "title": [
+    "Purposeful or distracting?",
+    "Utile ou distrayant ?",
+    "Sinnvoll oder ablenkend?",
+    "Sënnvoll oder oflenkend?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can add a motion path or Morph transition.",
+   "Je sais ajouter une trajectoire ou une transition Morphose.",
+   "Ich kann einen Animationspfad oder den Übergang Morphen hinzufügen.",
+   "Ech kann en Animatiounswee oder den Iwwergang Morph derbäisetzen."
+  ],
+  [
+   "I can set the order and timing in the Animation Pane.",
+   "Je sais régler l'ordre et le minutage dans le volet Animation.",
+   "Ich kann Reihenfolge und Zeit im Animationsbereich einstellen.",
+   "Ech kann d'Reiefolleg an d'Zäit am Animatiounsberäich astellen."
+  ],
+  [
+   "I can explain why each animation helps.",
+   "Je sais expliquer en quoi chaque animation aide.",
+   "Ich kann erklären, warum jede Animation hilft.",
+   "Ech kann erklären, firwat all Animatioun hëlleft."
+  ]
+ ],
+ "goal": [
+  "To use animation and transitions with a purpose, to show how data travels across a network.",
+  "Utiliser des animations et des transitions utiles pour montrer comment les données traversent un réseau.",
+  "Animationen und Übergänge gezielt nutzen, um zu zeigen, wie Daten durch ein Netzwerk reisen.",
+  "Animatiounen an Iwwergäng geziilt benotzen, fir ze weisen, wéi Donnéeën duerch en Netzwierk reesen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Animation is useful when it shows something moving or changing, such as packets leaving one computer, passing through routers and being put back together.",
+   "Une animation est utile quand elle montre quelque chose qui bouge ou change, par exemple des paquets qui quittent un ordinateur, passent par des routeurs et sont rassemblés.",
+   "Animation ist nützlich, wenn sie zeigt, wie sich etwas bewegt oder verändert, zum Beispiel Pakete, die einen Computer verlassen, durch Router laufen und wieder zusammengesetzt werden.",
+   "Animatioun ass nëtzlech, wann se weist, wéi eppes sech beweegt oder ännert, zum Beispill Päck, déi e Computer verloossen, duerch Router ginn an erëm zesummegesat ginn."
+  ],
+  [
+   "Morph: duplicate a slide, move the shapes on the copy, then choose Transitions > Morph. PowerPoint moves them smoothly for you.",
+   "Morphose : duplique une diapositive, déplace les formes sur la copie, puis choisis Transitions > Morphose. PowerPoint les déplace en douceur.",
+   "Morphen: Folie duplizieren, auf der Kopie die Formen verschieben, dann Übergänge > Morphen wählen. PowerPoint bewegt sie fließend.",
+   "Morph: Folie duplizéieren, op der Kopie d'Formen verréckelen, dann Iwwergäng > Morph wielen. PowerPoint beweegt se flësseg."
+  ]
+ ],
+ "n": "1.2.11",
+ "next": {
+  "t": [
+   "Making it interactive",
+   "La rendre interactive",
+   "Interaktiv machen",
+   "Interaktiv maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-12-making-it-interactive/"
+ },
+ "prev": {
+  "t": [
+   "Diagrams, pictures and alt text",
+   "Schémas, images et texte de remplacement",
+   "Diagramme, Bilder und Alternativtext",
+   "Diagrammer, Biller an Alternativtext"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-10-diagrams-pictures-and-alt-text/"
+ },
+ "share": [
+  "Show your animation. Can your partner explain packets just by watching it?",
+  "Montre ton animation. Ton camarade peut-il expliquer les paquets rien qu'en la regardant ?",
+  "Zeige deine Animation. Kann dein Partner Pakete erklären, nur indem er zuschaut?",
+  "Weis deng Animatioun. Kann däi Partner d'Päck erklären, just andeems en nokuckt?"
+ ],
+ "slug": "y5-1-2-11-animating-a-packets-journey",
+ "std": {
+  "c": [
+   "MS-SYS-NT-34",
+   "E3-SYS-NT-14"
+  ],
+  "d": [
+   "CS4",
+   "CA2"
+  ],
+  "i": [
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.4",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Animating a packet's journey",
+  "Animer le trajet d'un paquet",
+  "Den Weg eines Pakets animieren",
+  "De Wee vun engem Pak animéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your internet PowerPoint from OneDrive.",
+   "Ouvre ton PowerPoint sur Internet depuis OneDrive.",
+   "Öffne deine Internet-PowerPoint aus OneDrive.",
+   "Maach däi PowerPoint iwwer den Internet aus OneDrive op."
+  ],
+  [
+   "Make one slide that shows a packet's journey with Morph or a motion path (Animations > Motion Paths).",
+   "Crée une diapositive qui montre le trajet d'un paquet avec Morphose ou une trajectoire (Animations > Trajectoires).",
+   "Erstelle eine Folie, die den Weg eines Pakets mit Morphen oder einem Animationspfad zeigt (Animationen > Animationspfade).",
+   "Maach eng Folie, déi de Wee vun engem Pak mat Morph oder engem Animatiounswee weist (Animatiounen > Animatiounsweeër)."
+  ],
+  [
+   "Open the Animation Pane and check the order and timing. Remove any animation that does not help.",
+   "Ouvre le volet Animation et vérifie l'ordre et le minutage. Supprime toute animation inutile.",
+   "Öffne den Animationsbereich und prüfe Reihenfolge und Zeit. Entferne jede Animation, die nicht hilft.",
+   "Maach den Animatiounsberäich op a kontrolléier Reiefolleg an Zäit. Huel all Animatioun ewech, déi net hëlleft."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nAnimation with a purpose: a packet's journey with Morph or motion paths.",
+  "kq": "When does animation help understanding? How do I control order and timing?",
+  "res": null,
+  "resT": "Lesson page\nPowerPoint",
+  "teach": "Starter: typing warm-up.\n\nMain: order the steps of a packet's journey, then model Morph (duplicate slide, move shapes) and a motion path. Show the Animation Pane. Pupils build one animated packet slide and remove distracting effects.\n\nPlenary: can a partner explain packets just from the animation?",
+  "ud": "Template slide with computers and routers already placed; more able pupils show packets taking different routes and arriving out of order.",
+  "week": "10 (new lesson, December 2026)"
+ },
+ "u": "internet",
+ "words": [
+  "animation",
+  "packet",
+  "network"
+ ]
+}

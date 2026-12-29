@@ -1,0 +1,359 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 1,
+     "o": [
+      [
+       "5 cm",
+       "5 cm",
+       "5 cm",
+       "5 cm"
+      ],
+      [
+       "15 cm",
+       "15 cm",
+       "15 cm",
+       "15 cm"
+      ],
+      [
+       "50 cm",
+       "50 cm",
+       "50 cm",
+       "50 cm"
+      ]
+     ],
+     "pic": "📏",
+     "q": [
+      "One Bee-Bot step is 15 cm. How wide should each square be?",
+      "Un pas de Bee-Bot fait 15 cm. Quelle largeur doit avoir chaque case ?",
+      "Ein Bee-Bot-Schritt ist 15 cm. Wie breit sollte jedes Feld sein?",
+      "E Bee-Bot-Schrëtt ass 15 cm. Wéi breet soll all Feld sinn?"
+     ],
+     "why": [
+      "Then one press moves exactly one square.",
+      "Ainsi, un appui fait avancer d'une case exactement.",
+      "Dann fährt er mit einem Druck genau ein Feld.",
+      "Da fiert en mat engem Drock genee ee Feld."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "40 cm",
+       "40 cm",
+       "40 cm",
+       "40 cm"
+      ],
+      [
+       "60 cm",
+       "60 cm",
+       "60 cm",
+       "60 cm"
+      ],
+      [
+       "19 cm",
+       "19 cm",
+       "19 cm",
+       "19 cm"
+      ]
+     ],
+     "pic": "🟨🟨🟨🟨",
+     "q": [
+      "Your mat is 4 squares wide. How wide is it?",
+      "Ton tapis fait 4 cases de large. Quelle est sa largeur ?",
+      "Deine Matte ist 4 Felder breit. Wie breit ist sie?",
+      "Deng Matt ass 4 Felder breet. Wéi breet ass se?"
+     ],
+     "why": [
+      "4 × 15 cm = 60 cm.",
+      "4 × 15 cm = 60 cm.",
+      "4 × 15 cm = 60 cm.",
+      "4 × 15 cm = 60 cm."
+     ]
+    }
+   ],
+   "title": [
+    "Measuring the grid",
+    "Mesurer le quadrillage",
+    "Das Raster messen",
+    "D'Gitter moossen"
+   ],
+   "type": "quiz"
+  },
+  {
+   "challenges": [
+    {
+     "goal": [
+      2,
+      3
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Program the Bee-Bot to go to MUDAM.",
+      "Programme la Bee-Bot pour aller à Mudam.",
+      "Programmiere den Bee-Bot so, dass er zu MUDAM fährt.",
+      "Programméier de Bee-Bot, fir bei MUDAM ze fueren."
+     ]
+    },
+    {
+     "goal": [
+      1,
+      1
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Program the Bee-Bot to go to the Grand Ducal Palace.",
+      "Programme la Bee-Bot pour aller à le palais grand-ducal.",
+      "Programmiere den Bee-Bot so, dass er zu dem Großherzoglichen Palast fährt.",
+      "Programméier de Bee-Bot, fir bei de Groussherzogleche Palais ze fueren."
+     ]
+    },
+    {
+     "goal": [
+      4,
+      2
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Program the Bee-Bot to go to the Red Bridge.",
+      "Programme la Bee-Bot pour aller à le Pont Rouge.",
+      "Programmiere den Bee-Bot so, dass er zu der Roten Brücke fährt.",
+      "Programméier de Bee-Bot, fir bei d'Rout Bréck ze fueren."
+     ]
+    }
+   ],
+   "h": 5,
+   "instr": [
+    "The buttons use the Luxembourgish words.",
+    "Les boutons utilisent les mots luxembourgeois.",
+    "Die Tasten benutzen die luxemburgischen Wörter.",
+    "D'Knäppercher benotzen d'Lëtzebuerger Wierder."
+   ],
+   "key": 1,
+   "lb": 1,
+   "places": [
+    {
+     "e": "🏰",
+     "l": [
+      "Vianden Castle",
+      "Château de Vianden",
+      "Burg Vianden",
+      "Veianer Schlass"
+     ],
+     "x": 0,
+     "y": 0
+    },
+    {
+     "e": "✨",
+     "l": [
+      "Gëlle Fra",
+      "Gëlle Fra",
+      "Gëlle Fra",
+      "Gëlle Fra"
+     ],
+     "x": 3,
+     "y": 0
+    },
+    {
+     "e": "👑",
+     "l": [
+      "Grand Ducal Palace",
+      "Palais grand-ducal",
+      "Großherzoglicher Palast",
+      "Groussherzogleche Palais"
+     ],
+     "x": 1,
+     "y": 1
+    },
+    {
+     "e": "🌉",
+     "l": [
+      "Red Bridge",
+      "Pont Rouge",
+      "Rote Brücke",
+      "Rout Bréck"
+     ],
+     "x": 4,
+     "y": 2
+    },
+    {
+     "e": "🖼️",
+     "l": [
+      "MUDAM",
+      "Mudam",
+      "MUDAM",
+      "MUDAM"
+     ],
+     "x": 2,
+     "y": 3
+    },
+    {
+     "e": "🪨",
+     "l": [
+      "Bock Casemates",
+      "Casemates du Bock",
+      "Bock-Kasematten",
+      "Bock-Kasematten"
+     ],
+     "x": 4,
+     "y": 4
+    }
+   ],
+   "title": [
+    "Tour of Luxembourg",
+    "Tour du Luxembourg",
+    "Tour durch Luxemburg",
+    "Tour duerch Lëtzebuerg"
+   ],
+   "type": "beebot",
+   "w": 5
+  }
+ ],
+ "can": [
+  [
+   "I can measure how far the Bee-Bot moves in one step.",
+   "Je sais mesurer la distance parcourue par la Bee-Bot en un pas.",
+   "Ich kann messen, wie weit der Bee-Bot bei einem Schritt fährt.",
+   "Ech kann moossen, wéi wäit de Bee-Bot bei engem Schrëtt fiert."
+  ],
+  [
+   "I can draw a grid on my mat.",
+   "Je sais tracer un quadrillage sur mon tapis.",
+   "Ich kann ein Raster auf meine Matte zeichnen.",
+   "Ech kann e Gitter op meng Matt zeechnen."
+  ],
+  [
+   "I can program the Bee-Bot to visit a place on the mat.",
+   "Je sais programmer la Bee-Bot pour aller à un lieu du tapis.",
+   "Ich kann den Bee-Bot programmieren, um einen Ort auf der Matte zu besuchen.",
+   "Ech kann de Bee-Bot programméieren, fir eng Plaz op der Matt ze besichen."
+  ]
+ ],
+ "goal": [
+  "To measure one Bee-Bot step and make a grid for my mat.",
+  "Mesurer un pas de Bee-Bot et fabriquer le quadrillage de mon tapis.",
+  "Einen Bee-Bot-Schritt messen und ein Raster für meine Matte bauen.",
+  "E Bee-Bot-Schrëtt moossen an e Gitter fir meng Matt bauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "We plan, make and test our own Bee-Bot mat about Luxembourg.",
+   "Nous préparons, fabriquons et testons notre propre tapis Bee-Bot sur le Luxembourg.",
+   "Wir planen, bauen und testen unsere eigene Bee-Bot-Matte über Luxemburg.",
+   "Mir plangen, bauen an teste eis eege Bee-Bot-Matt iwwer Lëtzebuerg."
+  ],
+  [
+   "Mark where the Bee-Bot starts and where it stops after one step. Measure the gap: that is the size of one square.",
+   "Marque où la Bee-Bot part et où elle s'arrête après un pas. Mesure l'écart : c'est la taille d'une case.",
+   "Markiere, wo der Bee-Bot startet und wo er nach einem Schritt anhält. Miss den Abstand: So groß ist ein Feld.",
+   "Markéier, wou de Bee-Bot ufänkt a wou en no engem Schrëtt stoppt. Mooss den Ofstand: Sou grouss ass ee Feld."
+  ],
+  [
+   "A Bee-Bot step is about 15 cm, so each square should be 15 cm wide.",
+   "Un pas de Bee-Bot mesure environ 15 cm : chaque case doit donc faire 15 cm.",
+   "Ein Bee-Bot-Schritt ist etwa 15 cm lang, also sollte jedes Feld 15 cm breit sein.",
+   "E Bee-Bot-Schrëtt ass ongeféier 15 cm laang, also soll all Feld 15 cm breet sinn."
+  ]
+ ],
+ "n": "1.2.5",
+ "next": {
+  "t": [
+   "Obstacles and routes",
+   "Obstacles et trajets",
+   "Hindernisse und Wege",
+   "Hindernisser a Weeër"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-6-obstacles-and-routes/"
+ },
+ "prev": {
+  "t": [
+   "Planning a Luxembourg Bee-Bot mat",
+   "Préparer un tapis Bee-Bot du Luxembourg",
+   "Eine Luxemburg-Matte für den Bee-Bot planen",
+   "Eng Lëtzebuerg-Matt fir de Bee-Bot plangen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-4-planning-a-luxembourg-bee-bot-mat/"
+ },
+ "share": [
+  "What would happen if your squares were too small?",
+  "Que se passerait-il si tes cases étaient trop petites ?",
+  "Was würde passieren, wenn deine Felder zu klein wären?",
+  "Wat géif geschéien, wann deng Felder ze kleng wären?"
+ ],
+ "slug": "yr2-term-1-2-5-making-the-bee-bot-grid",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11",
+   "E1-PRO-PD-04"
+  ],
+  "d": [
+   "1-CS2",
+   "1-AP3"
+  ],
+  "i": [
+   "1.4.b",
+   "1.7.c"
+  ],
+  "n": [
+   "KS1.1"
+  ]
+ },
+ "t": [
+  "Making the grid",
+  "Fabriquer le quadrillage",
+  "Das Raster bauen",
+  "D'Gitter bauen"
+ ],
+ "task": [
+  [
+   "Mark the start, press forwards once, and mark where the Bee-Bot stops. Measure the gap.",
+   "Marque le départ, appuie une fois sur « en avant » et marque où la Bee-Bot s'arrête. Mesure l'écart.",
+   "Markiere den Start, drück einmal vorwärts und markiere, wo der Bee-Bot anhält. Miss den Abstand.",
+   "Markéier de Start, dréck eemol op virun a markéier, wou de Bee-Bot stoppt. Mooss den Ofstand."
+  ],
+  [
+   "Use a ruler to draw a grid of that size on your flipchart paper.",
+   "Avec une règle, trace un quadrillage de cette taille sur ta grande feuille.",
+   "Zeichne mit einem Lineal ein Raster in dieser Größe auf dein Flipchart-Papier.",
+   "Zeechen mat enger Lineal e Gitter an där Gréisst op däi Flipchart-Pabeier."
+  ],
+  [
+   "Draw your Luxembourg places in the squares.",
+   "Dessine tes lieux du Luxembourg dans les cases.",
+   "Zeichne deine Luxemburger Orte in die Felder.",
+   "Zeechen deng Lëtzebuerger Plazen an d'Felder."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To plan a Beebot mat using a Luxembourg theme. Success Criteria: I can identify Luxembourgish movement vocabulary. I can select local monuments to include on my Beebot mat. I can plan a grid with clear destinations for the Beebot.",
+  "res": null,
+  "seesaw": null,
+  "teach": "During these sessions the teacher will be a facilitator and trouble shooter, rather than a ‘knowledge provider’. Children should be encouraged to think creatively and explore failure and modification. Explain that this week we will begin to plan and make our own mat for a Beebot. Show the children a selection of Beebot mats? What do you like? What do you dislike about these mats? Are there any mats around things you like/ dislike? If you could make a mat for a robot what would you include? If you could design a map about Luxembourg, what would you include? Have you visited Luxembourg? What monuments/places have you seen/been to before? What is very local to Luxembourg? Explain that for the next 3 sessions, the children are going to design and then create their own mats and obstacles for a robot. Then, they will get to use the new resources they have created to programme and debug. Remind children that in these sessions they will need to think creatively (there may be more than one answer), show good communication skills and collaborate with people as they will be working within a group. The groups should be allowed to work through at their own pace. Steps within project: Creating the grid reference/ mat Children will need to calculate how big one ‘input’ for a Beebot is. (Mark where robot starts, mark where it finishes- measure the difference). They can then use this to create a grid reference on a large sheet of paper. Flip chart paper could be utilised to support. (use vocabulary such as eeent, zwee, draÏ…) Create images to travel to Children to think of places in Luxembourg. What images do you need to include to make it exciting? How many images do you need? How will you make sure the beebot can travel over the images? Create obstacles. Children to think about physical obstacles that could be placed/ moved around on their mat. How could these be themed to match their mat e.g. red light, forest Trees (Mullerthal Region), Tram Tracks, Construction Zone… Creating challenge cards Can the children create challenge cards for a friend? E.g. one side a question the other an answer e.g. Where does this algorithm take you? Does this algorithm take you to X, can you correct the mistake? Vocabulary (see the pdf with the school planning): virun (forwards) zréck (backwards) riets (right) lénks (left) start/stop (same in English) eent (one) zwee (two) dräi (three) véier (four) fënnef (five)",
+  "ud": "Support/ Challenge and greater depth Mixed ability groups EAL Reinforce basic grammatical sentences and correct technical vocabulary Create dual language word mats with pictures Resources Flipchart paper to make grid on. Ruler Robots",
+  "week": "Weeks 4-7 project, lesson 2 (Week 4 Innovative Designer 21st Century Skills: Collaboration Creativity Communication)"
+ },
+ "u": "robots",
+ "words": [
+  "grid",
+  "beebot",
+  "programw",
+  "forwards"
+ ]
+}

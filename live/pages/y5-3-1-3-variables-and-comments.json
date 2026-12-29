@@ -1,0 +1,310 @@
+{
+ "act": [
+  {
+   "id": "-qPYXNh0UZo",
+   "title": [
+    "Using comments and variables in Python IDLE",
+    "Utiliser des commentaires et des variables dans Python IDLE",
+    "Kommentare und Variablen in Python IDLE benutzen",
+    "Kommentaren a Variabelen am Python IDLE benotzen"
+   ],
+   "type": "video"
+  },
+  {
+   "tasks": [
+    {
+     "in": "^\\s*sweets\\s*=",
+     "l": [
+      "Make a variable: sweets = 20",
+      "Crée une variable : sweets = 20",
+      "Erstelle eine Variable: sweets = 20",
+      "Maach eng Variabel: sweets = 20"
+     ]
+    },
+    {
+     "in": "^\\s*[A-Za-z_]\\w*\\s*$",
+     "l": [
+      "Type just a variable's name to see its value",
+      "Tape seulement le nom d'une variable pour voir sa valeur",
+      "Tippe nur den Namen einer Variablen, um ihren Wert zu sehen",
+      "Tipp just den Numm vun enger Variabel, fir hire Wäert ze gesinn"
+     ],
+     "out": "^\\d"
+    },
+    {
+     "in": "[A-Za-z_]\\w*\\s*(//|%)\\s*[A-Za-z_]",
+     "l": [
+      "Use // or % with two variables",
+      "Utilise // ou % avec deux variables",
+      "Benutze // oder % mit zwei Variablen",
+      "Benotz // oder % mat zwou Variabelen"
+     ]
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "code": "# Share the sweets fairly\nsweets = 20\nchildren = 4\n",
+   "tasks": [
+    {
+     "code": "print\\(.*(//|sweets.*children)",
+     "l": [
+      "Print how many sweets each child gets",
+      "Affiche combien de bonbons chaque enfant reçoit",
+      "Gib aus, wie viele Bonbons jedes Kind bekommt",
+      "Weis, wéi vill Kamellen all Kand kritt"
+     ]
+    },
+    {
+     "code": "%",
+     "l": [
+      "Print how many are left over (use %)",
+      "Affiche combien il en reste (utilise %)",
+      "Gib aus, wie viele übrig bleiben (benutze %)",
+      "Weis, wéi vill iwwreg bleiwen (benotz %)"
+     ]
+    },
+    {
+     "code": "^#.+\\n[\\s\\S]*^#.+",
+     "l": [
+      "Add at least two comments",
+      "Ajoute au moins deux commentaires",
+      "Füge mindestens zwei Kommentare hinzu",
+      "Setz mindestens zwee Kommentaren derbäi"
+     ]
+    },
+    {
+     "l": [
+      "Run it: 20 sweets ÷ 4 children = 5 each",
+      "Lance-le : 20 bonbons ÷ 4 enfants = 5 chacun",
+      "Starte es: 20 Bonbons ÷ 4 Kinder = je 5",
+      "Start et: 20 Kamellen ÷ 4 Kanner = 5 all"
+     ],
+     "out": "5"
+    }
+   ],
+   "title": [
+    "Share the sweets",
+    "Partage les bonbons",
+    "Teile die Bonbons",
+    "Deel d'Kamellen"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "guests = 10\nper_pizza = 4\npizzas = guests // per_pizza\nprint(\"Pizzas:\", pizzas)\n",
+   "instr": [
+    "26 guests are coming and each pizza feeds 4. Change guests to 26. How many guests can have a whole pizza share (//), and how many are left over (%)? Print both.",
+    "26 invités viennent et chaque pizza nourrit 4 personnes. Mets guests à 26. Combien de pizzas complètes (//), et combien d'invités restent (%) ? Affiche les deux.",
+    "26 Gäste kommen und eine Pizza reicht für 4. Setze guests auf 26. Wie viele ganze Pizzen (//) gibt es, und wie viele Gäste bleiben übrig (%)? Gib beides aus.",
+    "26 Gäscht kommen an all Pizza geet fir 4. Setz guests op 26. Wéi vill ganz Pizzaen (//) ginn et, a wéi vill Gäscht bleiwen iwwreg (%)? Weis allebéid."
+   ],
+   "tasks": [
+    {
+     "code": "guests\\s*=\\s*26",
+     "l": [
+      "Set guests to 26",
+      "Mets guests à 26",
+      "Setze guests auf 26",
+      "Setz guests op 26"
+     ]
+    },
+    {
+     "l": [
+      "Print 6 pizzas",
+      "Affiche 6 pizzas",
+      "Gib 6 Pizzen aus",
+      "Weis 6 Pizzaen"
+     ],
+     "out": "Pizzas: 6"
+    },
+    {
+     "code": "guests\\s*%\\s*per_pizza",
+     "l": [
+      "Use % to find the guests left over",
+      "Utilise % pour trouver les invités restants",
+      "Finde mit % die übrigen Gäste",
+      "Fann mat % déi iwwreg Gäscht"
+     ]
+    },
+    {
+     "l": [
+      "Print the 2 guests who still need pizza (order one more!)",
+      "Affiche les 2 invités qui attendent encore (commande-en une de plus !)",
+      "Gib die 2 Gäste aus, die noch Pizza brauchen (bestell eine mehr!)",
+      "Weis déi 2 Gäscht, déi nach Pizza brauchen (bestell eng méi!)"
+     ],
+     "out": "\\b2\\b[\\s\\S]*$"
+    }
+   ],
+   "title": [
+    "Party planner",
+    "Organisateur de fête",
+    "Partyplaner",
+    "Partyplaner"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can create a variable and give it a value.",
+   "Je sais créer une variable et lui donner une valeur.",
+   "Ich kann eine Variable erstellen und ihr einen Wert geben.",
+   "Ech kann eng Variabel erstellen an hir e Wäert ginn."
+  ],
+  [
+   "I can use two variables in a calculation.",
+   "Je sais utiliser deux variables dans un calcul.",
+   "Ich kann zwei Variablen in einer Rechnung benutzen.",
+   "Ech kann zwou Variabelen an enger Rechnung benotzen."
+  ],
+  [
+   "I can write comments with #.",
+   "Je sais écrire des commentaires avec #.",
+   "Ich kann Kommentare mit # schreiben.",
+   "Ech kann Kommentare mat # schreiwen."
+  ]
+ ],
+ "goal": [
+  "To store data in variables, use them in calculations and explain my code with comments.",
+  "Stocker des données dans des variables, les utiliser dans des calculs et expliquer mon code avec des commentaires.",
+  "Daten in Variablen speichern, damit rechnen und meinen Code mit Kommentaren erklären.",
+  "Donnéeën a Variabele späicheren, domat rechnen a mäi Code mat Kommentaren erklären."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A variable is a named box for data: sweets = 20 puts 20 in a box called sweets. = means \"store\", not \"equals\". You can change a variable and use it in calculations: each = sweets // children.",
+   "Une variable est une boîte nommée : sweets = 20 met 20 dans une boîte appelée sweets. = veut dire « ranger », pas « égal ». On peut changer une variable et l'utiliser dans des calculs : each = sweets // children.",
+   "Eine Variable ist eine benannte Kiste für Daten: sweets = 20 legt 20 in eine Kiste namens sweets. = heißt „speichern“, nicht „ist gleich“. Man kann eine Variable ändern und damit rechnen: each = sweets // children.",
+   "Eng Variabel ass eng genannte Këscht fir Donnéeën: sweets = 20 leet 20 an eng Këscht mam Numm sweets. = heescht „späicheren“, net „ass gläich“. Een kann eng Variabel änneren an domat rechnen: each = sweets // children."
+  ],
+  [
+   "Good variable names explain themselves: score is better than s. Names can't have spaces, so use an underscore: high_score.",
+   "Un bon nom de variable s'explique tout seul : score vaut mieux que s. Pas d'espaces dans les noms : utilise un tiret bas, high_score.",
+   "Gute Variablennamen erklären sich selbst: score ist besser als s. Namen haben keine Leerzeichen, nimm einen Unterstrich: high_score.",
+   "Gutt Variabelennimm erkläre sech selwer: score ass besser wéi s. Nimm hu keng Espacen, huel en Ënnerstrech: high_score."
+  ],
+  [
+   "Comments start with # and Python ignores them. They explain your code to other people, and to you next week!",
+   "Les commentaires commencent par # et Python les ignore. Ils expliquent ton code aux autres, et à toi la semaine prochaine !",
+   "Kommentare beginnen mit # und Python ignoriert sie. Sie erklären deinen Code anderen und dir selbst nächste Woche!",
+   "Kommentare fänke mat # un a Python ignoréiert se. Si erklären däi Code aneren, an dir selwer déi nächst Woch!"
+  ]
+ ],
+ "n": "3.1.3",
+ "next": {
+  "t": [
+   "Python turtle: shapes and loops",
+   "Python turtle : formes et boucles",
+   "Python-Turtle: Formen und Schleifen",
+   "Python-Turtle: Formen a Schleefen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-4-python-turtle-shapes-and-loops/"
+ },
+ "prev": {
+  "t": [
+   "Printing text and fixing errors",
+   "Afficher du texte et corriger les erreurs",
+   "Text ausgeben und Fehler beheben",
+   "Text weisen a Feeler verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-2-printing-text-and-fixing-errors/"
+ },
+ "share": [
+  "Why is it useful to store numbers in variables instead of typing them into every calculation?",
+  "Pourquoi est-il utile de ranger des nombres dans des variables au lieu de les taper dans chaque calcul ?",
+  "Warum ist es nützlich, Zahlen in Variablen zu speichern, statt sie in jede Rechnung zu tippen?",
+  "Firwat ass et nëtzlech, Zuelen a Variabelen ze späicheren, amplaz se an all Rechnung ze tippen?"
+ ],
+ "slug": "y5-3-1-3-variables-and-comments",
+ "std": {
+  "c": [
+   "E5-PRO-VD-06",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP6",
+   "AP3"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Variables and comments",
+  "Variables et commentaires",
+  "Variablen und Kommentare",
+  "Variabelen a Kommentaren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): type sweets = 20 and children = 6, then sweets // children and sweets % children. Type sweets on its own: what does the Shell show?",
+   "🐚 Fenêtre Shell (interactive) : tape sweets = 20 et children = 6, puis sweets // children et sweets % children. Tape sweets tout seul : que montre le Shell ?",
+   "🐚 Shell-Fenster (interaktiv): tippe sweets = 20 und children = 6, dann sweets // children und sweets % children. Tippe nur sweets: Was zeigt die Shell?",
+   "🐚 Shell-Fënster (interaktiv): tipp sweets = 20 an children = 6, dann sweets // children an sweets % children. Tipp nëmme sweets: Wat weist d'Shell?"
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Write the sweets program in a file with comments. Change the values: does it still work? Challenge: every car needs 4 winter tyres. Use variables and comments to work out how many tyres the teachers in your school need this winter.",
+   "Écris le programme des bonbons dans un fichier avec des commentaires. Change les valeurs : est-ce que ça marche encore ? Défi : chaque voiture a besoin de 4 pneus d'hiver. Avec des variables et des commentaires, calcule combien de pneus il faut aux enseignants de ton école cet hiver.",
+   "Schreibe das Bonbon-Programm mit Kommentaren in eine Datei. Ändere die Werte: Funktioniert es noch? Herausforderung: Jedes Auto braucht 4 Winterreifen. Berechne mit Variablen und Kommentaren, wie viele Reifen die Lehrkräfte deiner Schule diesen Winter brauchen.",
+   "Schreif de Kamelle-Programm mat Kommentaren an e Fichier. Änner d'Wäerter: Funktionéiert et nach? Challenge: All Auto brauch 4 Wanterpneuen. Rechen mat Variabelen a Kommentaren aus, wéi vill Pneuen d'Enseignanten vun denger Schoul dëse Wanter brauchen."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can store data in variables, use them in calculations and explain my code with comments.\n\nSC\nI can create a variable and give it a value.\nI can use two variables in a calculation.\nI can write comments with #.",
+  "kq": "What does = mean in Python? Why is score a better name than s? Who are comments for?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nVideo: Using comments and variables in Python IDLE",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then hold up a labelled box: a variable is a named box for data.\n10–20 min · Teach: sweets = 20 and children = 4; = means store, not equals; good names and underscores; comments with #.\n20–30 min · Shell practice: create variables, type a name to see its value, share the sweets with // and %.\n30–50 min · Pupils complete Share the sweets and the Party planner on the lesson page, then write the sweets program in a file with comments and change the values to test it.\n50–60 min · Plenary: why store numbers in variables instead of typing them into every calculation?\n\nChallenge (from the school's Python plan): every car needs 4 winter tyres. Pupils use variables and comments to work out how many tyres the teachers in the school need this winter.",
+  "ud": "Support: a partly written program with the variable names already in place.\nChallenge: the winter tyres problem; then add a variable for the price of one tyre and work out the total cost.",
+  "week": "3"
+ },
+ "u": "python",
+ "words": [
+  "variable",
+  "comment",
+  "integer",
+  "string"
+ ]
+}

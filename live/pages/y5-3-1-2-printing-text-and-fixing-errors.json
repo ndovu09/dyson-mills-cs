@@ -1,0 +1,274 @@
+{
+ "act": [
+  {
+   "id": "fWBob2AKb7o",
+   "title": [
+    "Python: using functions and escape sequences",
+    "Python : utiliser des fonctions et des séquences d'échappement",
+    "Python: Funktionen und Escape-Sequenzen benutzen",
+    "Python: Funktiounen an Escape-Sequenze benotzen"
+   ],
+   "type": "video"
+  },
+  {
+   "tasks": [
+    {
+     "in": "\\\\n",
+     "l": [
+      "Use \\n to make a new line",
+      "Utilise \\n pour aller à la ligne",
+      "Benutze \\n für eine neue Zeile",
+      "Benotz \\n fir eng nei Zeil"
+     ]
+    },
+    {
+     "in": "\\\\t",
+     "l": [
+      "Use \\t to make a tab space",
+      "Utilise \\t pour une tabulation",
+      "Benutze \\t für einen Tabulator",
+      "Benotz \\t fir en Tabulator"
+     ]
+    },
+    {
+     "in": "[\"']\\s*\\*\\s*\\d|\\d\\s*\\*\\s*[\"']",
+     "l": [
+      "Multiply some text, like \"ha\" * 3",
+      "Multiplie du texte, comme \"ha\" * 3",
+      "Multipliziere Text, z. B. \"ha\" * 3",
+      "Multiplizéier Text, wéi \"ha\" * 3"
+     ]
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "code": "print(\"Name:\\tSam\")\nprint(\"Class:\\t5B)\nprint(\"Favourite food:\\tpizza\"\nprnt(\"Bye!\")\n",
+   "instr": [
+    "This program has three bugs. Run it, read the error, fix the line, and run it again until it works.",
+    "Ce programme a trois bugs. Lance-le, lis l'erreur, corrige la ligne et relance jusqu'à ce que ça marche.",
+    "Dieses Programm hat drei Fehler. Starte es, lies die Meldung, repariere die Zeile und starte es neu, bis es funktioniert.",
+    "Dëse Programm huet dräi Feeler. Start en, lies d'Meldung, verbesser d'Zeil a start en nei, bis et funktionéiert."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "The program runs with no errors",
+      "Le programme fonctionne sans erreur",
+      "Das Programm läuft ohne Fehler",
+      "De Programm leeft ouni Feeler"
+     ],
+     "noerr": true
+    },
+    {
+     "l": [
+      "Bye! is printed at the end",
+      "Bye! s'affiche à la fin",
+      "Am Ende steht Bye!",
+      "Um Enn steet Bye!"
+     ],
+     "out": "Bye!"
+    }
+   ],
+   "title": [
+    "Bug hunt",
+    "Chasse aux bugs",
+    "Fehlersuche",
+    "Feelersich"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "print(\"Roses are red\")\n",
+   "instr": [
+    "Print a short poem of at least three lines using \\n inside ONE print.",
+    "Affiche un petit poème d'au moins trois lignes avec \\n dans UN seul print.",
+    "Gib ein kurzes Gedicht mit mindestens drei Zeilen mit \\n in EINEM print aus.",
+    "Weis e kuerzt Gedicht vu mindestens dräi Zeile mat \\n an ENGEM print."
+   ],
+   "tasks": [
+    {
+     "code": "print\\([^)]*\\\\n[^)]*\\\\n",
+     "l": [
+      "Use \\n twice inside one print",
+      "Utilise \\n deux fois dans un print",
+      "Benutze \\n zweimal in einem print",
+      "Benotz \\n zweemol an engem print"
+     ]
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Ça fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "A poem in one line of code",
+    "Un poème en une ligne de code",
+    "Ein Gedicht in einer Codezeile",
+    "E Gedicht an enger Zeil Code"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use \\n for a new line and \\t for a tab.",
+   "Je sais utiliser \\n pour une nouvelle ligne et \\t pour une tabulation.",
+   "Ich kann \\n für eine neue Zeile und \\t für einen Tab benutzen.",
+   "Ech kann \\n fir eng nei Zeil an \\t fir en Tab benotzen."
+  ],
+  [
+   "I can read an error message to find the line and the problem.",
+   "Je sais lire un message d'erreur pour trouver la ligne et le problème.",
+   "Ich kann in einer Fehlermeldung die Zeile und das Problem finden.",
+   "Ech kann an enger Feelermeldung d'Zeil an de Problem fannen."
+  ],
+  [
+   "I can fix missing brackets and quote marks.",
+   "Je sais corriger des parenthèses et guillemets manquants.",
+   "Ich kann fehlende Klammern und Anführungszeichen ergänzen.",
+   "Ech kann feelend Klameren a Gänseféisser ergänzen."
+  ]
+ ],
+ "goal": [
+  "To format printed text and use error messages to fix my code.",
+  "Mettre en forme le texte affiché et utiliser les messages d'erreur pour corriger mon code.",
+  "Ausgegebenen Text formatieren und mit Fehlermeldungen meinen Code reparieren.",
+  "Gewisenen Text formatéieren a mat Feelermeldunge mäi Code verbesseren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Text in Python is called a string and always goes inside quote marks: \"like this\". A backslash starts an escape character: \\n starts a new line and \\t adds a tab space.",
+   "Le texte en Python s'appelle une chaîne et va toujours entre guillemets : \"comme ceci\". Une barre oblique inverse commence un caractère d'échappement : \\n crée une nouvelle ligne et \\t une tabulation.",
+   "Text heißt in Python String und steht immer in Anführungszeichen: \"so\". Ein Backslash beginnt ein Escape-Zeichen: \\n beginnt eine neue Zeile und \\t fügt einen Tab ein.",
+   "Text heescht am Python String a steet ëmmer tëscht Gänseféisser: \"esou\". E Backslash fänkt en Escape-Zeechen un: \\n fänkt eng nei Zeil un an \\t setzt en Tab."
+  ],
+  [
+   "Errors are normal: every programmer gets them. Read the message from the bottom: it tells you the type of error and the line number. Look at that line and the one above it.",
+   "Les erreurs sont normales : tous les programmeurs en ont. Lis le message par le bas : il donne le type d'erreur et le numéro de ligne. Regarde cette ligne et celle du dessus.",
+   "Fehler sind normal: Alle Programmierer haben sie. Lies die Meldung von unten: Sie nennt die Art des Fehlers und die Zeilennummer. Sieh dir diese Zeile und die darüber an.",
+   "Feeler si normal: all Programméierer kréien der. Lies d'Meldung vun ënnen: Si nennt d'Zort Feeler an d'Zeilennummer. Kuck déi Zeil an déi driwwer."
+  ]
+ ],
+ "n": "3.1.2",
+ "next": {
+  "t": [
+   "Variables and comments",
+   "Variables et commentaires",
+   "Variablen und Kommentare",
+   "Variabelen a Kommentaren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-3-variables-and-comments/"
+ },
+ "prev": {
+  "t": [
+   "Meet Python: the Shell and maths",
+   "Découvrir Python : le Shell et les calculs",
+   "Python kennenlernen: die Shell und Rechnen",
+   "De Python kennen léieren: d'Shell a rechnen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-1-meet-python/"
+ },
+ "share": [
+  "Which error message was most helpful, and what did it tell you?",
+  "Quel message d'erreur t'a le plus aidé, et que te disait-il ?",
+  "Welche Fehlermeldung hat am meisten geholfen, und was hat sie dir gesagt?",
+  "Wéi eng Feelermeldung huet am meeschte gehollef, a wat huet se dir gesot?"
+ ],
+ "slug": "y5-3-1-2-printing-text-and-fixing-errors",
+ "std": {
+  "c": [
+   "E5-PRO-TR-08",
+   "E5-PRO-PD-04"
+  ],
+  "d": [
+   "AP7",
+   "AP3"
+  ],
+  "i": [
+   "1.5.d",
+   "1.1.c"
+  ],
+  "n": [
+   "KS3.3",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Printing text and fixing errors",
+  "Afficher du texte et corriger les erreurs",
+  "Text ausgeben und Fehler beheben",
+  "Text weisen a Feeler verbesseren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): type print(\"Hello\\nWorld\") and print(\"Name:\\tSam\"). Then type \"ha\" * 3. What changed?",
+   "🐚 Fenêtre Shell (interactive) : tape print(\"Hello\\nWorld\") et print(\"Name:\\tSam\"). Puis tape \"ha\" * 3. Qu'est-ce qui a changé ?",
+   "🐚 Shell-Fenster (interaktiv): tippe print(\"Hello\\nWorld\") und print(\"Name:\\tSam\"). Dann tippe \"ha\" * 3. Was hat sich verändert?",
+   "🐚 Shell-Fënster (interaktiv): tipp print(\"Hello\\nWorld\") an print(\"Name:\\tSam\"). Dann tipp \"ha\" * 3. Wat huet sech geännert?"
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Write a program that prints a name card for you, with a tab after each label (Name, Class, Hobby). Make one mistake on purpose and swap with a partner to find it.",
+   "Écris un programme qui affiche ta carte d'identité, avec une tabulation après chaque étiquette (Nom, Classe, Loisir). Fais exprès une erreur et échange avec un partenaire pour la trouver.",
+   "Schreibe ein Programm, das eine Namenskarte für dich ausgibt, mit einem Tab nach jeder Beschriftung (Name, Klasse, Hobby). Baue absichtlich einen Fehler ein und tausche mit einem Partner, um ihn zu finden.",
+   "Schreif e Programm, deen eng Nummkaart fir dech weist, mat engem Tab no all Beschrëftung (Numm, Klass, Hobby). Maach express e Feeler an tausch mat engem Partner, fir en ze fannen."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can format printed text and use error messages to fix my code.\n\nSC\nI can use \\n for a new line and \\t for a tab.\nI can read an error message to find the line and the problem.\nI can fix missing brackets and quote marks.",
+  "kq": "What is a string? What does a backslash do inside a string? Where does an error message tell us to look?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nVideo: Python: using functions and escape sequences",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice, then show a program with one missing quote mark. What will happen?\n10–20 min · Teach: strings, escape characters (\\n, \\t), and how to read an error message from the bottom (type of error, line number). Errors are normal: celebrate the first bug found.\n20–30 min · Shell practice on the lesson page and in IDLE.\n30–45 min · Bug hunt: pupils fix the three bugs in the lesson page program one at a time, running after each fix (build a little, test a little).\n45–55 min · Pupils make a name card program in a file with tabs, put in one deliberate bug and swap with a partner to find it.\n55–60 min · Plenary: which error message was most helpful?",
+  "ud": "Support: a checklist for bugs (every ( has a ), every \" has a partner, spelling of print).\nChallenge: print a small table of three friends and their favourite foods, lined up with \\t.",
+  "week": "2"
+ },
+ "u": "python",
+ "words": [
+  "printw",
+  "string",
+  "syntax",
+  "debug"
+ ]
+}

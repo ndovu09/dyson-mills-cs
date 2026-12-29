@@ -1,0 +1,254 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "💾",
+     "id": "d",
+     "l": [
+      "On the device",
+      "Sur l'appareil",
+      "Auf dem Gerät",
+      "Um Apparat"
+     ]
+    },
+    {
+     "e": "☁️",
+     "id": "c",
+     "l": [
+      "In the cloud",
+      "Dans le cloud",
+      "In der Cloud",
+      "An der Cloud"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "d",
+     "e": "🔌",
+     "l": [
+      "A file on a USB stick",
+      "Un fichier sur une clé USB",
+      "Eine Datei auf einem USB-Stick",
+      "E Fichier op engem USB-Stick"
+     ]
+    },
+    {
+     "bin": "d",
+     "e": "📱",
+     "l": [
+      "A photo saved only on the tablet",
+      "Une photo enregistrée seulement sur la tablette",
+      "Ein Foto, nur auf dem Tablet gespeichert",
+      "Eng Foto, just um Tablet gespäichert"
+     ]
+    },
+    {
+     "bin": "c",
+     "e": "☁️",
+     "l": [
+      "Your Scratch project in OneDrive",
+      "Ton projet Scratch dans OneDrive",
+      "Dein Scratch-Projekt in OneDrive",
+      "Däi Scratch-Projet op OneDrive"
+     ]
+    },
+    {
+     "bin": "c",
+     "e": "📧",
+     "l": [
+      "An email in your school account",
+      "Un e-mail dans ton compte de l'école",
+      "Eine E-Mail in deinem Schulkonto",
+      "Eng E-Mail an dengem Schoulkont"
+     ]
+    }
+   ],
+   "title": [
+    "On the device or in the cloud?",
+    "Sur l'appareil ou dans le cloud ?",
+    "Auf dem Gerät oder in der Cloud?",
+    "Um Apparat oder an der Cloud?"
+   ],
+   "type": "sort"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "It was saved in storage",
+       "Il était enregistré dans le stockage",
+       "Er wurde im Speicher gesichert",
+       "E gouf am Späicher gesécht"
+      ],
+      [
+       "The screen remembered it",
+       "L'écran s'en est souvenu",
+       "Der Bildschirm hat ihn sich gemerkt",
+       "De Bildschierm huet sech en gemierkt"
+      ]
+     ],
+     "pic": "🏆",
+     "q": [
+      "You close a game and open it tomorrow. Your high score is still there. Why?",
+      "Tu fermes un jeu et le rouvres demain. Ton meilleur score est toujours là. Pourquoi ?",
+      "Du schließt ein Spiel und öffnest es morgen. Dein Highscore ist noch da. Warum?",
+      "Du méchs e Spill zou a muer nees op. Däin Highscore ass nach do. Firwat?"
+     ]
+    }
+   ],
+   "title": [
+    "What does the app store?",
+    "Que stocke l'appli ?",
+    "Was speichert die App?",
+    "Wat späichert d'App?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain what storage is for.",
+   "Je sais expliquer à quoi sert le stockage.",
+   "Ich kann erklären, wofür Speicher da ist.",
+   "Ech kann erklären, fir wat Späicher do ass."
+  ],
+  [
+   "I can give examples of data an app stores.",
+   "Je sais donner des exemples de données qu'une appli stocke.",
+   "Ich kann Beispiele für Daten nennen, die eine App speichert.",
+   "Ech kann Beispiller fir Donnéeë ginn, déi eng App späichert."
+  ],
+  [
+   "I can name places data can be stored.",
+   "Je sais nommer des endroits où stocker des données.",
+   "Ich kann Orte nennen, an denen Daten gespeichert werden.",
+   "Ech kann Plaze nennen, wou Donnéeë gespäichert ginn."
+  ]
+ ],
+ "goal": [
+  "To understand why and how computers store data.",
+  "Comprendre pourquoi et comment les ordinateurs stockent des données.",
+  "Verstehen, warum und wie Computer Daten speichern.",
+  "Verstoen, firwat a wéi Computeren Donnéeë späicheren."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Storage keeps data even when the app is closed: your saved game, settings or photos.",
+   "Le stockage garde les données même quand l'appli est fermée : ta partie, tes réglages ou tes photos.",
+   "Speicher behält Daten, auch wenn die App geschlossen ist: dein Spielstand, Einstellungen oder Fotos.",
+   "De Späicher hält Donnéeën, och wann d'App zou ass: däi Spillstand, Astellungen oder Fotoen."
+  ],
+  [
+   "Data can be stored on the device (like a USB stick or the tablet) or online in the cloud (like OneDrive).",
+   "Les données peuvent être stockées sur l'appareil (clé USB, tablette) ou en ligne dans le cloud (comme OneDrive).",
+   "Daten können auf dem Gerät (USB-Stick, Tablet) oder online in der Cloud (wie OneDrive) gespeichert werden.",
+   "Donnéeë kënnen um Apparat (USB-Stick, Tablet) oder online an der Cloud (wéi OneDrive) gespäichert ginn."
+  ]
+ ],
+ "n": "1.2.4",
+ "next": {
+  "t": [
+   "Inside a computer",
+   "À l'intérieur d'un ordinateur",
+   "In einem Computer",
+   "An engem Computer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-5-inside-a-computer/"
+ },
+ "prev": {
+  "t": [
+   "Software in action: app design",
+   "Le logiciel en action : conception d'une appli",
+   "Software in Aktion: App-Design",
+   "Software an Aktioun: App-Design"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr-4-term-1-2-3-software-in-action/"
+ },
+ "share": [
+  "What would happen if a game had no storage?",
+  "Que se passerait-il si un jeu n'avait pas de stockage ?",
+  "Was würde passieren, wenn ein Spiel keinen Speicher hätte?",
+  "Wat géif geschéien, wann e Spill kee Späicher hätt?"
+ ],
+ "slug": "y4-1-2-4-storage",
+ "std": {
+  "c": [
+   "E3-SYS-HW-12",
+   "E2-SYS-HW-11"
+  ],
+  "d": [
+   "CS1",
+   "CS2"
+  ],
+  "i": [
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.4"
+  ]
+ },
+ "t": [
+  "Storage: keeping data for later",
+  "Stockage : garder des données pour plus tard",
+  "Speicher: Daten für später aufbewahren",
+  "Späicher: Donnéeë fir spéider halen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Code.org (chapter 2) and log in with your class code.",
+    "Ouvre Code.org (chapitre 2) et connecte-toi avec le code de ta classe.",
+    "Öffne Code.org (Kapitel 2) und melde dich mit dem Klassencode an.",
+    "Maach Code.org (Kapitel 2) op a mell dech mam Klassecode un."
+   ],
+   "link": "Code.org",
+   "url": "https://studio.code.org/"
+  },
+  [
+   "Carry on with the storage section at your own pace.",
+   "Continue la section sur le stockage à ton rythme.",
+   "Bearbeite den Abschnitt zum Speicher in deinem Tempo.",
+   "Maach d'Sektioun iwwer de Späicher an dengem Tempo."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE 1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online. \n\nAP - Algorithms & Programming\n2-AP-10 - Use flowcharts and/or pseudocode to address complex problems as algorithms.\nIC - Impacts of Computing\n2-IC-20 - Compare tradeoffs associated with computing technologies that affect people's everyday activities and career options.",
+  "kq": "",
+  "res": null,
+  "resT": "Log in details\nComputers\nSeesaw logins\nHeadphones",
+  "teach": "Starter:\n\nChildren login to the computers (with support) and then open the typing app (ndovu.org.uk/type), they will continue from where they think they got up to last time. Use this time to support other children logging in whilst keeping an eye on whether the children are using their fingers correctly. When they are all logged in give the class 5 minutes before bringing them together for the main task.\n\nMain activity: \n\nContinue the coding work from last time, this time focussing on storage. Again the children can progress at their own pace.\n\nPlenary:\n\nDiscuss successes and areas the children have struggled, mirror something onto the board that a child has done well with or needs help from the rest of the class to work through. (In the first lesson you may not have time for a plenary).",
+  "ud": "Teacher to assist as needed. \n\nMore able pupils to support nearby peers. Consider seating plan or ICT buddy system.",
+  "week": "6"
+ },
+ "u": "esafety",
+ "words": [
+  "storage",
+  "data",
+  "hardware"
+ ]
+}

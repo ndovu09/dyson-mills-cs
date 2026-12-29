@@ -1,78 +1,372 @@
 {
-"videos": {
-"Using random to create colour choices in Python turtle": ["Choisir des couleurs au hasard avec random dans Python turtle", "Mit random zufällige Farben in Python turtle wählen", "Mat random zoufälleg Faarwen am Python turtle wielen"],
-"Selection: if and elif statements in Python IDLE": ["La sélection : les instructions if et elif dans Python IDLE", "Auswahl: if- und elif-Anweisungen in Python IDLE", "Auswiel: if- an elif-Uweisungen am Python IDLE"],
-"Making repeating shapes with Python turtle": ["Créer des formes répétées avec Python turtle", "Sich wiederholende Formen mit Python turtle zeichnen", "Formen déi sech widderhuelen mat Python turtle zeechnen"],
-"Using variables and input to create shapes in Python turtle": ["Utiliser des variables et input pour créer des formes avec Python turtle", "Mit Variablen und input Formen in Python turtle erstellen", "Mat Variabelen an input Formen am Python turtle maachen"],
-"Using Python Turtle to make basic shapes": ["Dessiner des formes simples avec Python turtle", "Einfache Formen mit Python turtle zeichnen", "Einfach Formen mat Python turtle zeechnen"],
-"Using Python turtle to make regular polygons": ["Dessiner des polygones réguliers avec Python turtle", "Regelmäßige Vielecke mit Python turtle zeichnen", "Regelméisseg Polygoner mat Python turtle zeechnen"],
-"Using comments and variables in Python IDLE": ["Utiliser des commentaires et des variables dans Python IDLE", "Kommentare und Variablen in Python IDLE benutzen", "Kommentaren a Variabelen am Python IDLE benotzen"],
-"Python: using functions and escape sequences": ["Python : utiliser des fonctions et des séquences d'échappement", "Python: Funktionen und Escape-Sequenzen benutzen", "Python: Funktiounen an Escape-Sequenze benotzen"],
-"Introducing Python and basic maths functions": ["Découvrir Python et les calculs de base", "Einführung in Python und einfache Rechenfunktionen", "Aféierung an Python an einfach Rechefunktiounen"],
-"Introducing the non-interactive window in Python": ["Découvrir la fenêtre non interactive de Python", "Das nicht-interaktive Fenster in Python kennenlernen", "Déi net-interaktiv Fënster am Python kenneléieren"],
-"Introduction to OpenShot (titles and layering)": ["Découvrir OpenShot (titres et calques)", "Einführung in OpenShot (Titel und Ebenen)", "Aféierung an OpenShot (Titelen an Ebenen)"],
-"Finding background sound from Bensound": ["Trouver une musique de fond sur Bensound", "Hintergrundmusik bei Bensound finden", "Hannergrondmusek op Bensound fannen"],
-"Introduction to OpenShot": ["Découvrir OpenShot", "Einführung in OpenShot", "Aféierung an OpenShot"],
-"Connecting the micro:bit and downloading your file": ["Brancher le micro:bit et télécharger ton fichier", "Den micro:bit anschließen und deine Datei herunterladen", "De micro:bit uschléissen an däi Fichier eroflueden"],
-"Creating a simple formula in Excel": ["Créer une formule simple dans Excel", "Eine einfache Formel in Excel erstellen", "Eng einfach Formel an Excel maachen"],
-"Formatting our text in Excel": ["Mettre en forme notre texte dans Excel", "Unseren Text in Excel formatieren", "Eisen Text an Excel formatéieren"],
-"Double-click to space the columns in Excel": ["Double-cliquer pour ajuster les colonnes dans Excel", "Doppelklicken, um die Spalten in Excel anzupassen", "Duebelklicken, fir d'Kolonnen an Excel unzepassen"],
-"Introducing the BBC micro:bit (BBC Make It Digital)": ["Découvrir le BBC micro:bit (BBC Make It Digital)", "Den BBC micro:bit kennenlernen (BBC Make It Digital)", "De BBC micro:bit kenneléieren (BBC Make It Digital)"],
-"Creating a Scratch Maze, Part Three: improving the game": ["Créer un labyrinthe Scratch, 3e partie : améliorer le jeu", "Ein Scratch-Labyrinth erstellen, Teil 3: das Spiel verbessern", "E Scratch-Labyrinth maachen, Deel 3: d'Spill verbesseren"],
-"Adding a bookmark in Chrome": ["Ajouter un favori dans Chrome", "Ein Lesezeichen in Chrome hinzufügen", "E Lieszeechen a Chrome derbäisetzen"],
-"The micro:bit accelerometer": ["L'accéléromètre du micro:bit", "Der Beschleunigungssensor des micro:bit", "De Beschleunegungssensor vum micro:bit"],
-"micro:bit Magic 8 Ball, lesson 1": ["micro:bit Boule magique, leçon 1", "micro:bit Magische 8-Kugel, Stunde 1", "micro:bit Magesch 8-Kugel, Lektioun 1"],
-"micro:bit Magic 8 Ball, lesson 2 (simultaneous button presses)": ["micro:bit Boule magique, leçon 2 (appuyer sur deux boutons en même temps)", "micro:bit Magische 8-Kugel, Stunde 2 (zwei Knöpfe gleichzeitig drücken)", "micro:bit Magesch 8-Kugel, Lektioun 2 (zwee Knäppercher gläichzäiteg drécken)"],
-"micro:bit: making music": ["micro:bit : faire de la musique", "micro:bit: Musik machen", "micro:bit: Musek maachen"],
-"Connecting the micro:bit to headphones or speakers": ["Brancher le micro:bit à un casque ou à des haut-parleurs", "Den micro:bit an Kopfhörer oder Lautsprecher anschließen", "De micro:bit un Kopfhörer oder Lautsprecher uschléissen"],
-"Using our spreadsheet data to make graphs": ["Créer des graphiques avec les données de notre tableur", "Mit unseren Tabellendaten Diagramme erstellen", "Mat eisen Tabellendonnéeën Diagrammer maachen"],
-"Personalising our graphs in Excel": ["Personnaliser nos graphiques dans Excel", "Unsere Diagramme in Excel gestalten", "Eis Diagrammer an Excel gestalten"],
-"Using Excel to make basic map data": ["Créer des données de carte simples avec Excel", "Mit Excel einfache Kartendaten erstellen", "Mat Excel einfach Kaartendonnéeë maachen"],
-"Hot potato (MakeCode tutorial)": ["Patate chaude (tutoriel MakeCode)", "Heiße Kartoffel (MakeCode-Anleitung)", "Waarm Gromper (MakeCode-Tutorial)"],
-"Starting web editing with Notepad": ["Commencer à créer une page web avec le Bloc-notes", "Mit dem Editor eine Webseite beginnen", "Mam Editor eng Websäit ufänken"],
-"Using Notepad and Chrome to build the structure and text of our web pages": ["Construire la structure et le texte de nos pages web avec le Bloc-notes et Chrome", "Mit Editor und Chrome Aufbau und Text unserer Webseiten erstellen", "Mam Editor a Chrome d'Struktur an den Text vun eise Websäite maachen"],
-"Building and programming a micro:bit watering system (ideas)": ["Construire et programmer un système d'arrosage micro:bit (idées)", "Ein micro:bit-Bewässerungssystem bauen und programmieren (Ideen)", "E micro:bit-Bewässerungssystem bauen a programméieren (Iddien)"],
-"Creating a basic site using HTML": ["Créer un site simple en HTML", "Eine einfache Website mit HTML erstellen", "Eng einfach Websäit mat HTML maachen"],
-"Starting to add CSS to an HTML page": ["Commencer à ajouter du CSS à une page HTML", "Einer HTML-Seite CSS hinzufügen", "Enger HTML-Säit CSS derbäisetzen"],
-"Creating a CSS page for our HTML": ["Créer une feuille CSS pour notre HTML", "Eine CSS-Datei für unser HTML erstellen", "E CSS-Fichier fir eisen HTML maachen"],
-"Cropping a picture and adding it as a layer in GIMP (optional)": ["Recadrer une image et l'ajouter comme calque dans GIMP (facultatif)", "Ein Bild zuschneiden und als Ebene in GIMP einfügen (freiwillig)", "E Bild zouschneiden an als Ebene a GIMP derbäisetzen (fräiwëlleg)"],
-"Creating a basic site using HTML (Year 5 recap)": ["Créer un site simple en HTML (révision de Year 5)", "Eine einfache Website mit HTML erstellen (Wiederholung Year 5)", "Eng einfach Websäit mat HTML maachen (Widderhuelung Year 5)"],
-"Using Audacity to crop and edit multiple tracks together": ["Couper et monter plusieurs pistes ensemble avec Audacity", "Mit Audacity mehrere Spuren schneiden und bearbeiten", "Mat Audacity e puer Spueren schneiden a beaarbechten"],
-"Adding a navigation bar and additional pages to an HTML site": ["Ajouter une barre de navigation et d'autres pages à un site HTML", "Einer HTML-Website eine Navigationsleiste und weitere Seiten hinzufügen", "Enger HTML-Websäit eng Navigatiounsleescht an aner Säiten derbäisetzen"],
-"Creating a top navigation bar in HTML": ["Créer une barre de navigation en haut en HTML", "Eine obere Navigationsleiste in HTML erstellen", "Eng Navigatiounsleescht uewen an HTML maachen"],
-"Creating a favicon with GIMP (extension)": ["Créer un favicon avec GIMP (approfondissement)", "Ein Favicon mit GIMP erstellen (Erweiterung)", "E Favicon mat GIMP maachen (Erweiderung)"],
-"Finished 3D-printed Hugo Cabret clock": ["L'horloge Hugo Cabret imprimée en 3D terminée", "Die fertige 3D-gedruckte Hugo-Cabret-Uhr", "Déi fäerdeg 3D-gedréckten Hugo-Cabret-Auer"],
-"Creating and printing a name tag using Tinkercad": ["Créer et imprimer un porte-nom avec Tinkercad", "Ein Namensschild mit Tinkercad erstellen und drucken", "En Nummschëld mat Tinkercad maachen an drécken"],
-"Kodu: creating and saving our first world": ["Kodu : créer et enregistrer notre premier monde", "Kodu: unsere erste Welt erstellen und speichern", "Kodu: eis éischt Welt maachen a späicheren"],
-"Different views in Kodu": ["Les différentes vues dans Kodu", "Verschiedene Ansichten in Kodu", "Verschidden Usiichten am Kodu"],
-"Adding objects into Kodu": ["Ajouter des objets dans Kodu", "Objekte in Kodu einfügen", "Objeten am Kodu derbäisetzen"],
-"Coding in Kodu for movement and to eat the apples": ["Programmer dans Kodu pour bouger et manger les pommes", "In Kodu Bewegung und Äpfelessen programmieren", "Am Kodu Beweegung an Äppelessen programméieren"],
-"Adding challenges to our Kodu adventure": ["Ajouter des défis à notre aventure Kodu", "Unserem Kodu-Abenteuer Herausforderungen hinzufügen", "Eisem Kodu-Abenteuer Erausfuerderungen derbäisetzen"],
-"Adding scores to our Kodu adventure": ["Ajouter des points à notre aventure Kodu", "Unserem Kodu-Abenteuer Punkte hinzufügen", "Eisem Kodu-Abenteuer Punkten derbäisetzen"],
-"Adding health bars to Kodu and ending the game": ["Ajouter des barres de vie dans Kodu et terminer le jeu", "Lebensbalken in Kodu hinzufügen und das Spiel beenden", "Liewensbalken am Kodu derbäisetzen an d'Spill ofschléissen"],
-"Adding speech interaction within Kodu": ["Ajouter des dialogues dans Kodu", "Sprechblasen in Kodu hinzufügen", "Sproochbullen am Kodu derbäisetzen"],
-"Validation in Python": ["La validation en Python", "Validierung in Python", "Validéierung am Python"],
-"Creating basic while loops in Python IDLE": ["Créer des boucles while simples dans Python IDLE", "Einfache while-Schleifen in Python IDLE erstellen", "Einfach while-Schleifen am Python IDLE maachen"],
-"Magic 8 Ball 2.0": ["Boule magique 2.0", "Magische 8-Kugel 2.0", "Magesch 8-Kugel 2.0"],
-"Creating bug hotels in Tinkercad": ["Créer des hôtels à insectes dans Tinkercad", "Insektenhotels in Tinkercad gestalten", "Insektenhoteller an Tinkercad gestalten"],
-"Using random to create colour choices in Python turtle (extension)": ["Choisir des couleurs au hasard avec random dans Python turtle (approfondissement)", "Mit random zufällige Farben in Python turtle wählen (Erweiterung)", "Mat random zoufälleg Faarwen am Python turtle wielen (Erweiderung)"],
-"Creating a text adventure in Python": ["Créer une aventure textuelle en Python", "Ein Textabenteuer in Python erstellen", "En Textabenteuer am Python maachen"]
-},
-"links": {
-"Typing app (ndovu.org.uk/type)": ["Application de frappe (ndovu.org.uk/type)", "Tipp-App (ndovu.org.uk/type)", "Tipp-App (ndovu.org.uk/type)"],
-"Typing": ["Frappe au clavier", "Tippen", "Tippen"],
-"Ndovu Typing": ["Ndovu Typing (frappe au clavier)", "Ndovu Typing (Tippen)", "Ndovu Typing (Tippen)"],
-"World factbook": ["World Factbook (faits sur les pays)", "World Factbook (Länderfakten)", "World Factbook (Lännerfakten)"],
-"Dyson-Mills World Factbook": ["Dyson-Mills World Factbook (faits sur les pays)", "Dyson-Mills World Factbook (Länderfakten)", "Dyson-Mills World Factbook (Lännerfakten)"],
-"Scratch feedback": ["Retour sur ton projet Scratch", "Rückmeldung zu deinem Scratch-Projekt", "Feedback zu dengem Scratch-Projet"],
-"Tinkercad: Clock 3, Mr Dyson": ["Tinkercad : Horloge 3, M. Dyson", "Tinkercad: Uhr 3, Herr Dyson", "Tinkercad: Auer 3, Här Dyson"],
-"W3C Markup Validation Service": ["Validateur HTML du W3C", "W3C-Prüfdienst für HTML", "W3C-Préifdéngscht fir HTML"],
-"Text to speech": ["Synthèse vocale", "Text zu Sprache", "Text zu Sprooch"],
-"Music maker": ["Créateur de musique", "Musikmacher", "Museksmaacher"],
-"Music maker: Rhythm": ["Créateur de musique : Rythme", "Musikmacher: Rhythmus", "Museksmaacher: Rhythmus"],
-"Music maker: Draw music": ["Créateur de musique : Dessine la musique", "Musikmacher: Musik malen", "Museksmaacher: Musek molen"],
-"Music maker: Song grid": ["Créateur de musique : Grille de chanson", "Musikmacher: Lieder-Raster", "Museksmaacher: Liddergitter"],
-"Dyson-Mills Data": ["Dyson-Mills Data (données)", "Dyson-Mills Data (Daten)", "Dyson-Mills Data (Donnéeën)"],
-"micro:bit classroom": ["micro:bit classroom (classe micro:bit)", "micro:bit classroom (micro:bit-Klassenraum)", "micro:bit classroom (micro:bit-Klassesall)"]
-}
+ "note": "French, German and Luxembourgish for video titles and task link labels, taken from the live site on 29 Dec 2026. The builders apply these to any title or label that is still English-only.",
+ "videos": {
+  "Creating a Scratch Maze, Part Three: improving the game": [
+   "Créer un labyrinthe Scratch, 3e partie : améliorer le jeu",
+   "Ein Scratch-Labyrinth erstellen, Teil 3: das Spiel verbessern",
+   "E Scratch-Labyrinth maachen, Deel 3: d'Spill verbesseren"
+  ],
+  "Introducing the BBC micro:bit (BBC Make It Digital)": [
+   "Découvrir le BBC micro:bit (BBC Make It Digital)",
+   "Den BBC micro:bit kennenlernen (BBC Make It Digital)",
+   "De BBC micro:bit kenneléieren (BBC Make It Digital)"
+  ],
+  "Connecting the micro:bit and downloading your file": [
+   "Brancher le micro:bit et télécharger ton fichier",
+   "Den micro:bit anschließen und deine Datei herunterladen",
+   "De micro:bit uschléissen an däi Fichier eroflueden"
+  ],
+  "The micro:bit accelerometer": [
+   "L'accéléromètre du micro:bit",
+   "Der Beschleunigungssensor des micro:bit",
+   "De Beschleunegungssensor vum micro:bit"
+  ],
+  "Hot potato (MakeCode tutorial)": [
+   "Patate chaude (tutoriel MakeCode)",
+   "Heiße Kartoffel (MakeCode-Anleitung)",
+   "Waarm Gromper (MakeCode-Tutorial)"
+  ],
+  "Kodu: creating and saving our first world": [
+   "Kodu : créer et enregistrer notre premier monde",
+   "Kodu: unsere erste Welt erstellen und speichern",
+   "Kodu: eis éischt Welt maachen a späicheren"
+  ],
+  "Different views in Kodu": [
+   "Les différentes vues dans Kodu",
+   "Verschiedene Ansichten in Kodu",
+   "Verschidden Usiichten am Kodu"
+  ],
+  "Adding objects into Kodu": [
+   "Ajouter des objets dans Kodu",
+   "Objekte in Kodu einfügen",
+   "Objeten am Kodu derbäisetzen"
+  ],
+  "Coding in Kodu for movement and to eat the apples": [
+   "Programmer dans Kodu pour bouger et manger les pommes",
+   "In Kodu Bewegung und Äpfelessen programmieren",
+   "Am Kodu Beweegung an Äppelessen programméieren"
+  ],
+  "Adding challenges to our Kodu adventure": [
+   "Ajouter des défis à notre aventure Kodu",
+   "Unserem Kodu-Abenteuer Herausforderungen hinzufügen",
+   "Eisem Kodu-Abenteuer Erausfuerderungen derbäisetzen"
+  ],
+  "Adding scores to our Kodu adventure": [
+   "Ajouter des points à notre aventure Kodu",
+   "Unserem Kodu-Abenteuer Punkte hinzufügen",
+   "Eisem Kodu-Abenteuer Punkten derbäisetzen"
+  ],
+  "Adding health bars to Kodu and ending the game": [
+   "Ajouter des barres de vie dans Kodu et terminer le jeu",
+   "Lebensbalken in Kodu hinzufügen und das Spiel beenden",
+   "Liewensbalken am Kodu derbäisetzen an d'Spill ofschléissen"
+  ],
+  "Adding speech interaction within Kodu": [
+   "Ajouter des dialogues dans Kodu",
+   "Sprechblasen in Kodu hinzufügen",
+   "Sproochbullen am Kodu derbäisetzen"
+  ],
+  "Creating and printing a name tag using Tinkercad": [
+   "Créer et imprimer un porte-nom avec Tinkercad",
+   "Ein Namensschild mit Tinkercad erstellen und drucken",
+   "En Nummschëld mat Tinkercad maachen an drécken"
+  ],
+  "Creating bug hotels in Tinkercad": [
+   "Créer des hôtels à insectes dans Tinkercad",
+   "Insektenhotels in Tinkercad gestalten",
+   "Insektenhoteller an Tinkercad gestalten"
+  ],
+  "Creating a simple formula in Excel": [
+   "Créer une formule simple dans Excel",
+   "Eine einfache Formel in Excel erstellen",
+   "Eng einfach Formel an Excel maachen"
+  ],
+  "Formatting our text in Excel": [
+   "Mettre en forme notre texte dans Excel",
+   "Unseren Text in Excel formatieren",
+   "Eisen Text an Excel formatéieren"
+  ],
+  "Double-click to space the columns in Excel": [
+   "Double-cliquer pour ajuster les colonnes dans Excel",
+   "Doppelklicken, um die Spalten in Excel anzupassen",
+   "Duebelklicken, fir d'Kolonnen an Excel unzepassen"
+  ],
+  "Adding a bookmark in Chrome": [
+   "Ajouter un favori dans Chrome",
+   "Ein Lesezeichen in Chrome hinzufügen",
+   "E Lieszeechen a Chrome derbäisetzen"
+  ],
+  "Using our spreadsheet data to make graphs": [
+   "Créer des graphiques avec les données de notre tableur",
+   "Mit unseren Tabellendaten Diagramme erstellen",
+   "Mat eisen Tabellendonnéeën Diagrammer maachen"
+  ],
+  "Personalising our graphs in Excel": [
+   "Personnaliser nos graphiques dans Excel",
+   "Unsere Diagramme in Excel gestalten",
+   "Eis Diagrammer an Excel gestalten"
+  ],
+  "Using Excel to make basic map data": [
+   "Créer des données de carte simples avec Excel",
+   "Mit Excel einfache Kartendaten erstellen",
+   "Mat Excel einfach Kaartendonnéeë maachen"
+  ],
+  "Optional: finding background music on BenSound": [
+   "Facultatif : trouver une musique de fond sur BenSound",
+   "Freiwillig: Hintergrundmusik auf BenSound finden",
+   "Fräiwëlleg: Hannergrondmusek op BenSound fannen"
+  ],
+  "Using Audacity to crop and edit multiple tracks together": [
+   "Couper et monter plusieurs pistes ensemble avec Audacity",
+   "Mit Audacity mehrere Spuren schneiden und bearbeiten",
+   "Mat Audacity e puer Spueren schneiden a beaarbechten"
+  ],
+  "Finished 3D-printed Hugo Cabret clock": [
+   "L'horloge Hugo Cabret imprimée en 3D terminée",
+   "Die fertige 3D-gedruckte Hugo-Cabret-Uhr",
+   "Déi fäerdeg 3D-gedréckten Hugo-Cabret-Auer"
+  ],
+  "micro:bit: making music": [
+   "micro:bit : faire de la musique",
+   "micro:bit: Musik machen",
+   "micro:bit: Musek maachen"
+  ],
+  "Connecting the micro:bit to headphones or speakers": [
+   "Brancher le micro:bit à un casque ou à des haut-parleurs",
+   "Den micro:bit an Kopfhörer oder Lautsprecher anschließen",
+   "De micro:bit un Kopfhörer oder Lautsprecher uschléissen"
+  ],
+  "Starting web editing with Notepad": [
+   "Commencer à créer une page web avec le Bloc-notes",
+   "Mit dem Editor eine Webseite beginnen",
+   "Mam Editor eng Websäit ufänken"
+  ],
+  "Using Notepad and Chrome to build the structure and text of our web pages": [
+   "Construire la structure et le texte de nos pages web avec le Bloc-notes et Chrome",
+   "Mit Editor und Chrome Aufbau und Text unserer Webseiten erstellen",
+   "Mam Editor a Chrome d'Struktur an den Text vun eise Websäite maachen"
+  ],
+  "Creating a basic site using HTML": [
+   "Créer un site simple en HTML",
+   "Eine einfache Website mit HTML erstellen",
+   "Eng einfach Websäit mat HTML maachen"
+  ],
+  "Starting to add CSS to an HTML page": [
+   "Commencer à ajouter du CSS à une page HTML",
+   "Einer HTML-Seite CSS hinzufügen",
+   "Enger HTML-Säit CSS derbäisetzen"
+  ],
+  "Creating a CSS page for our HTML": [
+   "Créer une feuille CSS pour notre HTML",
+   "Eine CSS-Datei für unser HTML erstellen",
+   "E CSS-Fichier fir eisen HTML maachen"
+  ],
+  "Cropping a picture and adding it as a layer in GIMP (optional)": [
+   "Recadrer une image et l'ajouter comme calque dans GIMP (facultatif)",
+   "Ein Bild zuschneiden und als Ebene in GIMP einfügen (freiwillig)",
+   "E Bild zouschneiden an als Ebene a GIMP derbäisetzen (fräiwëlleg)"
+  ],
+  "Introducing Python and basic maths functions": [
+   "Découvrir Python et les calculs de base",
+   "Einführung in Python und einfache Rechenfunktionen",
+   "Aféierung an Python an einfach Rechefunktiounen"
+  ],
+  "Introducing the non-interactive window in Python": [
+   "Découvrir la fenêtre non interactive de Python",
+   "Das nicht-interaktive Fenster in Python kennenlernen",
+   "Déi net-interaktiv Fënster am Python kenneléieren"
+  ],
+  "Python: using functions and escape sequences": [
+   "Python : utiliser des fonctions et des séquences d'échappement",
+   "Python: Funktionen und Escape-Sequenzen benutzen",
+   "Python: Funktiounen an Escape-Sequenze benotzen"
+  ],
+  "Using comments and variables in Python IDLE": [
+   "Utiliser des commentaires et des variables dans Python IDLE",
+   "Kommentare und Variablen in Python IDLE benutzen",
+   "Kommentaren a Variabelen am Python IDLE benotzen"
+  ],
+  "Using Python Turtle to make basic shapes": [
+   "Dessiner des formes simples avec Python turtle",
+   "Einfache Formen mit Python turtle zeichnen",
+   "Einfach Formen mat Python turtle zeechnen"
+  ],
+  "Using Python turtle to make regular polygons": [
+   "Dessiner des polygones réguliers avec Python turtle",
+   "Regelmäßige Vielecke mit Python turtle zeichnen",
+   "Regelméisseg Polygoner mat Python turtle zeechnen"
+  ],
+  "Making repeating shapes with Python turtle": [
+   "Créer des formes répétées avec Python turtle",
+   "Sich wiederholende Formen mit Python turtle zeichnen",
+   "Formen déi sech widderhuelen mat Python turtle zeechnen"
+  ],
+  "Using variables and input to create shapes in Python turtle": [
+   "Utiliser des variables et input pour créer des formes avec Python turtle",
+   "Mit Variablen und input Formen in Python turtle erstellen",
+   "Mat Variabelen an input Formen am Python turtle maachen"
+  ],
+  "Using random to create colour choices in Python turtle": [
+   "Choisir des couleurs au hasard avec random dans Python turtle",
+   "Mit random zufällige Farben in Python turtle wählen",
+   "Mat random zoufälleg Faarwen am Python turtle wielen"
+  ],
+  "Selection: if and elif statements in Python IDLE": [
+   "La sélection : les instructions if et elif dans Python IDLE",
+   "Auswahl: if- und elif-Anweisungen in Python IDLE",
+   "Auswiel: if- an elif-Uweisungen am Python IDLE"
+  ],
+  "Introduction to OpenShot": [
+   "Découvrir OpenShot",
+   "Einführung in OpenShot",
+   "Aféierung an OpenShot"
+  ],
+  "Introduction to OpenShot (titles and layering)": [
+   "Découvrir OpenShot (titres et calques)",
+   "Einführung in OpenShot (Titel und Ebenen)",
+   "Aféierung an OpenShot (Titelen an Ebenen)"
+  ],
+  "Finding background sound from Bensound": [
+   "Trouver une musique de fond sur Bensound",
+   "Hintergrundmusik bei Bensound finden",
+   "Hannergrondmusek op Bensound fannen"
+  ],
+  "Building and programming a micro:bit watering system (ideas)": [
+   "Construire et programmer un système d'arrosage micro:bit (idées)",
+   "Ein micro:bit-Bewässerungssystem bauen und programmieren (Ideen)",
+   "E micro:bit-Bewässerungssystem bauen a programméieren (Iddien)"
+  ],
+  "micro:bit Magic 8 Ball, lesson 1": [
+   "micro:bit Boule magique, leçon 1",
+   "micro:bit Magische 8-Kugel, Stunde 1",
+   "micro:bit Magesch 8-Kugel, Lektioun 1"
+  ],
+  "micro:bit Magic 8 Ball, lesson 2 (simultaneous button presses)": [
+   "micro:bit Boule magique, leçon 2 (appuyer sur deux boutons en même temps)",
+   "micro:bit Magische 8-Kugel, Stunde 2 (zwei Knöpfe gleichzeitig drücken)",
+   "micro:bit Magesch 8-Kugel, Lektioun 2 (zwee Knäppercher gläichzäiteg drécken)"
+  ],
+  "Creating a basic site using HTML (Year 5 recap)": [
+   "Créer un site simple en HTML (révision de Year 5)",
+   "Eine einfache Website mit HTML erstellen (Wiederholung Year 5)",
+   "Eng einfach Websäit mat HTML maachen (Widderhuelung Year 5)"
+  ],
+  "Adding a navigation bar and additional pages to an HTML site": [
+   "Ajouter une barre de navigation et d'autres pages à un site HTML",
+   "Einer HTML-Website eine Navigationsleiste und weitere Seiten hinzufügen",
+   "Enger HTML-Websäit eng Navigatiounsleescht an aner Säiten derbäisetzen"
+  ],
+  "Creating a top navigation bar in HTML": [
+   "Créer une barre de navigation en haut en HTML",
+   "Eine obere Navigationsleiste in HTML erstellen",
+   "Eng Navigatiounsleescht uewen an HTML maachen"
+  ],
+  "Creating a favicon with GIMP (extension)": [
+   "Créer un favicon avec GIMP (approfondissement)",
+   "Ein Favicon mit GIMP erstellen (Erweiterung)",
+   "E Favicon mat GIMP maachen (Erweiderung)"
+  ],
+  "Validation in Python": [
+   "La validation en Python",
+   "Validierung in Python",
+   "Validéierung am Python"
+  ],
+  "Creating basic while loops in Python IDLE": [
+   "Créer des boucles while simples dans Python IDLE",
+   "Einfache while-Schleifen in Python IDLE erstellen",
+   "Einfach while-Schleifen am Python IDLE maachen"
+  ],
+  "Using random to create colour choices in Python turtle (extension)": [
+   "Choisir des couleurs au hasard avec random dans Python turtle (approfondissement)",
+   "Mit random zufällige Farben in Python turtle wählen (Erweiterung)",
+   "Mat random zoufälleg Faarwen am Python turtle wielen (Erweiderung)"
+  ],
+  "Creating a text adventure in Python": [
+   "Créer une aventure textuelle en Python",
+   "Ein Textabenteuer in Python erstellen",
+   "En Textabenteuer am Python maachen"
+  ],
+  "Magic 8 Ball 2.0": [
+   "Boule magique 2.0",
+   "Magische 8-Kugel 2.0",
+   "Magesch 8-Kugel 2.0"
+  ]
+ },
+ "links": {
+  "Typing app (ndovu.org.uk/type)": [
+   "Application de frappe (ndovu.org.uk/type)",
+   "Tipp-App (ndovu.org.uk/type)",
+   "Tipp-App (ndovu.org.uk/type)"
+  ],
+  "Scratch feedback": [
+   "Retour sur ton projet Scratch",
+   "Rückmeldung zu deinem Scratch-Projekt",
+   "Feedback zu dengem Scratch-Projet"
+  ],
+  "micro:bit classroom": [
+   "micro:bit classroom (classe micro:bit)",
+   "micro:bit classroom (micro:bit-Klassenraum)",
+   "micro:bit classroom (micro:bit-Klassesall)"
+  ],
+  "World factbook": [
+   "World Factbook (faits sur les pays)",
+   "World Factbook (Länderfakten)",
+   "World Factbook (Lännerfakten)"
+  ],
+  "Text to speech": [
+   "Synthèse vocale",
+   "Text zu Sprache",
+   "Text zu Sprooch"
+  ],
+  "Music maker": [
+   "Créateur de musique",
+   "Musikmacher",
+   "Museksmaacher"
+  ],
+  "Typing": [
+   "Frappe au clavier",
+   "Tippen",
+   "Tippen"
+  ],
+  "Tinkercad: Clock 3, Mr Dyson": [
+   "Tinkercad : Horloge 3, M. Dyson",
+   "Tinkercad: Uhr 3, Herr Dyson",
+   "Tinkercad: Auer 3, Här Dyson"
+  ],
+  "Ndovu Typing": [
+   "Ndovu Typing (frappe au clavier)",
+   "Ndovu Typing (Tippen)",
+   "Ndovu Typing (Tippen)"
+  ],
+  "Dyson-Mills World Factbook": [
+   "Dyson-Mills World Factbook (faits sur les pays)",
+   "Dyson-Mills World Factbook (Länderfakten)",
+   "Dyson-Mills World Factbook (Lännerfakten)"
+  ],
+  "W3C Markup Validation Service": [
+   "Validateur HTML du W3C",
+   "W3C-Prüfdienst für HTML",
+   "W3C-Préifdéngscht fir HTML"
+  ],
+  "Music maker: Rhythm": [
+   "Créateur de musique : Rythme",
+   "Musikmacher: Rhythmus",
+   "Museksmaacher: Rhythmus"
+  ],
+  "Music maker: Draw music": [
+   "Créateur de musique : Dessine la musique",
+   "Musikmacher: Musik malen",
+   "Museksmaacher: Musek molen"
+  ],
+  "Music maker: Song grid": [
+   "Créateur de musique : Grille de chanson",
+   "Musikmacher: Lieder-Raster",
+   "Museksmaacher: Liddergitter"
+  ],
+  "Dyson-Mills Data": [
+   "Dyson-Mills Data (données)",
+   "Dyson-Mills Data (Daten)",
+   "Dyson-Mills Data (Donnéeën)"
+  ]
+ }
 }

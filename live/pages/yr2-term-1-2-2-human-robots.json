@@ -1,0 +1,323 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 1,
+     "o": [
+      [
+       "Go forwards.",
+       "Avance.",
+       "Geh vorwärts.",
+       "Gitt virun."
+      ],
+      [
+       "Take 2 steps forwards.",
+       "Fais 2 pas en avant.",
+       "Geh 2 Schritte vorwärts.",
+       "Maach 2 Schrëtt no vir."
+      ]
+     ],
+     "pic": "🚶",
+     "q": [
+      "Which is clearer?",
+      "Laquelle est la plus claire ?",
+      "Welche ist klarer?",
+      "Wéi eng ass méi kloer?"
+     ],
+     "why": [
+      "It says how far to go.",
+      "Elle dit jusqu'où aller.",
+      "Sie sagt, wie weit.",
+      "Si seet, wéi wäit."
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Turn right.",
+       "Tourne à droite.",
+       "Dreh dich nach rechts.",
+       "Dréi dech no riets."
+      ],
+      [
+       "Turn.",
+       "Tourne.",
+       "Dreh dich.",
+       "Dréi dech."
+      ]
+     ],
+     "pic": "↪️",
+     "q": [
+      "Which is clearer?",
+      "Laquelle est la plus claire ?",
+      "Welche ist klarer?",
+      "Wéi eng ass méi kloer?"
+     ],
+     "why": [
+      "It says which way to turn.",
+      "Elle dit de quel côté tourner.",
+      "Sie sagt, in welche Richtung.",
+      "Si seet, a wéi eng Richtung."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "Draw a shape.",
+       "Dessine une forme.",
+       "Zeichne eine Form.",
+       "Zeechen eng Form."
+      ],
+      [
+       "Draw a small square in the middle of your page.",
+       "Dessine un petit carré au milieu de ta feuille.",
+       "Zeichne ein kleines Quadrat in die Mitte deines Blatts.",
+       "Zeechen e klengt Quadrat an d'Mëtt vun dengem Blat."
+      ]
+     ],
+     "pic": "🟥",
+     "q": [
+      "Which is clearer?",
+      "Laquelle est la plus claire ?",
+      "Welche ist klarer?",
+      "Wéi eng ass méi kloer?"
+     ],
+     "why": [
+      "It says which shape, how big and where.",
+      "Elle dit quelle forme, quelle taille et où.",
+      "Sie sagt, welche Form, wie groß und wo.",
+      "Si seet, wéi eng Form, wéi grouss a wou."
+     ]
+    }
+   ],
+   "title": [
+    "Which instruction is clearer?",
+    "Quelle instruction est la plus claire ?",
+    "Welche Anweisung ist klarer?",
+    "Wéi eng Instruktioun ass méi kloer?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "challenges": [
+    {
+     "goal": [
+      2,
+      2
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Get the Bee-Bot to the flower.",
+      "Emmène la Bee-Bot jusqu'à la fleur.",
+      "Bring den Bee-Bot zur Blume.",
+      "Bréng de Bee-Bot bei d'Blumm."
+     ]
+    },
+    {
+     "goal": [
+      3,
+      4
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Now get it to the hive.",
+      "Maintenant, emmène-la jusqu'à la ruche.",
+      "Bring ihn jetzt zum Bienenstock.",
+      "Bréng en elo bei de Beiestack."
+     ]
+    },
+    {
+     "goal": [
+      4,
+      0
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Can you reach the honey pot?",
+      "Arrives-tu jusqu'au pot de miel ?",
+      "Schaffst du es bis zum Honigtopf?",
+      "Kënns du bis bei den Hunnegdëppen?"
+     ]
+    }
+   ],
+   "h": 5,
+   "key": 1,
+   "places": [
+    {
+     "e": "🌸",
+     "x": 2,
+     "y": 2
+    },
+    {
+     "e": "🍯",
+     "x": 4,
+     "y": 0
+    },
+    {
+     "e": "🏠",
+     "x": 3,
+     "y": 4
+    }
+   ],
+   "type": "beebot",
+   "w": 5
+  }
+ ],
+ "can": [
+  [
+   "I can choose words that can be followed as a sequence.",
+   "Je sais choisir des mots qui peuvent être suivis comme une séquence.",
+   "Ich kann Wörter wählen, die man als Sequenz befolgen kann.",
+   "Ech kann Wierder wielen, déi een als Sequenz befollege kann."
+  ],
+  [
+   "I can follow instructions given by someone else.",
+   "Je sais suivre les instructions de quelqu'un d'autre.",
+   "Ich kann Anweisungen von anderen befolgen.",
+   "Ech kann Instruktioune vun aneren befollegen."
+  ],
+  [
+   "I can give clear instructions.",
+   "Je sais donner des instructions claires.",
+   "Ich kann klare Anweisungen geben.",
+   "Ech kann kloer Instruktioune ginn."
+  ]
+ ],
+ "goal": [
+  "To describe a series of instructions as a sequence.",
+  "Décrire une suite d'instructions comme une séquence.",
+  "Eine Reihe von Anweisungen als Sequenz beschreiben.",
+  "Eng Rei vun Instruktiounen als Sequenz beschreiwen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A robot only does exactly what we tell it, so instructions must be clear.",
+   "Un robot fait exactement ce qu'on lui dit, alors les instructions doivent être claires.",
+   "Ein Roboter macht genau das, was wir ihm sagen. Deshalb müssen Anweisungen klar sein.",
+   "E Roboter mécht genau dat, wat mir him soen. Dofir mussen Instruktioune kloer sinn."
+  ],
+  [
+   "“Go forwards” is not clear. “Take 2 steps forwards” is clear.",
+   "« Avance » n'est pas clair. « Fais 2 pas en avant » est clair.",
+   "„Geh vorwärts“ ist nicht klar. „Geh 2 Schritte vorwärts“ ist klar.",
+   "„Gitt virun“ ass net kloer. „Maach 2 Schrëtt no vir“ ass kloer."
+  ],
+  [
+   "More than one instruction in order is called a sequence, or an algorithm.",
+   "Plusieurs instructions dans l'ordre forment une séquence, ou un algorithme.",
+   "Mehrere Anweisungen in einer Reihenfolge nennt man Sequenz oder Algorithmus.",
+   "Méi Instruktiounen an enger Reiefolleg nennt een eng Sequenz oder en Algorithmus."
+  ],
+  [
+   "On a Bee-Bot, one button press means one step.",
+   "Sur une Bee-Bot, un appui sur un bouton = un pas.",
+   "Beim Bee-Bot bedeutet ein Tastendruck einen Schritt.",
+   "Beim Bee-Bot heescht een Drock op e Knäppchen ee Schrëtt."
+  ]
+ ],
+ "n": "1.2.2",
+ "next": {
+  "t": [
+   "Order matters",
+   "L'ordre compte",
+   "Die Reihenfolge zählt",
+   "D'Reiefolleg zielt"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-3-order-matters/"
+ },
+ "prev": {
+  "t": [
+   "Robot rules",
+   "Les règles des robots",
+   "Roboter-Regeln",
+   "Roboter-Reegelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-1-robot-rules/"
+ },
+ "share": [
+  "How is giving instructions to a Bee-Bot different from giving them to a person?",
+  "En quoi donner des instructions à une Bee-Bot est-il différent de les donner à une personne ?",
+  "Was ist anders, wenn man einem Bee-Bot statt einem Menschen Anweisungen gibt?",
+  "Wat ass anescht, wann ee engem Bee-Bot amplaz engem Mënsch Instruktioune gëtt?"
+ ],
+ "slug": "yr2-term-1-2-2-human-robots",
+ "std": {
+  "c": [
+   "E1-ALG-PS-01",
+   "E1-PRO-PD-04"
+  ],
+  "d": [
+   "1-AP1",
+   "1-CS2"
+  ],
+  "i": [
+   "1.5.d",
+   "1.5.c"
+  ],
+  "n": [
+   "KS1.1"
+  ]
+ },
+ "t": [
+  "Human robots",
+  "Robots humains",
+  "Menschliche Roboter",
+  "Mënschlech Roboteren"
+ ],
+ "task": [
+  [
+   "Play “human robots” with a partner: one gives instructions, the other follows them without talking.",
+   "Joue aux « robots humains » avec un camarade : l'un donne les instructions, l'autre les suit sans parler.",
+   "Spielt „menschliche Roboter“ zu zweit: Einer gibt Anweisungen, der andere befolgt sie, ohne zu sprechen.",
+   "Spillt „mënschlech Roboteren“ zu zwee: Een gëtt Instruktiounen, deen aneren befollegt se, ouni ze schwätzen."
+  ],
+  [
+   "Get your robot from A to B using clear words like “1 step forwards” and “turn left”.",
+   "Guide ton robot de A à B avec des mots clairs comme « 1 pas en avant » et « tourne à gauche ».",
+   "Bring deinen Roboter von A nach B mit klaren Wörtern wie „1 Schritt vorwärts“ und „dreh dich nach links“.",
+   "Bréng däi Roboter vun A op B mat kloere Wierder wéi „1 Schrëtt no vir“ an „dréi dech no lénks“."
+  ],
+  [
+   "Swap roles.",
+   "Échangez les rôles.",
+   "Tauscht die Rollen.",
+   "Tauscht d'Rollen."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To describe a series of instructions as a sequence. Success Criteria: I can choose a series of words that can be enacted as a sequence. I can follow instructions given by someone else. I can give clear instructions.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Teacher info: You should have a good understanding of the term ‘algorithm’. An algorithm is a precise set of ordered instructions, which can be turned into code Main Learning: Tell the children that you are going to give them instructions to draw something on their dry wipe boards or pieces of paper. Tell them that they should only draw what they are told to draw, but do not tell them what the object that they are drawing is. e.g. Draw a medium-sized square in the middle of your board. On the top edge of the square, draw a triangle that is as wide as the square and about half as tall, etc. When you have finished describing the object, ask children to show you and each other their drawings. Highlight that the instructions needed to be clear, and that children had to listen and follow the instructions carefully. Paired Learning Tell the children that they will be giving instructions to a partner who will pretend to be a robot. Explain that these instructions need to lead the robot (child) to move around the room or playground, and the robot (child) cannot speak; they can only follow instructions. Ask children to spend a few minutes talking to a partner about words or phrases that could be used to give directions. These directions must be clear, precise, and feasible. For example, the instruction “Go forwards” is not clear, as it does not indicate how far; the robot may start moving forwards and continue until they reach a wall. Prompt the children to think about using language such as ‘one step forward’. Can they develop their own instructions from getting A to B. allow children to be a human robot. Explain that when we give a robot more than one instruction it is called a sequence. Children to be robots and follow each other’s instructions. Remind them that more than one instruction is called a sequence or an algorithm. Plenary Show the children a Beebot. Talk about the floor robot and ask children to reflect on their experience of being a human robot- how would this differ to giving the beebot instructions? How do the buttons make the instructions clear for the robot? 1 button push= 1 ‘step’ forward.",
+  "ud": "Support Teacher/TA support to use seesaw and forming correct verbal sentences. Challenge and greater depth Questioning from staff to establish if they have robots at home or code at home EAL Reinforce basic grammatical sentences Resources Whiteboard or paper Human robot hat.",
+  "week": "Week 2 (Week 2 Computational Thinker)"
+ },
+ "u": "robots",
+ "words": [
+  "instruction",
+  "sequence",
+  "algorithm",
+  "beebot",
+  "forwards",
+  "backwards",
+  "left",
+  "rightw"
+ ]
+}

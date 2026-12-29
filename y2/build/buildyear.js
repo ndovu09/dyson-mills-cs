@@ -1,5 +1,5 @@
 /* Build one KS2 year (Years 3-6): Custom HTML snippets, native-block planning pages, WXR import. Usage: node buildyear.js <config.js> <outdir> */
-const fs=require("fs"),path=require("path");
+const I18N=require("./i18n_live.js");const fs=require("fs"),path=require("path");
 const CFG=require(path.resolve(process.argv[2]));
 const OUT=process.argv[3];
 const SH=require("./shared.js");
@@ -24,6 +24,8 @@ let UNITS=CFG.units.map(f=>require(path.resolve(path.dirname(process.argv[2]),f)
 /* Delivery options (28 Dec 2026): TERMS=s1,s2,... keeps only those units; CAT=slug|Name files posts in an existing category; NOHUB=1 makes no hub page (home link goes to the category); TITLES=yr gives "YrN Term ..." titles; PDATE=YYYY-MM-DD; ASSESSONLY=k with OVR=json writes only that unit's assessment, linked to existing pages */
 const ENV=process.env;
 require((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"yb/videos.js").apply(CFG.YEAR,UNITS);
+/* Extra activities added on the live site (29 Dec 2026): lesson.actAdd is appended after the videos and the unit activities */
+UNITS.forEach(u=>u.lessons.forEach(l=>{if(l.actAdd)l.act=(l.act||[]).concat(l.actAdd);}));
 if(ENV.TERMS){const T=ENV.TERMS.split(",");UNITS=UNITS.filter(u=>T.indexOf(u.term)>-1);}
 if(ENV.ASSESSONLY)UNITS=UNITS.filter(u=>u.k===ENV.ASSESSONLY);
 if(ENV.CAT)CFG.cat=ENV.CAT.split("|");
@@ -70,12 +72,12 @@ function escH(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").rep
 function clean(s){return String(s||"").replace(/\r/g,"").replace(/ /g," ").replace(/[ \t]+/g," ").replace(/\n{3,}/g,"\n\n").trim();}
 /* 29 Dec 2026: planning gaps filled (suggested key questions where the plan has none; full rows for lessons that are existing pages) */
 const PF=JSON.parse(fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"yb/planfill.json","utf8"));
-function tnFor(u,l){const r=MTP[u.mtp].lessons[l.mi]||{};const kq0=clean(r.kq),kqS=PF.kq[CFG.YEAR+"-"+l.n];return {week:clean(r.label)+(l.wkNote?" ("+l.wkNote+")":""),goal:clean(r.goal),kq:kq0||(kqS?"Suggested (not in the original plan): "+kqS:""),teach:clean(r.teach),ud:clean(r.ud),resT:clean(r.res),res:l.res||null};}
+function tnFor(u,l){const r=MTP[u.mtp].lessons[l.mi]||{};const kq0=clean(r.kq),kqS=PF.kq[CFG.YEAR+"-"+l.n];return {week:clean(r.label)+(l.wkNote?" ("+l.wkNote+")":""),goal:clean(r.goal),kq:kq0||(kqS?"Suggested (not in the original plan): "+kqS:""),teach:clean(r.teach)+(l.teachAdd||""),ud:clean(r.ud),resT:clean(r.res),res:l.res||null};}
 function pick(d,codes){const o={};(codes||[]).forEach(c=>{if(d[c])o[c]=d[c];});return o;}
 function snippet(page,label){
  const st=page.std||{c:[],n:[],d:[],i:[]};
  const S2=Object.assign({},S,{CSTA:pick(CSTA,st.c),NC:pick(NC,st.n),DRAFT:pick(DRAFT,st.d),ISTE:pick(ISTE,st.i)});
- const blob=noTeams("var PAGE="+JSON.stringify(page)+";var S="+JSON.stringify(S2)+";")+"\n"+ENG;
+ const blob=noTeams("var PAGE="+JSON.stringify(I18N(page))+";var S="+JSON.stringify(S2)+";")+"\n"+ENG;
  const b64=Buffer.from(blob,"utf8").toString("base64");
  const loader='<script>(function(){var b=atob("'+b64+'");var u=new Uint8Array(b.length);for(var i=0;i!==b.length;i++){u[i]=b.charCodeAt(i);}(new Function(new TextDecoder("utf-8").decode(u)))();})();</script>';
  return "<!-- Dyson-Mills Computer Science, Year "+Y+": "+label+". Paste all of this into one Custom HTML block. -->\n"+

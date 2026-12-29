@@ -1,0 +1,340 @@
+{
+ "act": [
+  {
+   "code": "def calculate(a, op, b):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    return \"Unknown operation\"\n\nprint(calculate(6, \"+\", 3))\nprint(calculate(6, \"-\", 3))\nprint(calculate(6, \"*\", 3))\nprint(calculate(6, \"/\", 3))\nprint(calculate(6, \"/\", 0))\n",
+   "instr": [
+    "calculate only knows + and − so far. Add * and /, and make / return \"Can't divide by 0\" when b is 0. The print lines test it.",
+    "calculate ne connaît que + et − pour l'instant. Ajoute * et /, et fais que / renvoie \"Can't divide by 0\" quand b vaut 0. Les lignes print le testent.",
+    "calculate kennt bisher nur + und −. Füge * und / hinzu und lass / \"Can't divide by 0\" zurückgeben, wenn b 0 ist. Die print-Zeilen testen es.",
+    "calculate kennt bis elo nëmmen + an −. Setz * an / derbäi a looss / \"Can't divide by 0\" zréckginn, wann b 0 ass. D'print-Zeilen testen et."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "6 * 3 gives 18",
+      "6 * 3 donne 18",
+      "6 * 3 ergibt 18",
+      "6 * 3 gëtt 18"
+     ],
+     "out": "(^|\\n)\\s*18\\s*(\\n|$)"
+    },
+    {
+     "l": [
+      "6 / 3 gives 2",
+      "6 / 3 donne 2",
+      "6 / 3 ergibt 2",
+      "6 / 3 gëtt 2"
+     ],
+     "out": "(^|\\n)\\s*2(\\.0)?\\s*(\\n|$)"
+    },
+    {
+     "l": [
+      "Dividing by 0 gives a friendly message",
+      "Diviser par 0 donne un message gentil",
+      "Teilen durch 0 gibt eine freundliche Meldung",
+      "Deelen duerch 0 gëtt e frëndleche Message"
+     ],
+     "out": "Can't divide by 0"
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Il fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Test the calculator's brain",
+    "Teste le cerveau de la calculatrice",
+    "Teste das Gehirn des Rechners",
+    "Test d'Gehir vum Rechner"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "from tkinter import *\n\n# Put your finished calculate(a, op, b) function here\n\ndef on_click(op):\n    try:\n        a = float(first.get())\n        b = float(second.get())\n        answer.config(text=str(calculate(a, op, b)))\n    except ValueError:\n        answer.config(text=\"Please type two numbers\")\n\ndef plus():\n    on_click(\"+\")\n\ndef minus():\n    on_click(\"-\")\n\ndef times():\n    on_click(\"*\")\n\ndef divide():\n    on_click(\"/\")\n\nwindow = Tk()\nwindow.title(\"Calculator\")\nfirst = Entry(window, width=12, font=(\"Arial\", 16))\nfirst.pack(pady=5)\nsecond = Entry(window, width=12, font=(\"Arial\", 16))\nsecond.pack(pady=5)\nButton(window, text=\"+\", width=6, command=plus).pack()\nButton(window, text=\"-\", width=6, command=minus).pack()\nButton(window, text=\"x\", width=6, command=times).pack()\nButton(window, text=\"÷\", width=6, command=divide).pack()\nanswer = Label(window, text=\"?\", font=(\"Arial\", 20))\nanswer.pack(pady=10)\n\nwindow.mainloop()\n",
+   "instr": [
+    "When your calculate works, type this as calculator.py in IDLE and paste your finished calculate function at the top where it says so.",
+    "Quand ta fonction calculate marche, tape ceci dans IDLE sous calculator.py et colle ta fonction calculate terminée en haut, là où c'est indiqué.",
+    "Wenn dein calculate funktioniert, tippe das als calculator.py in IDLE ab und setze deine fertige calculate-Funktion oben an der markierten Stelle ein.",
+    "Wann däi calculate funktionéiert, tipp dat als calculator.py an IDLE of a setz deng fäerdeg calculate-Funktioun uewen do an, wou et steet."
+   ],
+   "title": [
+    "The calculator window",
+    "La fenêtre de la calculatrice",
+    "Das Rechner-Fenster",
+    "D'Rechnerfënster"
+   ],
+   "type": "code"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "A string (text)",
+       "Une chaîne (texte)",
+       "Eine Zeichenkette (Text)",
+       "Eng Zeechekette (Text)"
+      ],
+      [
+       "A number",
+       "Un nombre",
+       "Eine Zahl",
+       "Eng Zuel"
+      ],
+      [
+       "A list",
+       "Une liste",
+       "Eine Liste",
+       "Eng Lëscht"
+      ]
+     ],
+     "pic": "🔤",
+     "q": [
+      "first.get() returns \"12\". What type of data is that?",
+      "first.get() renvoie \"12\". Quel type de donnée est-ce ?",
+      "first.get() gibt \"12\" zurück. Welcher Datentyp ist das?",
+      "first.get() gëtt \"12\" zréck. Wéi en Datentyp ass dat?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "A ValueError: the button stops working and red error text appears in the Shell",
+       "Une ValueError : le bouton ne marche plus et un message d'erreur rouge apparaît dans le Shell",
+       "Ein ValueError: Der Knopf funktioniert nicht und in der Shell erscheint roter Fehlertext",
+       "E ValueError: d'Knäppchen funktionéiert net an an der Shell erschéngt rouden Feelertext"
+      ],
+      [
+       "It gives the answer 10",
+       "Il donne la réponse 10",
+       "Es ergibt 10",
+       "Et gëtt 10"
+      ],
+      [
+       "The computer turns off",
+       "L'ordinateur s'éteint",
+       "Der Computer geht aus",
+       "De Computer geet aus"
+      ]
+     ],
+     "pic": "💥",
+     "q": [
+      "Without try and except, what happens when someone types \"ten\" and presses +?",
+      "Sans try et except, que se passe-t-il si quelqu'un tape \"ten\" et appuie sur + ?",
+      "Was passiert ohne try und except, wenn jemand \"ten\" tippt und + drückt?",
+      "Wat geschitt ouni try an except, wann een \"ten\" tippt an op + dréckt?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Normal numbers, decimals, a negative number, 0, an empty box and a word",
+       "Des nombres normaux, des décimaux, un nombre négatif, 0, une case vide et un mot",
+       "Normale Zahlen, Dezimalzahlen, eine negative Zahl, 0, ein leeres Feld und ein Wort",
+       "Normal Zuelen, Dezimalzuelen, eng negativ Zuel, 0, en eidelt Feld an e Wuert"
+      ],
+      [
+       "2 + 2, ten times",
+       "2 + 2, dix fois",
+       "2 + 2, zehnmal",
+       "2 + 2, zéngmol"
+      ],
+      [
+       "No tests: if it runs, it works",
+       "Aucun test : s'il démarre, il marche",
+       "Keine Tests: Wenn es startet, funktioniert es",
+       "Keng Tester: wann et start, funktionéiert et"
+      ]
+     ],
+     "pic": "🧪",
+     "q": [
+      "Which is the best set of tests for your calculator?",
+      "Quelle est la meilleure série de tests pour ta calculatrice ?",
+      "Was ist die beste Testreihe für deinen Rechner?",
+      "Wat ass déi bescht Testrei fir däi Rechner?"
+     ]
+    }
+   ],
+   "title": [
+    "Catch the error",
+    "Attrape l'erreur",
+    "Fang den Fehler",
+    "Fang de Feeler"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can get text from an Entry box with get() and change it into a number with float().",
+   "Je sais récupérer le texte d'une case Entry avec get() et le transformer en nombre avec float().",
+   "Ich kann mit get() Text aus einem Entry-Feld holen und mit float() in eine Zahl umwandeln.",
+   "Ech kann mat get() Text aus engem Entry-Feld huelen a mat float() an eng Zuel ëmwandelen."
+  ],
+  [
+   "I can keep the calculation in its own function, separate from the window.",
+   "Je sais garder le calcul dans sa propre fonction, séparée de la fenêtre.",
+   "Ich kann die Rechnung in einer eigenen Funktion halten, getrennt vom Fenster.",
+   "Ech kann d'Rechnung an hirer eegener Funktioun halen, getrennt vun der Fënster."
+  ],
+  [
+   "I can use try and except, and an if, so bad input or dividing by zero does not crash the program.",
+   "Je sais utiliser try et except, et un if, pour qu'une mauvaise saisie ou une division par zéro ne fasse pas planter le programme.",
+   "Ich kann try und except sowie ein if benutzen, damit falsche Eingaben oder das Teilen durch null das Programm nicht abstürzen lassen.",
+   "Ech kann try an except an en if benotzen, fir datt eng falsch Agab oder en Deele duerch null de Programm net ofstierzen léisst."
+  ]
+ ],
+ "goal": [
+  "To read what the user types in an Entry box, turn it into a number, and use try and except so my calculator copes with mistakes.",
+  "Lire ce que l'utilisateur tape dans une case Entry, le transformer en nombre, et utiliser try et except pour que ma calculatrice gère les erreurs.",
+  "Lesen, was der Nutzer in ein Entry-Feld tippt, es in eine Zahl umwandeln und try und except benutzen, damit mein Taschenrechner mit Fehlern umgehen kann.",
+  "Liesen, wat de Benotzer an en Entry-Feld tippt, et an eng Zuel ëmwandelen an try an except benotzen, fir datt mäi Rechner mat Feeler eens gëtt."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "An Entry is a box to type in: first = Entry(window). Whatever the user typed is text, so first.get() gives a string like \"12\". float(first.get()) turns it into a number we can calculate with.",
+   "Une Entry est une case où taper : first = Entry(window). Ce que l'utilisateur a tapé est du texte, donc first.get() donne une chaîne comme \"12\". float(first.get()) la transforme en nombre pour calculer.",
+   "Ein Entry ist ein Feld zum Tippen: first = Entry(window). Was der Nutzer tippt, ist Text, also liefert first.get() eine Zeichenkette wie \"12\". float(first.get()) macht daraus eine Zahl, mit der wir rechnen können.",
+   "En Entry ass e Feld fir ze tippen: first = Entry(window). Wat de Benotzer tippt, ass Text, also gëtt first.get() eng Zeechekette wéi \"12\". float(first.get()) mécht doraus eng Zuel, mat där mir rechne kënnen."
+  ],
+  [
+   "Good programmers keep the thinking separate from the window. calculate(a, op, b) only does maths and returns the answer, so we can test it on its own (try it below). The button functions just read the boxes, call calculate and show the result.",
+   "Les bons programmeurs séparent la réflexion de la fenêtre. calculate(a, op, b) ne fait que des maths et renvoie la réponse, donc on peut la tester seule (essaie ci-dessous). Les fonctions des boutons lisent juste les cases, appellent calculate et affichent le résultat.",
+   "Gute Programmierer trennen das Denken vom Fenster. calculate(a, op, b) rechnet nur und gibt die Antwort zurück, also können wir sie einzeln testen (probiere es unten). Die Knopf-Funktionen lesen nur die Felder, rufen calculate auf und zeigen das Ergebnis.",
+   "Gutt Programméierer halen d'Denken getrennt vun der Fënster. calculate(a, op, b) rechent just a gëtt d'Äntwert zréck, also kënne mir se eleng testen (prouf et hei drënner). D'Knäppchen-Funktiounen liesen just d'Felder, ruffen calculate op a weisen d'Resultat."
+  ],
+  [
+   "If someone types \"ten\", float() causes a ValueError and the program would crash. try: runs the risky lines; if that error happens, Python jumps to except ValueError: and runs your friendly message instead. This is called exception handling. Dividing by zero is checked with an if before it can go wrong.",
+   "Si quelqu'un tape \"ten\", float() provoque une ValueError et le programme planterait. try: exécute les lignes risquées ; si cette erreur arrive, Python saute à except ValueError: et exécute ton message gentil à la place. On appelle cela la gestion des exceptions. La division par zéro est vérifiée avec un if avant que ça tourne mal.",
+   "Wenn jemand \"ten\" tippt, löst float() einen ValueError aus, und das Programm würde abstürzen. try: führt die riskanten Zeilen aus; passiert dieser Fehler, springt Python zu except ValueError: und zeigt stattdessen deine freundliche Meldung. Das nennt man Ausnahmebehandlung. Das Teilen durch null prüfen wir vorher mit einem if.",
+   "Wann een \"ten\" tippt, verursaacht float() e ValueError, an de Programm géif ofstierzen. try: leeft déi riskant Zeilen; wann dee Feeler geschitt, spréngt Python op except ValueError: a weist amplaz däi frëndleche Message. Dat nennt een Ausnamebehandlung. D'Deelen duerch null préiwe mir virdrun mat engem if."
+  ],
+  [
+   "tkinter windows open on the computer, not on this web page, so build these programs in IDLE. The practice editors on this page run the logic (no windows).",
+   "Les fenêtres tkinter s'ouvrent sur l'ordinateur, pas sur cette page web : construis donc ces programmes dans IDLE. Les éditeurs d'entraînement de cette page exécutent la logique (sans fenêtres).",
+   "tkinter-Fenster öffnen sich am Computer, nicht auf dieser Webseite. Baue diese Programme also in IDLE. Die Übungseditoren auf dieser Seite führen die Logik aus (ohne Fenster).",
+   "tkinter-Fënstere ginn um Computer op, net op dëser Websäit, bau dës Programmer also an IDLE. D'Übungseditoren op dëser Säit lafen d'Logik (ouni Fënsteren)."
+  ]
+ ],
+ "n": "3.2.4",
+ "next": {
+  "t": [
+   "Objects and classes",
+   "Objets et classes",
+   "Objekte und Klassen",
+   "Objeten a Klassen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-5-objects-and-classes/"
+ },
+ "prev": {
+  "t": [
+   "Keys and events: Etch-a-Sketch",
+   "Touches et événements : Etch-a-Sketch",
+   "Tasten und Ereignisse: Etch-a-Sketch",
+   "Tasten an Evenementer: Etch-a-Sketch"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-3-keys-and-events-etch-a-sketch/"
+ },
+ "share": [
+  "Which test found a bug? Why is it useful to test calculate on its own before adding the window?",
+  "Quel test a trouvé un bug ? Pourquoi est-il utile de tester calculate seule avant d'ajouter la fenêtre ?",
+  "Welcher Test hat einen Fehler gefunden? Warum ist es nützlich, calculate erst allein zu testen, bevor man das Fenster hinzufügt?",
+  "Wéi en Test huet e Feeler fonnt? Firwat ass et nëtzlech, calculate eleng ze testen, ier een d'Fënster derbäisetzt?"
+ ],
+ "slug": "y6-3-2-4-entry-boxes-and-a-calculator",
+ "std": {
+  "c": [
+   "E5-PRO-TR-08",
+   "E5-PRO-VD-06",
+   "E5-ALG-PS-01"
+  ],
+  "d": [
+   "AP5",
+   "AP6",
+   "AP7"
+  ],
+  "i": [
+   "1.5.c",
+   "1.1.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.3",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Entry boxes and a calculator",
+  "Cases de saisie et une calculatrice",
+  "Eingabefelder und ein Taschenrechner",
+  "Agabefelder an e Rechner"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "Finish calculate in the practice editor, then build calculator.py in IDLE and test it with normal numbers, decimals, 0, an empty box and a word. Write down one bug you found and how you fixed it. More challenge: add a \"squared\" button that only uses the first box, a Clear button that empties both boxes (first.delete(0, END)), or round long answers with round(answer, 2).",
+   "Termine calculate dans l'éditeur d'entraînement, puis construis calculator.py dans IDLE et teste-la avec des nombres normaux, des décimaux, 0, une case vide et un mot. Note un bug que tu as trouvé et comment tu l'as corrigé. Plus difficile : ajoute un bouton « au carré » qui n'utilise que la première case, un bouton Clear qui vide les deux cases (first.delete(0, END)), ou arrondis les longues réponses avec round(answer, 2).",
+   "Vervollständige calculate im Übungseditor, baue dann calculator.py in IDLE und teste es mit normalen Zahlen, Dezimalzahlen, 0, einem leeren Feld und einem Wort. Schreib einen gefundenen Fehler auf und wie du ihn behoben hast. Mehr Herausforderung: Füge einen Knopf „hoch 2“ hinzu, der nur das erste Feld benutzt, einen Clear-Knopf, der beide Felder leert (first.delete(0, END)), oder runde lange Ergebnisse mit round(answer, 2).",
+   "Maach calculate am Übungseditor fäerdeg, bau dann calculator.py an IDLE an test en mat normalen Zuelen, Dezimalzuelen, 0, engem eidele Feld an engem Wuert. Schreif e Feeler op, deen s du fonnt hues, a wéi s du e verbessert hues. Méi Erausfuerderung: Setz e Knäppchen „am Quadrat“ derbäi, dat just dat éischt Feld benotzt, e Clear-Knäppchen, dat béid Felder eidel mécht (first.delete(0, END)), oder ronn laang Äntwerten mat round(answer, 2)."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can read what the user types in an Entry box, turn it into a number, and use try and except so my calculator copes with mistakes.\n\nSC\nI can get text from an Entry box with get() and change it into a number with float().\nI can keep the calculation in its own function, separate from the window.\nI can use try and except, and an if, so bad input or dividing by zero does not crash the program.",
+  "kq": "What type of data does get() give us? What is an exception? Why test the calculate function before building the window? What makes a good set of tests?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nA simple test table (input, expected, actual, pass?)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then ask pupils to try to \"break\" a calculator on the board (divide by zero, type a word).\n10–20 min · Teach: Entry, get(), float(), separating the logic (calculate) from the interface, try/except ValueError, checking for zero with if.\n20–30 min · Pupils finish calculate in the practice editor until all goals tick, then the error quiz.\n30–52 min · Pupils build calculator.py in IDLE and test it with normal numbers, decimals, 0, an empty box and a word, recording one bug and its fix.\n52–60 min · Plenary: which test found a bug? Introduce the words normal, boundary and erroneous test data.",
+  "ud": "Support: give the finished calculate function and focus on building and testing the window.\nChallenge: a squared button, a Clear button with delete(0, END), rounding with round(), or a percentage button.",
+  "week": "4"
+ },
+ "u": "pygui",
+ "words": [
+  "exception",
+  "function",
+  "inputw",
+  "test"
+ ]
+}

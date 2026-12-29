@@ -1,0 +1,291 @@
+{
+ "act": [
+  {
+   "id": "7dta40RSOgM",
+   "title": [
+    "Creating and printing a name tag using Tinkercad",
+    "Créer et imprimer un porte-nom avec Tinkercad",
+    "Ein Namensschild mit Tinkercad erstellen und drucken",
+    "En Nummschëld mat Tinkercad maachen an drécken"
+   ],
+   "type": "video"
+  },
+  {
+   "steps": [
+    {
+     "e": "🟦",
+     "l": [
+      "Drag a box onto the workplane and make it flat",
+      "Pose une boîte sur le plan de travail et aplatis-la",
+      "Ziehe einen Quader auf die Arbeitsebene und mache ihn flach",
+      "Zéi e Quader op d'Aarbechtsebene a maach en flaach"
+     ]
+    },
+    {
+     "e": "🔤",
+     "l": [
+      "Add the Text shape and type your nickname",
+      "Ajoute la forme Texte et tape ton pseudo",
+      "Füge die Textform hinzu und tippe deinen Spitznamen",
+      "Setz d'Textform derbäi a tipp däi Spëtznumm"
+     ]
+    },
+    {
+     "e": "⬆️",
+     "l": [
+      "Raise the text so it sits on top of the box",
+      "Surélève le texte pour qu'il soit sur la boîte",
+      "Hebe den Text an, damit er auf dem Quader liegt",
+      "Hief den Text, fir datt e uewen um Quader läit"
+     ]
+    },
+    {
+     "e": "🧷",
+     "l": [
+      "Select both and click Group",
+      "Sélectionne les deux et clique sur Grouper",
+      "Wähle beide aus und klicke auf Gruppieren",
+      "Wiel béid aus a klick op Gruppéieren"
+     ]
+    }
+   ],
+   "title": [
+    "Make a name tag",
+    "Crée un badge",
+    "Ein Namensschild machen",
+    "En Nummschëld maachen"
+   ],
+   "type": "order"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "⬜",
+      "l": [
+       "White square handle",
+       "Poignée carrée blanche",
+       "Weißer Quadratgriff",
+       "Wäisse Quadratgrëff"
+      ]
+     },
+     [
+      "change the size",
+      "changer la taille",
+      "Größe ändern",
+      "Gréisst änneren"
+     ]
+    ],
+    [
+     {
+      "e": "🔺",
+      "l": [
+       "Black cone",
+       "Cône noir",
+       "Schwarzer Kegel",
+       "Schwaarze Kegel"
+      ]
+     },
+     [
+      "lift it up",
+      "soulever",
+      "anheben",
+      "ophiewen"
+     ]
+    ],
+    [
+     {
+      "e": "↻",
+      "l": [
+       "Curved arrow",
+       "Flèche courbe",
+       "Gebogener Pfeil",
+       "Gebuge Feil"
+      ]
+     },
+     [
+      "rotate it",
+      "tourner",
+      "drehen",
+      "dréinen"
+     ]
+    ],
+    [
+     {
+      "e": "🧷",
+      "l": [
+       "Group",
+       "Grouper",
+       "Gruppieren",
+       "Gruppéieren"
+      ]
+     },
+     [
+      "join shapes into one",
+      "réunir en une seule forme",
+      "Formen zu einer verbinden",
+      "Formen zu enger verbannen"
+     ]
+    ]
+   ],
+   "title": [
+    "Handles and tools",
+    "Poignées et outils",
+    "Griffe und Werkzeuge",
+    "Grëff an Tools"
+   ],
+   "type": "match"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can log in safely with my class nickname.",
+   "Je sais me connecter en sécurité avec mon pseudo.",
+   "Ich kann mich sicher mit meinem Spitznamen anmelden.",
+   "Ech kann mech sécher mat mengem Spëtznumm umellen."
+  ],
+  [
+   "I can drag, resize and raise shapes.",
+   "Je sais déplacer, redimensionner et surélever des formes.",
+   "Ich kann Formen ziehen, skalieren und anheben.",
+   "Ech kann Forme réckelen, änneren an ophiewen."
+  ],
+  [
+   "I can add text and group it with a base.",
+   "Je sais ajouter du texte et le grouper avec une base.",
+   "Ich kann Text hinzufügen und mit einer Grundplatte gruppieren.",
+   "Ech kann Text derbäisetzen an e mat enger Basis gruppéieren."
+  ]
+ ],
+ "goal": [
+  "To use the basic Tinkercad tools to design a name tag.",
+  "Utiliser les outils de base de Tinkercad pour créer un badge.",
+  "Mit den Grundwerkzeugen von Tinkercad ein Namensschild gestalten.",
+  "Mat de Basistools vun Tinkercad en Nummschëld gestalten."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Tinkercad is software. The mouse and keyboard are the hardware we use to move objects in it.",
+   "Tinkercad est un logiciel. La souris et le clavier sont le matériel avec lequel on déplace les objets.",
+   "Tinkercad ist Software. Maus und Tastatur sind die Hardware, mit der wir Objekte bewegen.",
+   "Tinkercad ass Software. D'Maus an d'Tastatur sinn d'Hardware, mat där mir Objete beweegen."
+  ],
+  [
+   "Every shape has handles: white squares change the size, the black cone lifts it up, and the curved arrows rotate it.",
+   "Chaque forme a des poignées : les carrés blancs changent la taille, le cône noir la soulève et les flèches courbes la tournent.",
+   "Jede Form hat Griffe: Weiße Quadrate ändern die Größe, der schwarze Kegel hebt sie an, die gebogenen Pfeile drehen sie.",
+   "All Form huet Grëff: wäiss Quadrater ännere d'Gréisst, de schwaarze Kegel hieft se, déi gebuge Feiler dréinen se."
+  ]
+ ],
+ "n": "3.2.1",
+ "next": {
+  "t": [
+   "Designing an explorer mobile",
+   "Concevoir un véhicule d'explorateur",
+   "Ein Entdeckerfahrzeug entwerfen",
+   "En Entdeckerauto entwerfen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-2-designing-an-explorer-mobile/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Making a game in Kodu",
+   "Évaluation de fin d'unité: Créer un jeu dans Kodu",
+   "Abschlusstest der Einheit: Ein Spiel in Kodu machen",
+   "Evaluatioun um Enn vun der Eenheet: E Spill am Kodu maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-making-a-game-in-kodu-end-of-unit-assessment/"
+ },
+ "share": [
+  "Why do we use class nicknames instead of our full real names when logging in?",
+  "Pourquoi utiliser des pseudos plutôt que nos vrais noms pour se connecter ?",
+  "Warum benutzen wir zum Anmelden Spitznamen statt unserer echten Namen?",
+  "Firwat benotze mir beim Umelle Spëtznimm amplaz vun eise richtegen Nimm?"
+ ],
+ "slug": "y3-3-2-1-making-a-name-tag",
+ "std": {
+  "c": [
+   "E2-SYS-HW-11",
+   "E2-SYS-SE-12"
+  ],
+  "d": [
+   "CA1",
+   "CA2",
+   "DL5"
+  ],
+  "i": [
+   "1.2.a",
+   "1.6.a",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Introduction to Tinkercad: a name tag",
+  "Introduction à Tinkercad : un badge",
+  "Einführung in Tinkercad: ein Namensschild",
+  "Aféierung an Tinkercad: en Nummschëld"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up while everyone logs in.",
+    "Échauffement de frappe pendant que tout le monde se connecte.",
+    "Tipp-Aufwärmen, während sich alle anmelden.",
+    "Tipp-Opwiermen, wärend jiddereen sech umellt."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Log in to Tinkercad with your class nickname (never your full name).",
+    "Connecte-toi à Tinkercad avec ton pseudo de classe (jamais ton nom complet).",
+    "Melde dich bei Tinkercad mit deinem Klassen-Spitznamen an (nie mit deinem vollen Namen).",
+    "Mell dech bei Tinkercad mat dengem Klassen-Spëtznumm un (ni mat dengem ganzen Numm)."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Watch your teacher's introduction video, then design your name tag.",
+   "Regarde la vidéo d'introduction de ton enseignant, puis crée ton badge.",
+   "Sieh dir das Einführungsvideo deiner Lehrkraft an und gestalte dann dein Namensschild.",
+   "Kuck de Video vun dengem Enseignant a gestalt dann däin Nummschëld."
+  ],
+  [
+   "Share a screenshot of your design with your teacher.",
+   "Partage une capture de ton modèle avec ton enseignant.",
+   "Teile einen Screenshot deines Designs mit deiner Lehrkraft.",
+   "Deel e Screenshot vun dengem Design mat dengem Enseignant."
+  ]
+ ],
+ "tn": {
+  "goal": "UKNC: Use technology purposefully to create, organise, store, and retrieve digital content.\n\nCSTA 1B-AP-12: Modify or incorporate portions of an existing program into one’s own work.\n\nISTE 1.1.d: Demonstrate the ability to choose and use current technologies effectively.",
+  "kq": "CSTA 1A-CS-02: Can you name the \"hardware\" we are using to move objects in this \"software\"? \nISTE 1.2.a: Why is it important to use our specific class \"nicknames\" rather than our full real names when logging in? \nUKNC: How do we \"group\" shapes together so they move as one single object? \nCritical Thinking: If you move a shape on the 'Z-axis' (up and down), how does that change its position on the workplane?",
+  "res": null,
+  "resT": "OneNote\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in the OneNote.",
+  "teach": "Name tag\n\nStarter:\nBegin the lesson with the typing app (ndovu.org.uk/type) so the children have a focused task whilst the rest login. Turn the login process into a \"Digital Citizen\" objective. Discuss why we keep nicknames/passwords secure.\n\nMain:\nIntroduce children to TinkerCAD – you can do this yourself or use the embedded video in the OneNote (you can show this to the class or they can watch individually).\nThe logins for the children are on the first page:\n\nThe children just need to enter their username which is their class followed by their register position – so the first child in 3K would be 3k1 and so forth.\n\nOnce on they need to go to classes\n\nThey can then click on the first task from the choices\n\nClick on\n\nAnd then 3D design\n\nAfter that they can use the video or teacher instructions to produce a simple name tag. Make a big focus on checking the parts the children add are all connected!\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+  "ud": "Children will be shown what to do at the start of the session – there is a video in OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+  "week": "Lesson 1"
+ },
+ "u": "tinkercad",
+ "words": [
+  "design3d",
+  "workplane",
+  "group",
+  "hardware"
+ ]
+}

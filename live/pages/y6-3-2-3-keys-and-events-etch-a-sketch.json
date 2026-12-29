@@ -1,0 +1,308 @@
+{
+ "act": [
+  {
+   "code": "from tkinter import *\n\nx = 200\ny = 150\nstep = 5\n\ndef move(dx, dy):\n    global x, y\n    canvas.create_line(x, y, x + dx, y + dy, fill=\"white\", width=2)\n    x = x + dx\n    y = y + dy\n\ndef up(event):\n    move(0, -step)\n\ndef down(event):\n    move(0, step)\n\ndef left(event):\n    move(-step, 0)\n\ndef right(event):\n    move(step, 0)\n\ndef clear(event):\n    canvas.delete(\"all\")\n\nwindow = Tk()\nwindow.title(\"Etch-a-Sketch\")\ncanvas = Canvas(window, width=400, height=300, bg=\"black\")\ncanvas.pack()\n\nwindow.bind(\"<Up>\", up)\nwindow.bind(\"<Down>\", down)\nwindow.bind(\"<Left>\", left)\nwindow.bind(\"<Right>\", right)\nwindow.bind(\"c\", clear)\n\nwindow.mainloop()\n",
+   "instr": [
+    "Type it as sketch.py, run it, click on the window and draw with the arrow keys. Press c to clear.",
+    "Tape-le sous sketch.py, lance-le, clique sur la fenêtre et dessine avec les flèches. Appuie sur c pour effacer.",
+    "Tippe es als sketch.py ab, starte es, klick auf das Fenster und zeichne mit den Pfeiltasten. Mit c löschst du alles.",
+    "Tipp et als sketch.py of, start et, klick op d'Fënster a zeechen mat de Feiltasten. Mat c läschs du alles."
+   ],
+   "title": [
+    "Etch-a-Sketch",
+    "Etch-a-Sketch",
+    "Etch-a-Sketch",
+    "Etch-a-Sketch"
+   ],
+   "type": "code"
+  },
+  {
+   "code": "x = 200\ny = 150\nmoves = [\"right\", \"right\", \"up\", \"up\", \"left\"]\n\nfor m in moves:\n    if m == \"right\":\n        x = x + 5\n    elif m == \"left\":\n        x = x - 5\n    elif m == \"up\":\n        y = y - 5\n    print(m, \"->\", x, y)\n",
+   "instr": [
+    "This runs the Etch-a-Sketch logic without a window: each move in the list changes x and y. Run it and read the positions. Then add an elif for \"down\" and put some \"down\" moves in the list.",
+    "Ceci exécute la logique de l'Etch-a-Sketch sans fenêtre : chaque déplacement de la liste change x et y. Lance-le et lis les positions. Puis ajoute un elif pour \"down\" et mets quelques \"down\" dans la liste.",
+    "Das führt die Etch-a-Sketch-Logik ohne Fenster aus: Jede Bewegung in der Liste ändert x und y. Starte es und lies die Positionen. Füge dann ein elif für \"down\" hinzu und setze ein paar \"down\" in die Liste.",
+    "Dat leeft d'Etch-a-Sketch-Logik ouni Fënster: all Beweegung an der Lëscht ännert x an y. Start et a lies d'Positiounen. Setz dann en elif fir \"down\" derbäi an e puer \"down\" an d'Lëscht."
+   ],
+   "tasks": [
+    {
+     "code": "elif\\s+m\\s*==\\s*[\"']down[\"']\\s*:\\s*\\n\\s+y\\s*=\\s*y\\s*\\+",
+     "l": [
+      "Going down makes y bigger",
+      "Descendre augmente y",
+      "Nach unten wird y größer",
+      "No ënne gëtt y méi grouss"
+     ]
+    },
+    {
+     "l": [
+      "Some down moves are in the list",
+      "Il y a des « down » dans la liste",
+      "Es gibt „down“ in der Liste",
+      "Et sinn „down“ an der Lëscht"
+     ],
+     "out": "down ->"
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Il fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Follow the pen",
+    "Suis le crayon",
+    "Folge dem Stift",
+    "Suivéier de Bläistëft"
+   ],
+   "type": "python"
+  },
+  {
+   "steps": [
+    {
+     "e": "🧩",
+     "l": [
+      "def right(event):",
+      "def right(event):",
+      "def right(event):",
+      "def right(event):"
+     ]
+    },
+    {
+     "e": "➡️",
+     "l": [
+      "    move(step, 0)",
+      "    move(step, 0)",
+      "    move(step, 0)",
+      "    move(step, 0)"
+     ]
+    },
+    {
+     "e": "🪟",
+     "l": [
+      "window = Tk()",
+      "window = Tk()",
+      "window = Tk()",
+      "window = Tk()"
+     ]
+    },
+    {
+     "e": "🖼️",
+     "l": [
+      "canvas = Canvas(window, width=400, height=300)",
+      "canvas = Canvas(window, width=400, height=300)",
+      "canvas = Canvas(window, width=400, height=300)",
+      "canvas = Canvas(window, width=400, height=300)"
+     ]
+    },
+    {
+     "e": "📦",
+     "l": [
+      "canvas.pack()",
+      "canvas.pack()",
+      "canvas.pack()",
+      "canvas.pack()"
+     ]
+    },
+    {
+     "e": "⌨️",
+     "l": [
+      "window.bind(\"<Right>\", right)",
+      "window.bind(\"<Right>\", right)",
+      "window.bind(\"<Right>\", right)",
+      "window.bind(\"<Right>\", right)"
+     ]
+    },
+    {
+     "e": "🔁",
+     "l": [
+      "window.mainloop()",
+      "window.mainloop()",
+      "window.mainloop()",
+      "window.mainloop()"
+     ]
+    }
+   ],
+   "title": [
+    "Parsons puzzle: make the right arrow draw",
+    "Puzzle de Parsons : fais dessiner la flèche droite",
+    "Parsons-Puzzle: Lass den Pfeil nach rechts zeichnen",
+    "Parsons-Puzzle: Loss de Feil no riets zeechnen"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can bind a key to a function with window.bind().",
+   "Je sais lier une touche à une fonction avec window.bind().",
+   "Ich kann mit window.bind() eine Taste an eine Funktion binden.",
+   "Ech kann mat window.bind() eng Tast un eng Funktioun bannen."
+  ],
+  [
+   "I can use global variables to keep track of the pen's x and y.",
+   "Je sais utiliser des variables globales pour suivre les x et y du crayon.",
+   "Ich kann globale Variablen benutzen, um x und y des Stifts zu verfolgen.",
+   "Ech kann global Variabele benotzen, fir den x an den y vum Bläistëft ze verfollegen."
+  ],
+  [
+   "I can avoid repeating code by writing one move function with parameters.",
+   "Je sais éviter de répéter du code en écrivant une seule fonction move avec des paramètres.",
+   "Ich kann Wiederholungen vermeiden, indem ich eine move-Funktion mit Parametern schreibe.",
+   "Ech kann Widderhuelunge vermeiden, andeems ech eng eenzeg move-Funktioun mat Parameteren schreiwen."
+  ]
+ ],
+ "goal": [
+  "To make a program react to key presses by binding keys to functions, and to use variables to remember where the pen is.",
+  "Faire réagir un programme aux touches en liant des touches à des fonctions, et utiliser des variables pour retenir où se trouve le crayon.",
+  "Ein Programm auf Tastendrücke reagieren lassen, indem ich Tasten an Funktionen binde, und mit Variablen speichern, wo der Stift ist.",
+  "E Programm op Tastendréck reagéiere loossen, andeems ech Tasten u Funktioune bannen, a mat Variabelen ophalen, wou de Bläistëft ass."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "An Etch-a-Sketch is a drawing toy: you turn two knobs to draw lines. We will build one where the arrow keys draw. window.bind(\"<Up>\", up) means: when the Up arrow is pressed, call the function up. Other keys look like \"<Down>\", \"<Left>\", \"<Right>\", \"<space>\" or just \"c\".",
+   "Un Etch-a-Sketch est un jouet de dessin : on tourne deux boutons pour tracer des lignes. Nous allons en construire un où les flèches du clavier dessinent. window.bind(\"<Up>\", up) signifie : quand on appuie sur la flèche du haut, appelle la fonction up. D'autres touches s'écrivent \"<Down>\", \"<Left>\", \"<Right>\", \"<space>\" ou simplement \"c\".",
+   "Ein Etch-a-Sketch ist ein Zeichenspielzeug: Man dreht zwei Knöpfe und zeichnet Linien. Wir bauen eines, bei dem die Pfeiltasten zeichnen. window.bind(\"<Up>\", up) bedeutet: Wenn der Pfeil nach oben gedrückt wird, rufe die Funktion up auf. Andere Tasten heißen \"<Down>\", \"<Left>\", \"<Right>\", \"<space>\" oder einfach \"c\".",
+   "En Etch-a-Sketch ass e Spillsaach fir ze zeechnen: een dréint zwee Knäpp an zeechent Linnen. Mir baue ee, bei deem d'Feiltaste zeechnen. window.bind(\"<Up>\", up) heescht: wann de Feil no uewen gedréckt gëtt, ruff d'Funktioun up op. Aner Taste ginn esou geschriwwen: \"<Down>\", \"<Left>\", \"<Right>\", \"<space>\" oder einfach \"c\"."
+  ],
+  [
+   "A function that tkinter calls for a key press is given information about the event, so it needs one parameter: def up(event):. We do not use event here, but it must be there.",
+   "Une fonction que tkinter appelle pour une touche reçoit des informations sur l'événement : elle a donc besoin d'un paramètre : def up(event):. Nous n'utilisons pas event ici, mais il doit être là.",
+   "Eine Funktion, die tkinter bei einem Tastendruck aufruft, bekommt Informationen über das Ereignis, also braucht sie einen Parameter: def up(event):. Wir benutzen event hier nicht, aber es muss da sein.",
+   "Eng Funktioun, déi tkinter bei engem Tastendrock opruff, kritt Informatiounen iwwer den Evenement, also brauch se e Parameter: def up(event):. Mir benotzen event hei net, mee et muss do sinn."
+  ],
+  [
+   "The pen's position is kept in two variables, x and y. Each move draws a short line from the old point to the new one, then updates x and y. Because the functions change variables made outside them, they need global x, y. One move(dx, dy) function does the drawing, so up, down, left and right are just one line each.",
+   "La position du crayon est gardée dans deux variables, x et y. Chaque déplacement trace une petite ligne de l'ancien point au nouveau, puis met x et y à jour. Comme les fonctions modifient des variables créées en dehors d'elles, elles ont besoin de global x, y. Une seule fonction move(dx, dy) dessine, donc up, down, left et right ne font qu'une ligne chacune.",
+   "Die Position des Stifts steht in zwei Variablen, x und y. Jede Bewegung zeichnet eine kurze Linie vom alten zum neuen Punkt und aktualisiert dann x und y. Weil die Funktionen Variablen ändern, die außerhalb erstellt wurden, brauchen sie global x, y. Eine einzige Funktion move(dx, dy) zeichnet, also sind up, down, left und right nur je eine Zeile.",
+   "D'Positioun vum Bläistëft ass an zwou Variabelen, x an y. All Beweegung zeechent eng kuerz Linn vum ale Punkt bis bei den neien, an aktualiséiert dann x an y. Well d'Funktiounen Variabelen änneren, déi dobaussen gemaach goufen, brauche se global x, y. Eng eenzeg Funktioun move(dx, dy) zeechent, also sinn up, down, left a right just eng Zeil all eenzel."
+  ],
+  [
+   "tkinter windows open on the computer, not on this web page, so build these programs in IDLE. The practice editors on this page run the logic (no windows).",
+   "Les fenêtres tkinter s'ouvrent sur l'ordinateur, pas sur cette page web : construis donc ces programmes dans IDLE. Les éditeurs d'entraînement de cette page exécutent la logique (sans fenêtres).",
+   "tkinter-Fenster öffnen sich am Computer, nicht auf dieser Webseite. Baue diese Programme also in IDLE. Die Übungseditoren auf dieser Seite führen die Logik aus (ohne Fenster).",
+   "tkinter-Fënstere ginn um Computer op, net op dëser Websäit, bau dës Programmer also an IDLE. D'Übungseditoren op dëser Säit lafen d'Logik (ouni Fënsteren)."
+  ]
+ ],
+ "n": "3.2.3",
+ "next": {
+  "t": [
+   "Entry boxes and a calculator",
+   "Cases de saisie et une calculatrice",
+   "Eingabefelder und ein Taschenrechner",
+   "Agabefelder an e Rechner"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-4-entry-boxes-and-a-calculator/"
+ },
+ "prev": {
+  "t": [
+   "Drawing on a canvas",
+   "Dessiner sur un canevas",
+   "Zeichnen auf einer Zeichenfläche",
+   "Zeechnen op enger Zeechefläch"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-2-drawing-on-a-canvas/"
+ },
+ "share": [
+  "Why is one move(dx, dy) function better than writing the drawing code four times?",
+  "Pourquoi une seule fonction move(dx, dy) vaut-elle mieux qu'écrire le code de dessin quatre fois ?",
+  "Warum ist eine Funktion move(dx, dy) besser, als den Zeichencode viermal zu schreiben?",
+  "Firwat ass eng Funktioun move(dx, dy) besser, wéi de Code fir ze zeechne véiermol ze schreiwen?"
+ ],
+ "slug": "y6-3-2-3-keys-and-events-etch-a-sketch",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E5-PRO-VD-06",
+   "E5-PRO-PD-04"
+  ],
+  "d": [
+   "AP3",
+   "AP6"
+  ],
+  "i": [
+   "1.5.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Keys and events: Etch-a-Sketch",
+  "Touches et événements : Etch-a-Sketch",
+  "Tasten und Ereignisse: Etch-a-Sketch",
+  "Tasten an Evenementer: Etch-a-Sketch"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "Build sketch.py and test every key. Then add colour keys: a variable colour = \"white\", functions that change it (for example r for red, g for green) and fill=colour in move. More challenge: stop the pen leaving the canvas (only draw if the new x is between 0 and 400 and the new y between 0 and 300), or make the space bar lift and lower the pen.",
+   "Construis sketch.py et teste chaque touche. Puis ajoute des touches de couleur : une variable colour = \"white\", des fonctions qui la changent (par exemple r pour rouge, g pour vert) et fill=colour dans move. Plus difficile : empêche le crayon de sortir du canevas (dessine seulement si le nouveau x est entre 0 et 400 et le nouveau y entre 0 et 300), ou fais lever et baisser le crayon avec la barre d'espace.",
+   "Baue sketch.py und teste jede Taste. Füge dann Farbtasten hinzu: eine Variable colour = \"white\", Funktionen, die sie ändern (zum Beispiel r für Rot, g für Grün), und fill=colour in move. Mehr Herausforderung: Lass den Stift die Fläche nicht verlassen (zeichne nur, wenn das neue x zwischen 0 und 400 und das neue y zwischen 0 und 300 liegt), oder lass die Leertaste den Stift heben und senken.",
+   "Bau sketch.py an test all Tast. Setz dann Faarftasten derbäi: eng Variabel colour = \"white\", Funktiounen, déi se änneren (zum Beispill r fir rout, g fir gréng), an fill=colour am move. Méi Erausfuerderung: Looss de Bläistëft d'Fläch net verloossen (zeechen nëmmen, wann den neien x tëscht 0 an 400 an den neien y tëscht 0 an 300 ass), oder looss d'Spacetast de Bläistëft ophiewen an erofsetzen."
+  ],
+  [
+   "Build a little, test a little: type a few lines, press F5, and only carry on when it works.",
+   "Construis un peu, teste un peu : tape quelques lignes, appuie sur F5 et continue seulement quand ça marche.",
+   "Ein bisschen bauen, ein bisschen testen: Tippe ein paar Zeilen, drücke F5 und mach erst weiter, wenn es funktioniert.",
+   "E bësse bauen, e bësse testen: Tipp e puer Zeilen, dréck op F5 a maach eréischt weider, wann et funktionéiert."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can make a program react to key presses by binding keys to functions, and use variables to remember where the pen is.\n\nSC\nI can bind a key to a function with window.bind().\nI can use global variables to keep track of the pen's x and y.\nI can avoid repeating code by writing one move function with parameters.",
+  "kq": "What does bind do? Why does a key function need an event parameter? Why write one move(dx, dy) function instead of four drawing functions?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nOptional: an Etch-a-Sketch toy or picture (the project idea comes from the school's Yr 6 Term 3 Python OneNote)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; if you have one, show a real Etch-a-Sketch toy (or a picture) and ask how it works.\n10–20 min · Teach: window.bind(\"<Up>\", up), def up(event):, global x, y, and one move(dx, dy) function (decomposition and avoiding repetition).\n20–30 min · \"Follow the pen\" practice editor (add the down move) and the Parsons puzzle.\n30–52 min · Pupils build sketch.py, then add colour keys.\n52–60 min · Plenary: show a few drawings; ask how the program remembers where the pen is.",
+  "ud": "Support: build the program in stages: up and right first, test, then add down and left.\nChallenge: stop the pen leaving the canvas, a space bar to lift and lower the pen, or keys to change the step size.",
+  "week": "3"
+ },
+ "u": "pygui",
+ "words": [
+  "event",
+  "coordinates",
+  "variable",
+  "function"
+ ]
+}

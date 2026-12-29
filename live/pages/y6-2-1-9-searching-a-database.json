@@ -1,0 +1,759 @@
+{
+ "act": [
+  {
+   "fields": [
+    {
+     "k": "v",
+     "l": [
+      "Village",
+      "Village",
+      "Dorf",
+      "Duerf"
+     ]
+    },
+    {
+     "k": "s",
+     "l": [
+      "Shire",
+      "Comté",
+      "Grafschaft",
+      "Grofschaft"
+     ]
+    },
+    {
+     "k": "h",
+     "l": [
+      "Households",
+      "Foyers",
+      "Haushalte",
+      "Stéit"
+     ],
+     "num": 1
+    },
+    {
+     "k": "p",
+     "l": [
+      "Ploughs",
+      "Charrues",
+      "Pflüge",
+      "Plou"
+     ],
+     "num": 1
+    },
+    {
+     "k": "m",
+     "l": [
+      "Mill",
+      "Moulin",
+      "Mühle",
+      "Millen"
+     ]
+    },
+    {
+     "k": "val",
+     "l": [
+      "Value (shillings)",
+      "Valeur (shillings)",
+      "Wert (Schilling)",
+      "Wäert (Schilling)"
+     ],
+     "num": 1
+    },
+    {
+     "k": "o",
+     "l": [
+      "Lord",
+      "Seigneur",
+      "Herr",
+      "Här"
+     ]
+    }
+   ],
+   "instr": [
+    "Practice data in the style of the Domesday Book (the villages and numbers are simplified or made up).",
+    "Données d'entraînement dans le style du Domesday Book (villages et chiffres simplifiés ou inventés).",
+    "Übungsdaten im Stil des Domesday Book (Dörfer und Zahlen vereinfacht oder erfunden).",
+    "Übungsdonnéeën am Stil vum Domesday Book (Dierfer an Zuele vereinfacht oder erfonnt)."
+   ],
+   "rows": [
+    {
+     "h": 24,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 6,
+     "s": "Essex",
+     "v": "Ashby",
+     "val": 60
+    },
+    {
+     "h": 15,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 4,
+     "s": "Kent",
+     "v": "Brockley",
+     "val": 40
+    },
+    {
+     "h": 32,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 9,
+     "s": "Essex",
+     "v": "Cranford",
+     "val": 100
+    },
+    {
+     "h": 9,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 2,
+     "s": "Essex",
+     "v": "Dunmow",
+     "val": 20
+    },
+    {
+     "h": 41,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 11,
+     "s": "Kent",
+     "v": "Elmstead",
+     "val": 120
+    },
+    {
+     "h": 12,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 3,
+     "s": "Surrey",
+     "v": "Farley",
+     "val": 30
+    },
+    {
+     "h": 27,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 7,
+     "s": "Kent",
+     "v": "Greenhill",
+     "val": 70
+    },
+    {
+     "h": 50,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 14,
+     "s": "Essex",
+     "v": "Hatfield",
+     "val": 160
+    },
+    {
+     "h": 8,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 2,
+     "s": "Surrey",
+     "v": "Ivybridge",
+     "val": 15
+    },
+    {
+     "h": 36,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 10,
+     "s": "Kent",
+     "v": "Kingsford",
+     "val": 90
+    },
+    {
+     "h": 19,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 5,
+     "s": "Surrey",
+     "v": "Langley",
+     "val": 50
+    },
+    {
+     "h": 6,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 1,
+     "s": "Essex",
+     "v": "Marsh End",
+     "val": 10
+    },
+    {
+     "h": 22,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 6,
+     "s": "Surrey",
+     "v": "Northwood",
+     "val": 55
+    },
+    {
+     "h": 30,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 8,
+     "s": "Kent",
+     "v": "Oakley",
+     "val": 80
+    },
+    {
+     "h": 17,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 4,
+     "s": "Essex",
+     "v": "Pebmarsh",
+     "val": 45
+    },
+    {
+     "h": 11,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 3,
+     "s": "Surrey",
+     "v": "Quenby",
+     "val": 25
+    },
+    {
+     "h": 44,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 12,
+     "s": "Kent",
+     "v": "Redbourne",
+     "val": 130
+    },
+    {
+     "h": 26,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 7,
+     "s": "Essex",
+     "v": "Stanway",
+     "val": 65
+    },
+    {
+     "h": 14,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 4,
+     "s": "Surrey",
+     "v": "Thornton",
+     "val": 35
+    },
+    {
+     "h": 10,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 2,
+     "s": "Kent",
+     "v": "Upwick",
+     "val": 20
+    }
+   ],
+   "tasks": [
+    {
+     "a": 10,
+     "hint": [
+      "Search Mill = Yes (in your language) and read how many records are shown.",
+      "Cherche Moulin = Oui et lis le nombre de fiches affichées.",
+      "Suche Mühle = Ja und lies ab, wie viele Datensätze angezeigt werden.",
+      "Sich Millen = Jo a lies of, wéi vill Datesätz gewise ginn."
+     ],
+     "q": [
+      "How many villages have a mill?",
+      "Combien de villages ont un moulin ?",
+      "Wie viele Dörfer haben eine Mühle?",
+      "Wéi vill Dierfer hunn eng Millen?"
+     ]
+    },
+    {
+     "a": 7,
+     "q": [
+      "How many villages are in Kent?",
+      "Combien de villages sont dans le Kent ?",
+      "Wie viele Dörfer liegen in Kent?",
+      "Wéi vill Dierfer leien a Kent?"
+     ]
+    },
+    {
+     "a": 5,
+     "hint": [
+      "Use Households > 30 (not ≥).",
+      "Utilise Foyers > 30 (pas ≥).",
+      "Benutze Haushalte > 30 (nicht ≥).",
+      "Benotz Stéit > 30 (net ≥)."
+     ],
+     "q": [
+      "How many villages have more than 30 households?",
+      "Combien de villages ont plus de 30 foyers ?",
+      "Wie viele Dörfer haben mehr als 30 Haushalte?",
+      "Wéi vill Dierfer hu méi wéi 30 Stéit?"
+     ]
+    },
+    {
+     "a": 3,
+     "hint": [
+      "Add a second condition: Shire = Essex AND Lord = King.",
+      "Ajoute une deuxième condition : Comté = Essex ET Seigneur = Roi.",
+      "Füge eine zweite Bedingung hinzu: Grafschaft = Essex UND Herr = König.",
+      "Setz eng zweet Konditioun derbäi: Grofschaft = Essex AN Här = Kinnek."
+     ],
+     "q": [
+      "How many villages in Essex belong to the King?",
+      "Combien de villages de l'Essex appartiennent au Roi ?",
+      "Wie viele Dörfer in Essex gehören dem König?",
+      "Wéi vill Dierfer an Essex gehéieren dem Kinnek?"
+     ]
+    },
+    {
+     "a": "Langley",
+     "hint": [
+      "Search with AND, then sort by Households.",
+      "Cherche avec ET, puis trie par Foyers.",
+      "Suche mit UND und sortiere dann nach Haushalten.",
+      "Sich mat AN a sortéier dann no Stéit."
+     ],
+     "q": [
+      "Which village in Surrey with a mill has the most households?",
+      "Quel village du Surrey avec un moulin a le plus de foyers ?",
+      "Welches Dorf in Surrey mit Mühle hat die meisten Haushalte?",
+      "Wéi en Duerf a Surrey mat enger Millen huet déi meeschte Stéit?"
+     ]
+    },
+    {
+     "a": 10,
+     "hint": [
+      "Change AND to OR. Do you get more or fewer records?",
+      "Change ET en OU. As-tu plus ou moins de fiches ?",
+      "Ändere UND in ODER. Bekommst du mehr oder weniger Datensätze?",
+      "Änner AN an ODER. Kriss du méi oder manner Datesätz?"
+     ],
+     "q": [
+      "How many villages belong to the Church OR are worth less than 25 shillings?",
+      "Combien de villages appartiennent à l'Église OU valent moins de 25 shillings ?",
+      "Wie viele Dörfer gehören der Kirche ODER sind weniger als 25 Schilling wert?",
+      "Wéi vill Dierfer gehéieren der Kierch ODER si manner wéi 25 Schilling wäert?"
+     ]
+    }
+   ],
+   "title": [
+    "Search the Domesday database",
+    "Cherche dans la base du Domesday",
+    "Durchsuche die Domesday-Datenbank",
+    "Sich an der Domesday-Datebank"
+   ],
+   "type": "db"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "False: Thornton has a mill and is worth 35",
+       "Faux : Thornton a un moulin et vaut 35",
+       "Falsch: Thornton hat eine Mühle und ist 35 wert",
+       "Falsch: Thornton huet eng Millen an ass 35 wäert"
+      ],
+      [
+       "True: no village matches",
+       "Vrai : aucun village ne correspond",
+       "Wahr: kein Dorf passt",
+       "Wouer: keen Duerf passt"
+      ]
+     ],
+     "pic": "🗣️",
+     "q": [
+      "A friend says: \"Every village with a mill is worth more than 40 shillings.\" Search Mill = Yes AND Value < 41. What do you find?",
+      "Un ami dit : « Tous les villages avec un moulin valent plus de 40 shillings. » Cherche Moulin = Oui ET Valeur < 41. Que trouves-tu ?",
+      "Ein Freund sagt: „Jedes Dorf mit Mühle ist mehr als 40 Schilling wert.“ Suche Mühle = Ja UND Wert < 41. Was findest du?",
+      "E Frënd seet: „All Duerf mat enger Millen ass méi wéi 40 Schilling wäert.“ Sich Millen = Jo AN Wäert < 41. Wat fënns du?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Shire = Kent OR Mill = Yes",
+       "Comté = Kent OU Moulin = Oui",
+       "Grafschaft = Kent ODER Mühle = Ja",
+       "Grofschaft = Kent ODER Millen = Jo"
+      ],
+      [
+       "Shire = Kent AND Mill = Yes",
+       "Comté = Kent ET Moulin = Oui",
+       "Grafschaft = Kent UND Mühle = Ja",
+       "Grofschaft = Kent AN Millen = Jo"
+      ]
+     ],
+     "pic": "🔀",
+     "q": [
+      "Which search finds MORE records?",
+      "Quelle recherche trouve PLUS de fiches ?",
+      "Welche Suche findet MEHR Datensätze?",
+      "Wéi eng Sich fënnt MÉI Datesätz?"
+     ]
+    }
+   ],
+   "title": [
+    "True or false? Check with the database",
+    "Vrai ou faux ? Vérifie avec la base",
+    "Wahr oder falsch? Prüfe mit der Datenbank",
+    "Wouer oder falsch? Préif mat der Datebank"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can search for records with =, > and <.",
+   "Je sais chercher des fiches avec =, > et <.",
+   "Ich kann Datensätze mit =, > und < suchen.",
+   "Ech kann Datesätz mat =, > an < sichen."
+  ],
+  [
+   "I can combine two conditions with AND or OR.",
+   "Je sais combiner deux conditions avec ET ou OU.",
+   "Ich kann zwei Bedingungen mit UND oder ODER verbinden.",
+   "Ech kann zwou Konditioune mat AN oder ODER verbannen."
+  ],
+  [
+   "I can use a search to check whether a claim is true.",
+   "Je sais utiliser une recherche pour vérifier si une affirmation est vraie.",
+   "Ich kann mit einer Suche prüfen, ob eine Behauptung stimmt.",
+   "Ech kann mat enger Sich préiwen, ob eng Behaaptung stëmmt."
+  ]
+ ],
+ "goal": [
+  "To search a database with one or two conditions and use the results to check claims.",
+  "Chercher dans une base de données avec une ou deux conditions et utiliser les résultats pour vérifier des affirmations.",
+  "Eine Datenbank mit einer oder zwei Bedingungen durchsuchen und mit den Ergebnissen Behauptungen prüfen.",
+  "An enger Datebank mat enger oder zwou Konditiounen sichen an d'Resultater benotzen, fir Behaaptungen ze préiwen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A search (or query) asks the database for only the records that match a condition, like Households > 30. The computer checks every record for you, in a fraction of a second.",
+   "Une recherche (ou requête) demande seulement les fiches qui respectent une condition, comme Foyers > 30. L'ordinateur vérifie chaque fiche pour toi, en une fraction de seconde.",
+   "Eine Suche (Abfrage) holt nur die Datensätze, die eine Bedingung erfüllen, z. B. Haushalte > 30. Der Computer prüft jeden Datensatz für dich, in Sekundenbruchteilen.",
+   "Eng Sich (Ufro) freet just no den Datesätz, déi eng Konditioun erfëllen, wéi Stéit > 30. De Computer préift all Datesaz fir dech, an enger Sekonnefraktioun."
+  ],
+  [
+   "AND finds records that match both conditions, so you get fewer results. OR finds records that match either condition, so you get more. It is the same and and or you use in Python!",
+   "ET trouve les fiches qui respectent les deux conditions : il y a moins de résultats. OU trouve celles qui respectent l'une ou l'autre : il y en a plus. Ce sont les mêmes and et or qu'en Python !",
+   "UND findet Datensätze, die beide Bedingungen erfüllen, also weniger Ergebnisse. ODER findet Datensätze, die eine der Bedingungen erfüllen, also mehr. Das sind dieselben and und or wie in Python!",
+   "AN fënnt Datesätz, déi béid Konditiounen erfëllen, also manner Resultater. ODER fënnt Datesätz, déi eng vun de Konditiounen erfëllen, also méi. Dat sinn déi selwecht and an or wéi am Python!"
+  ]
+ ],
+ "n": "2.1.9",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Data and spreadsheets: the Domesday Book",
+   "Évaluation de fin d'unité: Données et tableurs : le Domesday Book",
+   "Abschlusstest der Einheit: Daten und Tabellen: das Domesday Book",
+   "Evaluatioun um Enn vun der Eenheet: Donnéeën an Tabellen: den Domesday Book"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-data-and-spreadsheets-the-domesday-book-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "From spreadsheet to database: records and fields",
+   "Du tableur à la base de données : fiches et champs",
+   "Von der Tabelle zur Datenbank: Datensätze und Felder",
+   "Vun der Tabell bei d'Datebank: Datesätz a Felder"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-8-a-flat-file-database/"
+ },
+ "share": [
+  "When would AND be the right choice, and when OR? Use a real example.",
+  "Quand ET est-il le bon choix, et quand OU ? Donne un vrai exemple.",
+  "Wann ist UND richtig, und wann ODER? Nenne ein echtes Beispiel.",
+  "Wéini ass AN richteg, a wéini ODER? Gëff e richtegt Beispill."
+ ],
+ "slug": "y6-2-1-9-searching-a-database",
+ "std": {
+  "c": [
+   "E5-DAT-DI-10",
+   "E4-DAT-DC-09",
+   "E5-ALG-PS-01"
+  ],
+  "d": [
+   "DA1",
+   "DA5"
+  ],
+  "i": [
+   "1.5.b",
+   "1.3.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Searching a database with AND and OR",
+  "Chercher dans une base de données avec ET et OU",
+  "Eine Datenbank mit UND und ODER durchsuchen",
+  "An enger Datebank mat AN an ODER sichen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "In Excel, turn on Filter (Data > Filter) for the Domesday table. Use the filter arrows to answer two of the questions above. Then use Number Filters > Greater Than for households.",
+   "Dans Excel, active le filtre (Données > Filtrer) pour le tableau du Domesday. Utilise les flèches de filtre pour répondre à deux questions ci-dessus. Puis utilise Filtres numériques > Supérieur à pour les foyers.",
+   "Schalte in Excel den Filter ein (Daten > Filtern) für die Domesday-Tabelle. Beantworte mit den Filterpfeilen zwei der Fragen oben. Benutze dann Zahlenfilter > Größer als für die Haushalte.",
+   "Schalt am Excel de Filter an (Donnéeën > Filteren) fir d'Domesday-Tabell. Beäntwer mat de Filterfeiler zwou vun de Froen uewendriwwer. Benotz dann Zuelefilter > Méi grouss wéi fir d'Stéit."
+  ],
+  [
+   "Write a claim about the villages (true or false) for a partner to check with a search.",
+   "Écris une affirmation sur les villages (vraie ou fausse) qu'un partenaire vérifiera avec une recherche.",
+   "Schreibe eine Behauptung über die Dörfer (wahr oder falsch), die ein Partner mit einer Suche prüft.",
+   "Schreif eng Behaaptung iwwer d'Dierfer (wouer oder falsch), déi e Partner mat enger Sich préift."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nSearching a database: conditions with =, > and <, combining with AND and OR, checking claims with data (draft DA1, DA5; links to and/or in Python).",
+  "kq": "How does a search choose records? Does AND give more or fewer results than OR? How can a search show that a claim is false?",
+  "res": null,
+  "resT": "Lesson page (database tool)\nExcel (the Domesday workbook from this unit)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; human database: pupils stand if they have a pet AND a sibling, then a pet OR a sibling. Which group was bigger?\n10–20 min · Teach: queries with =, >, <; AND narrows the search, OR widens it; same idea as and/or in Python.\n20–40 min · Search the Domesday database on the lesson page (six questions), then the True or false? quiz.\n40–55 min · In Excel: Data > Filter, filter arrows and Number Filters > Greater Than; pupils write a claim for a partner to check with a search.\n55–60 min · Plenary: when is AND the right choice, and when OR?",
+  "ud": "Support: start with one-condition questions; use the hints on the page.\nChallenge: write a search that finds exactly one village, and explain why it needs two conditions.",
+  "week": "+ (added December 2026)"
+ },
+ "u": "sheets",
+ "words": [
+  "query",
+  "database",
+  "record",
+  "field"
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "act": [
+  {
+   "id": "w7QGZXUwA08",
+   "title": [
+    "Creating a favicon with GIMP (extension)",
+    "Créer un favicon avec GIMP (approfondissement)",
+    "Ein Favicon mit GIMP erstellen (Erweiterung)",
+    "E Favicon mat GIMP maachen (Erweiderung)"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "href=\"pages/longships.html\"",
+       "href=\"pages/longships.html\"",
+       "href=\"pages/longships.html\"",
+       "href=\"pages/longships.html\""
+      ],
+      [
+       "href=\"../longships.html\"",
+       "href=\"../longships.html\"",
+       "href=\"../longships.html\"",
+       "href=\"../longships.html\""
+      ],
+      [
+       "href=\"longships\"",
+       "href=\"longships\"",
+       "href=\"longships\"",
+       "href=\"longships\""
+      ]
+     ],
+     "pic": "🏠",
+     "q": [
+      "From index.html, link to longships.html inside the pages folder.",
+      "Depuis index.html, lien vers longships.html dans le dossier pages.",
+      "Von index.html zu longships.html im Ordner pages.",
+      "Vun index.html op longships.html am Dossier pages."
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "href=\"../index.html\"",
+       "href=\"../index.html\"",
+       "href=\"../index.html\"",
+       "href=\"../index.html\""
+      ],
+      [
+       "href=\"index.html\"",
+       "href=\"index.html\"",
+       "href=\"index.html\"",
+       "href=\"index.html\""
+      ]
+     ],
+     "pic": "⬆️",
+     "q": [
+      "From pages/longships.html, link back to the home page.",
+      "Depuis pages/longships.html, lien vers la page d'accueil.",
+      "Von pages/longships.html zurück zur Startseite.",
+      "Vun pages/longships.html zréck op d'Startsäit."
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "href=\"../css/style.css\"",
+       "href=\"../css/style.css\"",
+       "href=\"../css/style.css\"",
+       "href=\"../css/style.css\""
+      ],
+      [
+       "href=\"css/style.css\"",
+       "href=\"css/style.css\"",
+       "href=\"css/style.css\"",
+       "href=\"css/style.css\""
+      ]
+     ],
+     "pic": "🎨",
+     "q": [
+      "From pages/longships.html, link the style sheet in the css folder.",
+      "Depuis pages/longships.html, relie la feuille de style du dossier css.",
+      "Von pages/longships.html das Stylesheet im Ordner css verknüpfen.",
+      "Vun pages/longships.html de Stylesheet am Dossier css verlinken."
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "viking-gods.html",
+       "viking-gods.html",
+       "viking-gods.html",
+       "viking-gods.html"
+      ],
+      [
+       "Viking Gods!!.html",
+       "Viking Gods!!.html",
+       "Viking Gods!!.html",
+       "Viking Gods!!.html"
+      ],
+      [
+       "page2.HTML.txt",
+       "page2.HTML.txt",
+       "page2.HTML.txt",
+       "page2.HTML.txt"
+      ]
+     ],
+     "pic": "📁",
+     "q": [
+      "Which is the best file name for a page about Viking gods?",
+      "Quel est le meilleur nom de fichier pour une page sur les dieux vikings ?",
+      "Welcher Dateiname ist am besten für eine Seite über Wikingergötter?",
+      "Wéi e Fichiernumm ass am beschte fir eng Säit iwwer Wikingergötter?"
+     ]
+    }
+   ],
+   "title": [
+    "Which link?",
+    "Quel lien ?",
+    "Welcher Link?",
+    "Wéi e Link?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>Longships</title>\n  <link rel=\"stylesheet\" href=\"css/style.css\">\n</head>\n<body>\n  <nav><ul>\n    <li><a href=\"index.html\">Home</a></li>\n    <li><a href=\"pages/longships.html\">Longships</a></li>\n    <li><a href=\"pages/gods.html\">Gods</a></li>\n  </ul></nav>\n  <main>\n    <h1>Longships</h1>\n    <img src=\"images/longship.jpg\" alt=\"A Viking longship with a striped sail\">\n  </main>\n</body>\n</html>",
+   "instr": [
+    "This page will be saved as pages/longships.html. Fix the links so they work from inside the pages folder.",
+    "Cette page sera enregistrée en pages/longships.html. Corrige les liens pour qu'ils marchent depuis le dossier pages.",
+    "Diese Seite wird als pages/longships.html gespeichert. Repariere die Links, damit sie aus dem Ordner pages funktionieren.",
+    "Dës Säit gëtt als pages/longships.html gespäichert. Reparéier d'Linken, fir datt se aus dem Dossier pages funktionéieren."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "Style sheet: ../css/style.css",
+      "Feuille de style : ../css/style.css",
+      "Stylesheet: ../css/style.css",
+      "Stylesheet: ../css/style.css"
+     ],
+     "text": "href=\"\\.\\./css/style\\.css\""
+    },
+    {
+     "l": [
+      "Home: ../index.html",
+      "Accueil : ../index.html",
+      "Start: ../index.html",
+      "Start: ../index.html"
+     ],
+     "text": "href=\"\\.\\./index\\.html\""
+    },
+    {
+     "l": [
+      "Pages in the same folder: just longships.html and gods.html",
+      "Pages du même dossier : juste longships.html et gods.html",
+      "Seiten im selben Ordner: nur longships.html und gods.html",
+      "Säiten am selwechten Dossier: just longships.html a gods.html"
+     ],
+     "text": "href=\"longships\\.html\"[\\s\\S]*href=\"gods\\.html\""
+    },
+    {
+     "l": [
+      "Image: ../images/longship.jpg",
+      "Image : ../images/longship.jpg",
+      "Bild: ../images/longship.jpg",
+      "Bild: ../images/longship.jpg"
+     ],
+     "text": "src=\"\\.\\./images/longship\\.jpg\""
+    }
+   ],
+   "title": [
+    "A page inside the pages folder",
+    "Une page dans le dossier pages",
+    "Eine Seite im Ordner pages",
+    "Eng Säit am Dossier pages"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can organise pages, images and CSS in folders.",
+   "Je sais ranger pages, images et CSS dans des dossiers.",
+   "Ich kann Seiten, Bilder und CSS in Ordnern ordnen.",
+   "Ech kann Säiten, Biller an CSS an Dossieren uerdnen."
+  ],
+  [
+   "I can write relative links, including ../ to go up a folder.",
+   "Je sais écrire des liens relatifs, y compris ../ pour remonter d'un dossier.",
+   "Ich kann relative Links schreiben, auch ../ für einen Ordner höher.",
+   "Ech kann relativ Linke schreiwen, och ../ fir een Dossier méi héich."
+  ],
+  [
+   "I can build new pages from my template so the site stays consistent.",
+   "Je sais créer de nouvelles pages à partir de mon modèle pour garder un site cohérent.",
+   "Ich kann neue Seiten aus meiner Vorlage bauen, damit die Website einheitlich bleibt.",
+   "Ech kann nei Säiten aus menger Virlag bauen, fir datt d'Websäit eenheetlech bleift."
+  ]
+ ],
+ "goal": [
+  "To organise my site in folders, link pages with relative links and build my extra pages from my template.",
+  "Organiser mon site en dossiers, relier les pages avec des liens relatifs et créer mes autres pages à partir de mon modèle.",
+  "Meine Website in Ordnern ordnen, Seiten mit relativen Links verbinden und die weiteren Seiten aus meiner Vorlage bauen.",
+  "Meng Websäit an Dossieren uerdnen, Säite mat relative Linken verbannen a meng weider Säiten aus menger Virlag bauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A tidy site has folders: index.html at the top, then pages/, images/ and css/. File names are lower case with no spaces, like longships.html.",
+   "Un site bien rangé a des dossiers : index.html en haut, puis pages/, images/ et css/. Les noms de fichiers sont en minuscules, sans espaces, comme longships.html.",
+   "Eine ordentliche Website hat Ordner: index.html ganz oben, dann pages/, images/ und css/. Dateinamen sind kleingeschrieben und ohne Leerzeichen, wie longships.html.",
+   "Eng uerdentlech Websäit huet Dossieren: index.html uewen, dann pages/, images/ an css/. Fichiernimm si kleng geschriwwen an ouni Espacen, wéi longships.html."
+  ],
+  [
+   "A relative link starts from the page you are on. From index.html: pages/longships.html goes into the pages folder. From a page inside pages/: ../index.html goes up one folder, and ../css/style.css finds the style sheet.",
+   "Un lien relatif part de la page où tu es. Depuis index.html : pages/longships.html entre dans le dossier pages. Depuis une page dans pages/ : ../index.html remonte d'un dossier, et ../css/style.css trouve la feuille de style.",
+   "Ein relativer Link geht von der aktuellen Seite aus. Von index.html: pages/longships.html geht in den Ordner pages. Von einer Seite in pages/: ../index.html geht einen Ordner höher, und ../css/style.css findet das Stylesheet.",
+   "E relative Link geet vun der Säit aus, op där s du bass. Vun index.html: pages/longships.html geet an den Dossier pages. Vun enger Säit an pages/: ../index.html geet een Dossier méi héich, an ../css/style.css fënnt de Stylesheet."
+  ]
+ ],
+ "n": "2.2.6",
+ "next": {
+  "t": [
+   "Accessible pages that work on phones",
+   "Des pages accessibles qui marchent sur téléphone",
+   "Barrierearme Seiten, die auf dem Handy funktionieren",
+   "Accessibel Säiten, déi um Handy funktionéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-7-accessible-and-responsive-pages/"
+ },
+ "prev": {
+  "t": [
+   "A navigation bar with flexbox",
+   "Une barre de navigation avec flexbox",
+   "Eine Navigationsleiste mit Flexbox",
+   "Eng Navigatiounsleescht mat Flexbox"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-5-a-navigation-bar-with-flexbox/"
+ },
+ "share": [
+  "What does ../ mean in a link, and when do you need it?",
+  "Que veut dire ../ dans un lien, et quand en as-tu besoin ?",
+  "Was bedeutet ../ in einem Link, und wann brauchst du es?",
+  "Wat bedeit ../ an engem Link, a wéini brauchs du et?"
+ ],
+ "slug": "y6-2-2-6-folders-relative-links-and-new-pages",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "MS-PRO-PD-14"
+  ],
+  "d": [
+   "CA2",
+   "CA3"
+  ],
+  "i": [
+   "1.6.b",
+   "1.3.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Folders, relative links and new pages",
+  "Dossiers, liens relatifs et nouvelles pages",
+  "Ordner, relative Links und neue Seiten",
+  "Dossieren, relativ Linken an nei Säiten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Make pages, images and css folders in your site folder and move your files into them. Fix every link and image path.",
+   "Crée les dossiers pages, images et css dans le dossier du site et range tes fichiers. Corrige chaque lien et chaque chemin d'image.",
+   "Erstelle die Ordner pages, images und css in deinem Website-Ordner und verschiebe deine Dateien hinein. Repariere jeden Link und Bildpfad.",
+   "Maach d'Dossieren pages, images an css an dengem Websäiten-Dossier a réck deng Fichieren do eran. Reparéier all Link an all Bildwee."
+  ],
+  [
+   "Over two lessons, build your extra pages from template.html. Give each page researched content with a references section, and keep checking that every link works.",
+   "En deux cours, crée tes autres pages à partir de template.html. Donne à chaque page un contenu recherché avec une section de références, et vérifie toujours que chaque lien marche.",
+   "Baue in zwei Stunden deine weiteren Seiten aus template.html. Gib jeder Seite recherchierten Inhalt mit Quellenabschnitt und prüfe immer wieder, ob jeder Link funktioniert.",
+   "Bau an zwou Stonnen deng weider Säiten aus template.html. Gëff all Säit recherchéierten Inhalt mat engem Quellenabschnitt a préif ëmmer erëm, ob all Link funktionéiert."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can organise my site in folders, link pages with relative links and build my extra pages.\n\nSC\nI can organise pages, images and CSS in folders.\nI can write relative links, including ../ to go up a folder.\nI can build new pages from my template so the site stays consistent.",
+  "kq": "What does ../ mean? Why do capital letters and spaces in file names break links? Is every page referenced?",
+  "res": null,
+  "resT": "Lesson page\nNotepad and Chrome\nVideo (extension): Creating a favicon with GIMP",
+  "teach": "Approximate timings for each lesson (60 min; adjust to your class):\n0–10 min · Starter: typing practice; draw the folder tree of a site on the board.\n10–20 min · Lesson 1: teach folders and relative links (pages/, images/, css/, ../), then the Which link? quiz and the pages-folder task on the lesson page. Lesson 2: recap and set the content target.\n20–55 min · Pupils move files into folders, fix every path, then build their extra pages from template.html with researched content and a references section. Check links as they go.\n55–60 min · Plenary: what does ../ mean, and when do you need it?",
+  "ud": "Support: keep all files in one folder (no subfolders) and focus on content and references.\nChallenge: add a favicon (see the video) and a breadcrumb line (Home > Ships) on each page.",
+  "week": "6 and 7 (two lessons)"
+ },
+ "u": "html",
+ "words": [
+  "website",
+  "hyperlink",
+  "reference"
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "record",
+       "fiche",
+       "Datensatz",
+       "Datesaz"
+      ],
+      [
+       "field",
+       "champ",
+       "Feld",
+       "Feld"
+      ]
+     ],
+     "pic": "🗂️",
+     "q": [
+      "One row: Cranford, Essex, 32, 9, Yes, 100, King. This is a…",
+      "Une ligne : Cranford, Essex, 32, 9, Oui, 100, Roi. C'est une…",
+      "Eine Zeile: Cranford, Essex, 32, 9, Ja, 100, König. Das ist ein…",
+      "Eng Zeil: Cranford, Essex, 32, 9, Jo, 100, Kinnek. Dat ass en…"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "field",
+       "champ",
+       "Feld",
+       "Feld"
+      ],
+      [
+       "record",
+       "fiche",
+       "Datensatz",
+       "Datesaz"
+      ]
+     ],
+     "pic": "🏷️",
+     "q": [
+      "The column Households is a…",
+      "La colonne Foyers est un…",
+      "Die Spalte Haushalte ist ein…",
+      "D'Kolonn Stéit ass e…"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "The computer can't sort or compare it with the numbers",
+       "L'ordinateur ne peut pas le trier ni le comparer aux nombres",
+       "Der Computer kann es nicht mit den Zahlen sortieren oder vergleichen",
+       "De Computer kann et net mat den Zuele sortéieren oder vergläichen"
+      ],
+      [
+       "It is spelt wrongly",
+       "Il est mal écrit",
+       "Es ist falsch geschrieben",
+       "Et ass falsch geschriwwen"
+      ]
+     ],
+     "pic": "⚠️",
+     "q": [
+      "Someone types \"lots\" in the Households field. Why is that a problem?",
+      "Quelqu'un tape « beaucoup » dans le champ Foyers. Pourquoi est-ce un problème ?",
+      "Jemand tippt „viele“ ins Feld Haushalte. Warum ist das ein Problem?",
+      "Een tippt „vill“ an d'Feld Stéit. Firwat ass dat e Problem?"
+     ]
+    }
+   ],
+   "title": [
+    "Record or field?",
+    "Fiche ou champ ?",
+    "Datensatz oder Feld?",
+    "Datesaz oder Feld?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "and": false,
+   "fields": [
+    {
+     "k": "v",
+     "l": [
+      "Village",
+      "Village",
+      "Dorf",
+      "Duerf"
+     ]
+    },
+    {
+     "k": "s",
+     "l": [
+      "Shire",
+      "Comté",
+      "Grafschaft",
+      "Grofschaft"
+     ]
+    },
+    {
+     "k": "h",
+     "l": [
+      "Households",
+      "Foyers",
+      "Haushalte",
+      "Stéit"
+     ],
+     "num": 1
+    },
+    {
+     "k": "p",
+     "l": [
+      "Ploughs",
+      "Charrues",
+      "Pflüge",
+      "Plou"
+     ],
+     "num": 1
+    },
+    {
+     "k": "m",
+     "l": [
+      "Mill",
+      "Moulin",
+      "Mühle",
+      "Millen"
+     ]
+    },
+    {
+     "k": "val",
+     "l": [
+      "Value (shillings)",
+      "Valeur (shillings)",
+      "Wert (Schilling)",
+      "Wäert (Schilling)"
+     ],
+     "num": 1
+    },
+    {
+     "k": "o",
+     "l": [
+      "Lord",
+      "Seigneur",
+      "Herr",
+      "Här"
+     ]
+    }
+   ],
+   "instr": [
+    "Practice data in the style of the Domesday Book (the villages and numbers are simplified or made up).",
+    "Données d'entraînement dans le style du Domesday Book (villages et chiffres simplifiés ou inventés).",
+    "Übungsdaten im Stil des Domesday Book (Dörfer und Zahlen vereinfacht oder erfunden).",
+    "Übungsdonnéeën am Stil vum Domesday Book (Dierfer an Zuele vereinfacht oder erfonnt)."
+   ],
+   "rows": [
+    {
+     "h": 24,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 6,
+     "s": "Essex",
+     "v": "Ashby",
+     "val": 60
+    },
+    {
+     "h": 15,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 4,
+     "s": "Kent",
+     "v": "Brockley",
+     "val": 40
+    },
+    {
+     "h": 32,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 9,
+     "s": "Essex",
+     "v": "Cranford",
+     "val": 100
+    },
+    {
+     "h": 9,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 2,
+     "s": "Essex",
+     "v": "Dunmow",
+     "val": 20
+    },
+    {
+     "h": 41,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 11,
+     "s": "Kent",
+     "v": "Elmstead",
+     "val": 120
+    },
+    {
+     "h": 12,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 3,
+     "s": "Surrey",
+     "v": "Farley",
+     "val": 30
+    },
+    {
+     "h": 27,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 7,
+     "s": "Kent",
+     "v": "Greenhill",
+     "val": 70
+    },
+    {
+     "h": 50,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 14,
+     "s": "Essex",
+     "v": "Hatfield",
+     "val": 160
+    },
+    {
+     "h": 8,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 2,
+     "s": "Surrey",
+     "v": "Ivybridge",
+     "val": 15
+    },
+    {
+     "h": 36,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 10,
+     "s": "Kent",
+     "v": "Kingsford",
+     "val": 90
+    },
+    {
+     "h": 19,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 5,
+     "s": "Surrey",
+     "v": "Langley",
+     "val": 50
+    },
+    {
+     "h": 6,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 1,
+     "s": "Essex",
+     "v": "Marsh End",
+     "val": 10
+    },
+    {
+     "h": 22,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 6,
+     "s": "Surrey",
+     "v": "Northwood",
+     "val": 55
+    },
+    {
+     "h": 30,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 8,
+     "s": "Kent",
+     "v": "Oakley",
+     "val": 80
+    },
+    {
+     "h": 17,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 4,
+     "s": "Essex",
+     "v": "Pebmarsh",
+     "val": 45
+    },
+    {
+     "h": 11,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 3,
+     "s": "Surrey",
+     "v": "Quenby",
+     "val": 25
+    },
+    {
+     "h": 44,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 12,
+     "s": "Kent",
+     "v": "Redbourne",
+     "val": 130
+    },
+    {
+     "h": 26,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "King",
+      "Roi",
+      "König",
+      "Kinnek"
+     ],
+     "p": 7,
+     "s": "Essex",
+     "v": "Stanway",
+     "val": 65
+    },
+    {
+     "h": 14,
+     "m": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ],
+     "o": [
+      "Baron",
+      "Baron",
+      "Baron",
+      "Baron"
+     ],
+     "p": 4,
+     "s": "Surrey",
+     "v": "Thornton",
+     "val": 35
+    },
+    {
+     "h": 10,
+     "m": [
+      "No",
+      "Non",
+      "Nein",
+      "Nee"
+     ],
+     "o": [
+      "Church",
+      "Église",
+      "Kirche",
+      "Kierch"
+     ],
+     "p": 2,
+     "s": "Kent",
+     "v": "Upwick",
+     "val": 20
+    }
+   ],
+   "tasks": [
+    {
+     "a": 20,
+     "q": [
+      "How many records are in the database?",
+      "Combien de fiches y a-t-il dans la base ?",
+      "Wie viele Datensätze hat die Datenbank?",
+      "Wéi vill Datesätz huet d'Datebank?"
+     ]
+    },
+    {
+     "a": 7,
+     "q": [
+      "How many fields does each record have?",
+      "Combien de champs a chaque fiche ?",
+      "Wie viele Felder hat jeder Datensatz?",
+      "Wéi vill Felder huet all Datesaz?"
+     ]
+    },
+    {
+     "a": "Hatfield",
+     "q": [
+      "Sort by value, largest first. Which village is worth the most?",
+      "Trie par valeur, du plus grand. Quel village vaut le plus ?",
+      "Sortiere nach Wert, größte zuerst. Welches Dorf ist am meisten wert?",
+      "Sortéier no Wäert, dee gréisste fir d'éischt. Wéi en Duerf ass am meeschte wäert?"
+     ]
+    },
+    {
+     "a": "Marsh End",
+     "q": [
+      "Sort by households, smallest first. Which village has the fewest households?",
+      "Trie par foyers, du plus petit. Quel village a le moins de foyers ?",
+      "Sortiere nach Haushalten, kleinste zuerst. Welches Dorf hat die wenigsten Haushalte?",
+      "Sortéier no Stéit, dee klengste fir d'éischt. Wéi en Duerf huet am mannste Stéit?"
+     ]
+    },
+    {
+     "a": "Kent",
+     "q": [
+      "Which shire is Kingsford in?",
+      "Dans quel comté est Kingsford ?",
+      "In welcher Grafschaft liegt Kingsford?",
+      "A wéi enger Grofschaft läit Kingsford?"
+     ]
+    }
+   ],
+   "title": [
+    "The Domesday database",
+    "La base de données du Domesday",
+    "Die Domesday-Datenbank",
+    "D'Domesday-Datebank"
+   ],
+   "type": "db"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can explain what a record and a field are.",
+   "Je sais expliquer ce qu'est une fiche et un champ.",
+   "Ich kann erklären, was ein Datensatz und ein Feld sind.",
+   "Ech kann erklären, wat en Datesaz an e Feld sinn."
+  ],
+  [
+   "I can sort a database by a field, smallest or largest first.",
+   "Je sais trier une base de données selon un champ, du plus petit ou du plus grand.",
+   "Ich kann eine Datenbank nach einem Feld sortieren, kleinste oder größte zuerst.",
+   "Ech kann eng Datebank no engem Feld sortéieren, dee klengsten oder dee gréissten als éischt."
+  ],
+  [
+   "I can say why the same kind of data must go in each field.",
+   "Je sais dire pourquoi chaque champ doit contenir le même type de données.",
+   "Ich kann sagen, warum in jedes Feld die gleiche Art von Daten gehört.",
+   "Ech kann soen, firwat an all Feld déi selwecht Zort Donnéeë gehéiert."
+  ]
+ ],
+ "goal": [
+  "To understand how a flat-file database is organised into records and fields, and to sort it to answer questions.",
+  "Comprendre comment une base de données à plat est organisée en fiches et champs, et la trier pour répondre à des questions.",
+  "Verstehen, wie eine einfache Datenbank aus Datensätzen und Feldern aufgebaut ist, und sie sortieren, um Fragen zu beantworten.",
+  "Verstoen, wéi eng einfach Datebank aus Datesätz a Felder opgebaut ass, a se sortéieren, fir Froen ze beäntweren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A database is an organised collection of data that a computer can search. In a flat-file database, all the data is in one table, like the Domesday Book's list of villages.",
+   "Une base de données est un ensemble organisé de données qu'un ordinateur peut chercher. Dans une base de données à plat, toutes les données sont dans un seul tableau, comme la liste des villages du Domesday Book.",
+   "Eine Datenbank ist eine geordnete Sammlung von Daten, die ein Computer durchsuchen kann. In einer einfachen Datenbank (Flat-File) stehen alle Daten in einer Tabelle, wie die Dorfliste im Domesday Book.",
+   "Eng Datebank ass eng organiséiert Sammlung vun Donnéeën, déi e Computer duerchsiche kann. An enger einfacher Datebank (Flat-File) stinn all Donnéeën an enger Tabell, wéi d'Lëscht vun den Dierfer am Domesday Book."
+  ],
+  [
+   "Each row is a record: everything about one village. Each column is a field: one kind of information, like Households. Every record has the same fields, and a field always holds the same kind of data (numbers in Households, Yes or No in Mill).",
+   "Chaque ligne est une fiche : tout sur un village. Chaque colonne est un champ : un type d'information, comme Foyers. Chaque fiche a les mêmes champs, et un champ contient toujours le même type de données (des nombres pour Foyers, Oui ou Non pour Moulin).",
+   "Jede Zeile ist ein Datensatz: alles über ein Dorf. Jede Spalte ist ein Feld: eine Art Information, wie Haushalte. Jeder Datensatz hat dieselben Felder, und ein Feld enthält immer dieselbe Art Daten (Zahlen bei Haushalte, Ja oder Nein bei Mühle).",
+   "All Zeil ass en Datesaz: alles iwwer een Duerf. All Kolonn ass e Feld: eng Zort Informatioun, wéi Stéit. All Datesaz huet déi selwecht Felder, an e Feld huet ëmmer déi selwecht Zort Donnéeën (Zuelen bei Stéit, Jo oder Nee bei Millen)."
+  ],
+  [
+   "Sorting reorders the records by one field. It is the quickest way to find the biggest, smallest, first or last.",
+   "Trier réordonne les fiches selon un champ. C'est le moyen le plus rapide de trouver le plus grand, le plus petit, le premier ou le dernier.",
+   "Sortieren ordnet die Datensätze nach einem Feld neu. So findet man am schnellsten das Größte, Kleinste, Erste oder Letzte.",
+   "Sortéieren uerdent d'Datesätz no engem Feld nei. Sou fënnt een am séiersten dat Gréisst, dat Klengst, dat Éischt oder dat Lescht."
+  ]
+ ],
+ "n": "2.1.8",
+ "next": {
+  "t": [
+   "Searching a database with AND and OR",
+   "Chercher dans une base de données avec ET et OU",
+   "Eine Datenbank mit UND und ODER durchsuchen",
+   "An enger Datebank mat AN an ODER sichen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-9-searching-a-database/"
+ },
+ "prev": {
+  "t": [
+   "Data that trains AI",
+   "Les données qui entraînent l'IA",
+   "Daten, die KI trainieren",
+   "Donnéeën, déi KI trainéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-7-data-that-trains-ai/"
+ },
+ "share": [
+  "How is a database like the Domesday Book, and how is it better?",
+  "En quoi une base de données ressemble-t-elle au Domesday Book, et en quoi est-elle mieux ?",
+  "Wie ähnelt eine Datenbank dem Domesday Book, und was kann sie besser?",
+  "Wéi gläicht eng Datebank dem Domesday Book, a wat kann se besser?"
+ ],
+ "slug": "y6-2-1-8-a-flat-file-database",
+ "std": {
+  "c": [
+   "E4-DAT-DC-09",
+   "E5-DAT-DI-10"
+  ],
+  "d": [
+   "DA2",
+   "DA5"
+  ],
+  "i": [
+   "1.5.b",
+   "1.3.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "From spreadsheet to database: records and fields",
+  "Du tableur à la base de données : fiches et champs",
+  "Von der Tabelle zur Datenbank: Datensätze und Felder",
+  "Vun der Tabell bei d'Datebank: Datesätz a Felder"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open the Domesday workbook in Excel. Click in the table, choose Sort and Filter, and sort the villages by Value (largest to smallest), then by Households.",
+   "Ouvre le classeur du Domesday dans Excel. Clique dans le tableau, choisis Trier et filtrer, et trie les villages par Valeur (du plus grand au plus petit), puis par Foyers.",
+   "Öffne die Domesday-Arbeitsmappe in Excel. Klicke in die Tabelle, wähle Sortieren und Filtern und sortiere die Dörfer nach Wert (größte zuerst), dann nach Haushalten.",
+   "Maach d'Domesday-Aarbechtsmapp am Excel op. Klick an d'Tabell, wiel Sortéieren a Filteren a sortéier d'Dierfer no Wäert (dee gréisste fir d'éischt), dann no Stéit."
+  ],
+  [
+   "Write one question that sorting helps you answer, and swap it with a partner.",
+   "Écris une question à laquelle le tri aide à répondre, et échange-la avec un partenaire.",
+   "Schreibe eine Frage, bei der Sortieren hilft, und tausche sie mit einem Partner.",
+   "Schreif eng Fro, bei där Sortéieren hëlleft, an tausch se mat engem Partner."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nFlat-file databases: records and fields, data types in a field, sorting to answer questions (fills the databases gap; draft DA2, DA5).",
+  "kq": "What is a record? What is a field? Why must every field hold the same kind of data? Which questions can sorting answer?",
+  "res": null,
+  "resT": "Lesson page (database tool)\nExcel (the Domesday workbook from this unit)\nOptional: images of the Domesday Book from The National Archives",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; show a page of the real Domesday Book (The National Archives) and ask how long it would take to find the richest village by hand.\n10–20 min · Teach: database, flat-file, record (row) and field (column); every field holds one kind of data.\n20–30 min · Record or field? quiz on the lesson page.\n30–45 min · The Domesday database on the lesson page: sort to answer the five questions.\n45–55 min · In Excel: Sort and Filter on the Domesday workbook from this unit; pupils write a question that sorting can answer and swap.\n55–60 min · Plenary: how is a database like the Domesday Book, and how is it better?",
+  "ud": "Support: answer the sorting questions with a partner; the first two answers can be counted.\nChallenge: add three records of their own to the Excel table, keeping each field's data type.",
+  "week": "+ (added December 2026)"
+ },
+ "u": "sheets",
+ "words": [
+  "database",
+  "record",
+  "field",
+  "sortw",
+  "data"
+ ]
+}

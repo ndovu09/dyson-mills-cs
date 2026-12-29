@@ -1,0 +1,214 @@
+{
+ "act": [
+  {
+   "steps": 8,
+   "type": "rhythm"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "a pulse",
+       "une pulsation",
+       "ein Puls",
+       "e Puls"
+      ],
+      [
+       "a rhythm",
+       "un rythme",
+       "ein Rhythmus",
+       "e Rhythmus"
+      ]
+     ],
+     "pic": "⏰",
+     "q": [
+      "A clock going tick, tick, tick, tick is…",
+      "Une horloge qui fait tic, tic, tic, tic, c'est…",
+      "Eine Uhr, die tick, tick, tick, tick macht, ist …",
+      "Eng Auer, déi tick, tick, tick, tick mécht, ass …"
+     ],
+     "why": [
+      "The beat stays the same.",
+      "Le battement reste le même.",
+      "Der Schlag bleibt gleich.",
+      "De Schlag bleift d'selwecht."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "a pulse",
+       "une pulsation",
+       "ein Puls",
+       "e Puls"
+      ],
+      [
+       "a rhythm",
+       "un rythme",
+       "ein Rhythmus",
+       "e Rhythmus"
+      ]
+     ],
+     "pic": "👏",
+     "q": [
+      "Clap, clap-clap, clap, pause… with long and short sounds is…",
+      "Clap, clap-clap, clap, silence… avec des sons longs et courts, c'est…",
+      "Klatsch, klatsch-klatsch, klatsch, Pause … mit langen und kurzen Tönen ist …",
+      "Klatsch, klatsch-klatsch, klatsch, Paus … mat laangen a kuerzen Téin ass …"
+     ]
+    }
+   ],
+   "title": [
+    "Pulse or rhythm?",
+    "Pulsation ou rythme ?",
+    "Puls oder Rhythmus?",
+    "Puls oder Rhythmus?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "can": [
+  [
+   "I can create a rhythm pattern.",
+   "Je sais créer un motif rythmique.",
+   "Ich kann ein Rhythmusmuster erfinden.",
+   "Ech kann e Rhythmusmuster erfannen."
+  ],
+  [
+   "I can play an instrument following a rhythm pattern.",
+   "Je sais jouer d'un instrument en suivant un motif rythmique.",
+   "Ich kann ein Instrument nach einem Rhythmusmuster spielen.",
+   "Ech kann en Instrument no engem Rhythmusmuster spillen."
+  ],
+  [
+   "I can explain that music is created and played by people.",
+   "Je sais expliquer que la musique est créée et jouée par des personnes.",
+   "Ich kann erklären, dass Musik von Menschen gemacht und gespielt wird.",
+   "Ech kann erklären, datt Musek vu Mënsche gemaach a gespillt gëtt."
+  ]
+ ],
+ "goal": [
+  "To identify that there are patterns in music.",
+  "Reconnaître qu'il y a des motifs dans la musique.",
+  "Erkennen, dass es in Musik Muster gibt.",
+  "Erkennen, datt et a Musek Musteren gëtt."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The pulse is a steady beat, like a ticking clock or your heartbeat.",
+   "La pulsation est un battement régulier, comme le tic-tac d'une horloge ou ton cœur.",
+   "Der Puls ist ein gleichmäßiger Schlag, wie eine tickende Uhr oder dein Herz.",
+   "De Puls ass e gläichméissege Schlag, wéi eng Auer, déi tickt, oder däin Häerz."
+  ],
+  [
+   "A rhythm is a pattern of long and short sounds.",
+   "Un rythme est un motif de sons longs et courts.",
+   "Ein Rhythmus ist ein Muster aus langen und kurzen Tönen.",
+   "E Rhythmus ass e Muster aus laangen a kuerzen Téin."
+  ],
+  [
+   "A pattern of counters can be a set of instructions for playing music, just like an algorithm.",
+   "Un motif de jetons peut être une suite d'instructions pour jouer de la musique, comme un algorithme.",
+   "Ein Muster aus Plättchen kann eine Anleitung zum Musizieren sein, genau wie ein Algorithmus.",
+   "E Muster aus Plättercher kann eng Uleedung fir Musek ze spille sinn, genau wéi en Algorithmus."
+  ]
+ ],
+ "n": "3.1.2",
+ "next": {
+  "t": [
+   "Pitch and shapes",
+   "Hauteur et formes",
+   "Tonhöhe und Formen",
+   "Tounhéicht a Formen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-3-pitch-and-shapes/"
+ },
+ "prev": {
+  "t": [
+   "How music makes us feel",
+   "Ce que la musique nous fait ressentir",
+   "Wie Musik uns fühlen lässt",
+   "Wéi Musek eis spiere léisst"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-1-how-music-makes-us-feel/"
+ },
+ "share": [
+  "Which rhythm do you like most? If it were an animal, which animal would it be?",
+  "Quel rythme préfères-tu ? Si c'était un animal, lequel serait-ce ?",
+  "Welcher Rhythmus gefällt dir am besten? Welches Tier wäre er?",
+  "Wéi e Rhythmus gefält dir am beschten? Wéi en Déier wier en?"
+ ],
+ "slug": "yr2-term-3-1-2-rhythms-and-patterns",
+ "std": {
+  "c": [
+   "E1-ALG-PS-01",
+   "E1-SOC-HU-15"
+  ],
+  "d": [
+   "1-AP4",
+   "1-AP1"
+  ],
+  "i": [
+   "1.5.c",
+   "1.6.b"
+  ],
+  "n": [
+   "KS1.1"
+  ]
+ },
+ "t": [
+  "Rhythms and patterns",
+  "Rythmes et motifs",
+  "Rhythmen und Muster",
+  "Rhythmen a Musteren"
+ ],
+ "task": [
+  [
+   "In pairs, make a two-colour pattern with up to ten counters.",
+   "À deux, créez un motif de deux couleurs avec dix jetons au plus.",
+   "Legt zu zweit ein zweifarbiges Muster aus höchstens zehn Plättchen.",
+   "Leet zu zwee e Muster mat zwou Faarwen aus héchstens zéng Plättercher."
+  ],
+  [
+   "Play your pattern on two instruments, two or three times. Then make a new one.",
+   "Jouez votre motif avec deux instruments, deux ou trois fois. Puis créez-en un nouveau.",
+   "Spielt euer Muster zwei- oder dreimal mit zwei Instrumenten. Legt dann ein neues.",
+   "Spillt äert Muster zwee- oder dräimol mat zwee Instrumenter. Leet dann en neit."
+  ],
+  {
+   "l": [
+    "Make a rhythm in the Music maker: Rhythm.",
+    "Crée un rythme dans le Créateur de musique : Rythme.",
+    "Mach einen Rhythmus im Musikmacher: Rhythmus.",
+    "Maach e Rhythmus am Museksmaacher: Rhythmus."
+   ],
+   "link": [
+    "Music maker: Rhythm",
+    "Créateur de musique : Rythme",
+    "Musikmacher: Rhythmus",
+    "Museksmaacher: Rhythmus"
+   ],
+   "url": "https://ndovu.org.uk/cs/music-maker/#rhythm"
+  }
+ ],
+ "tn": {
+  "goal": "Learning Goal: To identify that there are patterns in music Success Criteria: I can create a rhythm pattern I can play an instrument following a rhythm pattern I can explain that music is created and played by humans Learning Outcomes: CSTA 1A-AP-08: Model daily processes by creating and following algorithms (sets of step-by-step instructions) to complete tasks. (rhythm = repeated pattern) 1A-AP-11: Decompose (break down) the steps needed to solve a problem into a precise sequence of instructions. (create → test → refine pattern) 1A-DA-07: Identify and describe patterns in data visualizations, such as charts or graphs, to make predictions. (patterns in rhythm) ISTE 1.5.c Computational Thinker: Break problems into component parts, extract key information, and develop descriptive models to understand complex systems or facilitate problem-solving. 1.6.b Creative Communicator: Create original works or responsibly repurpose or remix digital resources into new creations. 1.1.d Empowered Learner: Understand fundamental concepts of how technology works, demonstrate the ability to choose and use current technologies effectively… (Music maker: Rhythm) KS1 National Curriculum Understand what algorithms are; how they are implemented as programs on digital devices; and that programs execute by following precise and unambiguous instructions Use logical reasoning to predict the behaviour of simple programs Use technology purposefully to create, organise, store, manipulate and retrieve digital content",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: Quick reminder of what we are learning this half term and what we did last week. Main Learning: Tell children that in this lesson, they will be learning about patterns in music, in particular, patterns in rhythm. Ask whether children have heard the words ‘pattern’ and ‘rhythm’, and whether they can explain what these words mean. Pulse, patterns, and rhythm Tell children that they will be creating patterns and then using those patterns as a rhythm. There is a short video on slide 4, the second segment talks about ‘meter’, this can be skipped. Demonstrate the activity shown on slide 5. Children will work in pairs. They will create patterns using their two different counter colours. Each colour represents one of their instruments. They need to play/shake/hit their instrument, using the pattern as a guide. Once they have successfully created and followed a pattern, they should try to repeat the same pattern two or three times. Then, pairs should try to create a new pattern and follow that. Individual or Paired Activity: Explain to children that they will be creating different rhythm patterns using the computer. Introduce the Music maker by scanning the QR code on the lesson page, which opens the Rhythm tab. Show children the rows of squares: each row is a different drum. Explain that tapping a square will add or remove a beat. Children should create a pattern using the shapes, and then press the play button to hear what their pattern sounds like. Once children are familiar with those aspects of the application, they can click on the right arrow, which will allow them to hear their rhythm pattern played with other instruments. Plenary: Circle time format Which do you prefer? Musical instruments or music making on a computer",
+  "ud": "Support Provide ready-made simple patterns using counters for them to copy (e.g., red–blue–red–blue). Sit these children near an adult who can help them with: tapping the squares on the screen pressing play and pause repeating the pattern at a steady speed Greater Depth Encourage children to create a repeating pattern that is longer (e.g., an 8-beat pattern instead of 4). Challenge them to make two different patterns and compare them: Which one is faster? Which one sounds more interesting? EAL Give sentence starters to guide their language: “My pattern is…” “I hear…” “This rhythm is…” Resources PowerPoint iPads QR Code Prompt (if wanted)Untuned percussion instruments",
+  "week": "Week 2"
+ },
+ "u": "music",
+ "words": [
+  "pulse",
+  "rhythm",
+  "pattern",
+  "instrumentw"
+ ]
+}

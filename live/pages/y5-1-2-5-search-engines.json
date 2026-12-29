@@ -1,0 +1,259 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "🕷️",
+     "l": [
+      "Crawlers visit web pages and follow links",
+      "Les robots visitent les pages et suivent les liens",
+      "Crawler besuchen Webseiten und folgen Links",
+      "Crawler besichen Websäiten a folgen Linken"
+     ]
+    },
+    {
+     "e": "🗂️",
+     "l": [
+      "The words on each page are stored in an index",
+      "Les mots de chaque page sont stockés dans un index",
+      "Die Wörter jeder Seite werden in einem Index gespeichert",
+      "D'Wierder vun all Säit ginn an engem Index gespäichert"
+     ]
+    },
+    {
+     "e": "⌨️",
+     "l": [
+      "You type your search words",
+      "Tu tapes tes mots-clés",
+      "Du tippst deine Suchwörter",
+      "Du tipps deng Sichwierder"
+     ]
+    },
+    {
+     "e": "🏆",
+     "l": [
+      "An algorithm ranks matching pages and shows the results",
+      "Un algorithme classe les pages et affiche les résultats",
+      "Ein Algorithmus sortiert passende Seiten und zeigt die Ergebnisse",
+      "En Algorithmus sortéiert passend Säiten a weist d'Resultater"
+     ]
+    }
+   ],
+   "title": [
+    "How a search engine works",
+    "Comment fonctionne un moteur de recherche",
+    "Wie eine Suchmaschine funktioniert",
+    "Wéi eng Sichmaschinn funktionéiert"
+   ],
+   "type": "order"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Luxembourg population 2026",
+       "Luxembourg population 2026",
+       "Luxemburg Einwohner 2026",
+       "Lëtzebuerg Awunner 2026"
+      ],
+      [
+       "how many",
+       "combien",
+       "wie viele",
+       "wéi vill"
+      ]
+     ],
+     "pic": "🔍",
+     "q": [
+      "Which search is most likely to find the population of Luxembourg?",
+      "Quelle recherche trouvera le mieux la population du Luxembourg ?",
+      "Welche Suche findet am ehesten die Einwohnerzahl Luxemburgs?",
+      "Wéi eng Sich fënnt am ehesten d'Awunnerzuel vu Lëtzebuerg?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Someone paid to put them there",
+       "Quelqu'un a payé pour qu'ils y soient",
+       "Jemand hat dafür bezahlt",
+       "Een huet dofir bezuelt"
+      ],
+      [
+       "They are always the best",
+       "Ce sont toujours les meilleurs",
+       "Sie sind immer die besten",
+       "Si sinn ëmmer déi bescht"
+      ]
+     ],
+     "pic": "📢",
+     "q": [
+      "The first results say “Ad” or “Sponsored”. What does that mean?",
+      "Les premiers résultats indiquent « Annonce » ou « Sponsorisé ». Qu'est-ce que cela signifie ?",
+      "Die ersten Ergebnisse zeigen „Anzeige“ oder „Gesponsert“. Was bedeutet das?",
+      "Déi éischt Resultater weisen „Reklamm“ oder „Gesponsert“. Wat bedeit dat?"
+     ]
+    }
+   ],
+   "title": [
+    "Better searching",
+    "Mieux chercher",
+    "Besser suchen",
+    "Besser sichen"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain crawling, indexing and ranking.",
+   "Je sais expliquer l'exploration, l'indexation et le classement.",
+   "Ich kann Crawling, Indexierung und Ranking erklären.",
+   "Ech kann Crawling, Indexéierung a Ranking erklären."
+  ],
+  [
+   "I can choose good search words.",
+   "Je sais choisir de bons mots-clés.",
+   "Ich kann gute Suchwörter wählen.",
+   "Ech kann gutt Sichwierder wielen."
+  ],
+  [
+   "I know the top result isn't always the best.",
+   "Je sais que le premier résultat n'est pas toujours le meilleur.",
+   "Ich weiß, dass das erste Ergebnis nicht immer das beste ist.",
+   "Ech weess, datt dat éischt Resultat net ëmmer dat bescht ass."
+  ]
+ ],
+ "goal": [
+  "To explain how search engines find and rank results.",
+  "Expliquer comment les moteurs de recherche trouvent et classent les résultats.",
+  "Erklären, wie Suchmaschinen Ergebnisse finden und sortieren.",
+  "Erklären, wéi Sichmaschinnen Resultater fannen a sortéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Searches aren't live: programs called crawlers visit pages in advance and build an index, like the index at the back of a book.",
+   "Les recherches ne sont pas en direct : des programmes appelés robots visitent les pages à l'avance et créent un index, comme à la fin d'un livre.",
+   "Suchen sind nicht live: Programme namens Crawler besuchen Seiten vorher und bauen einen Index, wie das Register hinten im Buch.",
+   "Sichen sinn net live: Programmer, déi Crawler heeschen, besichen d'Säite virdrun a bauen en Index, wéi de Register hannen am Buch."
+  ],
+  [
+   "An algorithm ranks the results. Adverts can appear at the top, so look carefully at what you click.",
+   "Un algorithme classe les résultats. Des publicités peuvent apparaître en haut : regarde bien ce que tu cliques.",
+   "Ein Algorithmus sortiert die Ergebnisse. Oben kann Werbung stehen, also schau genau hin, was du anklickst.",
+   "En Algorithmus sortéiert d'Resultater. Uewen kann Reklamm stoen, also kuck genee, op wat s du klicks."
+  ]
+ ],
+ "n": "1.2.5",
+ "next": {
+  "t": [
+   "AI answers: can we trust them?",
+   "Réponses de l'IA : peut-on leur faire confiance ?",
+   "KI-Antworten: Können wir ihnen trauen?",
+   "KI-Äntwerten: Kënne mir hinne vertrauen?"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-6-ai-answers/"
+ },
+ "prev": {
+  "t": [
+   "Web browsers",
+   "Les navigateurs web",
+   "Webbrowser",
+   "Webbrowser"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-4-web-browsers/"
+ },
+ "share": [
+  "Why doesn't a search engine look at every web page live when you search?",
+  "Pourquoi un moteur ne regarde-t-il pas toutes les pages en direct ?",
+  "Warum schaut eine Suchmaschine nicht live jede Seite an?",
+  "Firwat kuckt eng Sichmaschinn net live all Säit un?"
+ ],
+ "slug": "y5-1-2-5-search-engines",
+ "std": {
+  "c": [
+   "E3-SYS-NT-14",
+   "E3-ALG-IM-03"
+  ],
+  "d": [
+   "CS4",
+   "DL2"
+  ],
+  "i": [
+   "1.3.a",
+   "1.3.b"
+  ],
+  "n": [
+   "KS2.5",
+   "KS2.4"
+  ]
+ },
+ "t": [
+  "How search engines work",
+  "Comment fonctionnent les moteurs de recherche",
+  "Wie Suchmaschinen funktionieren",
+  "Wéi Sichmaschinne funktionéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Follow section 4 in OneNote (Yr5 – The Internet).",
+   "Suis la section 4 dans OneNote (Yr5 – The Internet).",
+   "Folge Abschnitt 4 in OneNote (Yr5 – The Internet).",
+   "Folleg der Sektioun 4 an OneNote (Yr5 – The Internet)."
+  ],
+  [
+   "Make a slide explaining how search engines work, in your own words.",
+   "Crée une diapositive qui explique les moteurs de recherche avec tes mots.",
+   "Erstelle eine Folie, die Suchmaschinen in eigenen Worten erklärt.",
+   "Maach eng Folie, déi Sichmaschinnen an dengen eegene Wierder erkläert."
+  ],
+  [
+   "Add a reference (the link) for every fact you use.",
+   "Ajoute une référence (le lien) pour chaque information utilisée.",
+   "Füge für jede Information eine Quellenangabe (den Link) hinzu.",
+   "Setz fir all Informatioun eng Quellenugab (de Link) derbäi."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "1A-DA-05 - Store, copy, search, retrieve, modify, and delete information using a computing device and define the information stored as data.\n1B-NI-04 - Model how information is broken down into smaller pieces, transmitted as packets through multiple devices over networks and the Internet, and reassembled at the destination.\n1B-AP-14 - Observe intellectual property rights and give appropriate attribution when creating or remixing programs.\n1B-IC-21 - Use public domain or creative commons media, and refrain from copying or using material created by others without permission.\n1.2. Digital Citizen Students recognize the responsibilities and opportunities for\ncontributing to their digital communities. \nStudents:\n1.2.a. Manage their digital identity and understand the lasting impact of their online behaviors on themselves and others and make safe, legal and ethical decisions in the digital world.\n1.2.b. Demonstrate empathetic, inclusive interactions online and use technology to responsibly contribute to their communities.",
+  "kq": "",
+  "res": null,
+  "resT": "PowerPoint\nOneNote\nHeadphones",
+  "teach": "Discover about Search Engines and explain how they work\n\nStarter:\n\nChildren to login and open the typing app (ndovu.org.uk/type), they should continue their typing practice from the previous lesson. Teachers to emphasis the importance of finger position unless supporting children who need help getting logged on. When all children are logged in – give all children another few minutes before bringing them together to start the main task.\nMain:\n\nUse section 4 to look at Search Engines and how they work on the Internet. The video leads through this and points out that searches aren’t live due to the number of pages involved – the children should again try and pull the main facts into a PowerPoint page.\n\nPlenary:\n\nRecap the main session, if any children encountered specific difficulties or achieved something exceptional use the screen sharing software to allow them to share this with the rest of the class.",
+  "ud": "HA to support peers sat near them.\n\nTeacher support for LA whilst other children to use OneNote and follow instructions independently.",
+  "week": "4"
+ },
+ "u": "internet",
+ "words": [
+  "searchengine",
+  "www",
+  "misinformation"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "A few key words to remind you",
+       "Quelques mots-clés pour te rappeler",
+       "Ein paar Stichworte zur Erinnerung",
+       "E puer Stéchwierder fir dech ze erënneren"
+      ],
+      [
+       "Everything you will say, word for word",
+       "Tout ce que tu vas dire, mot pour mot",
+       "Alles, was du sagen wirst, Wort für Wort",
+       "Alles, wat s du sees, Wuert fir Wuert"
+      ]
+     ],
+     "pic": "🗒️",
+     "q": [
+      "What should speaker notes look like?",
+      "À quoi doivent ressembler les notes du présentateur ?",
+      "Wie sollten Notizen aussehen?",
+      "Wéi sollen d'Notizen ausgesinn?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "At the audience",
+       "Le public",
+       "Zum Publikum",
+       "An de Publikum"
+      ],
+      [
+       "At the board behind you",
+       "Le tableau derrière toi",
+       "Auf die Tafel hinter dir",
+       "Op d'Tafel hannert dir"
+      ]
+     ],
+     "pic": "👀",
+     "q": [
+      "Where should you mostly look while presenting?",
+      "Où dois-tu surtout regarder en présentant ?",
+      "Wohin solltest du beim Präsentieren meistens schauen?",
+      "Wou solls du beim Presentéiere meeschtens kucken?"
+     ]
+    }
+   ],
+   "title": [
+    "Presenting well",
+    "Bien présenter",
+    "Gut präsentieren",
+    "Gutt presentéieren"
+   ],
+   "type": "quiz"
+  },
+  {
+   "items": [
+    [
+     "Clear for my audience: contrast, size, short points",
+     "Clair pour mon public : contraste, taille, points courts",
+     "Klar für mein Publikum: Kontrast, Größe, kurze Punkte",
+     "Kloer fir mäi Publikum: Kontrast, Gréisst, kuerz Punkten"
+    ],
+    [
+     "A diagram and animation that explain packets",
+     "Un schéma et une animation qui expliquent les paquets",
+     "Ein Diagramm und eine Animation, die Pakete erklären",
+     "En Diagramm an eng Animatioun, déi d'Päck erklären"
+    ],
+    [
+     "Pictures credited, with alt text",
+     "Images avec source et texte de remplacement",
+     "Bilder mit Quelle und Alternativtext",
+     "Biller mat Quell an Alternativtext"
+    ],
+    [
+     "Quiz links all work",
+     "Tous les liens du quiz fonctionnent",
+     "Alle Quiz-Links funktionieren",
+     "All d'Quiz-Linke funktionéieren"
+    ],
+    [
+     "Speaker notes on every slide",
+     "Notes du présentateur sur chaque diapositive",
+     "Notizen auf jeder Folie",
+     "Notizen op all Folie"
+    ],
+    [
+     "I rehearsed at least once",
+     "J'ai répété au moins une fois",
+     "Ich habe mindestens einmal geübt",
+     "Ech hu mindestens eng Kéier geprouft"
+    ]
+   ],
+   "title": [
+    "Final evaluation",
+    "Évaluation finale",
+    "Abschlussbewertung",
+    "Ofschlossbewäertung"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can write short speaker notes.",
+   "Je sais écrire de courtes notes du présentateur.",
+   "Ich kann kurze Notizen für den Vortrag schreiben.",
+   "Ech kann kuerz Notize fir de Virtrag schreiwen."
+  ],
+  [
+   "I can rehearse and use the Speaker Coach.",
+   "Je sais répéter et utiliser le Coach de présentation.",
+   "Ich kann üben und das Referentencoaching nutzen.",
+   "Ech kann iwwen an de Presentatiouns-Coach benotzen."
+  ],
+  [
+   "I can evaluate my presentation against the design rules.",
+   "Je sais évaluer ma présentation avec les règles de conception.",
+   "Ich kann meine Präsentation mit den Gestaltungsregeln bewerten.",
+   "Ech kann meng Presentatioun mat de Gestaltungsreegele bewäerten."
+  ]
+ ],
+ "goal": [
+  "To prepare with speaker notes and rehearsal, then present my presentation and evaluate it.",
+  "Me préparer avec les notes du présentateur et une répétition, puis présenter et évaluer ma présentation.",
+  "Mich mit Notizen und Probe vorbereiten, dann präsentieren und meine Präsentation bewerten.",
+  "Mech mat Notizen an enger Prouf virbereeden, dann presentéieren a meng Presentatioun bewäerten."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Speaker notes sit under each slide (View > Notes). Write key words, not a script, so you look at your audience and not the screen.",
+   "Les notes du présentateur se trouvent sous chaque diapositive (Affichage > Notes). Écris des mots-clés, pas un texte, pour regarder ton public et pas l'écran.",
+   "Die Notizen stehen unter jeder Folie (Ansicht > Notizen). Schreibe Stichworte, kein Skript, damit du das Publikum ansiehst und nicht den Bildschirm.",
+   "D'Notize stinn ënner all Folie (Usiicht > Notizen). Schreif Stéchwierder, keen Text, fir datt s du däi Publikum kucks an net de Bildschierm."
+  ],
+  [
+   "Slide Show > Rehearse with Coach listens to you practise and gives tips on speed, filler words and reading from the slides.",
+   "Diaporama > Répéter avec le coach t'écoute t'entraîner et donne des conseils sur le rythme, les mots de remplissage et la lecture des diapositives.",
+   "Bildschirmpräsentation > Mit Coach proben hört beim Üben zu und gibt Tipps zu Tempo, Füllwörtern und Ablesen.",
+   "Bildschirmpresentatioun > Mam Coach iwwen lauschtert beim Iwwen no a gëtt Tipps zum Tempo, zu Fëllwierder an zum Virliesen."
+  ]
+ ],
+ "n": "1.2.13",
+ "next": {
+  "t": [
+   "End-of-unit assessment: How the internet works",
+   "Évaluation de fin d'unité: Comment fonctionne Internet",
+   "Abschlusstest der Einheit: Wie das Internet funktioniert",
+   "Evaluatioun um Enn vun der Eenheet: Wéi den Internet funktionéiert"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-how-the-internet-works-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Making it interactive",
+   "La rendre interactive",
+   "Interaktiv machen",
+   "Interaktiv maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-12-making-it-interactive/"
+ },
+ "share": [
+  "What will you do differently in your next presentation?",
+  "Que feras-tu différemment dans ta prochaine présentation ?",
+  "Was machst du bei deiner nächsten Präsentation anders?",
+  "Wat méchs du bei denger nächster Presentatioun anescht?"
+ ],
+ "slug": "y5-1-2-13-presenting-like-a-professional",
+ "std": {
+  "c": [
+   "E3-SYS-NT-14",
+   "E5-SOC-CE-19"
+  ],
+  "d": [
+   "CA4",
+   "CA5"
+  ],
+  "i": [
+   "1.6.d",
+   "1.1.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Presenting like a professional",
+  "Présenter comme un professionnel",
+  "Präsentieren wie Profis",
+  "Presentéiere wéi Profien"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your internet PowerPoint from OneDrive.",
+   "Ouvre ton PowerPoint sur Internet depuis OneDrive.",
+   "Öffne deine Internet-PowerPoint aus OneDrive.",
+   "Maach däi PowerPoint iwwer den Internet aus OneDrive op."
+  ],
+  [
+   "Add speaker notes to every slide, then rehearse once with Rehearse with Coach.",
+   "Ajoute des notes du présentateur à chaque diapositive, puis répète une fois avec le coach.",
+   "Füge jeder Folie Notizen hinzu und probe einmal mit dem Coach.",
+   "Setz bei all Folie Notizen derbäi a prouf eng Kéier mam Coach."
+  ],
+  [
+   "Present to your group (or to a Year 4 class). Then share the link with your teacher and complete the final evaluation.",
+   "Présente à ton groupe (ou à une classe de Year 4). Puis partage le lien avec ton enseignant et remplis l'évaluation finale.",
+   "Präsentiere vor deiner Gruppe (oder einer Year-4-Klasse). Teile dann den Link mit deiner Lehrkraft und fülle die Abschlussbewertung aus.",
+   "Presentéier virun denger Grupp (oder enger Year-4-Klass). Deel dann de Link mat dengem Enseignant a fëll d'Ofschlossbewäertung aus."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nSpeaker notes, rehearsal (Speaker Coach), presenting and final self-evaluation.",
+  "kq": "How do professionals prepare to present? How good is my presentation now?",
+  "res": null,
+  "resT": "Lesson page\nHeadphones with microphones for the Coach\nPowerPoint",
+  "teach": "Starter: typing warm-up.\n\nMain: model speaker notes as key words and Rehearse with Coach. Pupils add notes, rehearse, then present in groups (or to a Year 4 class). Share the link with the teacher. Complete the final evaluation checklist.\n\nPlenary: one thing to do differently next time.",
+  "ud": "Sentence starters for notes; more able pupils record a narrated version (Record > From Beginning).",
+  "week": "12 (new lesson, December 2026)"
+ },
+ "u": "internet",
+ "words": [
+  "speaker_notes",
+  "audience",
+  "feedback"
+ ]
+}

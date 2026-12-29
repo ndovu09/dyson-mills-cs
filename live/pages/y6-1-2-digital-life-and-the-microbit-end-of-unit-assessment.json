@@ -1,0 +1,383 @@
+{
+ "cans": [
+  [
+   "I can compare life before and after a technology.",
+   "Je sais comparer la vie avant et après une technologie.",
+   "Ich kann das Leben vor und nach einer Technik vergleichen.",
+   "Ech kann d'Liewe virun an no enger Technik vergläichen."
+  ],
+  [
+   "I can explain decomposition, patterns, abstraction and algorithms.",
+   "Je sais expliquer décomposition, motifs, abstraction et algorithmes.",
+   "Ich kann Zerlegung, Muster, Abstraktion und Algorithmen erklären.",
+   "Ech kann Zerleeung, Musteren, Abstraktioun an Algorithmen erklären."
+  ],
+  [
+   "I can write an algorithm as pseudocode or a flowchart.",
+   "Je sais écrire un algorithme en pseudo-code ou en organigramme.",
+   "Ich kann einen Algorithmus als Pseudocode oder Flussdiagramm schreiben.",
+   "Ech kann en Algorithmus als Pseudocode oder Flossdiagramm schreiwen."
+  ],
+  [
+   "I can use iteration and selection on the micro:bit.",
+   "Je sais utiliser itération et sélection sur le micro:bit.",
+   "Ich kann Wiederholung und Auswahl auf dem micro:bit benutzen.",
+   "Ech kann Iteratioun an Auswiel um micro:bit benotzen."
+  ],
+  [
+   "I can read the micro:bit's sensors and use them in a program.",
+   "Je sais lire les capteurs du micro:bit et les utiliser dans un programme.",
+   "Ich kann die Sensoren des micro:bit auslesen und in einem Programm nutzen.",
+   "Ech kann d'Sensore vum micro:bit ausliesen an an engem Programm benotzen."
+  ],
+  [
+   "I can collect and interpret live sensor data.",
+   "Je sais recueillir et interpréter des données de capteurs en direct.",
+   "Ich kann Live-Sensordaten sammeln und deuten.",
+   "Ech kann Live-Sensordonnéeë sammelen an interpretéieren."
+  ],
+  [
+   "I can send and receive radio messages between micro:bits.",
+   "Je sais envoyer et recevoir des messages radio entre micro:bits.",
+   "Ich kann Funknachrichten zwischen micro:bits senden und empfangen.",
+   "Ech kann Funkmessagen tëscht micro:bits schécken an empfänken."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "My digital life",
+   "Ma vie numérique",
+   "Mein digitales Leben",
+   "Mäin digitaalt Liewen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-13-my-digital-life/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "decomposition",
+     "la décomposition",
+     "Zerlegung",
+     "Zerleeung"
+    ],
+    [
+     "abstraction",
+     "l'abstraction",
+     "Abstraktion",
+     "Abstraktioun"
+    ]
+   ],
+   "pic": "🧩",
+   "q": [
+    "Breaking a big problem into smaller parts is…",
+    "Découper un gros problème en petites parties, c'est…",
+    "Ein großes Problem in kleinere Teile zerlegen heißt…",
+    "E grousse Problem a méi kleng Deeler zerleeën heescht…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "abstraction",
+     "l'abstraction",
+     "Abstraktion",
+     "Abstraktioun"
+    ],
+    [
+     "iteration",
+     "l'itération",
+     "Iteration",
+     "Iteratioun"
+    ]
+   ],
+   "pic": "🔍",
+   "q": [
+    "Ignoring details that don't matter (like the colour of the plane) is…",
+    "Ignorer les détails sans importance (comme la couleur de l'avion), c'est…",
+    "Unwichtige Details weglassen (wie die Farbe des Fliegers) heißt…",
+    "Onwichteg Detailer ewechloossen (wéi d'Faarf vum Fliger) heescht…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "iteration",
+     "l'itération",
+     "Wiederholung (Iteration)",
+     "Iteratioun"
+    ],
+    [
+     "selection",
+     "la sélection",
+     "Auswahl",
+     "Auswiel"
+    ]
+   ],
+   "pic": "🔁",
+   "q": [
+    "“Repeat 4 times: show heart, pause” uses…",
+    "« Répéter 4 fois : montrer cœur, pause » utilise…",
+    "„Wiederhole 4-mal: zeige Herz, Pause“ benutzt…",
+    "„Widderhuel 4 Mol: weis Häerz, Paus“ benotzt…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "selection",
+     "la sélection",
+     "Auswahl",
+     "Auswiel"
+    ],
+    [
+     "a variable only",
+     "seulement une variable",
+     "nur eine Variable",
+     "nëmmen eng Variabel"
+    ]
+   ],
+   "pic": "🔀",
+   "q": [
+    "“If light level < 50 then show moon” uses…",
+    "« Si luminosité < 50 alors montrer la lune » utilise…",
+    "„Wenn Lichtstärke < 50, dann zeige Mond“ benutzt…",
+    "„Wann d'Liichtstäerkt < 50, dann weis de Mound“ benotzt…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "A diamond",
+     "Un losange",
+     "Eine Raute",
+     "Eng Raut"
+    ],
+    [
+     "A rectangle",
+     "Un rectangle",
+     "Ein Rechteck",
+     "E Rechteck"
+    ]
+   ],
+   "pic": "🔷",
+   "q": [
+    "In a flowchart, which shape shows a decision (yes/no)?",
+    "Dans un organigramme, quelle forme montre une décision (oui/non) ?",
+    "Welche Form zeigt im Flussdiagramm eine Entscheidung (ja/nein)?",
+    "Wéi eng Form weist am Flossdiagramm eng Decisioun (jo/neen)?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "To plan the logic before worrying about exact code",
+     "Pour planifier la logique avant le code exact",
+     "Um die Logik zu planen, bevor es um genauen Code geht",
+     "Fir d'Logik ze plangen, ier et ëm de genaue Code geet"
+    ],
+    [
+     "Because computers run pseudocode",
+     "Parce que les ordinateurs exécutent le pseudo-code",
+     "Weil Computer Pseudocode ausführen",
+     "Well Computeren Pseudocode ausféieren"
+    ]
+   ],
+   "pic": "📝",
+   "q": [
+    "Why do programmers write pseudocode first?",
+    "Pourquoi les programmeurs écrivent-ils d'abord du pseudo-code ?",
+    "Warum schreiben Programmierer zuerst Pseudocode?",
+    "Firwat schreiwe Programméierer fir d'éischt Pseudocode?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "It uses its LEDs in reverse",
+     "Il utilise ses LED à l'envers",
+     "Er nutzt seine LEDs umgekehrt",
+     "E benotzt seng LEDen ëmgedréint"
+    ],
+    [
+     "It asks the computer",
+     "Il demande à l'ordinateur",
+     "Er fragt den Computer",
+     "E freet de Computer"
+    ]
+   ],
+   "pic": "💡",
+   "q": [
+    "How does the micro:bit measure light without a separate light sensor?",
+    "Comment le micro:bit mesure-t-il la lumière sans capteur de lumière séparé ?",
+    "Wie misst der micro:bit Licht ohne eigenen Lichtsensor?",
+    "Wéi moosst de micro:bit Liicht ouni separaten Liichtsensor?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "The sensor is in the processor, which warms up as it works",
+     "Le capteur est dans le processeur, qui chauffe en travaillant",
+     "Der Sensor sitzt im Prozessor, der beim Arbeiten warm wird",
+     "De Sensor ass am Prozessor, dee beim Schaffe waarm gëtt"
+    ],
+    [
+     "The LEDs are broken",
+     "Les LED sont cassées",
+     "Die LEDs sind kaputt",
+     "D'LEDe si futti"
+    ]
+   ],
+   "pic": "🌡️",
+   "q": [
+    "The temperature reading is a bit higher than the room. Why?",
+    "La température affichée est un peu plus haute que celle de la pièce. Pourquoi ?",
+    "Die gemessene Temperatur ist etwas höher als im Raum. Warum?",
+    "D'Temperatur, déi gemooss gëtt, ass e bësse méi héich wéi am Sall. Firwat?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "selection inside a loop",
+     "une condition dans une boucle",
+     "eine Verzweigung in einer Schleife",
+     "eng Bedingung an enger Schleef"
+    ],
+    [
+     "radio",
+     "la radio",
+     "Funk",
+     "Funk"
+    ]
+   ],
+   "pic": "🔀",
+   "q": [
+    "“Forever: if light level < 50 show moon, else clear screen” is an example of…",
+    "« Toujours : si luminosité < 50 montrer la lune, sinon effacer l'écran » est un exemple de…",
+    "„Dauerhaft: wenn Lichtstärke < 50 zeige Mond, sonst Bildschirm löschen“ ist ein Beispiel für…",
+    "„Ëmmer: wann d'Liichtniveau < 50 weis de Mound, soss Bildschierm läschen“ ass e Beispill fir…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "That both use the same radio group number",
+     "Que les deux utilisent le même numéro de groupe radio",
+     "Dass beide dieselbe Funkgruppe nutzen",
+     "Datt allen zwee déi selwecht Funkgrupp benotzen"
+    ],
+    [
+     "That they have batteries",
+     "Qu'ils ont des piles",
+     "Dass sie Batterien haben",
+     "Datt se Batterien hunn"
+    ]
+   ],
+   "pic": "📻",
+   "q": [
+    "Two micro:bits will not talk to each other by radio. What should you check first?",
+    "Deux micro:bits ne communiquent pas par radio. Que vérifies-tu d'abord ?",
+    "Zwei micro:bits sprechen nicht per Funk miteinander. Was prüfst du zuerst?",
+    "Zwee micro:bits schwätzen net iwwer Funk mateneen. Wat kontrolléiers du fir d'éischt?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "the sensor is measuring changes in the real world",
+     "que le capteur mesure les changements du monde réel",
+     "dass der Sensor Veränderungen in der echten Welt misst",
+     "datt de Sensor Ännerungen an der richteger Welt moosst"
+    ],
+    [
+     "the program has crashed",
+     "que le programme a planté",
+     "dass das Programm abgestürzt ist",
+     "datt de Programm ofgestierzt ass"
+    ]
+   ],
+   "pic": "📈",
+   "q": [
+    "You cover the micro:bit with your hand and the light graph drops. This shows…",
+    "Tu couvres le micro:bit avec ta main et la courbe de lumière baisse. Cela montre…",
+    "Du deckst den micro:bit mit der Hand ab und die Lichtkurve fällt. Das zeigt…",
+    "Du deckt de micro:bit mat der Hand of an d'Liichtkurv fält. Dat weist…"
+   ]
+  }
+ ],
+ "slug": "y6-1-2-digital-life-and-the-microbit-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E3-DAT-DC-09",
+   "E4-ALG-PS-01",
+   "E4-SOC-ET-17",
+   "E5-ALG-PS-01",
+   "E5-DAT-DI-10",
+   "E5-PRO-PD-04",
+   "E5-PRO-TR-08",
+   "E5-PRO-VD-06",
+   "E5-SYS-HW-12",
+   "E5-SYS-IM-15",
+   "E5-SYS-NT-14",
+   "MS-ALG-PS-02",
+   "MS-PRO-PD-14",
+   "MS-SYS-NT-34"
+  ],
+  "d": [
+   "AP1",
+   "AP2",
+   "AP3",
+   "AP4",
+   "AP5",
+   "AP6",
+   "AP7",
+   "CA5",
+   "CS2",
+   "CS3",
+   "CS4",
+   "DA1",
+   "DA6",
+   "DL1",
+   "DL4"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.2.a",
+   "1.4.a",
+   "1.4.c",
+   "1.4.d",
+   "1.5.a",
+   "1.5.b",
+   "1.5.c",
+   "1.5.d",
+   "1.7.a",
+   "1.7.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS2.4",
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "u": "microbit"
+}

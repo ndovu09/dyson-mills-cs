@@ -1,0 +1,307 @@
+{
+ "act": [
+  {
+   "img": {
+    "e": "🌍",
+    "src": "Microsoft 365 stock images"
+   },
+   "instr": [
+    "This slide breaks every rule. Change the settings until all the goals are ticked.",
+    "Cette diapositive enfreint toutes les règles. Change les réglages jusqu'à ce que tous les objectifs soient cochés.",
+    "Diese Folie bricht jede Regel. Ändere die Einstellungen, bis alle Ziele abgehakt sind.",
+    "Dës Folie brécht all Reegel. Änner d'Astellungen, bis all d'Ziler ofgehaakt sinn."
+   ],
+   "maxB": 4,
+   "slide": {
+    "b": [
+     [
+      "A global network of networks",
+      "Un réseau mondial de réseaux",
+      "Ein weltweites Netz aus Netzwerken",
+      "E weltwäit Netz vun Netzwierker"
+     ],
+     [
+      "Data travels in packets",
+      "Les données voyagent en paquets",
+      "Daten reisen in Paketen",
+      "Donnéeë reesen a Päck"
+     ],
+     [
+      "Routers find the way",
+      "Les routeurs trouvent le chemin",
+      "Router finden den Weg",
+      "Router fannen de Wee"
+     ],
+     [
+      "It started in 1969 as ARPANET",
+      "Il a commencé en 1969 avec ARPANET",
+      "Es begann 1969 als ARPANET",
+      "Et huet 1969 als ARPANET ugefaang"
+     ],
+     [
+      "My favourite colour is green",
+      "Ma couleur préférée est le vert",
+      "Meine Lieblingsfarbe ist Grün",
+      "Meng Liblingsfaarf ass gréng"
+     ],
+     [
+      "Also there are lots and lots of other things",
+      "Et aussi plein plein d'autres choses",
+      "Und es gibt noch ganz viele andere Sachen",
+      "An et gëtt nach vill vill aner Saachen"
+     ],
+     [
+      "The end",
+      "Fin",
+      "Ende",
+      "Enn"
+     ]
+    ],
+    "h": [
+     "What is the internet?",
+     "Qu'est-ce qu'Internet ?",
+     "Was ist das Internet?",
+     "Wat ass den Internet?"
+    ]
+   },
+   "title": [
+    "Fix this slide",
+    "Corrige cette diapositive",
+    "Repariere diese Folie",
+    "Flécke dës Folie"
+   ],
+   "type": "slide"
+  },
+  {
+   "bins": [
+    {
+     "e": "👍",
+     "id": "g",
+     "l": [
+      "Helps",
+      "Aide",
+      "Hilft",
+      "Hëlleft"
+     ]
+    },
+    {
+     "e": "👎",
+     "id": "b",
+     "l": [
+      "Hinders",
+      "Gêne",
+      "Stört",
+      "Stéiert"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "g",
+     "e": "🔠",
+     "l": [
+      "Big, clear title",
+      "Titre grand et clair",
+      "Großer, klarer Titel",
+      "Groussen, kloren Titel"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "📜",
+     "l": [
+      "A whole paragraph copied from a website",
+      "Un paragraphe entier copié d'un site",
+      "Ein ganzer Absatz von einer Website kopiert",
+      "E ganze Paragraph vun enger Websäit kopéiert"
+     ]
+    },
+    {
+     "bin": "g",
+     "e": "🖼️",
+     "l": [
+      "A diagram that explains the idea",
+      "Un schéma qui explique l'idée",
+      "Ein Diagramm, das die Idee erklärt",
+      "En Diagramm, dat d'Iddi erkläert"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "🌀",
+     "l": [
+      "Every slide spins in with a sound",
+      "Chaque diapositive arrive en tournant avec un son",
+      "Jede Folie dreht sich mit Geräusch herein",
+      "All Folie dréint sech mat engem Geräisch eran"
+     ]
+    },
+    {
+     "bin": "g",
+     "e": "🔗",
+     "l": [
+      "Sources listed on the last slide",
+      "Sources listées sur la dernière diapositive",
+      "Quellen auf der letzten Folie",
+      "Quellen op der leschter Folie"
+     ]
+    }
+   ],
+   "title": [
+    "Helps or hinders the audience?",
+    "Aide ou gêne le public ?",
+    "Hilft oder stört das Publikum?",
+    "Hëlleft oder stéiert de Publikum?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can choose colours with good contrast.",
+   "Je sais choisir des couleurs bien contrastées.",
+   "Ich kann Farben mit gutem Kontrast wählen.",
+   "Ech kann Faarwe mat gudde Kontrast wielen."
+  ],
+  [
+   "I can keep text short and big enough to read.",
+   "Je sais garder un texte court et assez grand.",
+   "Ich kann Text kurz und groß genug halten.",
+   "Ech kann Text kuerz a grouss genuch halen."
+  ],
+  [
+   "I can use the peer feedback from lesson 1.2.8.",
+   "Je sais utiliser les retours de mes camarades du cours 1.2.8.",
+   "Ich kann das Feedback aus Stunde 1.2.8 nutzen.",
+   "Ech kann de Feedback aus dem Cours 1.2.8 notzen."
+  ]
+ ],
+ "goal": [
+  "To improve my slides using design rules so they are clear for my audience.",
+  "Améliorer mes diapositives grâce aux règles de conception pour qu'elles soient claires pour mon public.",
+  "Meine Folien mit Gestaltungsregeln verbessern, damit sie für mein Publikum klar sind.",
+  "Meng Folie mat Gestaltungsreegelen verbesseren, fir datt se fir mäi Publikum kloer sinn."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Your audience is Year 4 pupils who want to understand the internet. Slides support what you say; they are not a script.",
+   "Ton public, ce sont des élèves de Year 4 qui veulent comprendre Internet. Les diapositives soutiennent ce que tu dis ; ce n'est pas un texte à lire.",
+   "Dein Publikum sind Kinder aus Year 4, die das Internet verstehen wollen. Folien unterstützen, was du sagst; sie sind kein Skript.",
+   "Däi Publikum sinn d'Kanner aus dem Year 4, déi den Internet wëlle verstoen. D'Folien ënnerstëtzen dat, wat s du sees; si sinn keen Text fir virzeliesen."
+  ],
+  [
+   "Good slides: strong contrast, at least 24 pt, a clear font, no more than about four short points, one idea per slide, pictures that are credited.",
+   "Bonnes diapositives : contraste fort, au moins 24 pt, police claire, environ quatre points courts maximum, une idée par diapositive, images avec leur source.",
+   "Gute Folien: starker Kontrast, mindestens 24 pt, klare Schrift, höchstens etwa vier kurze Punkte, eine Idee pro Folie, Bilder mit Quelle.",
+   "Gutt Folien: staarke Kontrast, mindestens 24 pt, eng kloer Schrëft, héchstens ongeféier véier kuerz Punkten, eng Iddi pro Folie, Biller mat Quell."
+  ]
+ ],
+ "n": "1.2.9",
+ "next": {
+  "t": [
+   "Diagrams, pictures and alt text",
+   "Schémas, images et texte de remplacement",
+   "Diagramme, Bilder und Alternativtext",
+   "Diagrammer, Biller an Alternativtext"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-10-diagrams-pictures-and-alt-text/"
+ },
+ "prev": {
+  "t": [
+   "Sharing and peer evaluation",
+   "Partager et évaluer entre pairs",
+   "Teilen und gegenseitige Bewertung",
+   "Deelen a géigesäiteg Bewäertung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-8-peer-evaluation/"
+ },
+ "share": [
+  "Show a before-and-after slide. Which change helps the audience most?",
+  "Montre une diapositive avant/après. Quel changement aide le plus le public ?",
+  "Zeige eine Folie vorher und nachher. Welche Änderung hilft dem Publikum am meisten?",
+  "Weis eng Folie virdrun an duerno. Wéi eng Ännerung hëlleft dem Publikum am meeschten?"
+ ],
+ "slug": "y5-1-2-9-designing-slides-for-your-audience",
+ "std": {
+  "c": [
+   "E3-ALG-IM-03",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "CA3",
+   "CA5"
+  ],
+  "i": [
+   "1.6.d",
+   "1.1.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Designing slides for your audience",
+  "Concevoir des diapositives pour son public",
+  "Folien für das Publikum gestalten",
+  "Folie fir de Publikum gestalten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your internet PowerPoint from OneDrive.",
+   "Ouvre ton PowerPoint sur Internet depuis OneDrive.",
+   "Öffne deine Internet-PowerPoint aus OneDrive.",
+   "Maach däi PowerPoint iwwer den Internet aus OneDrive op."
+  ],
+  [
+   "Read the feedback you got in lesson 1.2.8. Pick the three most useful points.",
+   "Relis les retours reçus au cours 1.2.8. Choisis les trois plus utiles.",
+   "Lies das Feedback aus Stunde 1.2.8. Wähle die drei hilfreichsten Punkte.",
+   "Lies de Feedback aus dem Cours 1.2.8. Wiel déi dräi nëtzlechst Punkten."
+  ],
+  [
+   "Use Design > Designer (Design Ideas) or a theme, then check every slide against the rules.",
+   "Utilise Création > Designer (Idées de conception) ou un thème, puis vérifie chaque diapositive avec les règles.",
+   "Nutze Entwurf > Designer (Entwurfsideen) oder ein Design und prüfe jede Folie mit den Regeln.",
+   "Benotz Design > Designer (Designiddien) oder en Design a kontrolléier all Folie mat de Reegelen."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nSlide design for an audience; act on the peer feedback from lesson 7.",
+  "kq": "Who is my audience? What makes a slide easy to read?",
+  "res": null,
+  "resT": "Lesson page\nPupils' internet PowerPoints in OneDrive\nFeedback from lesson 7",
+  "teach": "Starter: typing warm-up.\n\nMain: show a bad slide and fix it together (contrast, 24 pt minimum, clear font, four short points, credited picture, calm transition); pupils complete the slide-fixing activity on the lesson page. Pupils pick three feedback points from lesson 7 and apply the rules to their own slides, using Designer if helpful.\n\nPlenary: before-and-after slides.",
+  "ud": "Checklist card; more able pupils create a consistent template with the Slide Master.",
+  "week": "8 (new lesson, December 2026)"
+ },
+ "u": "internet",
+ "words": [
+  "audience",
+  "contrast",
+  "feedback"
+ ]
+}

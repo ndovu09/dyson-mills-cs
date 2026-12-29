@@ -1,0 +1,246 @@
+{
+ "act": [
+  {
+   "id": "jprT9vy2zzg",
+   "title": [
+    "Adding speech interaction within Kodu",
+    "Ajouter des dialogues dans Kodu",
+    "Sprechblasen in Kodu hinzufügen",
+    "Sproochbullen am Kodu derbäisetzen"
+   ],
+   "type": "video"
+  },
+  {
+   "intro": [
+    "Print your code so you can explain how your game works when you share it.",
+    "Imprime ton code pour pouvoir expliquer comment ton jeu fonctionne quand tu le partages.",
+    "Drucke deinen Code, damit du beim Teilen erklären kannst, wie dein Spiel funktioniert.",
+    "Dréck däi Code, fir datt s du beim Deelen erkläre kanns, wéi däi Spill funktionéiert."
+   ],
+   "steps": [
+    {
+     "l": [
+      "Press Esc to open the Home Menu.",
+      "Appuie sur Échap pour ouvrir le menu d'accueil (Home Menu).",
+      "Drücke Esc, um das Hauptmenü (Home Menu) zu öffnen.",
+      "Dréck op Esc, fir den Haaptmenü (Home Menu) opzemaachen."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-print-kode.webp",
+     "l": [
+      "Choose Print kode for level.",
+      "Choisis Print kode for level.",
+      "Wähle Print kode for level.",
+      "Wiel Print kode for level."
+     ]
+    },
+    {
+     "l": [
+      "Kodu opens your code as text. Ask your teacher before you print it.",
+      "Kodu ouvre ton code sous forme de texte. Demande à ton enseignant avant de l'imprimer.",
+      "Kodu öffnet deinen Code als Text. Frage deine Lehrkraft, bevor du ihn druckst.",
+      "De Kodu mécht däi Code als Text op. Fro deng Léierpersoun, ier s du en dréckst."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: printing your Kodu code",
+    "Étape par étape : imprimer ton code Kodu",
+    "Schritt für Schritt: deinen Kodu-Code drucken",
+    "Schrëtt fir Schrëtt: däi Kodu-Code drécken"
+   ],
+   "type": "guide"
+  },
+  {
+   "items": [
+    [
+     "I knew the goal straight away",
+     "J'ai compris le but tout de suite",
+     "Ich kannte das Ziel sofort",
+     "Ech wousst d'Zil direkt"
+    ],
+    [
+     "The controls worked",
+     "Les commandes fonctionnaient",
+     "Die Steuerung funktionierte",
+     "D'Steierung huet funktionéiert"
+    ],
+    [
+     "The score went up correctly",
+     "Le score augmentait correctement",
+     "Die Punkte stiegen richtig",
+     "D'Punkte sinn richteg eropgaang"
+    ],
+    [
+     "I could win and I could lose",
+     "Je pouvais gagner et perdre",
+     "Ich konnte gewinnen und verlieren",
+     "Ech konnt gewannen a verléieren"
+    ],
+    [
+     "It was challenging but fair",
+     "C'était difficile mais juste",
+     "Es war herausfordernd, aber fair",
+     "Et war usprochsvoll, mee fair"
+    ]
+   ],
+   "title": [
+    "Play-test checklist",
+    "Liste de test",
+    "Test-Checkliste",
+    "Test-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add instructions so players know the goal.",
+   "Je sais ajouter des instructions pour que les joueurs connaissent le but.",
+   "Ich kann Anweisungen einbauen, damit Spieler das Ziel kennen.",
+   "Ech kann Uweisungen abauen, fir datt Spiller d'Zil kennen."
+  ],
+  [
+   "I can give kind and specific feedback.",
+   "Je sais donner un retour gentil et précis.",
+   "Ich kann freundliche und genaue Rückmeldung geben.",
+   "Ech kann frëndlecht a genaut Feedback ginn."
+  ],
+  [
+   "I can improve my game using feedback.",
+   "Je sais améliorer mon jeu grâce aux retours.",
+   "Ich kann mein Spiel mit Rückmeldungen verbessern.",
+   "Ech kann mäi Spill mat Feedback verbesseren."
+  ]
+ ],
+ "goal": [
+  "To finish my game, play others' games and give helpful feedback.",
+  "Terminer mon jeu, jouer aux jeux des autres et donner un retour utile.",
+  "Mein Spiel fertigstellen, die Spiele anderer spielen und hilfreiche Rückmeldung geben.",
+  "Mäi Spill fäerdeg maachen, d'Spiller vun aneren spillen an nëtzlecht Feedback ginn."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Players need to know the goal. A speech bubble at the start (“Collect 10 apples!”) makes it clear.",
+   "Les joueurs doivent connaître le but. Une bulle au début (« Ramasse 10 pommes ! ») le rend clair.",
+   "Spieler müssen das Ziel kennen. Eine Sprechblase am Anfang („Sammle 10 Äpfel!“) macht es klar.",
+   "Spiller musse d'Zil kennen. Eng Spriechblos um Ufank („Sammel 10 Äppel!“) mécht et kloer."
+  ],
+  [
+   "Listen to different players: people notice different things.",
+   "Écoute différents joueurs : chacun remarque des choses différentes.",
+   "Hör auf verschiedene Spieler: Jeder bemerkt andere Dinge.",
+   "Lauschter op verschidde Spiller: Jidderee mierkt aner Saachen."
+  ]
+ ],
+ "n": "3.1.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Making a game in Kodu",
+   "Évaluation de fin d'unité: Créer un jeu dans Kodu",
+   "Abschlusstest der Einheit: Ein Spiel in Kodu machen",
+   "Evaluatioun um Enn vun der Eenheet: E Spill am Kodu maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-making-a-game-in-kodu-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Health, winning and losing",
+   "Points de vie, gagner et perdre",
+   "Lebensenergie, Gewinnen und Verlieren",
+   "Liewensenergie, Gewannen a Verléieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-5-health-and-game-over/"
+ },
+ "share": [
+  "When you played your partner's game, was the goal clear? Did you know how to win?",
+  "Quand tu as joué au jeu de ton camarade, le but était-il clair ? Savais-tu comment gagner ?",
+  "Als du das Spiel deines Partners gespielt hast, war das Ziel klar? Wusstest du, wie man gewinnt?",
+  "Wéi s du d'Spill vun dengem Partner gespillt hues, war d'Zil kloer? Wousst s du, wéi ee gewënnt?"
+ ],
+ "slug": "y3-3-1-6-completing-and-sharing",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E3-SOC-HU-18"
+  ],
+  "d": [
+   "CA4",
+   "CA5"
+  ],
+  "i": [
+   "1.7.b",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Completing and sharing our games",
+  "Terminer et partager nos jeux",
+  "Unsere Spiele fertigstellen und teilen",
+  "Eis Spiller fäerdeg maachen an deelen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accuracy first, then speed.",
+    "Échauffement de frappe : précision d'abord, puis vitesse.",
+    "Tipp-Aufwärmen: zuerst genau, dann schnell.",
+    "Tipp-Opwiermen: fir d'éischt genee, dann séier."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Add a speech bubble that tells players the goal.",
+   "Ajoute une bulle qui donne le but aux joueurs.",
+   "Füge eine Sprechblase hinzu, die das Ziel erklärt.",
+   "Setz eng Spriechblos derbäi, déi d'Zil erkläert."
+  ],
+  [
+   "Play at least two classmates' games and use the checklist. Give a star and a wish.",
+   "Joue à au moins deux jeux de camarades et utilise la liste. Donne une étoile et un souhait.",
+   "Spiele mindestens zwei Spiele deiner Mitschüler mit der Checkliste. Gib einen Stern und einen Wunsch.",
+   "Spill mindestens zwee Spiller vun denge Klassekomeroden mat der Checklëscht. Gëff e Stär an e Wonsch."
+  ],
+  [
+   "Make one improvement based on your feedback.",
+   "Fais une amélioration grâce aux retours.",
+   "Mache eine Verbesserung mit Hilfe der Rückmeldungen.",
+   "Maach eng Verbesserung mat Hëllef vum Feedback."
+  ],
+  [
+   "Save evidence of your code: on the Home Menu choose “Print kode for level”, pick “Microsoft Print to PDF” and save the PDF in your OneDrive.",
+   "Garde une trace de ton code : dans le menu d'accueil, choisis « Print kode for level », puis « Microsoft Print to PDF », et enregistre le PDF dans ton OneDrive.",
+   "Sichere deinen Code als Nachweis: Wähle im Hauptmenü „Print kode for level“, dann „Microsoft Print to PDF“, und speichere das PDF in deinem OneDrive.",
+   "Späicher däi Code als Beweis: Wiel am Haaptmenü „Print kode for level“, dann „Microsoft Print to PDF“, a späicher de PDF an dengem OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "UK Nat. Curr.\"Evaluate and apply information technology... analytically to solve problems.\"\n\nCSTA (L1B)1B-IC-20: Seek diverse perspectives for the purpose of improving computational artifacts.\nISTE1.6.c (Creative Communicator): Use digital tools to visually communicate complex ideas to others.\n\nISTE1.7.c (Global Collaborator): Contribute constructively to project teams... to work effectively toward a common goal.",
+  "kq": "Focus: Evaluation & Peer Feedback\nEvaluation: \"When you played your partner's game, was the objective clear? Did you know how to win?\" (Aligns with CSTA 1B-IC-20: Seek diverse perspectives ).\nConstructive Feedback: \"What is one specific algorithm or feature your partner could change to improve their game?\" (Aligns with ISTE 1.6.c: Communicating complex ideas ).\nSelf-Reflection: \"Which part of your code was the hardest to debug, and how did you fix it?\".",
+  "res": null,
+  "resT": "ICT room / Kodu",
+  "teach": "Completing and sharing\n\nStarter\n\nStart with the typing app (ndovu.org.uk/type) continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIf children haven’t already added the speech and response element into their game then this is a good time. They can use the first half of the lesson to finish their games as far as possible and then use the second half of the lesson to explore each others games and perhaps make adjustments to their own game based on what they saw in their peers work.\n\nConsider:\n\"Does the algorithm for scoring work as expected?\"\n\"Is the objective of the game clear to the user?\"\n\nIterative Design: Ensure there is time after the feedback for students to implement at least one suggestion (CSTA 1B-AP-15).\n\nNear the end of the lesson ask them to click on the home button, then select print code and choose ‘pdf’ – they can then export all their code as a pdf to be saved somewhere the teacher can access it as evidence of their work this term.\n\nPlenary\n\nEnsure all work is saved, recap successes and difficulties encountered during the game. If any of the children achieved something significant, please try and let me know as we might be able to work it into next years update of this planning – james.dyson@st-georges.lu",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "6"
+ },
+ "u": "kodu",
+ "words": [
+  "evaluate",
+  "feedback",
+  "test"
+ ]
+}

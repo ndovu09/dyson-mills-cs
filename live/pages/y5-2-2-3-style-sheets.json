@@ -1,0 +1,218 @@
+{
+ "act": [
+  {
+   "id": "BBPLsGjNhzc",
+   "title": [
+    "Starting to add CSS to an HTML page",
+    "Commencer à ajouter du CSS à une page HTML",
+    "Einer HTML-Seite CSS hinzufügen",
+    "Enger HTML-Säit CSS derbäisetzen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "Qu0fQkDoMhk",
+   "title": [
+    "Creating a CSS page for our HTML",
+    "Créer une feuille CSS pour notre HTML",
+    "Eine CSS-Datei für unser HTML erstellen",
+    "E CSS-Fichier fir eisen HTML maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "css": "body {\n  font-family: Arial, sans-serif;\n}\n\nh1 {\n  color: black;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Volcanoes</title>\n  <!-- link your style sheet here -->\n</head>\n<body>\n  <h1>Volcanoes</h1>\n  <p>A volcano is an opening in the Earth's crust.</p>\n</body>\n</html>",
+   "instr": [
+    "Switch between index.html and style.css. Link the style sheet, then style the page.",
+    "Passe d'index.html à style.css. Relie la feuille de style, puis mets la page en forme.",
+    "Wechsle zwischen index.html und style.css. Verknüpfe das Stylesheet und gestalte die Seite.",
+    "Wiessel tëscht index.html a style.css. Verlink de Stylesheet a gestalt d'Säit."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "Link style.css with <link rel=\"stylesheet\" href=\"style.css\">",
+      "Relie style.css avec <link rel=\"stylesheet\" href=\"style.css\">",
+      "Verknüpfe style.css mit <link rel=\"stylesheet\" href=\"style.css\">",
+      "Verlink style.css mat <link rel=\"stylesheet\" href=\"style.css\">"
+     ],
+     "link": true
+    },
+    {
+     "css": "h1\\s*\\{[^}]*color\\s*:\\s*(?!black)[#a-z0-9]+",
+     "l": [
+      "Change the h1 colour",
+      "Change la couleur du h1",
+      "Ändere die h1-Farbe",
+      "Änner d'h1-Faarf"
+     ]
+    },
+    {
+     "css": "background(-color)?\\s*:",
+     "l": [
+      "Add a background colour",
+      "Ajoute une couleur de fond",
+      "Füge eine Hintergrundfarbe hinzu",
+      "Setz eng Hannergrondfaarf derbäi"
+     ]
+    }
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can create style.css.",
+   "Je sais créer style.css.",
+   "Ich kann style.css erstellen.",
+   "Ech kann style.css erstellen."
+  ],
+  [
+   "I can link it with a <link> tag in the head.",
+   "Je sais la relier avec une balise <link> dans le head.",
+   "Ich kann es mit einem <link>-Tag im Kopf verknüpfen.",
+   "Ech kann et mat engem <link>-Tag am Kapp verlinken."
+  ],
+  [
+   "I can change colours and fonts with CSS.",
+   "Je sais changer couleurs et polices en CSS.",
+   "Ich kann mit CSS Farben und Schriften ändern.",
+   "Ech kann mat CSS Faarwen a Schrëften änneren."
+  ]
+ ],
+ "goal": [
+  "To create a style sheet and link it to my web page.",
+  "Créer une feuille de style et la relier à ma page.",
+  "Ein Stylesheet erstellen und mit meiner Seite verknüpfen.",
+  "E Stylesheet erstellen a mat menger Säit verlinken."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "HTML is the content; CSS is the look. Keeping them in separate files means you can restyle the whole site by changing one file.",
+   "Le HTML est le contenu ; le CSS est l'apparence. Les garder séparés permet de changer le style de tout le site en modifiant un seul fichier.",
+   "HTML ist der Inhalt, CSS das Aussehen. Getrennte Dateien bedeuten: Eine Datei ändern gestaltet die ganze Website neu.",
+   "HTML ass den Inhalt, CSS de Look. Getrennt Fichieren heeschen: Ee Fichier änneren gestalt déi ganz Websäit nei."
+  ],
+  [
+   "A CSS rule: a selector, then properties in curly brackets, each ending in a semicolon: h1 { color: navy; }",
+   "Une règle CSS : un sélecteur, puis des propriétés entre accolades, chacune finissant par un point-virgule : h1 { color: navy; }",
+   "Eine CSS-Regel: ein Selektor, dann Eigenschaften in geschweiften Klammern, jede mit Semikolon: h1 { color: navy; }",
+   "Eng CSS-Reegel: e Selektor, dann Eegenschaften a geschwonnene Klameren, all eng mat engem Semikolon: h1 { color: navy; }"
+  ]
+ ],
+ "n": "2.2.3",
+ "next": {
+  "t": [
+   "Adding images",
+   "Ajouter des images",
+   "Bilder einfügen",
+   "Biller asetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-4-adding-images/"
+ },
+ "prev": {
+  "t": [
+   "Text, lists and comments",
+   "Texte, listes et commentaires",
+   "Text, Listen und Kommentare",
+   "Text, Lëschten a Kommentaren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-2-text-lists-and-comments/"
+ },
+ "share": [
+  "Why do we keep the CSS in a separate file?",
+  "Pourquoi garder le CSS dans un fichier séparé ?",
+  "Warum steht das CSS in einer eigenen Datei?",
+  "Firwat steet d'CSS an engem eegene Fichier?"
+ ],
+ "slug": "y5-2-2-3-style-sheets",
+ "std": {
+  "c": [
+   "E4-ALG-PS-01",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP3",
+   "CA2",
+   "CA3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Style sheets",
+  "Les feuilles de style",
+  "Stylesheets",
+  "Stylesheets"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you'll need accurate typing for code!",
+    "Échauffement de frappe : il faut taper précisément pour coder !",
+    "Tipp-Aufwärmen: Für Code musst du genau tippen!",
+    "Tipp-Opwiermen: Fir Code muss du genee tippen!"
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Start together with section 6: style sheets.",
+   "Commencez ensemble avec la section 6 : feuilles de style.",
+   "Beginnt gemeinsam mit Abschnitt 6: Stylesheets.",
+   "Fänkt zesumme mat der Sektioun 6 un: Stylesheets."
+  ],
+  [
+   "Create style.css in the same folder as index.html and link it.",
+   "Crée style.css dans le même dossier qu'index.html et relie-la.",
+   "Erstelle style.css im selben Ordner wie index.html und verknüpfe sie.",
+   "Maach style.css am selwechten Dossier wéi index.html a verlink se."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can create a web page layout that suits my purpose\n\nSC \n\nI can create a simple style sheet\n\nI can link my style sheet to my html document.\n\nI can preview style changes in the browser.",
+  "kq": "",
+  "res": null,
+  "resT": ". ICT room / Notepad / OneDrive / Chrome",
+  "teach": "Creating style sheets and adding more style\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis lesson all children will need to start together and go through section 6, stylesheets.\n\nThis isn’t complicated but there is room for basic error here. The children will be producing a new document called style.css and linking it to their index.html document. Its essential that they understand that all content goes in the index.html and the style.css is just for formatting. This doesn’t have to go in a separate document but its good practise and allows us to reuse the style sheet without producing a new one for each html document we make. It also allows consistency of format across pages on a website.\n\nBy the end of the lesson they should have colour, fonts and other effects added to the elements of their webpage.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "3"
+ },
+ "u": "html",
+ "words": [
+  "css",
+  "stylesheet",
+  "html"
+ ]
+}

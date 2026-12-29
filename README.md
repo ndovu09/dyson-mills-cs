@@ -4,7 +4,7 @@ Sources for the primary computing course at **https://ndovu.org.uk/cs/** (WordPr
 
 - Code: MIT (`LICENSE`). Lesson content: CC BY 4.0 (`CONTENT-LICENSE.md`): reuse it freely, as long as you acknowledge the source. Third-party items: `THIRD_PARTY.md`.
 - **Rules for anyone changing the site: `docs/RULES.md`** (children's data is never shared with outside services).
-- History of changes and decisions: `docs/PROJECT-NOTES.md`.
+- History of changes and decisions: `docs/PROJECT-NOTES.md`. Differences between the sources and the live site: `docs/DRIFT.md`.
 
 ## Build your own site
 
@@ -24,7 +24,8 @@ Other schools are welcome to build their own WordPress site from this repository
 | `tts/` | Text to speech app, page 97591 (voice and engine zips stay in WordPress uploads) |
 | `games/` | Shared-code team games (`core.js`, `g_*.js`, `make.py`) |
 | `y3/txt` … `y6/txt`, `map-src.js` | Plan text extracted from the school's medium-term plans (Years 3–6) and the standards data (CSTA, ISTE, National Curriculum) used by the builders |
-| `tools/` | `build-all.sh` (build every year for any site), `sync-from-workspace.sh` |
+| `tools/` | `build-all.sh` (build every year for any site), `compare_live.py` + `pagedata.py` (compare a build with the live snapshot), `sync-from-workspace.sh` |
+| `live/` | Snapshot of the lesson data on every live lesson page (`live/index.json` says when it was taken) |
 | `qr/` | QR code generators (Python, verified with OpenCV) and the in-page QR panel |
 
 ## How the live site is built

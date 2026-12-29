@@ -1,0 +1,346 @@
+{
+ "act": [
+  {
+   "fix": [
+    {
+     "b": 0,
+     "s": "w1",
+     "wrong": "r1"
+    },
+    {
+     "b": 0,
+     "s": "r1",
+     "wrong": "q1"
+    },
+    {
+     "b": 0,
+     "s": "q2",
+     "wrong": "w2"
+    }
+   ],
+   "slides": [
+    {
+     "btns": [
+      {
+       "l": [
+        "Start",
+        "Commencer",
+        "Start",
+        "Start"
+       ],
+       "to": "q1"
+      }
+     ],
+     "e": "🦉",
+     "id": "t",
+     "text": [
+      "Click Start to begin.",
+      "Clique sur Commencer.",
+      "Klicke auf Start.",
+      "Klick op Start."
+     ],
+     "title": [
+      "Animal quiz",
+      "Quiz des animaux",
+      "Tierquiz",
+      "Déierequiz"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Owl",
+        "Hibou",
+        "Eule",
+        "Eil"
+       ],
+       "to": "r1"
+      },
+      {
+       "l": [
+        "Cow",
+        "Vache",
+        "Kuh",
+        "Kou"
+       ],
+       "to": "w1"
+      }
+     ],
+     "e": "🌙",
+     "id": "q1",
+     "title": [
+      "Which animal is awake at night?",
+      "Quel animal est réveillé la nuit ?",
+      "Welches Tier ist nachts wach?",
+      "Wéi een Déier ass nuets wakreg?"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Next question",
+        "Question suivante",
+        "Nächste Frage",
+        "Nächst Fro"
+       ],
+       "to": "q2"
+      }
+     ],
+     "e": "✅",
+     "id": "r1",
+     "title": [
+      "Correct! Owls hunt at night.",
+      "Bravo ! Les hiboux chassent la nuit.",
+      "Richtig! Eulen jagen nachts.",
+      "Richteg! Eilen jagen nuets."
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Back",
+        "Retour",
+        "Zurück",
+        "Zréck"
+       ],
+       "to": "q1"
+      }
+     ],
+     "e": "❌",
+     "id": "w1",
+     "title": [
+      "Try again!",
+      "Réessaie !",
+      "Versuch es noch einmal!",
+      "Prouf nach eng Kéier!"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Bat",
+        "Chauve-souris",
+        "Fledermaus",
+        "Fliedermaus"
+       ],
+       "to": "r2"
+      },
+      {
+       "l": [
+        "Badger",
+        "Blaireau",
+        "Dachs",
+        "Dachs"
+       ],
+       "to": "w2"
+      }
+     ],
+     "e": "🪽",
+     "id": "q2",
+     "title": [
+      "Which animal can fly?",
+      "Quel animal peut voler ?",
+      "Welches Tier kann fliegen?",
+      "Wéi een Déier ka fléien?"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Home",
+        "Accueil",
+        "Start",
+        "Start"
+       ],
+       "to": "t"
+      }
+     ],
+     "e": "🏆",
+     "id": "r2",
+     "title": [
+      "Well done! You finished the quiz.",
+      "Bravo ! Tu as fini le quiz.",
+      "Super! Du hast das Quiz geschafft.",
+      "Super! Du hues de Quiz gepackt."
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Back",
+        "Retour",
+        "Zurück",
+        "Zréck"
+       ],
+       "to": "q2"
+      }
+     ],
+     "e": "❌",
+     "id": "w2",
+     "title": [
+      "Try again!",
+      "Réessaie !",
+      "Versuch es noch einmal!",
+      "Prouf nach eng Kéier!"
+     ]
+    }
+   ],
+   "start": "t",
+   "title": [
+    "Bug hunt: fix this quiz",
+    "Chasse aux bugs : répare ce quiz",
+    "Fehlersuche: Repariere dieses Quiz",
+    "Feelersich: Reparéier dëse Quiz"
+   ],
+   "type": "kiosk"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can link a right answer and a wrong answer to different slides.",
+   "Je sais relier une bonne et une mauvaise réponse à des diapositives différentes.",
+   "Ich kann eine richtige und eine falsche Antwort mit verschiedenen Folien verbinden.",
+   "Ech kann eng richteg an eng falsch Äntwert mat verschiddene Folie verbannen."
+  ],
+  [
+   "I can find and fix broken links.",
+   "Je sais trouver et réparer des liens cassés.",
+   "Ich kann kaputte Links finden und reparieren.",
+   "Ech kann futtis Linke fannen a reparéieren."
+  ],
+  [
+   "I can test someone else's quiz fairly.",
+   "Je sais tester le quiz d'un autre équitablement.",
+   "Ich kann das Quiz eines anderen fair testen.",
+   "Ech kann de Quiz vun engem anere fair testen."
+  ]
+ ],
+ "goal": [
+  "To build question pages that send right and wrong answers to different slides, then hunt for bugs.",
+  "Créer des pages de questions qui envoient les bonnes et mauvaises réponses vers des diapositives différentes, puis chercher les bugs.",
+  "Fragenseiten bauen, die richtige und falsche Antworten zu verschiedenen Folien schicken, und dann Fehler suchen.",
+  "Frosäite bauen, déi richteg a falsch Äntwerten op verschidde Folie schécken, an dann Feeler sichen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "This is selection: IF the user clicks the right answer, go to “correct”; ELSE go to “try again”.",
+   "C'est une sélection : SI l'utilisateur clique sur la bonne réponse, aller à « correct » ; SINON aller à « réessaie ».",
+   "Das ist eine Auswahl: WENN der Nutzer die richtige Antwort klickt, geh zu „richtig“; SONST zu „nochmal“.",
+   "Dat ass eng Auswiel: WANN de Benotzer op déi richteg Äntwert klickt, géi op „richteg“; SOSS op „nach eng Kéier“."
+  ],
+  [
+   "A “try again” button must go back to the same question, not the next one.",
+   "Un bouton « réessaie » doit revenir à la même question, pas à la suivante.",
+   "Ein „Nochmal“-Knopf muss zur selben Frage zurückführen, nicht zur nächsten.",
+   "En „Nach eng Kéier“-Knäppchen muss op déi selwecht Fro zréckféieren, net op déi nächst."
+  ]
+ ],
+ "n": "2.2.4",
+ "next": {
+  "t": [
+   "Finishing and improving the quiz",
+   "Terminer et améliorer le quiz",
+   "Das Quiz fertigstellen und verbessern",
+   "De Quiz fäerdeg maachen a verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-5-finishing-and-improving-the-quiz/"
+ },
+ "prev": {
+  "t": [
+   "Researching and information pages",
+   "Recherches et pages d'information",
+   "Recherchieren und Infoseiten",
+   "Recherchéieren an Infosäiten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-3-researching-and-information-pages/"
+ },
+ "share": [
+  "What happens if the “try again” button sends you to the next question?",
+  "Que se passe-t-il si le bouton « réessaie » envoie à la question suivante ?",
+  "Was passiert, wenn der „Nochmal“-Knopf zur nächsten Frage führt?",
+  "Wat geschitt, wann den „Nach eng Kéier“-Knäppchen op déi nächst Fro féiert?"
+ ],
+ "slug": "y3-2-2-4-quiz-pages-and-bug-hunt",
+ "std": {
+  "c": [
+   "E3-ALG-PS-01",
+   "E2-PRO-TR-07"
+  ],
+  "d": [
+   "AP5",
+   "AP7"
+  ],
+  "i": [
+   "1.5.c"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Quiz pages and bug hunt",
+  "Pages de quiz et chasse aux bugs",
+  "Quizseiten und Fehlersuche",
+  "Quizsäiten a Feelersich"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Build your question pages with correct and try-again slides.",
+   "Crée tes pages de questions avec les diapositives « correct » et « réessaie ».",
+   "Baue deine Fragenseiten mit Richtig- und Nochmal-Folien.",
+   "Bau deng Frosäite mat Richteg- an Nach-eng-Kéier-Folien."
+  ],
+  [
+   "Bug hunt: swap computers and try to break your partner's quiz. Tell them what you found.",
+   "Chasse aux bugs : échangez vos ordinateurs et essayez de « casser » le quiz du camarade. Dis-lui ce que tu as trouvé.",
+   "Fehlersuche: Tauscht die Computer und versucht, das Quiz eures Partners „kaputt zu machen“. Sagt, was ihr gefunden habt.",
+   "Feelersich: Tauscht d'Computeren a probéiert, de Quiz vun ärem Partner „futti ze maachen“. Sot, wat dir fonnt hutt."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "UK NC: \"Use sequence, selection, and repetition in programs.\"\nISTE: 1.6.c (Creative Communicator - visual communication).\nCSTA: 1B-AP-11 (Decompose problems).",
+  "kq": "Programming Logic (Selection): \"If the user clicks the wrong answer, why shouldn't they just go to the next question? Where should they go instead?\"\nDebugging: \"What happens if you have a 'Try Again' button, but it sends you back to the Title page instead of the question? How do we fix that link?\"\nDesign: \"Why are we using images on our buttons instead of just text? How does that help someone who might not read very fast?\"",
+  "res": null,
+  "resT": "ICT room / PowerPoint",
+  "teach": "Building more quiz pages including researching their topic online.\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nIntroduce a \"Bug Hunt\". Students swap computers with the specific goal of breaking the quiz (e.g., clicking the wrong area, trying to use arrow keys).\n\nAs with previous lessons recap the prior learning. Unless children have covered this already in previous lessons they will be mostly working on ‘next steps’.\n\nThis runs through how they can continue to add more information pages, add extra shapes and action buttons and also add images to those action buttons. The expectation is that they will continue to research and add in more information pages – each with its own questions and action buttons for correct and incorrect responses. When researching plants (Science link), have students justify why they chose a specific image. Is it accurate? Is it high quality? Is it free to use?\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "4"
+ },
+ "u": "kiosk",
+ "words": [
+  "hyperlink",
+  "debug",
+  "test"
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🌟",
+     "id": "g",
+     "l": [
+      "Good attention",
+      "Bonne attention",
+      "Gute Aufmerksamkeit",
+      "Gutt Opmierksamkeet"
+     ]
+    },
+    {
+     "e": "⚠️",
+     "id": "b",
+     "l": [
+      "Bad attention",
+      "Mauvaise attention",
+      "Schlechte Aufmerksamkeit",
+      "Schlecht Opmierksamkeet"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "g",
+     "e": "🤝",
+     "l": [
+      "Helping a classmate",
+      "Aider un camarade",
+      "Einem Mitschüler helfen",
+      "Engem Klassekomerod hëllefen"
+     ]
+    },
+    {
+     "bin": "g",
+     "e": "🎨",
+     "l": [
+      "Sharing a drawing you're proud of",
+      "Partager un dessin dont tu es fier",
+      "Ein Bild teilen, auf das du stolz bist",
+      "E Bild deelen, op dat s du houfreg bass"
+     ]
+    },
+    {
+     "bin": "g",
+     "e": "⚽",
+     "l": [
+      "Scoring a goal for your team",
+      "Marquer un but pour ton équipe",
+      "Ein Tor für dein Team schießen",
+      "E Gol fir däin Team schéissen"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "😜",
+     "l": [
+      "A dangerous dare for a video",
+      "Un défi dangereux pour une vidéo",
+      "Eine gefährliche Mutprobe für ein Video",
+      "Eng geféierlech Mutprouf fir e Video"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "💬",
+     "l": [
+      "Posting mean comments",
+      "Publier des commentaires méchants",
+      "Gemeine Kommentare posten",
+      "Gemeng Kommentarer posten"
+     ]
+    }
+   ],
+   "title": [
+    "Good or bad attention?",
+    "Bonne ou mauvaise attention ?",
+    "Gute oder schlechte Aufmerksamkeit?",
+    "Gutt oder schlecht Opmierksamkeet?"
+   ],
+   "type": "sort"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "📸",
+        "l": [
+         "asks for photos",
+         "demande des photos",
+         "nach Fotos fragt",
+         "no Fotoe freet"
+        ]
+       },
+       {
+        "e": "🤫",
+        "l": [
+         "asks me to keep a secret",
+         "me demande de garder un secret",
+         "mich bittet, ein Geheimnis zu bewahren",
+         "mech freet, e Geheimnis ze halen"
+        ]
+       },
+       {
+        "e": "😠",
+        "l": [
+         "is unkind to me",
+         "est méchant avec moi",
+         "gemein zu mir ist",
+         "gemeng mat mir ass"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🧑‍🏫",
+        "l": [
+         "tell a trusted adult",
+         "en parler à un adulte de confiance",
+         "es einer Vertrauensperson erzählen",
+         "et engem Erwuessenen soen, deem ech vertrauen"
+        ]
+       },
+       {
+        "e": "🚫",
+        "l": [
+         "block and report them",
+         "le bloquer et le signaler",
+         "ihn blockieren und melden",
+         "en blockéieren a mellen"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "If someone online {0}, I will {1}.",
+      "Si quelqu'un en ligne {0}, je vais {1}.",
+      "Wenn jemand online {0}, werde ich {1}.",
+      "Wann een online {0}, wäert ech {1}."
+     ]
+    }
+   ],
+   "title": [
+    "My plan",
+    "Mon plan",
+    "Mein Plan",
+    "Mäi Plang"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can sort ways to get good and bad attention.",
+   "Je sais trier des façons d'attirer une bonne ou mauvaise attention.",
+   "Ich kann sortieren, wie man gute und schlechte Aufmerksamkeit bekommt.",
+   "Ech kann sortéieren, wéi ee gutt a schlecht Opmierksamkeet kritt."
+  ],
+  [
+   "I can explain why some people want attention online.",
+   "Je sais expliquer pourquoi certains cherchent l'attention en ligne.",
+   "Ich kann erklären, warum manche online Aufmerksamkeit wollen.",
+   "Ech kann erklären, firwat verschiddener online Opmierksamkeet wëllen."
+  ],
+  [
+   "I can choose kind ways to get noticed.",
+   "Je sais choisir des façons gentilles de me faire remarquer.",
+   "Ich kann freundliche Wege wählen, um bemerkt zu werden.",
+   "Ech kann frëndlech Weeër wielen, fir bemierkt ze ginn."
+  ]
+ ],
+ "goal": [
+  "To think about how our behaviour gets positive or negative attention.",
+  "Réfléchir à la façon dont notre comportement attire une attention positive ou négative.",
+  "Darüber nachdenken, wie unser Verhalten positive oder negative Aufmerksamkeit bekommt.",
+  "Doriwwer nodenken, wéi eist Verhalen positiv oder negativ Opmierksamkeet kritt."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Everyone likes to be noticed. Doing kind, helpful or creative things gets positive attention that lasts.",
+   "Tout le monde aime être remarqué. Faire des choses gentilles, utiles ou créatives attire une attention positive durable.",
+   "Jeder wird gern bemerkt. Freundliche, hilfreiche oder kreative Dinge bringen positive Aufmerksamkeit, die bleibt.",
+   "Jidderee gëtt gär bemierkt. Frëndlech, hëllefräich oder kreativ Saache bréngen positiv Opmierksamkeet, déi bleift."
+  ],
+  [
+   "Online, people sometimes do risky or unkind things for likes. Likes are not the same as real friendship.",
+   "En ligne, certains font des choses risquées ou méchantes pour des « j'aime ». Les « j'aime » ne sont pas de la vraie amitié.",
+   "Online machen manche riskante oder gemeine Dinge für Likes. Likes sind keine echte Freundschaft.",
+   "Online maache verschiddener riskant oder gemeng Saache fir Likes. Likes sinn net déi selwecht wéi richteg Frëndschaft."
+  ]
+ ],
+ "n": "1.2.10",
+ "next": {
+  "t": [
+   "Attention from people online",
+   "L'attention des gens en ligne",
+   "Aufmerksamkeit von Menschen im Netz",
+   "Opmierksamkeet vu Leit online"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-11-attention-from-people-online/"
+ },
+ "prev": {
+  "t": [
+   "Healthy and unhealthy attention",
+   "Attention saine et malsaine",
+   "Gesunde und ungesunde Aufmerksamkeit",
+   "Gesond an ongesond Opmierksamkeet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-9-healthy-and-unhealthy-attention/"
+ },
+ "share": [
+  "What could someone do to get good attention instead of bad attention?",
+  "Que pourrait faire quelqu'un pour attirer une bonne attention plutôt qu'une mauvaise ?",
+  "Was könnte jemand tun, um gute statt schlechte Aufmerksamkeit zu bekommen?",
+  "Wat kéint een maachen, fir gutt amplaz schlecht Opmierksamkeet ze kréien?"
+ ],
+ "slug": "y4-1-2-10-good-and-bad-attention",
+ "std": {
+  "c": [
+   "E3-SYS-SE-13",
+   "E3-SOC-ET-17"
+  ],
+  "d": [
+   "DL3",
+   "DL4"
+  ],
+  "i": [
+   "1.2.a",
+   "1.2.c"
+  ],
+  "n": [
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Good and bad attention",
+  "Bonne et mauvaise attention",
+  "Gute und schlechte Aufmerksamkeit",
+  "Gutt a schlecht Opmierksamkeet"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "In pairs, open “Good and bad attention” in your e-safety folder and sort the examples.",
+   "À deux, ouvrez « Bonne et mauvaise attention » dans votre dossier e-safety et triez les exemples.",
+   "Öffnet zu zweit „Gute und schlechte Aufmerksamkeit“ im E-Safety-Ordner und sortiert die Beispiele.",
+   "Maacht zu zwee „Gutt a schlecht Opmierksamkeet“ am E-Safety-Dossier op a sortéiert d'Beispiller."
+  ],
+  [
+   "Talk about any examples that were hard to sort.",
+   "Parlez des exemples difficiles à trier.",
+   "Sprecht über Beispiele, die schwer zu sortieren waren.",
+   "Schwätzt iwwer Beispiller, déi schwéier ze sortéiere waren."
+  ],
+  [
+   "If anything online worries you: stop, block, report and tell a trusted adult.",
+   "Si quelque chose t'inquiète en ligne : arrête, bloque, signale et parles-en à un adulte de confiance.",
+   "Wenn dir online etwas Sorgen macht: aufhören, blockieren, melden und einer Vertrauensperson erzählen.",
+   "Wann dir online eppes Suerge mécht: ophalen, blockéieren, mellen an et engem Erwuessenen, deem s du vertraus, soen."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE 1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online. \n\nISTE 1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online. \nCS - Computing Systems\n1B-CS-01 - Describe how internal and external parts of computing devices function to form a system.\n1B-CS-02 - Model how computer hardware and software work together as a system to accomplish tasks.",
+  "kq": "",
+  "res": null,
+  "resT": "Log in details\nComputers\nSeesaw logins\nHeadphones",
+  "teach": "Starter:\n\nChildren login to the computers (with support) and then open the typing app (ndovu.org.uk/type), they will continue from where they think they got up to last time. Use this time to support other children logging in whilst keeping an eye on whether the children are using their fingers correctly. When they are all logged in give the class 5 minutes before bringing them together for the main task.\n\nMain activity: \nThis activity is to help children think about their behaviours and think about what they can do to receive positive attention. (20 mins\n1. Divide children into pairs or small groups. \n2. As children to go to esafety and click on Good and bad attention.\n3. Ask children to move the examples into two piles under the headings ‘Things someone can do for good attention’ and ‘Things someone can do for bad attention’ (5 mins+/-)\n\nRead through the answers and see if there were any they struggled with, aiming to explain if there are statements that were harder to understand. \n \nAsk if anyone can explain what negative/bad attention is. \n \nAsk if they can remember any things they can do to get positive attention that they can be proud of. \n \nIt’s important to reinforce that it is ok as we have all probably done the things that get bad attention, but it is important that we think about our behaviour and how we could change it for something we can get good attention for. \n \nPledge: Ask children to click on the pledge card tab. Explain a pledge is a promise and ask each child to write a pledge card of something they are going to do that week to demonstrate an action that is about positive attention. If possible, time can be set aside in a separate session to reflect on what things they have been doing and how it has been making them feel.\n\nHardware\n\nAssign Connect and Show what you know from https://app.seesaw.me/#/activities/library?premium_activity=prompt.709bef82-8979-4f62-89df-341d1b50c9e2&tab=school\n\nIII. Connect (10 - 15 minutes)\nHave students complete the Connect Activity with a partner or family member at home or school. At school, play this game whole class first and then with partners or as a center activity.\nPage 1: Click the speaker to listen. Use the tools to design, label, and explain the new video game hardware.\nPage 2: Students can reflect on the activities using any tool. Strengthen literacy skills by asking students to write their response.\nIV. Show What You Know (10 minutes)\nPreview activity as a whole class before assigning to students to complete with a partner, or independently.\nPage 1: Students can complete this activity using any tool.\nPage 2: Celebrate students' coding achievement. Students can collect digital badges. See the Teacher Notes for printable badges.\n\nPlenary:\n\nDiscuss successes and areas the children have struggled, mirror something onto the board that a child has done well with or needs help from the rest of the class to work through. (In the first lesson you may not have time for a plenary).",
+  "ud": "Teacher to assist as needed. \n\nMore able pupils to support nearby peers. Consider seating plan or ICT buddy system.",
+  "week": "2"
+ },
+ "u": "esafety",
+ "words": [
+  "attention",
+  "healthy",
+  "trusted"
+ ]
+}

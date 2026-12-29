@@ -1,0 +1,357 @@
+{
+ "act": [
+  {
+   "hot": [
+    [
+     "H",
+     [
+      "turns any shape into a see-through hole (a cutting tool)",
+      "transforme une forme en trou transparent (un outil pour couper)",
+      "macht jede Form zu einem durchsichtigen Loch (Schneidewerkzeug)",
+      "mécht all Form zu engem duerchsichtege Lach (Schneidtool)"
+     ]
+    ],
+    [
+     "Ctrl+G",
+     [
+      "Group: joins your shapes together",
+      "Grouper : assemble tes formes",
+      "Gruppieren: verbindet deine Formen",
+      "Gruppéieren: verbënnt deng Formen"
+     ]
+    ],
+    [
+     "Ctrl+Z",
+     [
+      "Undo, if you group the wrong things",
+      "Annuler, si tu as groupé les mauvaises formes",
+      "Rückgängig, wenn du Falsches gruppiert hast",
+      "Réckgängeg, wann s du dat Falscht gruppéiert hues"
+     ]
+    ]
+   ],
+   "intro": [
+    "Building the station! Today we carve shapes out of solid walls using holes. We make complex designs by removing material, not just adding it.",
+    "On construit la gare ! Aujourd'hui, on creuse des formes dans des murs pleins avec des trous (Hole). On crée des formes complexes en enlevant de la matière, pas seulement en ajoutant.",
+    "Wir bauen den Bahnhof! Heute schneiden wir mit Löchern (Hole) Formen aus festen Wänden. Komplexe Formen entstehen, indem wir Material wegnehmen, nicht nur hinzufügen.",
+    "Mir bauen d'Gare! Haut schneide mir mat Lächer (Hole) Formen aus feste Maueren. Komplex Formen entstinn, wa mir Material ewechhuelen, net nëmmen derbäisetzen."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-10-1024x559.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-12-1024x576.png",
+     "l": [
+      "Your blueprint: a see-through hole shape (the ghost cylinder) carves an opening through a solid wall.",
+      "Ton plan : une forme trou transparente (le cylindre fantôme) creuse une ouverture dans un mur plein.",
+      "Dein Bauplan: Eine durchsichtige Lochform (der Geisterzylinder) schneidet eine Öffnung in eine feste Wand.",
+      "Däi Bauplang: Eng duerchsichteg Lachform (de Geeschterzylinder) schneit eng Ouverture an eng fest Mauer."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-14-1024x510.png",
+     "l": [
+      "Log in and click Create on your home screen.",
+      "Connecte-toi et clique sur Create sur ton écran d'accueil.",
+      "Melde dich an und klicke auf deinem Startbildschirm auf Create.",
+      "Mell dech un a klick op dengem Startbildschierm op Create."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-16-1024x761.png",
+     "l": [
+      "Rename your file with your name and “station”.",
+      "Renomme ton fichier avec ton prénom et « station ».",
+      "Benenne deine Datei mit deinem Namen und „station“.",
+      "Nenn däi Fichier mat dengem Numm an „station“."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-17-1024x645.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-19.png",
+     "l": [
+      "Drag a new box onto your workspace and change its size to 150 mm × 10 mm × 60 mm. This is your first wall.",
+      "Fais glisser une nouvelle boîte et mets-la à 150 mm × 10 mm × 60 mm. C'est ton premier mur.",
+      "Ziehe eine neue Box auf die Arbeitsfläche und stelle sie auf 150 mm × 10 mm × 60 mm. Das ist deine erste Wand.",
+      "Zéi eng nei Box op d'Aarbechtsfläch a stell se op 150 mm × 10 mm × 60 mm. Dat ass deng éischt Mauer."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-20-1024x642.png",
+     "l": [
+      "Make more walls with copy and paste (top left), or Duplicate. A duplicate appears in exactly the same place, so drag it away.",
+      "Fais d'autres murs avec copier-coller (en haut à gauche) ou Duplicate. Le double apparaît exactement au même endroit : fais-le glisser ailleurs.",
+      "Mache weitere Wände mit Kopieren und Einfügen (oben links) oder Duplicate. Das Duplikat erscheint genau an derselben Stelle, also ziehe es weg.",
+      "Maach méi Maueren mat Kopéieren an Asetzen (uewe lénks) oder Duplicate. Den Duplikat erschéngt genee op der selwechter Plaz, also zéi en ewech."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-22.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-24-1024x694.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-25-1024x714.png",
+     "l": [
+      "Tricky step: select a wall and click the double-ended arrow that is lying down. Hold the left mouse button and drag around the circle to turn the wall 90 degrees.",
+      "Étape difficile : sélectionne un mur et clique sur la double flèche couchée. Garde le bouton gauche appuyé et tourne autour du cercle pour faire pivoter le mur de 90 degrés.",
+      "Schwieriger Schritt: Wähle eine Wand aus und klicke auf den liegenden Doppelpfeil. Halte die linke Maustaste gedrückt und ziehe um den Kreis, um die Wand um 90 Grad zu drehen.",
+      "Schwéiere Schrëtt: Wiel eng Mauer aus a klick op den Duebelfeil, deen läit. Hal déi lénks Maustast gedréckt a zéi ronderëm de Krees, fir d'Mauer ëm 90 Grad ze dréinen."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-27.png",
+     "l": [
+      "Copy or duplicate the turned wall so you have two side walls.",
+      "Copie ou duplique le mur tourné pour avoir deux murs de côté.",
+      "Kopiere oder dupliziere die gedrehte Wand, damit du zwei Seitenwände hast.",
+      "Kopéier oder duplizéier déi gedréinte Mauer, fir datt s du zwou Säitemaueren hues."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-28-1024x668.png",
+     "l": [
+      "Move the walls so their corners line up, all on the blue workplane.",
+      "Déplace les murs pour que leurs coins se touchent, tous sur le plan de travail bleu.",
+      "Verschiebe die Wände, bis ihre Ecken zusammenpassen, alle auf der blauen Arbeitsebene.",
+      "Beweeg d'Maueren, bis hir Ecker openeen passen, all op der bloer Aarbechtsebene."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-29.png",
+     "l": [
+      "Select all the walls (hold Shift and click each one, or drag a red box over them) and click Group.",
+      "Sélectionne tous les murs (Maj + clic sur chacun, ou un cadre rouge autour) et clique sur Group.",
+      "Wähle alle Wände aus (Umschalt gedrückt halten und jede anklicken oder ein rotes Rechteck darüberziehen) und klicke auf Group.",
+      "Wiel all d'Maueren aus (Shift drécken an all eenzel klicken oder e rout Rechteck driwwer zéien) a klick op Group."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-31.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-33.png",
+     "l": [
+      "Make a door: drag a cylinder or half cylinder in front of your station and resize it to a good entrance.",
+      "Fais une porte : place un cylindre ou un demi-cylindre devant ta gare et ajuste sa taille.",
+      "Mache eine Tür: Setze einen Zylinder oder Halbzylinder vor deinen Bahnhof und passe die Größe an.",
+      "Maach eng Dier: Setz en Zylinder oder en hallwen Zylinder virun deng Gare a pass d'Gréisst un."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-34-1024x654.png",
+     "l": [
+      "Look from above and make the door longer so it pushes right through the wall. Then change it from Solid to Hole.",
+      "Regarde d'en haut et allonge la porte pour qu'elle traverse le mur. Puis change-la de Solid en Hole.",
+      "Sieh von oben und mache die Tür länger, damit sie durch die Wand geht. Ändere sie dann von Solid zu Hole.",
+      "Kuck vun uewen a maach d'Dier méi laang, fir datt se duerch d'Mauer geet. Ännere se dann vu Solid op Hole."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-36.png",
+     "l": [
+      "Select the walls and the doorway and group them again. The door is now cut out.",
+      "Sélectionne les murs et la porte et groupe-les encore. La porte est maintenant découpée.",
+      "Wähle Wände und Tür aus und gruppiere sie erneut. Die Tür ist jetzt ausgeschnitten.",
+      "Wiel d'Maueren an d'Dier aus a gruppéier se nach eng Kéier. D'Dier ass elo ausgeschnidden."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-37-1024x506.png",
+     "l": [
+      "Finished early? Add train tracks, platforms and passengers. Make it unique!",
+      "Tu as fini ? Ajoute des rails, des quais et des voyageurs. Rends-la unique !",
+      "Schon fertig? Füge Gleise, Bahnsteige und Fahrgäste hinzu. Mach ihn einzigartig!",
+      "Scho fäerdeg? Setz Gleisen, Quaien a Passagéier derbäi. Maach se eenzegaarteg!"
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: the train station",
+    "Étape par étape : la gare",
+    "Schritt für Schritt: der Bahnhof",
+    "Schrëtt fir Schrëtt: d'Gare"
+   ],
+   "type": "guide"
+  },
+  {
+   "steps": [
+    {
+     "e": "🟫",
+     "l": [
+      "Place a solid box for the wall",
+      "Placer une boîte pleine pour le mur",
+      "Einen Quader als Wand platzieren",
+      "E Quader als Mauer placéieren"
+     ]
+    },
+    {
+     "e": "🌉",
+     "l": [
+      "Add a roof shape and a box for the opening",
+      "Ajouter un toit et une boîte pour l'ouverture",
+      "Eine Dachform und einen Quader für die Öffnung hinzufügen",
+      "Eng Daachform an e Quader fir d'Ouverture derbäisetzen"
+     ]
+    },
+    {
+     "e": "⭕",
+     "l": [
+      "Make the opening shapes into holes",
+      "Transformer les formes de l'ouverture en trous",
+      "Die Öffnungsformen zu Bohrungen machen",
+      "D'Forme vun der Ouverture zu Lächer maachen"
+     ]
+    },
+    {
+     "e": "🧷",
+     "l": [
+      "Select all and group",
+      "Tout sélectionner et grouper",
+      "Alles auswählen und gruppieren",
+      "Alles auswielen a gruppéieren"
+     ]
+    }
+   ],
+   "title": [
+    "Cut an archway",
+    "Découpe une arche",
+    "Schneide einen Torbogen aus",
+    "Schneid e Buedem aus"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can turn a shape into a hole.",
+   "Je sais transformer une forme en trou.",
+   "Ich kann eine Form in eine Bohrung verwandeln.",
+   "Ech kann eng Form an e Lach ëmwandelen."
+  ],
+  [
+   "I can group to cut an archway or window.",
+   "Je sais grouper pour découper une arche ou une fenêtre.",
+   "Ich kann gruppieren, um einen Torbogen oder ein Fenster auszuschneiden.",
+   "Ech kann gruppéieren, fir e Buedem oder eng Fënster auszeschneiden."
+  ],
+  [
+   "I can compare two ways to build the same shape.",
+   "Je sais comparer deux façons de construire la même forme.",
+   "Ich kann zwei Wege vergleichen, dieselbe Form zu bauen.",
+   "Ech kann zwee Weeër vergläichen, déi selwecht Form ze bauen."
+  ]
+ ],
+ "goal": [
+  "To cut shapes using holes and grouping.",
+  "Découper des formes avec des trous et le groupement.",
+  "Formen mit Bohrungen und Gruppieren ausschneiden.",
+  "Formen mat Lächer a Gruppéieren ausschneiden."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A hole shape cuts away from a solid shape when you group them together.",
+   "Une forme trou creuse une forme pleine quand on les groupe.",
+   "Eine Bohrung schneidet beim Gruppieren aus einer Volumenform heraus.",
+   "Eng Lach-Form schneit beim Gruppéieren aus enger voller Form eraus."
+  ],
+  [
+   "There is often more than one way to build something. Designers pick the quickest, most accurate way.",
+   "Il y a souvent plusieurs façons de construire quelque chose. Les designers choisissent la plus rapide et la plus précise.",
+   "Oft gibt es mehrere Wege, etwas zu bauen. Designer wählen den schnellsten und genauesten.",
+   "Dacks gëtt et méi Weeër, eppes ze bauen. Designer wielen dee séiersten a geneesten."
+  ]
+ ],
+ "n": "3.1.2",
+ "next": {
+  "t": [
+   "Enter Hugo: a clock face with the workplane",
+   "Voici Hugo : un cadran avec le plan de travail",
+   "Auftritt Hugo: ein Zifferblatt mit der Arbeitsebene",
+   "Den Hugo kënnt: en Zifferblat mat der Aarbechtsebene"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-3-clock-face-with-the-workplane/"
+ },
+ "prev": {
+  "t": [
+   "Welcome to the station: a luggage tag",
+   "Bienvenue à la gare : une étiquette de bagage",
+   "Willkommen am Bahnhof: ein Kofferanhänger",
+   "Wëllkomm op der Gare: e Kofferschëld"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-1-welcome-to-the-station-luggage-tag/"
+ },
+ "share": [
+  "Could you build the same archway using only solid shapes? Which way is faster?",
+  "Pourrais-tu construire la même arche seulement avec des formes pleines ? Quelle méthode est la plus rapide ?",
+  "Könntest du denselben Torbogen nur aus Volumenformen bauen? Was geht schneller?",
+  "Kéints du dee selwechte Buedem just mat vollen Forme bauen? Wat geet méi séier?"
+ ],
+ "slug": "y4-3-1-2-station-architecture-holes-and-grouping",
+ "std": {
+  "c": [
+   "E3-SOC-HU-18",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "CA2"
+  ],
+  "i": [
+   "1.4.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Station architecture: holes and grouping",
+  "Architecture de la gare : trous et groupement",
+  "Bahnhofsarchitektur: Bohrungen und Gruppieren",
+  "Gare-Architektur: Lächer a Gruppéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Build a ticket booth or station archway with at least one grouped hole.",
+   "Construis un guichet ou une arche de gare avec au moins un trou groupé.",
+   "Baue einen Fahrkartenschalter oder einen Torbogen mit mindestens einer gruppierten Bohrung.",
+   "Bau e Ticketsguichet oder e Buedem mat mindestens engem gruppéierte Lach."
+  ],
+  [
+   "Name your design clearly (for example “2B-Sam-ClockFace”) so you can find it again.",
+   "Nomme ton modèle clairement (par exemple « 2B-Sam-Cadran ») pour le retrouver.",
+   "Benenne dein Design eindeutig (zum Beispiel „2B-Sam-Zifferblatt“), damit du es wiederfindest.",
+   "Gëff dengem Design en däitlechen Numm (z. B. „2B-Sam-Zifferblat“), fir datt s du en erëmfënns."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.b (Innovative Designer) - Continuing to use digital tools to manage a design process (creating grouped holes).\n\nUK NC: Computing (Design and Create) - Combining software tools (grouping/aligning) to accomplish a specific goal.",
+  "kq": "Stretch Question 1: We used a solid wall and a hole shape to carve out an archway. Can you think of a way to build the exact same archway using only solid shapes? Which method do you think is faster and why?\n\nStretch Question 2: What do you think happens if you group a hole with another hole? What happens if you group a hole that is only halfway pushed inside your solid wall?",
+  "res": null,
+  "resT": "Digital Prep: The \"Support\" group template file assigned in TinkerCAD (a pre-made solid wall).",
+  "teach": "Week 2: Architecture of the Station\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): Holes and Grouping. The teacher demonstrates how turning a shape into a hole and grouping it with a solid shape \"cuts\" the object. Task: Students build a basic ticket booth or station archway, ensuring they use at least one grouped hole (e.g., cutting an arch out of a solid wall or a window out of a booth).\n\nPlenary (10 mins): Spotlight on Grouping. The teacher projects a student's design who successfully and cleanly grouped a hole to create a functional architectural feature, explaining how this \"subtractive\" manufacturing works.",
+  "ud": "Support: Provide a digital file with a solid wall already created. Have the student focus purely on moving a pre-made \"hole\" shape into the wall and clicking \"Group.\" Use the Play-Doh analogy to reinforce the concept.\n\nStretch: Challenge students to create a multi-layered archway (an arch within an arch) or a ticket booth with a hollowed-out inside and a functional service window, requiring multiple alignments and groupings.",
+  "week": "2"
+ },
+ "u": "hugo",
+ "words": [
+  "hole",
+  "group"
+ ]
+}

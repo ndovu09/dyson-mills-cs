@@ -1,0 +1,316 @@
+{
+ "act": [
+  {
+   "hot": [
+    [
+     "Ctrl+D",
+     [
+      "Duplicate and repeat: copies a shape and remembers your turning and sliding",
+      "Dupliquer et répéter : copie une forme et retient ta rotation et ton déplacement",
+      "Duplizieren und wiederholen: kopiert eine Form und merkt sich Drehen und Verschieben",
+      "Duplizéieren a widderhuelen: kopéiert eng Form a verhält Dréinen a Verréckelen"
+     ]
+    ],
+    [
+     "Ctrl+A",
+     [
+      "select all",
+      "tout sélectionner",
+      "alles auswählen",
+      "alles auswielen"
+     ]
+    ],
+    [
+     "R",
+     [
+      "rotate: turn a shape or type an exact angle",
+      "pivoter : tourne une forme ou tape un angle exact",
+      "drehen: drehe eine Form oder tippe einen genauen Winkel",
+      "dréinen: dréi eng Form oder tipp e genee Wénkel"
+     ]
+    ],
+    [
+     "M",
+     [
+      "mirror: flip a shape",
+      "miroir : retourne une forme",
+      "spiegeln: drehe eine Form um",
+      "spigelen: dréi eng Form ëm"
+     ]
+    ]
+   ],
+   "intro": [
+    "Gears make the world go round! Today we learn the most powerful shortcut in Tinkercad: the computer remembers a pattern so all the teeth on the gear are perfectly even.",
+    "Les engrenages font tourner le monde ! Aujourd'hui, on apprend le raccourci le plus puissant de Tinkercad : l'ordinateur retient un motif pour que toutes les dents soient parfaitement régulières.",
+    "Zahnräder bringen die Welt in Bewegung! Heute lernen wir das stärkste Tastenkürzel in Tinkercad: Der Computer merkt sich ein Muster, damit alle Zähne genau gleichmäßig werden.",
+    "Zännrieder bréngen d'Welt a Beweegung! Haut léiere mir déi stäerkst Ofkierzung an Tinkercad: De Computer verhält e Muster, fir datt all d'Zänn genee gläichméisseg ginn."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-51-1024x559.png",
+     "l": [
+      "Your blueprint: this is what you are making today.",
+      "Ton plan : voici ce que tu fabriques aujourd'hui.",
+      "Dein Bauplan: Das baust du heute.",
+      "Däi Bauplang: Dat baus du haut."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-52.png",
+     "l": [
+      "Check last week's clock is grouped, move it to the corner and make it 80 mm × 80 mm.",
+      "Vérifie que l'horloge de la semaine dernière est groupée, place-la dans le coin et mets-la à 80 mm × 80 mm.",
+      "Prüfe, dass die Uhr von letzter Woche gruppiert ist, schiebe sie in die Ecke und mache sie 80 mm × 80 mm groß.",
+      "Kontrolléier, datt d'Auer vun der leschter Woch gruppéiert ass, réck se an den Eck a maach se 80 mm × 80 mm grouss."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-53.png",
+     "l": [
+      "Put a cylinder in the bottom right corner: 80 mm × 80 mm and 10 mm high.",
+      "Place un cylindre en bas à droite : 80 mm × 80 mm et 10 mm de haut.",
+      "Setze unten rechts einen Zylinder hin: 80 mm × 80 mm und 10 mm hoch.",
+      "Setz ënne riets en Zylinder: 80 mm × 80 mm an 10 mm héich."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-54.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-55.png",
+     "l": [
+      "The first tooth: drag a smaller cylinder onto the edge of the big one, then use Align to put it in the middle.",
+      "La première dent : place un petit cylindre au bord du grand, puis utilise Align pour le centrer.",
+      "Der erste Zahn: Setze einen kleineren Zylinder an den Rand des großen und richte ihn mit Align mittig aus.",
+      "Den éischten Zant: Setz e méi klengen Zylinder un de Rand vum groussen a riicht en mat Align an der Mëtt aus."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-56.png",
+     "l": [
+      "Click the tooth and press Ctrl+D. Use the arrow keys to move the copy to the opposite side.",
+      "Clique sur la dent et appuie sur Ctrl+D. Avec les flèches, déplace la copie de l'autre côté.",
+      "Klicke den Zahn an und drücke Strg+D. Schiebe die Kopie mit den Pfeiltasten auf die gegenüberliegende Seite.",
+      "Klick den Zant un an dréck op Ctrl+D. Réck d'Kopie mat de Feiltaste op déi aner Säit."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-57.png",
+     "l": [
+      "Look from the side and nudge each tooth with the arrow keys until the dotted line lines up with its side.",
+      "Regarde de côté et déplace chaque dent avec les flèches jusqu'à ce que la ligne pointillée soit alignée avec son bord.",
+      "Sieh von der Seite und schiebe jeden Zahn mit den Pfeiltasten, bis die gestrichelte Linie mit seiner Seite übereinstimmt.",
+      "Kuck vun der Säit a réck all Zant mat de Feiltasten, bis déi gestréchelt Linn mat senger Säit iwwereneestëmmt."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-58.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-59.png",
+     "l": [
+      "Select both teeth (Shift + click), press Ctrl+D and turn the copy by 20 degrees with the curved arrow.",
+      "Sélectionne les deux dents (Maj + clic), appuie sur Ctrl+D et tourne la copie de 20 degrés avec la flèche courbe.",
+      "Wähle beide Zähne aus (Umschalt + Klick), drücke Strg+D und drehe die Kopie mit dem gebogenen Pfeil um 20 Grad.",
+      "Wiel allen zwee Zänn aus (Shift + Klick), dréck op Ctrl+D an dréi d'Kopie mam gebéiene Feil ëm 20 Grad."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-60.png",
+     "l": [
+      "Keep pressing Ctrl+D until the teeth go all the way round.",
+      "Continue d'appuyer sur Ctrl+D jusqu'à ce que les dents fassent tout le tour.",
+      "Drücke weiter Strg+D, bis die Zähne einmal ganz herum gehen.",
+      "Dréck weider op Ctrl+D, bis d'Zänn eemol ganz ronderëm ginn."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-61.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-62.png",
+     "l": [
+      "Select everything and merge it (Group). Your gear should look like this.",
+      "Sélectionne tout et fusionne (Group). Ton engrenage devrait ressembler à ceci.",
+      "Wähle alles aus und füge es zusammen (Group). Dein Zahnrad sollte so aussehen.",
+      "Wiel alles aus a fusionéier et (Group). Däin Zännrad sollt esou ausgesinn."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-63.png",
+     "l": [
+      "Add your name near the edge as a hole set into the gear, so we know whose model is whose.",
+      "Ajoute ton prénom près du bord, comme un trou dans l'engrenage, pour savoir à qui est chaque modèle.",
+      "Füge deinen Namen nahe am Rand als Loch ins Zahnrad ein, damit wir wissen, wem welches Modell gehört.",
+      "Setz däin Numm no beim Rand als Lach an d'Zännrad, fir datt mir wëssen, wiem wat fir e Modell gehéiert."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: the first gear",
+    "Étape par étape : le premier engrenage",
+    "Schritt für Schritt: das erste Zahnrad",
+    "Schrëtt fir Schrëtt: dat éischt Zännrad"
+   ],
+   "type": "guide"
+  },
+  {
+   "target": 10,
+   "type": "gear"
+  },
+  {
+   "target": 8,
+   "title": [
+    "Challenge: 8 teeth",
+    "Défi : 8 dents",
+    "Aufgabe: 8 Zähne",
+    "Challenge: 8 Zänn"
+   ],
+   "type": "gear"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use duplicate and repeat (Ctrl+D).",
+   "Je sais utiliser dupliquer et répéter (Ctrl+D).",
+   "Ich kann Duplizieren und Wiederholen (Strg+D) benutzen.",
+   "Ech kann Duplizéieren a Widderhuelen (Ctrl+D) benotzen."
+  ],
+  [
+   "I can work out the angle: 360 ÷ number of teeth.",
+   "Je sais calculer l'angle : 360 ÷ nombre de dents.",
+   "Ich kann den Winkel berechnen: 360 ÷ Anzahl der Zähne.",
+   "Ech kann de Wénkel ausrechnen: 360 ÷ Zuel vun den Zänn."
+  ],
+  [
+   "I can add a centre hole for the axle.",
+   "Je sais ajouter un trou central pour l'axe.",
+   "Ich kann ein Mittelloch für die Achse hinzufügen.",
+   "Ech kann e Lach an der Mëtt fir d'Achs derbäisetzen."
+  ]
+ ],
+ "goal": [
+  "To use duplicate and repeat to make a gear with evenly spaced teeth.",
+  "Utiliser dupliquer et répéter pour créer un engrenage aux dents régulières.",
+  "Mit Duplizieren und Wiederholen ein Zahnrad mit gleichmäßigen Zähnen bauen.",
+  "Mat Duplizéieren a Widderhuelen en Zahnrad mat gläichméissegen Zänn bauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Duplicate and repeat is like a loop: Tinkercad remembers your first move or turn and repeats it for every new copy.",
+   "Dupliquer et répéter est comme une boucle : Tinkercad retient ton premier déplacement ou rotation et le répète pour chaque copie.",
+   "Duplizieren und Wiederholen ist wie eine Schleife: Tinkercad merkt sich deine erste Bewegung oder Drehung und wiederholt sie bei jeder Kopie.",
+   "Duplizéieren a Widderhuelen ass wéi eng Schleef: Tinkercad mierkt sech deng éischt Beweegung oder Dréiung a widderhëlt se bei all Kopie."
+  ],
+  [
+   "A full turn is 360°. For 10 teeth, each copy turns 360 ÷ 10 = 36°.",
+   "Un tour complet fait 360°. Pour 10 dents, chaque copie tourne de 360 ÷ 10 = 36°.",
+   "Eine volle Drehung sind 360°. Bei 10 Zähnen dreht sich jede Kopie um 360 ÷ 10 = 36°.",
+   "Eng ganz Dréiung sinn 360°. Bei 10 Zänn dréint all Kopie sech ëm 360 ÷ 10 = 36°."
+  ]
+ ],
+ "n": "3.1.4",
+ "next": {
+  "t": [
+   "Master of gears: the second gear",
+   "Maître des engrenages : le deuxième engrenage",
+   "Meister der Zahnräder: das zweite Zahnrad",
+   "Meeschter vun den Zännrieder: dat zweet Zännrad"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-5-master-of-gears-the-second-gear/"
+ },
+ "prev": {
+  "t": [
+   "Enter Hugo: a clock face with the workplane",
+   "Voici Hugo : un cadran avec le plan de travail",
+   "Auftritt Hugo: ein Zifferblatt mit der Arbeitsebene",
+   "Den Hugo kënnt: en Zifferblat mat der Aarbechtsebene"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-3-clock-face-with-the-workplane/"
+ },
+ "share": [
+  "If you wanted fewer teeth, how would the angle of your first rotation change?",
+  "Si tu voulais moins de dents, comment changerait l'angle de ta première rotation ?",
+  "Wenn du weniger Zähne willst, wie ändert sich der Winkel der ersten Drehung?",
+  "Wann s du manner Zänn wëlls, wéi ännert sech de Wénkel vun der éischter Dréiung?"
+ ],
+ "slug": "y4-3-1-4-magic-of-mechanisms-gears",
+ "std": {
+  "c": [
+   "E3-ALG-PS-01",
+   "E3-PRO-PD-04"
+  ],
+  "d": [
+   "AP4",
+   "CA2"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "The magic of mechanisms: gears",
+  "La magie des mécanismes : les engrenages",
+  "Die Magie der Mechanik: Zahnräder",
+  "D'Magie vun der Mechanik: Zahnrieder"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Make one tooth, then Ctrl+D and rotate it once. Keep pressing Ctrl+D to repeat.",
+   "Crée une dent, puis Ctrl+D et fais-la tourner une fois. Continue Ctrl+D pour répéter.",
+   "Mache einen Zahn, dann Strg+D und drehe ihn einmal. Drücke weiter Strg+D zum Wiederholen.",
+   "Maach een Zant, dann Ctrl+D an dréi en eemol. Dréck weider op Ctrl+D fir ze widderhuelen."
+  ],
+  [
+   "Group the teeth with a cylinder and cut a centre hole.",
+   "Groupe les dents avec un cylindre et découpe un trou central.",
+   "Gruppiere die Zähne mit einem Zylinder und schneide ein Mittelloch aus.",
+   "Gruppéier d'Zänn mat engem Zylinner a schneid e Lach an der Mëtt."
+  ],
+  [
+   "Name your design clearly (for example “2B-Sam-ClockFace”) so you can find it again.",
+   "Nomme ton modèle clairement (par exemple « 2B-Sam-Cadran ») pour le retrouver.",
+   "Benenne dein Design eindeutig (zum Beispiel „2B-Sam-Zifferblatt“), damit du es wiederfindest.",
+   "Gëff dengem Design en däitlechen Numm (z. B. „2B-Sam-Zifferblat“), fir datt s du en erëmfënns."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.b (Innovative Designer) - Designing with constraints (creating uniform gear teeth).\n\nCSTA: 1B-AP-15 (Algorithms & Programming) - Using algorithmic thinking via the Duplicate & Repeat function to execute a pattern.\n\nUK NC: D&T (Technical Knowledge) - Understanding and designing mechanical systems (gears).",
+  "kq": "Stretch Question 1: The computer algorithm copied your exact rotation to make the gear teeth. If we wanted fewer teeth on our gear, how would we need to change the angle of our very first rotation?\n\nStretch Question 2: Why must the hole in the centre of our gear be perfectly aligned in the middle? What would happen to the automaton's movement if the hole was even 2mm off-centre?",
+  "res": null,
+  "resT": "Physical Prop (Highly Recommended): A physical gear, a wind-up clockwork toy, or an old mechanical clock to pass around so students can physically see how gear teeth mesh together.",
+  "teach": "Week 4: The Magic of Mechanisms\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): Duplicate and Repeat. Discuss Hugo's notebook and how gears work. The teacher demonstrates the Duplicate & Repeat tool (Ctrl+D / Cmd+D) combined with rotation. Task (Final Project Part 2): Students design a functional Gear with evenly spaced teeth and a perfectly centered hole cut out of the middle.\n\nPlenary (10 mins): Spotlight on Algorithmic Design. The teacher highlights a student who mastered the Duplicate & Repeat tool, showing the class how the computer remembers the pattern to create perfectly spaced gear teeth.",
+  "ud": "Support: The Ctrl+D (Duplicate & Repeat) function requires holding keys and dragging simultaneously, which is a high cognitive load. The TA should run a mini-clinic on this. To simplify the task, have them make a simple 4-tooth gear (creating a cross shape) rather than a complex 12-tooth gear.\n\nStretch: Introduce these students to a Compound Gear (a small gear stacked precisely on top of a larger gear). They must group both gears and ensure the centre hole cuts cleanly through both layers.",
+  "week": "4"
+ },
+ "u": "hugo",
+ "words": [
+  "duplicate",
+  "gear",
+  "angle",
+  "loop"
+ ]
+}

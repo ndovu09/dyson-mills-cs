@@ -1,0 +1,374 @@
+{
+ "act": [
+  {
+   "hot": [
+    [
+     "L",
+     [
+      "Align: line up your shapes perfectly",
+      "Align : aligne parfaitement tes formes",
+      "Align: richte deine Formen genau aus",
+      "Align: riicht deng Formen genee aus"
+     ]
+    ],
+    [
+     "Ctrl+A",
+     [
+      "select all",
+      "tout sélectionner",
+      "alles auswählen",
+      "alles auswielen"
+     ]
+    ],
+    [
+     "Ctrl+G",
+     [
+      "group the whole assembly at the end",
+      "groupe tout l'assemblage à la fin",
+      "gruppiere am Ende den ganzen Aufbau",
+      "gruppéier um Enn de ganzen Opbau"
+     ]
+    ],
+    [
+     "R",
+     [
+      "with two shapes selected, shows the ruler to measure the distance between them",
+      "avec deux formes sélectionnées, affiche la règle pour mesurer la distance",
+      "bei zwei ausgewählten Formen erscheint das Lineal zum Messen des Abstands",
+      "mat zwou ausgewielte Formen erschéngt d'Lineal fir den Ofstand ze moossen"
+     ]
+    ]
+   ],
+   "intro": [
+    "Putting the pieces together! All the pieces from previous weeks (the clock, the gears and the key) come together on a base plate with pegs. Use Align to get everything straight before printing.",
+    "On assemble les pièces ! Toutes les pièces des semaines précédentes (l'horloge, les engrenages et la clé) se réunissent sur une plaque de base avec des tiges. Utilise Align pour tout aligner avant d'imprimer.",
+    "Wir setzen die Teile zusammen! Alle Teile der letzten Wochen (Uhr, Zahnräder und Schlüssel) kommen auf einer Grundplatte mit Zapfen zusammen. Richte mit Align alles gerade aus, bevor gedruckt wird.",
+    "Mir setzen d'Deeler zesummen! All d'Deeler vun de leschte Wochen (Auer, Zännrieder a Schlëssel) kommen op enger Basisplack mat Zapen zesummen. Riicht mat Align alles riicht aus, ier gedréckt gëtt."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-26.png",
+     "l": [
+      "Your blueprint: this is what you are making today.",
+      "Ton plan : voici ce que tu fabriques aujourd'hui.",
+      "Dein Bauplan: Das baust du heute.",
+      "Däi Bauplang: Dat baus du haut."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-27.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-28.png",
+     "l": [
+      "Add a shaft to the first gear so the mechanism can turn: a cylinder 6 mm × 6 mm, tall enough, placed with Align.",
+      "Ajoute un axe au premier engrenage pour que le mécanisme tourne : un cylindre de 6 mm × 6 mm, assez haut, placé avec Align.",
+      "Setze eine Achse auf das erste Zahnrad, damit sich der Mechanismus dreht: ein Zylinder 6 mm × 6 mm, hoch genug, mit Align platziert.",
+      "Setz eng Achs op dat éischt Zännrad, fir datt de Mechanismus dréint: en Zylinder 6 mm × 6 mm, héich genuch, mat Align placéiert."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-29.png",
+     "l": [
+      "Do the same on the second gear (same size).",
+      "Fais la même chose sur le deuxième engrenage (même taille).",
+      "Mache dasselbe beim zweiten Zahnrad (gleiche Größe).",
+      "Maach d'selwecht beim zweeten Zännrad (gläich Gréisst)."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-30.png",
+     "l": [
+      "The second shaft needs a square end to fit the key. Make it slightly smaller than the key's square hole so it fits easily.",
+      "Le deuxième axe a besoin d'un bout carré pour la clé. Fais-le un peu plus petit que le trou carré de la clé pour qu'il entre facilement.",
+      "Die zweite Achse braucht ein quadratisches Ende für den Schlüssel. Mache es etwas kleiner als das quadratische Loch im Schlüssel, damit es leicht passt.",
+      "Déi zweet Achs brauch e véiereckegt Enn fir de Schlëssel. Maach et e bësse méi kleng wéi dat véiereckegt Lach am Schlëssel, fir datt et liicht passt."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-31.png",
+     "l": [
+      "Make a hole in the clock face for the shaft, slightly bigger than 6 mm so the shaft does not get stuck.",
+      "Fais un trou dans le cadran pour l'axe, un peu plus grand que 6 mm pour qu'il ne se coince pas.",
+      "Mache ein Loch für die Achse ins Zifferblatt, etwas größer als 6 mm, damit die Achse nicht klemmt.",
+      "Maach e Lach fir d'Achs an d'Zifferblat, e bësse méi grouss wéi 6 mm, fir datt d'Achs net hänke bleift."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-32.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-33.png",
+     "l": [
+      "Make a clock hand with the sketch tool (each square is 1 mm; the hand must not be thicker than the shaft). It is glued onto the end of the shaft.",
+      "Fais une aiguille avec l'outil croquis (chaque carré fait 1 mm ; l'aiguille ne doit pas être plus épaisse que l'axe). On la colle au bout de l'axe.",
+      "Zeichne mit dem Skizzenwerkzeug einen Uhrzeiger (jedes Quadrat ist 1 mm; der Zeiger darf nicht dicker als die Achse sein). Er wird ans Ende der Achse geklebt.",
+      "Zeechen mam Skizzentool en Auerzeiger (all Quadrat ass 1 mm; den Zeiger däerf net méi déck si wéi d'Achs). E gëtt un d'Enn vun der Achs gepecht."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-34.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-35.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-36.png",
+     "l": [
+      "Make the base plate for the gears: two touching rectangles of 182 × 12 mm, then a cross piece of 49 × 21 mm.",
+      "Fais la plaque de base des engrenages : deux rectangles qui se touchent de 182 × 12 mm, puis une traverse de 49 × 21 mm.",
+      "Baue die Grundplatte für die Zahnräder: zwei sich berührende Rechtecke von 182 × 12 mm und dann ein Querstück von 49 × 21 mm.",
+      "Bau d'Basisplack fir d'Zännrieder: zwee Rechtecker vu 182 × 12 mm, déi sech beréieren, an dann e Querstéck vu 49 × 21 mm."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-37.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-38.png",
+     "l": [
+      "Add two cylinders as pegs, about 10 mm high, sized to fit the holes in the base of the gears.",
+      "Ajoute deux cylindres comme tiges, d'environ 10 mm de haut, à la taille des trous sous les engrenages.",
+      "Setze zwei Zylinder als Zapfen hinzu, etwa 10 mm hoch, passend zu den Löchern unter den Zahnrädern.",
+      "Setz zwee Zylinder als Zapen derbäi, ongeféier 10 mm héich, passend fir d'Lächer ënnen an den Zännrieder."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-39-1024x320.png",
+     "l": [
+      "Select the first peg, Shift + click the second and press R. Use the ruler to check they are 90 mm apart.",
+      "Sélectionne la première tige, Maj + clic sur la deuxième et appuie sur R. Vérifie avec la règle qu'elles sont à 90 mm l'une de l'autre.",
+      "Wähle den ersten Zapfen, Umschalt + Klick auf den zweiten und drücke R. Prüfe mit dem Lineal, dass sie 90 mm auseinander sind.",
+      "Wiel den éischten Zapen, Shift + Klick op den zweeten an dréck op R. Kontrolléier mam Lineal, datt se 90 mm auserneen sinn."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-40.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-41.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-42.png",
+     "l": [
+      "Look from underneath and use Align to put a hole in the centre of each gear, so they turn on the base plate pegs.",
+      "Regarde par en dessous et utilise Align pour faire un trou au centre de chaque engrenage, pour qu'ils tournent sur les tiges.",
+      "Sieh von unten und setze mit Align ein Loch in die Mitte jedes Zahnrads, damit sie sich auf den Zapfen drehen.",
+      "Kuck vun ënnen a setz mat Align e Lach an d'Mëtt vun all Zännrad, fir datt se sech op den Zapen dréinen."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: assembling the machine",
+    "Étape par étape : assembler la machine",
+    "Schritt für Schritt: die Maschine zusammenbauen",
+    "Schrëtt fir Schrëtt: d'Maschinn zesummebauen"
+   ],
+   "type": "guide"
+  },
+  {
+   "bins": [
+    {
+     "e": "🐞",
+     "id": "b",
+     "l": [
+      "Bug to fix",
+      "Bug à corriger",
+      "Fehler beheben",
+      "Feeler verbesseren"
+     ]
+    },
+    {
+     "e": "✅",
+     "id": "o",
+     "l": [
+      "OK",
+      "Correct",
+      "Okay",
+      "Ok"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "b",
+     "e": "🎈",
+     "l": [
+      "The gear floats 3 mm above the baseplate",
+      "L'engrenage flotte 3 mm au-dessus de la base",
+      "Das Zahnrad schwebt 3 mm über der Platte",
+      "D'Zahnrad schwieft 3 mm iwwer der Basis"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🧩",
+     "l": [
+      "The peg goes through the gear's centre hole",
+      "La tige passe dans le trou central de l'engrenage",
+      "Der Stift geht durch das Mittelloch des Zahnrads",
+      "De Stëft geet duerch d'Lach an der Mëtt vum Zahnrad"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "🔀",
+     "l": [
+      "The clock face overlaps the gear",
+      "Le cadran chevauche l'engrenage",
+      "Das Zifferblatt überlappt das Zahnrad",
+      "den Zifferblat iwwerlappt d'Zahnrad"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🛬",
+     "l": [
+      "Every part sits flat at z = 0",
+      "Chaque pièce est posée à z = 0",
+      "Jedes Teil liegt flach bei z = 0",
+      "All Deel läit flaach bei z = 0"
+     ]
+    }
+   ],
+   "title": [
+    "Bug or OK?",
+    "Bug ou correct ?",
+    "Fehler oder okay?",
+    "Feeler oder ok?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can make a baseplate with pegs.",
+   "Je sais créer une base avec des tiges.",
+   "Ich kann eine Grundplatte mit Stiften bauen.",
+   "Ech kann eng Basis mat Stëfter bauen."
+  ],
+  [
+   "I can align parts exactly.",
+   "Je sais aligner les pièces exactement.",
+   "Ich kann Teile genau ausrichten.",
+   "Ech kann Deeler genee ausriichten."
+  ],
+  [
+   "I can find and fix floating or overlapping parts.",
+   "Je sais trouver et corriger des pièces flottantes ou qui se chevauchent.",
+   "Ich kann schwebende oder überlappende Teile finden und korrigieren.",
+   "Ech kann schwiewend oder iwwerlappend Deeler fannen a verbesseren."
+  ]
+ ],
+ "goal": [
+  "To assemble my parts digitally and debug the design.",
+  "Assembler mes pièces numériquement et déboguer le modèle.",
+  "Meine Teile digital zusammenbauen und Fehler im Design finden.",
+  "Meng Deeler digital zesummebauen a Feeler am Design fannen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The align tool lines shapes up exactly. Pressing D drops a selected shape straight down onto the workplane (z = 0).",
+   "L'outil aligner aligne les formes exactement. Appuyer sur D pose la forme sélectionnée sur le plan de travail (z = 0).",
+   "Das Ausrichten-Werkzeug richtet Formen genau aus. Mit D fällt eine ausgewählte Form auf die Arbeitsebene (z = 0).",
+   "D'Ausriicht-Tool riicht Forme genee aus. Mat D fält eng ausgewielt Form op d'Aarbechtsebene (z = 0)."
+  ],
+  [
+   "Debugging a design is like debugging code: check each part, find what's wrong and fix it, without starting again.",
+   "Déboguer un modèle, c'est comme déboguer du code : vérifie chaque pièce, trouve l'erreur et corrige-la, sans tout recommencer.",
+   "Fehlersuche im Design ist wie im Code: Jedes Teil prüfen, den Fehler finden und beheben, ohne neu anzufangen.",
+   "Feelersich am Design ass wéi am Code: All Deel préiwen, de Feeler fannen a verbesseren, ouni nei unzefänken."
+  ]
+ ],
+ "n": "3.1.7",
+ "next": {
+  "t": [
+   "The blueprint: exporting and slicing",
+   "Le plan : exporter et trancher",
+   "Die Blaupause: Exportieren und Slicen",
+   "De Bauplang: Exportéieren a Slicen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-8-exporting-and-slicing/"
+ },
+ "prev": {
+  "t": [
+   "The automaton's key: tolerances",
+   "La clé de l'automate : les tolérances",
+   "Der Schlüssel des Automaten: Toleranzen",
+   "De Schlëssel vum Automat: Toleranzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-6-the-automatons-key/"
+ },
+ "share": [
+  "A gear is floating above the baseplate. What is the most precise way to bring it down to z = 0?",
+  "Un engrenage flotte au-dessus de la base. Quel est le moyen le plus précis de le poser à z = 0 ?",
+  "Ein Zahnrad schwebt über der Grundplatte. Wie bringst du es am genauesten auf z = 0?",
+  "En Zahnrad schwieft iwwer der Basis. Wéi bréngs du et am geneesten op z = 0?"
+ ],
+ "slug": "y4-3-1-7-bringing-the-machine-together",
+ "std": {
+  "c": [
+   "E2-PRO-TR-07",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "AP7",
+   "CA3"
+  ],
+  "i": [
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Bringing the machine together",
+  "Assembler la machine",
+  "Die Maschine zusammenbauen",
+  "D'Maschinn zesummebauen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Make a baseplate with upright pegs. Copy in your clock face and gear and align them on the pegs.",
+   "Crée une base avec des tiges droites. Copie ton cadran et ton engrenage et aligne-les sur les tiges.",
+   "Baue eine Grundplatte mit senkrechten Stiften. Kopiere Zifferblatt und Zahnrad hinein und richte sie auf den Stiften aus.",
+   "Bau eng Basis mat riichte Stëfter. Kopéier däin Zifferblat an däin Zahnrad eran a riicht se op de Stëfter aus."
+  ],
+  [
+   "Check every part from all sides and fix any bugs.",
+   "Vérifie chaque pièce sous tous les angles et corrige les bugs.",
+   "Prüfe jedes Teil von allen Seiten und behebe Fehler.",
+   "Préif all Deel vun alle Säiten a verbesser d'Feeler."
+  ],
+  [
+   "Name your design clearly (for example “2B-Sam-ClockFace”) so you can find it again.",
+   "Nomme ton modèle clairement (par exemple « 2B-Sam-Cadran ») pour le retrouver.",
+   "Benenne dein Design eindeutig (zum Beispiel „2B-Sam-Zifferblatt“), damit du es wiederfindest.",
+   "Gëff dengem Design en däitlechen Numm (z. B. „2B-Sam-Zifferblat“), fir datt s du en erëmfënns."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.c (Innovative Designer) - Testing and refining prototypes in the digital space.\n\nCSTA: 1B-AP-15 (Algorithms & Programming) - Testing and debugging the digital model (checking for floating parts).\n\nUK NC: Computing (Debugging) - Detecting and correcting errors in their 3D models before finalizing.",
+  "kq": "Stretch Question 1: You’ve found a gear floating above your baseplate. Instead of deleting it and starting over, what is the most precise mathematical way to bring it exactly down to the floor (Z=0)?\n\nStretch Question 2: When checking your final assembled model, why is it crucial to rotate the camera and look from the sides and bottom, rather than just checking it from the top-down view?",
+  "res": null,
+  "resT": "Printed Resource: Paper \"Building Inspector\" checklists for the TA to use while roaming (e.g., Is it flat? Is it grouped?).\nDigital Prep: The \"Support\" group template file (a baseplate with mounting pegs already attached).",
+  "teach": "Week 6: Bringing the Machine Together\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): Digital Assembly. The teacher opens a blank TinkerCAD workspace and shows how to import/copy previous parts together. Task (Final Project Part 4): Students create a Baseplate with upright \"pegs\". They align their gear and clock face onto these pegs to ensure everything fits digitally, checking that Z=0 for the base.\n\nPlenary (10 mins): Spotlight on Alignment & Debugging. The teacher projects the file of a student who successfully aligned all their digital components perfectly, specifically praising them for checking all camera angles to ensure no parts were floating in mid-air.",
+  "ud": "Support: The TA acts as the \"Building Inspector,\" sitting with students 1-on-1 using a physical paper checklist (e.g., 1. Is it flat on the floor? 2. Is it all grouped?). Provide a baseplate with the mounting pegs already attached.\n\nStretch: Peer Debugging. Pair up students who have completed their assembly early and have them swap computers. They must \"stress test\" their partner's file, looking for floating parts or misalignments, and write a quick bug report before fixing it.",
+  "week": "6"
+ },
+ "u": "hugo",
+ "words": [
+  "debug",
+  "group",
+  "axis"
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "act": [
+  {
+   "tasks": [
+    {
+     "in": "^\\s*def\\s+\\w+\\(\\s*\\w+",
+     "l": [
+      "Define a function with a parameter (empty line to finish)",
+      "Définis une fonction avec un paramètre (ligne vide pour finir)",
+      "Definiere eine Funktion mit Parameter (leere Zeile zum Beenden)",
+      "Definéier eng Funktioun mat Parameter (eidel Zeil fir ofzeschléissen)"
+     ]
+    },
+    {
+     "in": "^\\s*\\w+\\(\\s*\\S",
+     "l": [
+      "Call it with a value and see the answer",
+      "Appelle-la avec une valeur et regarde la réponse",
+      "Rufe sie mit einem Wert auf und sieh die Antwort",
+      "Ruff se mat engem Wäert op a kuck d'Äntwert"
+     ],
+     "out": "."
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "code": "def banner(text):\n    print(\"*\" * (len(text) + 4))\n    print(\"* \" + text + \" *\")\n    print(\"*\" * (len(text) + 4))\n\nbanner(\"Year 6 rules\")\n",
+   "instr": [
+    "The banner function draws a box around any text. Call it three times with different messages. Then add a second parameter, symbol, so the border can be made of any character.",
+    "La fonction banner dessine un cadre autour d'un texte. Appelle-la trois fois avec des messages différents. Puis ajoute un deuxième paramètre, symbol, pour choisir le caractère du cadre.",
+    "Die Funktion banner zeichnet einen Rahmen um beliebigen Text. Rufe sie dreimal mit verschiedenen Nachrichten auf. Füge dann einen zweiten Parameter symbol hinzu, damit der Rahmen aus jedem Zeichen sein kann.",
+    "D'Funktioun banner zeechent e Rumm ëm all Text. Ruff se dräimol mat verschiddenen Texter op. Setz dann en zweete Parameter symbol derbäi, fir datt de Rumm aus all Zeeche ka sinn."
+   ],
+   "tasks": [
+    {
+     "code": "(^banner\\([^\\n]*\\)\\s*$[\\s\\S]*){3}",
+     "l": [
+      "Call banner three times",
+      "Appelle banner trois fois",
+      "Rufe banner dreimal auf",
+      "Ruff banner dräimol op"
+     ]
+    },
+    {
+     "code": "def\\s+banner\\(\\s*text\\s*,\\s*symbol\\s*\\)",
+     "l": [
+      "Add a symbol parameter",
+      "Ajoute un paramètre symbol",
+      "Füge einen Parameter symbol hinzu",
+      "Setz e Parameter symbol derbäi"
+     ]
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Il fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Banner maker",
+    "Fabrique de bannières",
+    "Banner-Macher",
+    "Banner-Maschinn"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "def percent(score, total):\n    # return the score as a percentage\n    return 0\n\nprint(percent(15, 20))\n",
+   "instr": [
+    "Finish percent so it returns the score as a percentage, then write grade(p) that returns \"Gold\" for 80 or more, \"Silver\" for 50 or more, otherwise \"Bronze\". Test each function before writing the next!",
+    "Termine percent pour qu'elle renvoie le score en pourcentage, puis écris grade(p) qui renvoie \"Gold\" pour 80 ou plus, \"Silver\" pour 50 ou plus, sinon \"Bronze\". Teste chaque fonction avant d'écrire la suivante !",
+    "Vervollständige percent, damit sie den Punktestand in Prozent zurückgibt, und schreibe dann grade(p), die \"Gold\" ab 80, \"Silver\" ab 50 und sonst \"Bronze\" zurückgibt. Teste jede Funktion, bevor du die nächste schreibst!",
+    "Maach percent fäerdeg, fir datt se de Punktestand a Prozent zréckgëtt, a schreif dann grade(p), déi \"Gold\" vun 80 un, \"Silver\" vun 50 un an aneschtens \"Bronze\" zréckgëtt. Test all Funktioun, ier s du déi nächst schreifs!"
+   ],
+   "tasks": [
+    {
+     "code": "return\\s+score\\s*\\*\\s*100\\s*//?\\s*total|return\\s+\\(?\\s*score\\s*/\\s*total\\s*\\)?\\s*\\*\\s*100|return\\s+100\\s*\\*\\s*score\\s*//?\\s*total",
+     "l": [
+      "percent returns score * 100 / total",
+      "percent renvoie score * 100 / total",
+      "percent gibt score * 100 / total zurück",
+      "percent gëtt score * 100 / total zréck"
+     ]
+    },
+    {
+     "l": [
+      "print(percent(15, 20)) shows 75",
+      "print(percent(15, 20)) affiche 75",
+      "print(percent(15, 20)) zeigt 75",
+      "print(percent(15, 20)) weist 75"
+     ],
+     "out": "(^|\\n)75(\\.0)?\\n"
+    },
+    {
+     "code": "def\\s+grade\\(\\s*\\w+\\s*\\)",
+     "l": [
+      "Write grade(p)",
+      "Écris grade(p)",
+      "Schreibe grade(p)",
+      "Schreif grade(p)"
+     ]
+    },
+    {
+     "l": [
+      "Test grade with three scores: Gold, Silver and Bronze",
+      "Teste grade avec trois scores : Gold, Silver et Bronze",
+      "Teste grade mit drei Werten: Gold, Silver und Bronze",
+      "Test grade mat dräi Wäerter: Gold, Silver a Bronze"
+     ],
+     "out": "Gold[\\s\\S]*Silver[\\s\\S]*Bronze|Bronze[\\s\\S]*Silver[\\s\\S]*Gold"
+    }
+   ],
+   "title": [
+    "Score report",
+    "Bulletin de score",
+    "Punkte-Bericht",
+    "Punkte-Rapport"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can define a function with def and call it.",
+   "Je sais définir une fonction avec def et l'appeler.",
+   "Ich kann mit def eine Funktion definieren und aufrufen.",
+   "Ech kann mat def eng Funktioun definéieren an opruffen."
+  ],
+  [
+   "I can pass a value into a function as a parameter.",
+   "Je sais passer une valeur à une fonction comme paramètre.",
+   "Ich kann einer Funktion einen Wert als Parameter übergeben.",
+   "Ech kann enger Funktioun e Wäert als Parameter ginn."
+  ],
+  [
+   "I can use return to send an answer back.",
+   "Je sais utiliser return pour renvoyer une réponse.",
+   "Ich kann mit return eine Antwort zurückgeben.",
+   "Ech kann mat return eng Äntwert zréckginn."
+  ]
+ ],
+ "goal": [
+  "To write my own functions that take parameters and return a value, and to build a program one tested function at a time.",
+  "Écrire mes propres fonctions qui prennent des paramètres et renvoient une valeur, et construire un programme une fonction testée à la fois.",
+  "Eigene Funktionen schreiben, die Parameter nehmen und einen Wert zurückgeben, und ein Programm Funktion für Funktion getestet aufbauen.",
+  "Eege Funktiounen schreiwen, déi Parameteren huelen an e Wäert zréckginn, an e Programm Funktioun fir Funktioun getest opbauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A function is a named, reusable block of code. def banner(text): defines it; the indented lines only run when you call it: banner(\"Hello\"). text is a parameter: a variable that gets its value when the function is called.",
+   "Une fonction est un bloc de code nommé et réutilisable. def banner(text): la définit ; les lignes indentées s'exécutent seulement quand on l'appelle : banner(\"Hello\"). text est un paramètre : une variable qui reçoit sa valeur à l'appel.",
+   "Eine Funktion ist ein benannter, wiederverwendbarer Codeblock. def banner(text): definiert sie; die eingerückten Zeilen laufen erst beim Aufruf: banner(\"Hello\"). text ist ein Parameter: eine Variable, die beim Aufruf ihren Wert bekommt.",
+   "Eng Funktioun ass e genannten, erëmbenotzbare Codeblock. def banner(text): definéiert se; déi agedréckten Zeile lafen eréischt beim Opruff: banner(\"Hello\"). text ass e Parameter: eng Variabel, déi beim Opruff hire Wäert kritt."
+  ],
+  [
+   "return sends an answer back to where the function was called: def double(n): return n * 2, so print(double(5)) shows 10. A function that returns can be used inside a calculation or an if.",
+   "return renvoie une réponse là où la fonction a été appelée : def double(n): return n * 2, donc print(double(5)) affiche 10. Une fonction qui renvoie une valeur peut servir dans un calcul ou un if.",
+   "return gibt eine Antwort dorthin zurück, wo die Funktion aufgerufen wurde: def double(n): return n * 2, also zeigt print(double(5)) 10. Eine Funktion mit return kann man in einer Rechnung oder einem if benutzen.",
+   "return schéckt eng Äntwert dohinner zréck, wou d'Funktioun opgeruff gouf: def double(n): return n * 2, also weist print(double(5)) 10. Eng Funktioun mat return kann een an enger Rechnung oder an engem if benotzen."
+  ],
+  [
+   "Write one small function, test it, then write the next. Each function can be checked on its own, so bugs are easy to find. (This way of working is called incremental development in Think Python by Allen B. Downey.)",
+   "Écris une petite fonction, teste-la, puis écris la suivante. Chaque fonction se vérifie seule, donc les bugs sont faciles à trouver. (Cette façon de travailler s'appelle le développement incrémental dans Think Python d'Allen B. Downey.)",
+   "Schreibe eine kleine Funktion, teste sie, dann die nächste. Jede Funktion lässt sich einzeln prüfen, so sind Fehler leicht zu finden. (In Think Python von Allen B. Downey heißt das inkrementelle Entwicklung.)",
+   "Schreif eng kleng Funktioun, test se, dann déi nächst. All Funktioun kann een eenzel préiwen, sou si Feeler einfach ze fannen. (Am Think Python vum Allen B. Downey heescht dat inkrementell Entwécklung.)"
+  ]
+ ],
+ "n": "3.1.6",
+ "next": {
+  "t": [
+   "A random password generator",
+   "Un générateur de mots de passe aléatoires",
+   "Ein Zufallspasswort-Generator",
+   "En Zoufallspasswuert-Generator"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-7-password-generator/"
+ },
+ "prev": {
+  "t": [
+   "Lists: Magic 8 Ball 2.0",
+   "Les listes : Magic 8 Ball 2.0",
+   "Listen: Magic 8 Ball 2.0",
+   "Lëschten: Magic 8 Ball 2.0"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-5-lists-magic-8-ball-2/"
+ },
+ "share": [
+  "Where could a function stop you repeating code in your text adventure?",
+  "Où une fonction pourrait-elle t'éviter de répéter du code dans ton aventure ?",
+  "Wo könnte dir eine Funktion in deinem Textabenteuer Wiederholungen ersparen?",
+  "Wou kéint eng Funktioun dir an dengem Textaventure Widderhuelungen erspueren?"
+ ],
+ "slug": "y6-3-1-6-functions-with-parameters-and-return",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP3",
+   "AP1"
+  ],
+  "i": [
+   "1.5.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Functions with parameters and return",
+  "Fonctions avec paramètres et return",
+  "Funktionen mit Parametern und return",
+  "Funktioune mat Parameteren a return"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): type def area(w, h): then (4 spaces) return w * h, then an empty line. Now type area(3, 4) and area(10, 2).",
+   "🐚 Fenêtre Shell (interactive) : tape def area(w, h): puis (4 espaces) return w * h, puis une ligne vide. Tape ensuite area(3, 4) et area(10, 2).",
+   "🐚 Shell-Fenster (interaktiv): tippe def area(w, h): und dann (4 Leerzeichen) return w * h und eine leere Zeile. Tippe nun area(3, 4) und area(10, 2).",
+   "🐚 Shell-Fënster (interaktiv): tipp def area(w, h): an dann (4 Espacen) return w * h an eng eidel Zeil. Tipp elo area(3, 4) an area(10, 2)."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Write a program made of three small functions (for example: ask a question, check an answer, show the result). Test each one before writing the next.",
+   "Écris un programme fait de trois petites fonctions (par exemple : poser une question, vérifier une réponse, afficher le résultat). Teste chacune avant d'écrire la suivante.",
+   "Schreibe ein Programm aus drei kleinen Funktionen (zum Beispiel: Frage stellen, Antwort prüfen, Ergebnis zeigen). Teste jede, bevor du die nächste schreibst.",
+   "Schreif e Programm aus dräi klenge Funktiounen (zum Beispill: eng Fro stellen, eng Äntwert préiwen, d'Resultat weisen). Test all eenzel, ier s du déi nächst schreifs."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "P6.3 I can adapt / write a program for a specific person or group.\n\nSC\nI can define a function with def and call it.\nI can pass a value into a function as a parameter.\nI can use return to send an answer back.",
+  "kq": "What is the difference between defining and calling a function? What does a parameter do? Why write and test one function at a time?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nTeacher reading: Think Python (Allen B. Downey), free under a Creative Commons licence: https://greenteapress.com/wp/think-python-2e/ (functions and incremental development)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a function machine on the board: double(5) gives 10, double(7) gives…?\n10–20 min · Teach: def, calling, parameters, return. Model building a program one small function at a time and testing each before the next (incremental development, as in Think Python by Allen B. Downey).\n20–30 min · Shell practice: def area(w, h): return w * h.\n30–50 min · Banner maker and Score report on the lesson page; then pupils write a program made of three small functions, testing each one.\n50–60 min · Plenary: where could a function stop you repeating code in your text adventure?",
+  "ud": "Support: start with the banner function and only change the call.\nChallenge: write a function that returns True or False (for example is_even(n)) and use it inside an if.",
+  "week": "6"
+ },
+ "u": "python",
+ "words": [
+  "function",
+  "parameter",
+  "decompose"
+ ]
+}

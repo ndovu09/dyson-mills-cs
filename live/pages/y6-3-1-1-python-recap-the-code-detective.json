@@ -1,0 +1,361 @@
+{
+ "act": [
+  {
+   "tasks": [
+    {
+     "in": "^\\s*[A-Za-z_]\\w*\\s*=",
+     "l": [
+      "Make a variable",
+      "Crée une variable",
+      "Erstelle eine Variable",
+      "Maach eng Variabel"
+     ]
+    },
+    {
+     "in": "input\\(",
+     "l": [
+      "Use input( )",
+      "Utilise input( )",
+      "Benutze input( )",
+      "Benotz input( )"
+     ]
+    },
+    {
+     "err": 1,
+     "l": [
+      "Make an error on purpose and read the last line of the message",
+      "Fais exprès une erreur et lis la dernière ligne du message",
+      "Mache absichtlich einen Fehler und lies die letzte Zeile der Meldung",
+      "Maach express e Feeler a lies déi lescht Zeil vun der Meldung"
+     ]
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "SyntaxError",
+       "SyntaxError",
+       "SyntaxError",
+       "SyntaxError"
+      ],
+      [
+       "NameError",
+       "NameError",
+       "NameError",
+       "NameError"
+      ],
+      [
+       "TypeError",
+       "TypeError",
+       "TypeError",
+       "TypeError"
+      ]
+     ],
+     "pic": "✍️",
+     "q": [
+      "print(\"Hello)",
+      "print(\"Hello)",
+      "print(\"Hello)",
+      "print(\"Hello)"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "NameError",
+       "NameError",
+       "NameError",
+       "NameError"
+      ],
+      [
+       "SyntaxError",
+       "SyntaxError",
+       "SyntaxError",
+       "SyntaxError"
+      ],
+      [
+       "IndentationError",
+       "IndentationError",
+       "IndentationError",
+       "IndentationError"
+      ]
+     ],
+     "pic": "🔤",
+     "q": [
+      "score = 0\nprint(scroe)",
+      "score = 0\nprint(scroe)",
+      "score = 0\nprint(scroe)",
+      "score = 0\nprint(scroe)"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "TypeError",
+       "TypeError",
+       "TypeError",
+       "TypeError"
+      ],
+      [
+       "NameError",
+       "NameError",
+       "NameError",
+       "NameError"
+      ],
+      [
+       "SyntaxError",
+       "SyntaxError",
+       "SyntaxError",
+       "SyntaxError"
+      ]
+     ],
+     "pic": "🔢",
+     "q": [
+      "age = input(\"Age? \")\nprint(age + 1)",
+      "age = input(\"Age? \")\nprint(age + 1)",
+      "age = input(\"Age? \")\nprint(age + 1)",
+      "age = input(\"Age? \")\nprint(age + 1)"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "IndentationError",
+       "IndentationError",
+       "IndentationError",
+       "IndentationError"
+      ],
+      [
+       "TypeError",
+       "TypeError",
+       "TypeError",
+       "TypeError"
+      ],
+      [
+       "NameError",
+       "NameError",
+       "NameError",
+       "NameError"
+      ]
+     ],
+     "pic": "↔️",
+     "q": [
+      "if score > 5:\nprint(\"Well done\")",
+      "if score > 5:\nprint(\"Well done\")",
+      "if score > 5:\nprint(\"Well done\")",
+      "if score > 5:\nprint(\"Well done\")"
+     ]
+    }
+   ],
+   "title": [
+    "Which error is it?",
+    "Quelle erreur est-ce ?",
+    "Welcher Fehler ist das?",
+    "Wéi e Feeler ass dat?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "code": "score = 0\nname = input(\"Name? \")\nprint(\"Good luck, \" + name)\na1 = input(\"How many legs does a spider have? \")\nif a1 == \"8\":\nprint(\"Correct!\")\n    score = score + 1\na2 = input(\"What is 6 x 7? \")\nif a2 == \"42\"\n    print(\"Correct!\")\n    score = score + 1\nprint(\"Well done \" + name + \", you scored \" + score)\nprint(\"Total:\", scroe)\n",
+   "instr": [
+    "This Year 5 style quiz has four bugs, one of each kind. Run it, fix the line named in the error, and run it again. Keep going until it works and you can score 2.",
+    "Ce quiz façon Year 5 a quatre bugs, un de chaque type. Lance-le, corrige la ligne indiquée et relance. Continue jusqu'à ce qu'il marche et que tu marques 2.",
+    "Dieses Quiz wie in Year 5 hat vier Fehler, von jeder Art einen. Starte es, repariere die genannte Zeile und starte neu. Mach weiter, bis es funktioniert und du 2 Punkte holst.",
+    "Dëse Quiz wéi am Year 5 huet véier Feeler, vun all Zort een. Start en, verbesser déi genannten Zeil a start nei. Maach weider, bis et funktionéiert an s du 2 Punkte kriss."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    },
+    {
+     "l": [
+      "Score 2 out of 2",
+      "Marque 2 sur 2",
+      "Hol 2 von 2 Punkten",
+      "Kréi 2 vun 2"
+     ],
+     "out": "Total: 2"
+    }
+   ],
+   "title": [
+    "Case of the broken quiz",
+    "L'affaire du quiz cassé",
+    "Der Fall des kaputten Quiz",
+    "De Fall vum futtisse Quiz"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use print, variables, input and if/elif/else again.",
+   "Je sais à nouveau utiliser print, les variables, input et if/elif/else.",
+   "Ich kann print, Variablen, input und if/elif/else wieder benutzen.",
+   "Ech kann print, Variabelen, input an if/elif/else erëm benotzen."
+  ],
+  [
+   "I can name four kinds of error and what causes them.",
+   "Je sais nommer quatre types d'erreur et leur cause.",
+   "Ich kann vier Fehlerarten und ihre Ursachen nennen.",
+   "Ech kann véier Zorte Feeler an hir Ursaachen nennen."
+  ],
+  [
+   "I can fix one bug at a time and test after each fix.",
+   "Je sais corriger un bug à la fois et tester après chaque correction.",
+   "Ich kann einen Fehler nach dem anderen beheben und nach jedem testen.",
+   "Ech kann ee Feeler nom aneren verbesseren an no all Verbesserung testen."
+  ]
+ ],
+ "goal": [
+  "To recap Year 5 Python and debug programs systematically using error messages.",
+  "Revoir le Python de Year 5 et déboguer des programmes avec méthode grâce aux messages d'erreur.",
+  "Python aus Year 5 wiederholen und Programme mit Hilfe von Fehlermeldungen systematisch debuggen.",
+  "De Python vum Year 5 widderhuelen a Programmer mat Hëllef vu Feelermeldunge systematesch debuggen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Four errors you will meet: SyntaxError (Python can't read the line: a missing bracket, quote or colon), IndentationError (the spaces at the start of a line are wrong), NameError (a name is misspelt or used before it exists) and TypeError (mixing text and numbers, like \"5\" + 1).",
+   "Quatre erreurs que tu vas rencontrer : SyntaxError (Python ne peut pas lire la ligne : parenthèse, guillemet ou deux-points manquant), IndentationError (les espaces en début de ligne sont faux), NameError (un nom mal écrit ou utilisé avant d'exister) et TypeError (mélange de texte et de nombres, comme \"5\" + 1).",
+   "Vier Fehler, die dir begegnen: SyntaxError (Python kann die Zeile nicht lesen: fehlende Klammer, Anführungszeichen oder Doppelpunkt), IndentationError (die Leerzeichen am Zeilenanfang stimmen nicht), NameError (ein Name ist falsch geschrieben oder wird benutzt, bevor es ihn gibt) und TypeError (Text und Zahlen gemischt, wie \"5\" + 1).",
+   "Véier Feeler, déi s du begéine wäerts: SyntaxError (Python kann d'Zeil net liesen: eng Klamer, e Gänseféiss oder en Doppelpunkt feelt), IndentationError (d'Espacen um Ufank vun der Zeil stëmmen net), NameError (en Numm ass falsch geschriwwen oder gëtt benotzt, ier en existéiert) an TypeError (Text an Zuelen gemëscht, wéi \"5\" + 1)."
+  ],
+  [
+   "Build a little, test a little: add two or three lines, run the program, and only move on when it works. Professional programmers work like this so bugs are easy to find.",
+   "Construis un peu, teste un peu : ajoute deux ou trois lignes, lance le programme et continue seulement quand ça marche. Les programmeurs professionnels font comme ça pour trouver facilement les bugs.",
+   "Ein bisschen bauen, ein bisschen testen: Füge zwei oder drei Zeilen hinzu, starte das Programm und mach erst weiter, wenn es funktioniert. Profis arbeiten so, damit Fehler leicht zu finden sind.",
+   "E bësse bauen, e bësse testen: Setz zwou oder dräi Zeilen derbäi, start de Programm a maach eréischt weider, wann et funktionéiert. Profien schaffen esou, fir datt Feeler einfach ze fanne sinn."
+  ]
+ ],
+ "n": "3.1.1",
+ "next": {
+  "t": [
+   "Smarter conditions: and, or, not",
+   "Conditions plus fines : and, or, not",
+   "Genauere Bedingungen: and, or, not",
+   "Méi genee Konditiounen: and, or, not"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-2-smarter-conditions-and-or-not/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Building a multi-page website",
+   "Évaluation de fin d'unité: Créer un site web de plusieurs pages",
+   "Abschlusstest der Einheit: Eine Website mit mehreren Seiten bauen",
+   "Evaluatioun um Enn vun der Eenheet: Eng Websäit mat e puer Säite bauen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-building-a-multi-page-website-end-of-unit-assessment/"
+ },
+ "share": [
+  "Which kind of error do you make most often, and how will you avoid it?",
+  "Quel type d'erreur fais-tu le plus souvent, et comment vas-tu l'éviter ?",
+  "Welche Fehlerart machst du am häufigsten, und wie vermeidest du sie?",
+  "Wéi eng Zort Feeler méchs du am dackste, a wéi vermeits du en?"
+ ],
+ "slug": "y6-3-1-1-python-recap-the-code-detective",
+ "std": {
+  "c": [
+   "E5-PRO-TR-08",
+   "E5-PRO-VD-06"
+  ],
+  "d": [
+   "AP7",
+   "AP2"
+  ],
+  "i": [
+   "1.5.d",
+   "1.1.c",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.3",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Python recap: the code detective",
+  "Rappel Python : le détective du code",
+  "Python-Wiederholung: Code-Detektiv",
+  "Python-Widderhuelung: de Code-Detektiv"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): make a variable, use input( ), and then make each of the four errors on purpose. Read the last line of each message.",
+   "🐚 Fenêtre Shell (interactive) : crée une variable, utilise input( ), puis fais exprès chacune des quatre erreurs. Lis la dernière ligne de chaque message.",
+   "🐚 Shell-Fenster (interaktiv): erstelle eine Variable, benutze input( ) und mache dann absichtlich jeden der vier Fehler. Lies jeweils die letzte Zeile der Meldung.",
+   "🐚 Shell-Fënster (interaktiv): maach eng Variabel, benotz input( ) a maach dann express all eenzel vun de véier Feeler. Lies déi lescht Zeil vun all Meldung."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Copy the broken quiz into a file and fix it in IDLE. Then write a short program of your own with one hidden bug and swap with a partner: who finds it fastest?",
+   "Copie le quiz cassé dans un fichier et corrige-le dans IDLE. Puis écris un petit programme avec un bug caché et échange avec un partenaire : qui le trouve le plus vite ?",
+   "Kopiere das kaputte Quiz in eine Datei und repariere es in IDLE. Schreibe dann ein kurzes eigenes Programm mit einem versteckten Fehler und tausche mit einem Partner: Wer findet ihn am schnellsten?",
+   "Kopéier de futtisse Quiz an e Fichier a reparéier en am IDLE. Schreif dann e klenge Programm mat engem verstoppte Feeler an tausch mat engem Partner: Wien fënnt en am séiersten?"
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "P6.1 I can plan a program by decomposing the problem into parts and solving them separately.\n\nSC\nI can use print, variables, input and if/elif/else again (Year 5 recap).\nI can name four kinds of error and what causes them.\nI can fix one bug at a time and test after each fix.",
+  "kq": "What did we learn in Year 5 Python? What is the error message telling us? Why fix one bug at a time?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nYear 5 Introduction to Python pages (for recap)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: log on and typing practice at ndovu.org.uk/type; open IDLE.\n10–20 min · Teach: quick recap of the Year 5 unit (print, variables, input, if/elif/else, Magic 8 Ball). Introduce the four common errors: SyntaxError, IndentationError, NameError and TypeError. Model reading a traceback from the bottom.\n20–30 min · Shell practice: pupils make each error on purpose and read the message; then the Which error is it? quiz.\n30–50 min · Case of the broken quiz: pupils fix the four bugs one at a time, running after each fix (build a little, test a little). Then they write a short program with one hidden bug and swap with a partner.\n50–60 min · Plenary: which error do you make most often, and how will you avoid it?\n\nIf a class did not have the Year 5 unit, use the Year 5 Introduction to Python lesson pages for the first two or three weeks instead.",
+  "ud": "Support: an error-message card (four errors, what they mean, where to look).\nChallenge: write the shortest program that produces each of the four errors, and explain each one to a partner.",
+  "week": "1"
+ },
+ "u": "python",
+ "words": [
+  "python",
+  "debug",
+  "syntax",
+  "variable"
+ ]
+}

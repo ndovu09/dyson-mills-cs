@@ -1,0 +1,180 @@
+{
+ "act": [
+  {
+   "goals": [
+    {
+     "id": "notes",
+     "l": [
+      "Add at least three notes",
+      "Ajoute au moins trois notes",
+      "Füge mindestens drei Töne hinzu",
+      "Setz op d'mannst dräi Téin derbäi"
+     ]
+    },
+    {
+     "id": "tempo",
+     "l": [
+      "Change the tempo",
+      "Change le tempo",
+      "Ändere das Tempo",
+      "Änner den Tempo"
+     ]
+    },
+    {
+     "id": "inst",
+     "l": [
+      "Try a different instrument",
+      "Essaie un autre instrument",
+      "Probiere ein anderes Instrument",
+      "Prouf en anert Instrument"
+     ]
+    }
+   ],
+   "pitches": 5,
+   "steps": 16,
+   "type": "song"
+  }
+ ],
+ "can": [
+  [
+   "I can say that music is a sequence of notes.",
+   "Je sais dire que la musique est une suite de notes.",
+   "Ich weiß, dass Musik eine Folge von Tönen ist.",
+   "Ech weess, datt Musek eng Rei vun Téin ass."
+  ],
+  [
+   "I can explain how my music can be played in different ways.",
+   "Je sais expliquer comment ma musique peut être jouée de différentes façons.",
+   "Ich kann erklären, wie meine Musik auf verschiedene Arten gespielt werden kann.",
+   "Ech kann erklären, wéi meng Musek op verschidde Manéiere gespillt ka ginn."
+  ],
+  [
+   "I can improve my musical pattern on a computer.",
+   "Je sais améliorer mon motif musical sur un ordinateur.",
+   "Ich kann mein musikalisches Muster am Computer verbessern.",
+   "Ech kann mäi musikalescht Muster um Computer verbesseren."
+  ]
+ ],
+ "goal": [
+  "To use a computer to create a musical pattern.",
+  "Utiliser un ordinateur pour créer un motif musical.",
+  "Mit dem Computer ein musikalisches Muster erstellen.",
+  "Mam Computer e musikalescht Muster erstellen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Each coloured square in the song grid is a note. Tap to add it, tap again to remove it.",
+   "Chaque carré coloré de la grille de chanson est une note. Touche pour l'ajouter, retouche pour l'enlever.",
+   "Jedes farbige Kästchen im Lieder-Raster ist ein Ton. Tippe, um ihn hinzuzufügen, und noch einmal, um ihn zu entfernen.",
+   "All faarwegt Këschtchen am Liddergitter ass en Toun. Tipp, fir en derbäizesetzen, an nach eng Kéier, fir en ewechzehuelen."
+  ],
+  [
+   "Tempo is the speed of the music. Slide it to make your music faster or slower.",
+   "Le tempo est la vitesse de la musique. Fais glisser le curseur pour l'accélérer ou la ralentir.",
+   "Das Tempo ist die Geschwindigkeit der Musik. Schieb den Regler, um sie schneller oder langsamer zu machen.",
+   "Den Tempo ass d'Vitesse vun der Musek. Réckel de Schiebereegler, fir se méi séier oder méi lues ze maachen."
+  ],
+  [
+   "Don't add too much at once. Listen, then add a little more.",
+   "N'ajoute pas trop de notes d'un coup. Écoute, puis ajoute-en un peu.",
+   "Füge nicht zu viel auf einmal hinzu. Hör zu und füge dann ein bisschen mehr hinzu.",
+   "Setz net ze vill op eemol derbäi. Lauschter an da setz e bësse méi derbäi."
+  ]
+ ],
+ "n": "3.1.4",
+ "next": {
+  "t": [
+   "Animal music",
+   "Musique d'animal",
+   "Tiermusik",
+   "Déieremusek"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-5-animal-music/"
+ },
+ "prev": {
+  "t": [
+   "Pitch and shapes",
+   "Hauteur et formes",
+   "Tonhöhe und Formen",
+   "Tounhéicht a Formen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-3-pitch-and-shapes/"
+ },
+ "share": [
+  "How did changing the tempo change the feeling of your music?",
+  "Comment le changement de tempo a-t-il modifié l'ambiance de ta musique ?",
+  "Wie hat das Tempo das Gefühl deiner Musik verändert?",
+  "Wéi huet den Tempo d'Gefill vun denger Musek geännert?"
+ ],
+ "slug": "yr2-term-3-1-4-notes-and-tempo",
+ "std": {
+  "c": [
+   "E1-PRO-PD-04",
+   "E1-PRO-TR-07"
+  ],
+  "d": [
+   "1-AP3",
+   "1-AP4"
+  ],
+  "i": [
+   "1.6.b",
+   "1.5.d"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.1"
+  ]
+ },
+ "t": [
+  "Notes and tempo",
+  "Notes et tempo",
+  "Töne und Tempo",
+  "Téin an Tempo"
+ ],
+ "task": [
+  {
+   "l": [
+    "Open the song grid and make a pattern with three colours.",
+    "Ouvre la grille de chanson et crée un motif de trois couleurs.",
+    "Öffne das Lieder-Raster und mach ein Muster mit drei Farben.",
+    "Maach d'Liddergitter op a maach e Muster mat dräi Faarwen."
+   ],
+   "link": [
+    "Music maker: Song grid",
+    "Créateur de musique : Grille de chanson",
+    "Musikmacher: Lieder-Raster",
+    "Museksmaacher: Liddergitter"
+   ],
+   "url": "https://ndovu.org.uk/cs/music-maker/#song"
+  },
+  [
+   "Play it, then take a note away and add a different one.",
+   "Fais-le jouer, puis enlève une note et ajoute-en une autre.",
+   "Spiel es ab, nimm dann einen Ton weg und füge einen anderen hinzu.",
+   "Spill et of, huel dann en Toun ewech a setz en aneren derbäi."
+  ],
+  [
+   "Try different instruments and tempos.",
+   "Essaie différents instruments et tempos.",
+   "Probiere verschiedene Instrumente und Tempi.",
+   "Prouf verschidden Instrumenter an Tempoen."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To use a computer to create a musical pattern Success Criteria: I can identify that music is a sequence of notes I can explain how my music can be played in different ways I can refine my musical pattern on a computer Learning Outcomes: CSTA 1A-DA-05: Store, copy, search, retrieve, modify, and delete information using a computing device and define the information stored as data.”(adding/removing notes) 1A-AP-14: Debug (identify and fix) errors in an algorithm or program that includes sequences and simple loops. (fix rhythm or melody errors) 1A-AP-15: Using correct terminology, describe steps taken and choices made during the iterative process of program development. ISTE 1.6.b Creative Communicator: Create original works or responsibly repurpose or remix digital resources into new creations. 1.5.d Computational Thinker: Understand how automation works and use algorithmic thinking to develop a sequence of steps to create and test automated solutions.(playback = automation) 1.1.c Empowered Learner: “Use technology to seek feedback … and to demonstrate their learning in a variety of ways. (gallery walk) KS1 National Curriculum Use technology purposefully to create, organise, store, manipulate and retrieve digital content Understand what algorithms are… and that programs execute by following precise and unambiguous instructions",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning: Remind children how to open the Music maker by scanning the QR code on the lesson page. Demonstrate opening the Song grid tab. Remind children that they have created patterns and played those patterns using an instrument, and that the patterns created rhythms. In this lesson, they will create patterns of notes. Demonstrate creating a pattern of three notes in the song grid (3 different colours). Explain to children that each coloured block is a note. Demonstrate using the play button to play the music. Show children how to remove notes that they don’t need (click on the coloured box). Tell children that when they are happy with their music, they can try different instruments by clicking on the left-hand button. Note: There are often patterns in music, but these are not always obvious. Patterns are being used here to help children reach an end goal. Children may need to be made aware that not all music has patterns like the ones that children have been creating in these activities Tell children that they can change how quickly or slowly their music is played. Introduce the word ‘tempo’. Show children the tempo slider. Allow children time to try listening to their music at different tempos. Individual or paired Activity: Children to create their own piece of pattern music in pairs or individually. Plenary: Gallery walk to hear different pieces of music that have been created.",
+  "ud": "Support Encourage them to listen carefully to how adding/removing notes changes the sound. Keep tempo slow at first so they can hear each note clearly. Greater Depth Ask them to adjust the tempo and explain what happens: What changes when you make your pattern faster? Does it sound happier, rushed, or more exciting? EAL Provide a small vocabulary card with picture cues: note 🎵 pattern 🔁 tempo ⏱️ fast/slow 🏃🐢 instrument 🎺 Resources PowerPoint iPads QR Code Prompt (if wanted)",
+  "week": "Week 4"
+ },
+ "u": "music",
+ "words": [
+  "notew",
+  "sequence",
+  "tempow",
+  "instrumentw"
+ ]
+}

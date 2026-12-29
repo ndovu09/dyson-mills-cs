@@ -1,0 +1,266 @@
+{
+ "act": [
+  {
+   "id": "CkUxfuKaajY",
+   "title": [
+    "micro:bit Magic 8 Ball, lesson 1",
+    "micro:bit Boule magique, leçon 1",
+    "micro:bit Magische 8-Kugel, Stunde 1",
+    "micro:bit Magesch 8-Kugel, Lektioun 1"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "BtDegS6fBvA",
+   "title": [
+    "micro:bit Magic 8 Ball, lesson 2 (simultaneous button presses)",
+    "micro:bit Boule magique, leçon 2 (appuyer sur deux boutons en même temps)",
+    "micro:bit Magische 8-Kugel, Stunde 2 (zwei Knöpfe gleichzeitig drücken)",
+    "micro:bit Magesch 8-Kugel, Lektioun 2 (zwee Knäppercher gläichzäiteg drécken)"
+   ],
+   "type": "video"
+  },
+  {
+   "actions": [
+    "icon",
+    "count",
+    "tone",
+    "txt",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "a",
+    "b",
+    "shake"
+   ],
+   "goals": [
+    {
+     "id": "startText",
+     "l": [
+      "Show instructions on start",
+      "Afficher des consignes au démarrage",
+      "Beim Start eine Anleitung zeigen",
+      "Beim Start eng Uleedung weisen"
+     ]
+    },
+    {
+     "id": "countdown",
+     "l": [
+      "A countdown starts the game",
+      "Un compte à rebours lance le jeu",
+      "Ein Countdown startet das Spiel",
+      "E Countdown start d'Spill"
+     ]
+    },
+    {
+     "id": "sound",
+     "l": [
+      "Add a sound (listen in the simulator with headphones: our micro:bits have no speaker)",
+      "Ajouter un son (écoute-le dans le simulateur avec un casque : nos micro:bits n'ont pas de haut-parleur)",
+      "Einen Ton hinzufügen (hör ihn im Simulator mit Kopfhörern: Unsere micro:bits haben keinen Lautsprecher)",
+      "En Toun derbäisetzen (lauschter en am Simulator mat Kopfhörer: eis micro:bits hu kee Lautsprecher)"
+     ]
+    }
+   ],
+   "title": [
+    "Mini challenge: hot potato",
+    "Mini-défi : patate chaude",
+    "Mini-Challenge: Heiße Kartoffel",
+    "Mini-Challenge: Waarm Gromper"
+   ],
+   "type": "microbit"
+  },
+  {
+   "items": [
+    [
+     "Step counter (variables)",
+     "Podomètre (variables)",
+     "Schrittzähler (Variablen)",
+     "Schrëttzieler (Variabelen)"
+    ],
+    [
+     "Night light (light sensor + if)",
+     "Veilleuse (capteur de lumière + si)",
+     "Nachtlicht (Lichtsensor + wenn)",
+     "Nuetsluucht (Liichtsensor + wann)"
+    ],
+    [
+     "Compass (direction sensor)",
+     "Boussole (capteur de direction)",
+     "Kompass (Richtungssensor)",
+     "Kompass (Richtungssensor)"
+    ],
+    [
+     "Radio messages between two micro:bits",
+     "Messages radio entre deux micro:bits",
+     "Funknachrichten zwischen zwei micro:bits",
+     "Funkmessagen tëscht zwee micro:bits"
+    ],
+    [
+     "Music with headphones",
+     "Musique avec casque",
+     "Musik mit Kopfhörern",
+     "Musek mat Kopfhörer"
+    ]
+   ],
+   "title": [
+    "Pick your challenges",
+    "Choisis tes défis",
+    "Wähle deine Herausforderungen",
+    "Wiel deng Challengen"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can choose a challenge that stretches me.",
+   "Je sais choisir un défi qui me fait progresser.",
+   "Ich kann eine Herausforderung wählen, die mich fordert.",
+   "Ech kann eng Challenge wielen, déi mech fuerdert."
+  ],
+  [
+   "I can plan with pseudocode before coding.",
+   "Je sais planifier en pseudo-code avant de coder.",
+   "Ich kann mit Pseudocode planen, bevor ich programmiere.",
+   "Ech kann mat Pseudocode plangen, ier ech programméieren."
+  ],
+  [
+   "I can share and explain my program.",
+   "Je sais partager et expliquer mon programme.",
+   "Ich kann mein Programm teilen und erklären.",
+   "Ech kann mäi Programm deelen an erklären."
+  ]
+ ],
+ "goal": [
+  "To choose, plan and complete micro:bit challenges independently or in pairs.",
+  "Choisir, planifier et réaliser des défis micro:bit seul ou à deux.",
+  "micro:bit-Herausforderungen auswählen, planen und allein oder zu zweit lösen.",
+  "micro:bit-Challenge wielen, plangen an eleng oder zu zwee léisen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Pick a challenge, write the pseudocode, build it, test it, and save your work in micro:bit classroom at the end of each lesson.",
+   "Choisis un défi, écris le pseudo-code, construis, teste et enregistre ton travail dans micro:bit classroom à la fin de chaque cours.",
+   "Wähle eine Herausforderung, schreibe Pseudocode, baue, teste und speichere am Ende jeder Stunde in micro:bit classroom.",
+   "Wiel eng Challenge, schreif Pseudocode, bau, test a späicher um Enn vun all Stonn am micro:bit classroom."
+  ]
+ ],
+ "n": "1.2.7",
+ "next": {
+  "t": [
+   "micro:bit sensors",
+   "Les capteurs du micro:bit",
+   "Die Sensoren des micro:bit",
+   "D'Sensore vum micro:bit"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-8-microbit-sensors/"
+ },
+ "prev": {
+  "t": [
+   "Computational thinking 2: better paper planes",
+   "Pensée informatique 2 : de meilleurs avions en papier",
+   "Informatisches Denken 2: bessere Papierflieger",
+   "Informatescht Denken 2: besser Pabeierfliger"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-6-computational-thinking-paper-planes/"
+ },
+ "share": [
+  "Which challenge was hardest, and how did you solve it?",
+  "Quel défi était le plus difficile et comment l'as-tu résolu ?",
+  "Welche Herausforderung war am schwersten und wie hast du sie gelöst?",
+  "Wéi eng Challenge war am schwéiersten a wéi hues du se geléist?"
+ ],
+ "slug": "y6-1-2-7-microbit-challenges",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-PRO-VD-06",
+   "E5-PRO-TR-08"
+  ],
+  "d": [
+   "AP3",
+   "AP6",
+   "AP7"
+  ],
+  "i": [
+   "1.4.d",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "micro:bit challenges",
+  "Défis micro:bit",
+  "micro:bit-Herausforderungen",
+  "micro:bit-Challengen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom (MakeCode) and join your teacher's session.",
+    "Ouvre micro:bit classroom (MakeCode) et rejoins la session de ton enseignant.",
+    "Öffne micro:bit classroom (MakeCode) und tritt der Sitzung deiner Lehrkraft bei.",
+    "Maach micro:bit classroom (MakeCode) op a mell dech bei der Sessioun vun dengem Enseignant un."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Choose challenges from your teacher's list. Work alone or in pairs, and save at the end of each lesson.",
+   "Choisis des défis dans la liste de ton enseignant. Seul ou à deux, enregistre à la fin de chaque cours.",
+   "Wähle Herausforderungen aus der Liste deiner Lehrkraft. Allein oder zu zweit; speichere am Ende jeder Stunde.",
+   "Wiel Challengen aus der Lëscht vun dengem Enseignant. Eleng oder zu zwee; späicher um Enn vun all Stonn."
+  ],
+  [
+   "Share your best program with the class.",
+   "Partage ton meilleur programme avec la classe.",
+   "Teile dein bestes Programm mit der Klasse.",
+   "Deel däi beschte Programm mat der Klass."
+  ]
+ ],
+ "tn": {
+  "goal": "1B-CS-01 - Describe how internal and external parts of computing devices function to form a system.\n1B-CS-02 - Model how computer hardware and software work together as a system to accomplish tasks\n1B-CS-03 - Determine potential solutions to solve simple hardware and software problems using common troubleshooting strategies.\n1B-AP-08 - Compare and refine multiple algorithms for the same task and determine which is the most appropriate\n1B-AP-09 - Create programs that use variables to store and modify data.\n1B-AP-10 - Create programs that include sequences, events, loops, and conditionals.\n1B-AP-11 - Decompose (break down) problems into smaller, manageable subproblems to facilitate the program development process.\n1B-AP-12 - Modify, remix, or incorporate portions of an existing program into one's own work, to develop something new or add more advanced features.\n1B-AP-15 - Test and debug (identify and fix errors) a program or algorithm to ensure it runs as intended.\n1B-AP-17 - Describe choices made during program development using code comments, presentations, and demonstrations.\n1.2. Digital Citizen Students recognize the responsibilities and opportunities for\ncontributing to their digital communities. \nStudents:\n1.2.a. Manage their digital identity and understand the lasting impact of their online behaviors on themselves and others and make safe, legal and ethical decisions in the digital world.\n1.2.b. Demonstrate empathetic, inclusive interactions online and use technology to responsibly contribute to their communities.\n1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online.\n1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online.",
+  "kq": "",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n\nICT Room",
+  "teach": "Starter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nFor the remaining couple of weeks of the term the pupils can choose which of the Micro:Bit exercises they would like to have a go at. They can work individually or in pairs to complete the challenges below:\n\nTeachers should create a Micro:Bit classroom for this exercise so they can monitor progress -share with the class and save work at the end of the lesson.\n\nPlenary\n\nChildren can share their work with the rest of the class – the teacher can show specific challenges or share successes with the class.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The OneNote notes may help some.\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+  "week": "6 (lessons 6 and 7)"
+ },
+ "u": "microbit",
+ "words": [
+  "algorithm",
+  "variable",
+  "iteration",
+  "selection",
+  "debug"
+ ]
+}

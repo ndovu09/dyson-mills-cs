@@ -1,0 +1,347 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🔩",
+     "id": "h",
+     "l": [
+      "Hardware (you can touch it)",
+      "Matériel (on peut le toucher)",
+      "Hardware (man kann sie anfassen)",
+      "Hardware (ee kann se upaken)"
+     ]
+    },
+    {
+     "e": "💿",
+     "id": "s",
+     "l": [
+      "Software (programs)",
+      "Logiciel (programmes)",
+      "Software (Programme)",
+      "Software (Programmer)"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "h",
+     "e": "⌨️",
+     "l": [
+      "Keyboard",
+      "Clavier",
+      "Tastatur",
+      "Tastatur"
+     ]
+    },
+    {
+     "bin": "h",
+     "e": "🧠",
+     "l": [
+      "Processor",
+      "Processeur",
+      "Prozessor",
+      "Prozessor"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "🪟",
+     "l": [
+      "Windows",
+      "Windows",
+      "Windows",
+      "Windows"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "🐱",
+     "l": [
+      "Scratch",
+      "Scratch",
+      "Scratch",
+      "Scratch"
+     ]
+    },
+    {
+     "bin": "h",
+     "e": "🖥️",
+     "l": [
+      "Monitor",
+      "Écran",
+      "Monitor",
+      "Monitor"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "🎮",
+     "l": [
+      "A game app",
+      "Une appli de jeu",
+      "Eine Spiele-App",
+      "Eng Spill-App"
+     ]
+    }
+   ],
+   "title": [
+    "Hardware or software?",
+    "Matériel ou logiciel ?",
+    "Hardware oder Software?",
+    "Hardware oder Software?"
+   ],
+   "type": "sort"
+  },
+  {
+   "steps": [
+    {
+     "e": "🔌",
+     "l": [
+      "Power reaches the motherboard",
+      "Le courant arrive à la carte mère",
+      "Strom erreicht die Hauptplatine",
+      "De Stroum kënnt op d'Haaptplack"
+     ]
+    },
+    {
+     "e": "🧠",
+     "l": [
+      "The processor runs a small start-up program",
+      "Le processeur lance un petit programme de démarrage",
+      "Der Prozessor startet ein kleines Startprogramm",
+      "De Prozessor start e klenge Startprogramm"
+     ]
+    },
+    {
+     "e": "💾",
+     "l": [
+      "The operating system loads from storage into memory",
+      "Le système d'exploitation passe du stockage à la mémoire vive",
+      "Das Betriebssystem wird aus dem Speicher in den Arbeitsspeicher geladen",
+      "D'Betribssystem gëtt aus dem Späicher an den Aarbechtsspäicher gelueden"
+     ]
+    },
+    {
+     "e": "🔑",
+     "l": [
+      "You log in",
+      "Tu te connectes",
+      "Du meldest dich an",
+      "Du mells dech un"
+     ]
+    },
+    {
+     "e": "🐱",
+     "l": [
+      "You open an app such as Scratch",
+      "Tu ouvres une appli comme Scratch",
+      "Du öffnest eine App wie Scratch",
+      "Du méchs eng App wéi Scratch op"
+     ]
+    }
+   ],
+   "title": [
+    "What happens when you switch on?",
+    "Que se passe-t-il quand tu allumes ?",
+    "Was passiert beim Einschalten?",
+    "Wat geschitt, wann s de aschals?"
+   ],
+   "type": "order"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "The operating system",
+       "Le système d'exploitation",
+       "Das Betriebssystem",
+       "D'Betribssystem"
+      ],
+      [
+       "The mouse",
+       "La souris",
+       "Die Maus",
+       "D'Maus"
+      ]
+     ],
+     "pic": "🖨️",
+     "q": [
+      "You press Print in PowerPoint. Who passes the job to the printer?",
+      "Tu cliques sur Imprimer dans PowerPoint. Qui transmet la tâche à l'imprimante ?",
+      "Du klickst in PowerPoint auf Drucken. Wer gibt den Auftrag an den Drucker weiter?",
+      "Du klécks am PowerPoint op Drécken. Wien gëtt den Optrag un den Drécker weider?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "They fix mistakes and security problems",
+       "Elles corrigent des erreurs et des failles de sécurité",
+       "Sie beheben Fehler und Sicherheitslücken",
+       "Si flécke Feeler a Sécherheetslächer"
+      ],
+      [
+       "They make the screen bigger",
+       "Elles agrandissent l'écran",
+       "Sie machen den Bildschirm größer",
+       "Si maachen de Bildschierm méi grouss"
+      ]
+     ],
+     "pic": "🔄",
+     "q": [
+      "Why should we install software updates?",
+      "Pourquoi faut-il installer les mises à jour ?",
+      "Warum sollten wir Software-Updates installieren?",
+      "Firwat sollte mir Software-Updates installéieren?"
+     ]
+    }
+   ],
+   "title": [
+    "Jobs of the operating system",
+    "Rôles du système d'exploitation",
+    "Aufgaben des Betriebssystems",
+    "Aufgabe vum Betribssystem"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can tell hardware from software.",
+   "Je sais distinguer matériel et logiciel.",
+   "Ich kann Hardware von Software unterscheiden.",
+   "Ech kann Hardware vu Software ënnerscheeden."
+  ],
+  [
+   "I can explain three jobs of an operating system.",
+   "Je sais expliquer trois rôles d'un système d'exploitation.",
+   "Ich kann drei Aufgaben eines Betriebssystems erklären.",
+   "Ech kann dräi Aufgabe vun engem Betribssystem erklären."
+  ],
+  [
+   "I know software is written by people and needs updates.",
+   "Je sais que les logiciels sont écrits par des personnes et ont besoin de mises à jour.",
+   "Ich weiß, dass Software von Menschen geschrieben wird und Updates braucht.",
+   "Ech weess, datt Software vu Mënsche geschriwwe gëtt an Updates brauch."
+  ]
+ ],
+ "goal": [
+  "To explain what software is and what an operating system does.",
+  "Expliquer ce qu'est un logiciel et ce que fait un système d'exploitation.",
+  "Erklären, was Software ist und was ein Betriebssystem tut.",
+  "Erklären, wat Software ass a wat e Betribssystem mécht."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Software is the set of programs that tell the hardware what to do. The operating system (Windows, iPadOS, Android, ChromeOS) is the most important one: it starts the computer, runs apps, looks after files and lets you use the keyboard, screen and printer.",
+   "Les logiciels sont les programmes qui disent au matériel quoi faire. Le système d'exploitation (Windows, iPadOS, Android, ChromeOS) est le plus important : il démarre l'ordinateur, lance les applis, gère les fichiers et te permet d'utiliser le clavier, l'écran et l'imprimante.",
+   "Software sind die Programme, die der Hardware sagen, was sie tun soll. Das Betriebssystem (Windows, iPadOS, Android, ChromeOS) ist das wichtigste: Es startet den Computer, führt Apps aus, verwaltet Dateien und lässt dich Tastatur, Bildschirm und Drucker benutzen.",
+   "Software sinn d'Programmer, déi der Hardware soen, wat se maache soll. D'Betribssystem (Windows, iPadOS, Android, ChromeOS) ass dat wichtegst: Et start de Computer, leeft d'Appen, këmmert sech ëm d'Fichieren a léisst dech d'Tastatur, de Bildschierm an den Drécker benotzen."
+  ],
+  [
+   "Apps such as Scratch, PowerPoint or a game run on top of the operating system. Programmers write and improve software, so updates fix problems and keep us safe.",
+   "Les applis comme Scratch, PowerPoint ou un jeu fonctionnent par-dessus le système d'exploitation. Des programmeurs écrivent et améliorent les logiciels : les mises à jour corrigent des problèmes et nous protègent.",
+   "Apps wie Scratch, PowerPoint oder ein Spiel laufen auf dem Betriebssystem. Programmiererinnen und Programmierer schreiben und verbessern Software, deshalb beheben Updates Fehler und schützen uns.",
+   "Appe wéi Scratch, PowerPoint oder e Spill lafen um Betribssystem. Programméierer schreiwen a verbesseren d'Software, dofir fléckt en Update Feeler a schützt eis."
+  ]
+ ],
+ "n": "1.2.6",
+ "next": {
+  "t": [
+   "Computers all around us",
+   "Des ordinateurs partout autour de nous",
+   "Computer überall um uns herum",
+   "Computeren iwwerall ronderëm eis"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-7-computers-all-around-us/"
+ },
+ "prev": {
+  "t": [
+   "Inside a computer",
+   "À l'intérieur d'un ordinateur",
+   "In einem Computer",
+   "An engem Computer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-5-inside-a-computer/"
+ },
+ "share": [
+  "Could a computer work without an operating system? What would be hard?",
+  "Un ordinateur pourrait-il fonctionner sans système d'exploitation ? Qu'est-ce qui serait difficile ?",
+  "Könnte ein Computer ohne Betriebssystem funktionieren? Was wäre schwierig?",
+  "Kéint e Computer ouni Betribssystem funktionéieren? Wat wier schwéier?"
+ ],
+ "slug": "y4-1-2-6-software-and-operating-systems",
+ "std": {
+  "c": [
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "CS1",
+   "DL5"
+  ],
+  "i": [
+   "1.1.d"
+  ],
+  "n": [
+   "KS2.6",
+   "KS3.5"
+  ]
+ },
+ "t": [
+  "Software and operating systems",
+  "Logiciels et systèmes d'exploitation",
+  "Software und Betriebssysteme",
+  "Software a Betribssystemer"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Find three apps on your device. For each one, write what it is for and which inputs and outputs it uses.",
+   "Trouve trois applis sur ton appareil. Pour chacune, écris à quoi elle sert et quelles entrées et sorties elle utilise.",
+   "Finde drei Apps auf deinem Gerät. Schreibe zu jeder, wofür sie ist und welche Eingaben und Ausgaben sie nutzt.",
+   "Fann dräi Appen op dengem Apparat. Schreif bei all eenzel, fir wat se ass a wéi eng Inputen an Outputen se benotzt."
+  ],
+  [
+   "Which operating system does our school use? Find out where to see its version number.",
+   "Quel système d'exploitation utilise notre école ? Trouve où voir son numéro de version.",
+   "Welches Betriebssystem nutzt unsere Schule? Finde heraus, wo man die Versionsnummer sieht.",
+   "Wéi e Betribssystem benotzt eis Schoul? Fann eraus, wou een d'Versiounsnummer gesäit."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nSoftware and operating systems.",
+  "kq": "What is software? What does an operating system do? Why do we install updates?",
+  "res": null,
+  "resT": "Lesson page\nDevices",
+  "teach": "Starter: typing warm-up.\n\nMain: hardware or software sort. Explain the operating system as the manager between apps and hardware. Order the start-up sequence. Pupils list three apps with their inputs and outputs and find the school's OS version (Settings > About).\n\nPlenary: could a computer work without an operating system?",
+  "ud": "Sentence starters for the app list; more able pupils compare two operating systems.",
+  "week": "9 (new lesson, December 2026)"
+ },
+ "u": "esafety",
+ "words": [
+  "software",
+  "operating_system",
+  "app"
+ ]
+}

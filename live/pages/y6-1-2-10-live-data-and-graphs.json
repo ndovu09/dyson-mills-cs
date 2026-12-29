@@ -1,0 +1,267 @@
+{
+ "act": [
+  {
+   "actions": [
+    "log",
+    "temp",
+    "light",
+    "txt"
+   ],
+   "events": [
+    "start",
+    "forever"
+   ],
+   "goals": [
+    {
+     "id": "logBoth",
+     "l": [
+      "Forever: log both temperature and light",
+      "Toujours : enregistrer la température et la lumière",
+      "Dauerhaft: Temperatur und Licht aufzeichnen",
+      "Ëmmer: Temperatur a Liicht ophuelen"
+     ]
+    },
+    {
+     "id": "logData",
+     "l": [
+      "Run it and collect at least 5 readings",
+      "Lance-le et recueille au moins 5 mesures",
+      "Starte es und sammle mindestens 5 Messwerte",
+      "Start et a sammel mindestens 5 Moosswäerter"
+     ]
+    }
+   ],
+   "instr": [
+    "In the forever loop, log the temperature and the light level. Press Start, then move the sliders and watch the graph change, just like “Show data” in MakeCode.",
+    "Dans la boucle « toujours », enregistre la température et le niveau de lumière. Appuie sur Démarrer, puis bouge les curseurs et regarde le graphique changer, comme « Afficher les données » dans MakeCode.",
+    "Zeichne in der Dauerschleife Temperatur und Lichtstärke auf. Drücke Start, bewege die Regler und sieh zu, wie sich das Diagramm ändert, wie bei „Daten anzeigen“ in MakeCode.",
+    "Huel an der „ëmmer“-Schleef d'Temperatur an d'Liichtniveau op. Dréck op Start, réckel d'Regler a kuck, wéi d'Diagramm sech ännert, wéi bei „Donnéeë weisen“ am MakeCode."
+   ],
+   "sensors": true,
+   "title": [
+    "Live data logger",
+    "Enregistreur de données en direct",
+    "Live-Datenlogger",
+    "Live-Datelogger"
+   ],
+   "type": "microbit",
+   "usb": true
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Someone covered the micro:bit for a moment",
+       "Quelqu'un a couvert le micro:bit un instant",
+       "Jemand hat den micro:bit kurz abgedeckt",
+       "Een huet de micro:bit e Moment ofgedeckt"
+      ],
+      [
+       "The room got hotter",
+       "La pièce s'est réchauffée",
+       "Der Raum wurde wärmer",
+       "De Sall ass méi waarm ginn"
+      ]
+     ],
+     "pic": "📉",
+     "q": [
+      "The light line drops suddenly, then rises again. What probably happened?",
+      "La courbe de lumière chute d'un coup, puis remonte. Que s'est-il sans doute passé ?",
+      "Die Lichtkurve fällt plötzlich und steigt dann wieder. Was ist wahrscheinlich passiert?",
+      "D'Liichtkurv fält op eemol an da klëmmt se erëm. Wat ass wahrscheinlech geschitt?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Same micro:bit, same height, facing up, same time of day",
+       "Même micro:bit, même hauteur, tourné vers le haut, même moment",
+       "Gleicher micro:bit, gleiche Höhe, nach oben gerichtet, gleiche Tageszeit",
+       "Selwechte micro:bit, selwecht Héicht, no uewen, selwecht Dageszäit"
+      ],
+      [
+       "A different micro:bit in each corner, at any time",
+       "Un micro:bit différent dans chaque coin, à n'importe quel moment",
+       "Ein anderer micro:bit in jeder Ecke, zu beliebiger Zeit",
+       "En anere micro:bit an all Eck, zu iergendenger Zäit"
+      ]
+     ],
+     "pic": "⚖️",
+     "q": [
+      "You want to know which corner of the class is brightest. What makes it a fair test?",
+      "Tu veux savoir quel coin de la classe est le plus lumineux. Qu'est-ce qui rend le test équitable ?",
+      "Du willst wissen, welche Ecke der Klasse am hellsten ist. Was macht den Test fair?",
+      "Du wëlls wëssen, wéi en Eck vun der Klass am hellsten ass. Wat mécht den Test fair?"
+     ]
+    }
+   ],
+   "title": [
+    "Reading the graph",
+    "Lire le graphique",
+    "Das Diagramm lesen",
+    "D'Diagramm liesen"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can log sensor data with “serial write value”.",
+   "Je sais enregistrer des données avec « série écrire valeur ».",
+   "Ich kann Sensordaten mit „seriell Wert schreiben“ aufzeichnen.",
+   "Ech kann Sensordonnéeë mat „seriell Wäert schreiwen“ ophuelen."
+  ],
+  [
+   "I can read a live graph and describe a change.",
+   "Je sais lire un graphique en direct et décrire un changement.",
+   "Ich kann ein Live-Diagramm lesen und eine Veränderung beschreiben.",
+   "Ech kann e Live-Diagramm liesen an eng Ännerung beschreiwen."
+  ],
+  [
+   "I can plan a fair test with sensor data.",
+   "Je sais planifier un test équitable avec des données de capteurs.",
+   "Ich kann einen fairen Test mit Sensordaten planen.",
+   "Ech kann e faire Test mat Sensordonnéeë plangen."
+  ]
+ ],
+ "goal": [
+  "To send live sensor data over USB, graph it in MakeCode and use it to answer a question.",
+  "Envoyer des données de capteurs en direct par USB, les représenter en graphique dans MakeCode et s'en servir pour répondre à une question.",
+  "Live-Sensordaten über USB senden, sie in MakeCode als Diagramm zeigen und damit eine Frage beantworten.",
+  "Live-Sensordonnéeën iwwer USB schécken, se am MakeCode als Diagramm weisen an domat eng Fro beäntweren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Plugged in by USB, the micro:bit can send numbers back to the computer. Use “serial write value” in a forever loop, then click “Show data Device” in MakeCode to see a live graph. You can download the data as a spreadsheet file.",
+   "Branché par USB, le micro:bit peut renvoyer des nombres à l'ordinateur. Utilise « série écrire valeur » dans une boucle « toujours », puis clique sur « Afficher les données Appareil » dans MakeCode pour voir un graphique en direct. Tu peux télécharger les données en fichier tableur.",
+   "Über USB kann der micro:bit Zahlen an den Computer zurückschicken. Nutze „seriell Wert schreiben“ in einer Dauerschleife und klicke in MakeCode auf „Daten anzeigen Gerät“, um ein Live-Diagramm zu sehen. Die Daten kannst du als Tabellendatei herunterladen.",
+   "Iwwer USB ka de micro:bit Zuelen zréck un de Computer schécken. Benotz „seriell Wäert schreiwen“ an enger „ëmmer“-Schleef a klick am MakeCode op „Donnéeë weisen Apparat“, fir e Live-Diagramm ze gesinn. D'Donnéeë kanns du als Tabellefichier eroflueden."
+  ],
+  [
+   "Change one thing at a time (cover it, shine a torch, move to the window) and keep everything else the same, so the test is fair.",
+   "Change une seule chose à la fois (le couvrir, l'éclairer avec une lampe, aller à la fenêtre) et garde tout le reste pareil, pour que le test soit équitable.",
+   "Verändere immer nur eine Sache (abdecken, mit Taschenlampe anleuchten, ans Fenster gehen) und lass alles andere gleich, damit der Test fair ist.",
+   "Änner ëmmer just eng Saach (ofdecken, mat enger Täscheluucht beliichten, op d'Fënster goen) a looss alles anescht gläich, fir datt den Test fair ass."
+  ]
+ ],
+ "n": "1.2.10",
+ "next": {
+  "t": [
+   "Radio messages",
+   "Messages radio",
+   "Funknachrichten",
+   "Funkmessagen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-11-radio-messages/"
+ },
+ "prev": {
+  "t": [
+   "Decisions with sensors",
+   "Des décisions avec des capteurs",
+   "Entscheidungen mit Sensoren",
+   "Decisioune mat Sensoren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-9-decisions-with-sensors/"
+ },
+ "share": [
+  "What did your data show? How sure are you, and why?",
+  "Qu'ont montré tes données ? À quel point en es-tu sûr, et pourquoi ?",
+  "Was haben deine Daten gezeigt? Wie sicher bist du, und warum?",
+  "Wat hunn deng Donnéeë gewisen? Wéi sécher bass du, a firwat?"
+ ],
+ "slug": "y6-1-2-10-live-data-and-graphs",
+ "std": {
+  "c": [
+   "E5-DAT-DI-10",
+   "E3-DAT-DC-09"
+  ],
+  "d": [
+   "DA1",
+   "DA6"
+  ],
+  "i": [
+   "1.5.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Live data and graphs",
+  "Données en direct et graphiques",
+  "Live-Daten und Diagramme",
+  "Live-Donnéeën an Diagrammer"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom (MakeCode) and join your teacher's session.",
+    "Ouvre micro:bit classroom (MakeCode) et rejoins la session de ton enseignant.",
+    "Öffne micro:bit classroom (MakeCode) und tritt der Sitzung deiner Lehrkraft bei.",
+    "Maach micro:bit classroom (MakeCode) op a mell dech bei der Sessioun vun dengem Enseignant un."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Plug your micro:bit into the computer with the USB cable. In MakeCode choose “Connect device” so each Download goes straight onto it. The cable powers it, so no battery pack is needed.",
+   "Branche ton micro:bit à l'ordinateur avec le câble USB. Dans MakeCode, choisis « Connecter l'appareil » pour que chaque téléchargement aille directement dessus. Le câble l'alimente : pas besoin de boîtier de piles.",
+   "Stecke deinen micro:bit mit dem USB-Kabel an den Computer. Wähle in MakeCode „Gerät verbinden“, damit jeder Download direkt darauf landet. Das Kabel versorgt ihn mit Strom, du brauchst also kein Batteriepack.",
+   "Stéiss däi micro:bit mam USB-Kabel un de Computer. Wiel am MakeCode „Apparat verbannen“, fir datt all Download direkt drop geet. De Kabel gëtt him Stroum, du brauchs also kee Batteriepak."
+  ],
+  [
+   "Code: forever → serial write value “light” = light level, serial write value “temp” = temperature, pause 1000 ms. Download, then click “Show data Device”.",
+   "Code : toujours → série écrire valeur « light » = niveau de lumière, série écrire valeur « temp » = température, pause 1000 ms. Télécharge, puis clique sur « Afficher les données Appareil ».",
+   "Code: dauerhaft → seriell Wert schreiben „light“ = Lichtstärke, seriell Wert schreiben „temp“ = Temperatur, pausiere 1000 ms. Herunterladen und auf „Daten anzeigen Gerät“ klicken.",
+   "Code: ëmmer → seriell Wäert schreiwen „light“ = Liichtniveau, seriell Wäert schreiwen „temp“ = Temperatur, Paus 1000 ms. Eroflueden an op „Donnéeë weisen Apparat“ klicken."
+  ],
+  [
+   "Investigate a question, for example “Where is the brightest place to read in our classroom?”. Download the data and make a chart in Excel.",
+   "Étudie une question, par exemple « Où est l'endroit le plus lumineux pour lire dans notre classe ? ». Télécharge les données et fais un graphique dans Excel.",
+   "Untersuche eine Frage, zum Beispiel „Wo ist der hellste Leseplatz in unserer Klasse?“. Lade die Daten herunter und erstelle ein Diagramm in Excel.",
+   "Ënnersich eng Fro, zum Beispill „Wou ass déi hellste Plaz fir ze liesen an eiser Klass?“. Lued d'Donnéeën erof a maach en Diagramm am Excel."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nLive data over USB: serial write value, MakeCode Show data, fair testing, export to Excel.",
+  "kq": "How can we collect data automatically? What makes a test fair?",
+  "res": null,
+  "resT": "Lesson page\nmicro:bits and USB cables\nExcel",
+  "teach": "Starter: typing warm-up.\n\nMain: model serial write value in a forever loop with a 1 second pause and Show data Device. Pupils log light and temperature, then investigate a class question (for example the brightest reading spot), changing one thing at a time. Download the CSV and chart it in Excel (links to the spreadsheet unit).\n\nPlenary: what did the data show and how sure are we?",
+  "ud": "Data sheet with a table to fill in; more able pupils compare two places and calculate an average.",
+  "week": "10 (new lesson, December 2026)"
+ },
+ "u": "microbit",
+ "words": [
+  "data",
+  "sensor",
+  "variable"
+ ]
+}

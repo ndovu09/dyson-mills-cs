@@ -1,0 +1,187 @@
+{
+ "act": [
+  {
+   "items": [
+    [
+     "Every button goes to the right slide",
+     "Chaque bouton mène à la bonne diapositive",
+     "Jeder Knopf führt zur richtigen Folie",
+     "All Knäppchen féiert op déi richteg Folie"
+    ],
+    [
+     "Every wrong answer has a try-again page",
+     "Chaque mauvaise réponse a une page « réessaie »",
+     "Jede falsche Antwort hat eine Nochmal-Seite",
+     "All falsch Äntwert huet eng Nach-eng-Kéier-Säit"
+    ],
+    [
+     "Kiosk mode is on",
+     "Le mode kiosque est activé",
+     "Der Kioskmodus ist an",
+     "De Kiosk-Modus ass un"
+    ],
+    [
+     "Same fonts and colours on every page",
+     "Mêmes polices et couleurs partout",
+     "Gleiche Schriften und Farben auf jeder Seite",
+     "Selwecht Schrëften a Faarwen op all Säit"
+    ],
+    [
+     "Facts are in my own words",
+     "Les informations sont avec mes mots",
+     "Die Informationen sind in eigenen Worten",
+     "D'Informatioune sinn a mengen eegene Wierder"
+    ],
+    [
+     "Pictures are mine or Creative Commons, with credit",
+     "Images à moi ou Creative Commons, avec la source",
+     "Bilder sind eigene oder Creative Commons, mit Quelle",
+     "Biller si meng oder Creative Commons, mat Quell"
+    ]
+   ],
+   "title": [
+    "Quiz checklist",
+    "Liste de vérification",
+    "Quiz-Checkliste",
+    "Quiz-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can play my quiz from start to finish without the arrow keys.",
+   "Je sais jouer mon quiz du début à la fin sans les flèches.",
+   "Ich kann mein Quiz ohne Pfeiltasten von Anfang bis Ende spielen.",
+   "Ech kann mäi Quiz ouni Feiltaste vun Ufank bis Enn spillen."
+  ],
+  [
+   "I can use the same fonts and colours on every page.",
+   "Je sais utiliser les mêmes polices et couleurs sur chaque page.",
+   "Ich kann auf jeder Seite dieselben Schriften und Farben benutzen.",
+   "Ech kann op all Säit déi selwecht Schrëften a Faarwe benotzen."
+  ],
+  [
+   "I can improve my work using a checklist.",
+   "Je sais améliorer mon travail avec une liste.",
+   "Ich kann meine Arbeit mit einer Checkliste verbessern.",
+   "Ech kann meng Aarbecht mat enger Checklëscht verbesseren."
+  ]
+ ],
+ "goal": [
+  "To finish all my pages and make the quiz look consistent.",
+  "Terminer toutes mes pages et donner au quiz un style cohérent.",
+  "Alle Seiten fertigstellen und dem Quiz ein einheitliches Aussehen geben.",
+  "All meng Säite fäerdeg maachen an dem Quiz en eenheetleche Look ginn."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Consistent design (same fonts, colours and button places) helps users know what to click.",
+   "Un style cohérent (mêmes polices, couleurs et emplacements de boutons) aide l'utilisateur à savoir où cliquer.",
+   "Ein einheitliches Design (gleiche Schriften, Farben und Knopfplätze) hilft Nutzern, zu wissen, was sie klicken sollen.",
+   "En eenheetlechen Design (selwecht Schrëften, Faarwen a Knäppercherplazen) hëlleft de Benotzer ze wëssen, wat se klicke sollen."
+  ]
+ ],
+ "n": "2.2.5",
+ "next": {
+  "t": [
+   "Quiz carousel and evaluation",
+   "Tour des quiz et évaluation",
+   "Quiz-Rundgang und Bewertung",
+   "Quiz-Rondgang a Bewäertung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-6-quiz-carousel-and-evaluation/"
+ },
+ "prev": {
+  "t": [
+   "Quiz pages and bug hunt",
+   "Pages de quiz et chasse aux bugs",
+   "Quizseiten und Fehlersuche",
+   "Quizsäiten a Feelersich"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-4-quiz-pages-and-bug-hunt/"
+ },
+ "share": [
+  "Look at your fonts and colours across all your pages. Do they look like they belong together?",
+  "Regarde tes polices et couleurs sur toutes tes pages. Vont-elles bien ensemble ?",
+  "Sieh dir Schriften und Farben auf allen Seiten an. Passen sie zusammen?",
+  "Kuck d'Schrëften a Faarwen op all denge Säiten. Passen se zesummen?"
+ ],
+ "slug": "y3-2-2-5-finishing-and-improving-the-quiz",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E2-PRO-TR-07"
+  ],
+  "d": [
+   "CA3",
+   "AP7"
+  ],
+  "i": [
+   "1.6.b",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Finishing and improving the quiz",
+  "Terminer et améliorer le quiz",
+  "Das Quiz fertigstellen und verbessern",
+  "De Quiz fäerdeg maachen a verbesseren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Tell your teacher what you still need to finish.",
+   "Dis à ton enseignant ce qu'il te reste à terminer.",
+   "Sag deiner Lehrkraft, was du noch fertigstellen musst.",
+   "So dengem Enseignant, wat s du nach fäerdeg maache muss."
+  ],
+  [
+   "Finish your information and answer pages, then go through the checklist.",
+   "Termine tes pages d'information et de réponses, puis suis la liste.",
+   "Stelle deine Info- und Antwortseiten fertig und geh dann die Checkliste durch.",
+   "Maach deng Info- an Äntwertsäite fäerdeg a gëff dann d'Checklëscht duerch."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "UK NC: \"Design, write and debug programs.\"\nISTE: 1.1.c (Empowered Learner - seek feedback/improve).\nCSTA: 1B-AP-15 (Test and debug).",
+  "kq": "Testing: \"Have you played your own quiz from start to finish without using the arrow keys? Did you get stuck on any page?\"\nQuality Control: \"Look at your fonts and colors across all your pages. Do they look like they belong to the same quiz, or does it look like 5 different quizzes stuck together?\"\nLogic Check: \"Does your 'Correct' page link to the next question, and your 'Incorrect' page link back to the current question? Why is that difference important?\"",
+  "res": null,
+  "resT": "ICT room / PowerPoint",
+  "teach": "Continuing to build and finalise the pages.\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis lesson the children can start the lesson by telling the teacher what they need to do to finish their quiz – most will need time to produce more information pages and linked correct / incorrect pages. They need to keep testing these to check the pages work properly.\n\nThey ideally will be in a position where most work is completed by the end of this lesson – the following lesson will be finishing off and then trying the quizzes produced by the other children in the class.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "5"
+ },
+ "u": "kiosk",
+ "words": [
+  "test",
+  "design",
+  "evaluate"
+ ]
+}

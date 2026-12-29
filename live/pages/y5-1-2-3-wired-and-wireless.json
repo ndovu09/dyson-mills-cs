@@ -1,0 +1,323 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🔌",
+     "id": "w",
+     "l": [
+      "Wired",
+      "Filaire",
+      "Mit Kabel",
+      "Mat Kabel"
+     ]
+    },
+    {
+     "e": "📶",
+     "id": "r",
+     "l": [
+      "Wireless",
+      "Sans fil",
+      "Kabellos",
+      "Ouni Kabel"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "w",
+     "e": "🖥️",
+     "l": [
+      "Ethernet cable to the router",
+      "Câble Ethernet vers le routeur",
+      "Ethernet-Kabel zum Router",
+      "Ethernet-Kabel bis bei de Router"
+     ]
+    },
+    {
+     "bin": "w",
+     "e": "💡",
+     "l": [
+      "Fibre-optic cable into the school",
+      "Fibre optique jusqu'à l'école",
+      "Glasfaserkabel in die Schule",
+      "Glasfaserkabel bis an d'Schoul"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "📱",
+     "l": [
+      "Tablet on Wi-Fi",
+      "Tablette en Wi-Fi",
+      "Tablet im WLAN",
+      "Tablet am WLAN"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "📲",
+     "l": [
+      "Phone on 5G",
+      "Téléphone en 5G",
+      "Handy mit 5G",
+      "Handy mat 5G"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🛰️",
+     "l": [
+      "Satellite internet on a ship",
+      "Internet par satellite sur un bateau",
+      "Satelliten-Internet auf einem Schiff",
+      "Satellitten-Internet op engem Schëff"
+     ]
+    },
+    {
+     "bin": "w",
+     "e": "🌊",
+     "l": [
+      "Undersea cable between continents",
+      "Câble sous-marin entre continents",
+      "Unterseekabel zwischen Kontinenten",
+      "Kabel ënner dem Mier tëscht Kontinenter"
+     ]
+    }
+   ],
+   "title": [
+    "Wired or wireless?",
+    "Filaire ou sans fil ?",
+    "Mit oder ohne Kabel?",
+    "Mat oder ouni Kabel?"
+   ],
+   "type": "sort"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "An Ethernet cable",
+       "Un câble Ethernet",
+       "Ein Ethernet-Kabel",
+       "En Ethernet-Kabel"
+      ],
+      [
+       "Wi-Fi from the next room",
+       "Le Wi-Fi de la pièce voisine",
+       "WLAN aus dem Nebenzimmer",
+       "WLAN aus dem Nopeschzëmmer"
+      ]
+     ],
+     "pic": "🎮",
+     "q": [
+      "A gamer wants the fastest, steadiest connection at a desk. Which is best?",
+      "Un joueur veut la connexion la plus rapide et la plus stable à son bureau. Laquelle est la meilleure ?",
+      "Ein Gamer will am Schreibtisch die schnellste, stabilste Verbindung. Welche ist am besten?",
+      "E Gamer wëll um Bureau déi séierst an stabilst Verbindung. Wéi eng ass am beschten?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "A 4G or 5G mobile connection",
+       "Une connexion mobile 4G ou 5G",
+       "Eine 4G- oder 5G-Mobilverbindung",
+       "Eng 4G- oder 5G-Handysverbindung"
+      ],
+      [
+       "An Ethernet cable",
+       "Un câble Ethernet",
+       "Ein Ethernet-Kabel",
+       "En Ethernet-Kabel"
+      ]
+     ],
+     "pic": "🚌",
+     "q": [
+      "You need the internet on a moving bus. What works?",
+      "Tu as besoin d'Internet dans un bus en marche. Qu'est-ce qui marche ?",
+      "Du brauchst Internet in einem fahrenden Bus. Was funktioniert?",
+      "Du brauchs Internet an engem Bus, deen fiert. Wat funktionéiert?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Someone would need to reach the cable itself",
+       "Il faudrait avoir accès au câble lui-même",
+       "Man müsste an das Kabel selbst herankommen",
+       "Ee misst un de Kabel selwer erukommen"
+      ],
+      [
+       "Cables are invisible",
+       "Les câbles sont invisibles",
+       "Kabel sind unsichtbar",
+       "Kabele sinn onsiichtbar"
+      ]
+     ],
+     "pic": "🔒",
+     "q": [
+      "Why is a wired connection harder to spy on?",
+      "Pourquoi une connexion filaire est-elle plus difficile à espionner ?",
+      "Warum kann man eine Kabelverbindung schwerer ausspionieren?",
+      "Firwat ass eng Verbindung mat Kabel méi schwéier ze bespioune?"
+     ]
+    }
+   ],
+   "title": [
+    "Which connection fits?",
+    "Quelle connexion convient ?",
+    "Welche Verbindung passt?",
+    "Wéi eng Verbindung passt?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can name wired and wireless ways to connect.",
+   "Je sais nommer des connexions filaires et sans fil.",
+   "Ich kann Verbindungen mit und ohne Kabel nennen.",
+   "Ech kann Verbindunge mat an ouni Kabel nennen."
+  ],
+  [
+   "I can compare them for speed, range and reliability.",
+   "Je sais les comparer selon la vitesse, la portée et la fiabilité.",
+   "Ich kann sie nach Geschwindigkeit, Reichweite und Zuverlässigkeit vergleichen.",
+   "Ech kann se no Vitess, Reechwäit an Zouverlässegkeet vergläichen."
+  ],
+  [
+   "I can explain which connection suits a job.",
+   "Je sais expliquer quelle connexion convient à une tâche.",
+   "Ich kann erklären, welche Verbindung zu welcher Aufgabe passt.",
+   "Ech kann erklären, wéi eng Verbindung zu wéi enger Aufgab passt."
+  ]
+ ],
+ "goal": [
+  "To compare wired and wireless ways that devices connect to the internet.",
+  "Comparer les façons filaires et sans fil dont les appareils se connectent à Internet.",
+  "Vergleichen, wie sich Geräte mit und ohne Kabel mit dem Internet verbinden.",
+  "Vergläichen, wéi Apparater sech mat an ouni Kabel mam Internet verbannen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Wired connections use cables: an Ethernet cable to a router, or fibre-optic cables that carry light into buildings. They are fast and reliable, and it is hard for others to listen in.",
+   "Les connexions filaires utilisent des câbles : un câble Ethernet jusqu'au routeur, ou la fibre optique qui transporte la lumière jusqu'aux bâtiments. Elles sont rapides et fiables, et il est difficile de les espionner.",
+   "Kabelgebundene Verbindungen nutzen Kabel: ein Ethernet-Kabel zum Router oder Glasfaserkabel, die Licht in Gebäude leiten. Sie sind schnell und zuverlässig, und andere können schwer mithören.",
+   "Verbindunge mat Kabel benotze Kabelen: en Ethernet-Kabel bis bei de Router oder Glasfaserkabelen, déi Liicht an d'Gebaier bréngen. Si si séier an zouverlässeg, an et ass schwéier fir anerer, matzelauschteren."
+  ],
+  [
+   "Wireless connections use radio waves: Wi-Fi to a router, 4G or 5G mobile networks, or satellites. You can move around, but walls, distance and many users can slow them down. SES, a satellite company based in Betzdorf, Luxembourg, runs satellites that carry TV and internet connections.",
+   "Les connexions sans fil utilisent des ondes radio : le Wi-Fi vers un routeur, les réseaux mobiles 4G ou 5G, ou les satellites. On peut se déplacer, mais les murs, la distance et les nombreux utilisateurs peuvent les ralentir. SES, une entreprise de satellites basée à Betzdorf, au Luxembourg, exploite des satellites qui transportent la télévision et des connexions Internet.",
+   "Kabellose Verbindungen nutzen Funkwellen: WLAN zum Router, 4G- oder 5G-Mobilfunk oder Satelliten. Man kann sich bewegen, aber Wände, Entfernung und viele Nutzer können sie bremsen. SES, ein Satellitenunternehmen mit Sitz in Betzdorf in Luxemburg, betreibt Satelliten, die Fernsehen und Internetverbindungen übertragen.",
+   "Verbindungen ouni Kabel benotze Radiowellen: WLAN bis bei de Router, 4G- oder 5G-Handysnetzer oder Satellitten. Ee kann sech beweegen, mee Maueren, Distanz a vill Benotzer kënnen se méi lues maachen. SES, eng Satellittefirma zu Betzdorf zu Lëtzebuerg, bedreift Satellitten, déi Tëlee an Internetverbindunge droen."
+  ]
+ ],
+ "n": "1.2.3",
+ "next": {
+  "t": [
+   "Web browsers",
+   "Les navigateurs web",
+   "Webbrowser",
+   "Webbrowser"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-4-web-browsers/"
+ },
+ "prev": {
+  "t": [
+   "Networks and packets",
+   "Réseaux et paquets",
+   "Netzwerke und Datenpakete",
+   "Netzwierker an Datepäck"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr5-term-1-2-2-networks-packets/"
+ },
+ "share": [
+  "Which connection does our school use most, and why do you think that is?",
+  "Quelle connexion notre école utilise-t-elle le plus, et pourquoi à ton avis ?",
+  "Welche Verbindung nutzt unsere Schule am meisten, und warum wohl?",
+  "Wéi eng Verbindung benotzt eis Schoul am meeschten, a firwat mengs du?"
+ ],
+ "slug": "y5-1-2-3-wired-and-wireless",
+ "std": {
+  "c": [
+   "E4-SYS-NT-14",
+   "E5-SYS-NT-14"
+  ],
+  "d": [
+   "CS4"
+  ],
+  "i": [
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.4"
+  ]
+ },
+ "t": [
+  "Getting connected: wired and wireless",
+  "Se connecter : filaire et sans fil",
+  "Verbunden sein: mit und ohne Kabel",
+  "Verbonne sinn: mat an ouni Kabel"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Device survey: list five devices in the classroom or at home and write how each one connects (cable, Wi-Fi, mobile or Bluetooth).",
+   "Enquête : liste cinq appareils de la classe ou de la maison et note comment chacun se connecte (câble, Wi-Fi, mobile ou Bluetooth).",
+   "Geräte-Umfrage: Notiere fünf Geräte aus der Klasse oder von zu Hause und wie sich jedes verbindet (Kabel, WLAN, Mobilfunk oder Bluetooth).",
+   "Apparater-Ëmfro: Schreif fënnef Apparater aus der Klass oder vun doheem op a wéi all eenzelen sech verbënnt (Kabel, WLAN, Handysnetz oder Bluetooth)."
+  ],
+  [
+   "Open your internet PowerPoint from OneDrive.",
+   "Ouvre ton PowerPoint sur Internet depuis OneDrive.",
+   "Öffne deine Internet-PowerPoint aus OneDrive.",
+   "Maach däi PowerPoint iwwer den Internet aus OneDrive op."
+  ],
+  [
+   "Add a slide “How we connect”, with a table comparing wired and wireless.",
+   "Ajoute une diapositive « Comment nous nous connectons », avec un tableau comparant filaire et sans fil.",
+   "Füge eine Folie „Wie wir uns verbinden“ mit einer Vergleichstabelle hinzu.",
+   "Setz eng Folie „Wéi mir eis verbannen“ mat enger Vergläichstabell derbäi."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nWired and wireless connections to the internet (CSTA E4-SYS-NT-14).",
+  "kq": "How do devices connect to the internet? When is wired better than wireless?",
+  "res": null,
+  "resT": "Lesson page\nEthernet cable, router photo\nPupils' PowerPoints",
+  "teach": "Starter: typing warm-up.\n\nMain: show an Ethernet cable, the classroom Wi-Fi router (or a photo) and a phone. Sort wired and wireless examples, then compare speed, range, reliability and privacy. Device survey in pairs. Add a comparison slide to the internet presentation.\n\nPlenary: which connection does our school use most, and why?",
+  "ud": "Survey sheet with pictures; more able pupils explain why Wi-Fi slows down when many devices share it.",
+  "week": "+ (new lesson, December 2026)"
+ },
+ "u": "internet",
+ "words": [
+  "wired",
+  "wireless",
+  "router",
+  "network"
+ ]
+}

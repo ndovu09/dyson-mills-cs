@@ -1,0 +1,252 @@
+{
+ "cans": [
+  [
+   "I can enter and organise data in a spreadsheet.",
+   "Je sais saisir et organiser des données dans un tableur.",
+   "Ich kann Daten in einer Tabelle eingeben und ordnen.",
+   "Ech kann Donnéeën an enger Tabell aginn an uerdnen."
+  ],
+  [
+   "I can use SUM and AVERAGE formulas.",
+   "Je sais utiliser les formules SUM et AVERAGE.",
+   "Ich kann die Formeln SUM und AVERAGE benutzen.",
+   "Ech kann d'Formelen SUM an AVERAGE benotzen."
+  ],
+  [
+   "I can sort data and choose a suitable chart.",
+   "Je sais trier des données et choisir un graphique adapté.",
+   "Ich kann Daten sortieren und ein passendes Diagramm wählen.",
+   "Ech kann Donnéeë sortéieren an eng passend Grafik wielen."
+  ],
+  [
+   "I can plan and present a data investigation.",
+   "Je sais planifier et présenter une enquête de données.",
+   "Ich kann eine Datenuntersuchung planen und präsentieren.",
+   "Ech kann eng Donnéeënënnersichung plangen a presentéieren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Plan a website: recap and site map",
+   "Planifier un site : rappel et plan du site",
+   "Eine Website planen: Wiederholung und Sitemap",
+   "Eng Websäit plangen: Widderhuelung a Sitemap"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-1-plan-a-website-recap-and-site-map/"
+ },
+ "prev": {
+  "t": [
+   "Searching a database with AND and OR",
+   "Chercher dans une base de données avec ET et OU",
+   "Eine Datenbank mit UND und ODER durchsuchen",
+   "An enger Datebank mat AN an ODER sichen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-9-searching-a-database/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "To know who owned what, and how much tax they could pay",
+     "Pour savoir qui possédait quoi et combien d'impôts payer",
+     "Um zu wissen, wem was gehörte und wie viel Steuern möglich waren",
+     "Fir ze wëssen, wiem wat gehéiert an wéi vill Steiere méiglech waren"
+    ],
+    [
+     "To write a story",
+     "Pour écrire une histoire",
+     "Um eine Geschichte zu schreiben",
+     "Fir eng Geschicht ze schreiwen"
+    ]
+   ],
+   "pic": "📜",
+   "q": [
+    "Why did William the Conqueror order the Domesday survey in 1085?",
+    "Pourquoi Guillaume le Conquérant a-t-il ordonné l'enquête du Domesday en 1085 ?",
+    "Warum ließ Wilhelm der Eroberer 1085 die Domesday-Erhebung durchführen?",
+    "Firwat huet de Wilhelm den Eruewerer 1085 d'Domesday-Erhiewung bestallt?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "=",
+     "=",
+     "=",
+     "="
+    ],
+    [
+     "+",
+     "+",
+     "+",
+     "+"
+    ],
+    [
+     "#",
+     "#",
+     "#",
+     "#"
+    ]
+   ],
+   "pic": "🧮",
+   "q": [
+    "What does every formula start with?",
+    "Par quoi commence chaque formule ?",
+    "Womit beginnt jede Formel?",
+    "Mat wat fänkt all Formel un?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "20",
+     "20",
+     "20",
+     "20"
+    ],
+    [
+     "80",
+     "80",
+     "80",
+     "80"
+    ],
+    [
+     "32",
+     "32",
+     "32",
+     "32"
+    ]
+   ],
+   "pic": "➗",
+   "q": [
+    "=AVERAGE(B2:B5) for 24, 15, 32 and 9 gives…",
+    "=AVERAGE(B2:B5) pour 24, 15, 32 et 9 donne…",
+    "=AVERAGE(B2:B5) für 24, 15, 32 und 9 ergibt…",
+    "=AVERAGE(B2:B5) fir 24, 15, 32 an 9 gëtt…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Descending",
+     "Décroissant",
+     "Absteigend",
+     "Ofsteigend"
+    ],
+    [
+     "Ascending",
+     "Croissant",
+     "Aufsteigend",
+     "Opsteigend"
+    ]
+   ],
+   "pic": "↕️",
+   "q": [
+    "You sort villages by value, largest first. Which order is that?",
+    "Tu tries les villages par valeur, du plus grand au plus petit. Quel ordre est-ce ?",
+    "Du sortierst Dörfer nach Wert, größter zuerst. Welche Reihenfolge ist das?",
+    "Du sortéiers Dierfer no Wäert, dee gréisste fir d'éischt. Wéi eng Reiefolleg ass dat?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Pie chart",
+     "Diagramme circulaire",
+     "Kreisdiagramm",
+     "Kreesdiagramm"
+    ],
+    [
+     "Line graph",
+     "Courbe",
+     "Liniendiagramm",
+     "Kurv"
+    ]
+   ],
+   "pic": "🥧",
+   "q": [
+    "Which chart best shows parts of a whole, like how land was used?",
+    "Quel graphique montre le mieux les parts d'un tout, comme l'usage des terres ?",
+    "Welches Diagramm zeigt Teile eines Ganzen, wie die Landnutzung, am besten?",
+    "Wéi eng Grafik weist Deeler vun engem Ganzen, wéi d'Landnotzung, am beschten?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "People may have hidden things or made mistakes",
+     "Des gens ont pu cacher des choses ou se tromper",
+     "Menschen könnten etwas verschwiegen oder Fehler gemacht haben",
+     "Leit kéinten eppes verstoppt oder Feeler gemaach hunn"
+    ],
+    [
+     "Old data is always perfect",
+     "Les données anciennes sont toujours parfaites",
+     "Alte Daten sind immer perfekt",
+     "Al Donnéeë sinn ëmmer perfekt"
+    ]
+   ],
+   "pic": "🧐",
+   "q": [
+    "Why should we question how reliable old data is?",
+    "Pourquoi questionner la fiabilité de données anciennes ?",
+    "Warum sollten wir die Zuverlässigkeit alter Daten hinterfragen?",
+    "Firwat solle mir d'Zouverlässegkeet vun alen Donnéeën a Fro stellen?"
+   ]
+  }
+ ],
+ "slug": "y6-2-1-data-and-spreadsheets-the-domesday-book-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E3-DAT-DI-10",
+   "E3-PRO-PD-05",
+   "E4-ALG-ML-02",
+   "E4-DAT-DC-09",
+   "E4-DAT-IM-11",
+   "E5-ALG-ML-02",
+   "E5-ALG-PS-01",
+   "E5-DAT-DI-10",
+   "E5-PRO-VD-06",
+   "E5-SOC-HU-18"
+  ],
+  "d": [
+   "AI3",
+   "AI4",
+   "AI5",
+   "AI6",
+   "CA3",
+   "DA1",
+   "DA2",
+   "DA3",
+   "DA4",
+   "DA5",
+   "DA6",
+   "DL1"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.3.b",
+   "1.3.c",
+   "1.5.a",
+   "1.5.b",
+   "1.6.a",
+   "1.6.c",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "u": "sheets"
+}

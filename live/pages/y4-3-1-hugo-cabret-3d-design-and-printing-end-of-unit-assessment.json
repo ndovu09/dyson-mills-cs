@@ -1,0 +1,237 @@
+{
+ "cans": [
+  [
+   "I can move and size shapes using the x, y and z axes.",
+   "Je sais déplacer et dimensionner des formes avec les axes x, y et z.",
+   "Ich kann Formen mit x-, y- und z-Achse bewegen und skalieren.",
+   "Ech kann Forme mat der x-, y- an z-Achs beweegen an d'Gréisst änneren."
+  ],
+  [
+   "I can use holes, the workplane and duplicate and repeat.",
+   "Je sais utiliser les trous, le plan de travail et dupliquer-répéter.",
+   "Ich kann Bohrungen, Arbeitsebene und Duplizieren-Wiederholen benutzen.",
+   "Ech kann Lächer, d'Aarbechtsebene an Duplizéieren-Widderhuele benotzen."
+  ],
+  [
+   "I can design parts that fit together.",
+   "Je sais concevoir des pièces qui s'emboîtent.",
+   "Ich kann Teile entwerfen, die zusammenpassen.",
+   "Ech kann Deeler entwerfen, déi zesummepassen."
+  ],
+  [
+   "I can explain how a design becomes a 3D print.",
+   "Je sais expliquer comment un modèle devient une impression 3D.",
+   "Ich kann erklären, wie aus einem Design ein 3D-Druck wird.",
+   "Ech kann erklären, wéi aus engem Design en 3D-Drock gëtt."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "The automaton awakens",
+   "L'automate se réveille",
+   "Der Automat erwacht",
+   "Den Automat erwächt"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-9-the-automaton-awakens/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "z",
+     "z",
+     "z",
+     "z"
+    ],
+    [
+     "x",
+     "x",
+     "x",
+     "x"
+    ],
+    [
+     "y",
+     "y",
+     "y",
+     "y"
+    ]
+   ],
+   "pic": "📐",
+   "q": [
+    "Which axis makes a shape taller?",
+    "Quel axe rend une forme plus haute ?",
+    "Welche Achse macht eine Form höher?",
+    "Wéi eng Achs mécht eng Form méi héich?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "30°",
+     "30°",
+     "30°",
+     "30°"
+    ],
+    [
+     "12°",
+     "12°",
+     "12°",
+     "12°"
+    ],
+    [
+     "45°",
+     "45°",
+     "45°",
+     "45°"
+    ]
+   ],
+   "pic": "⚙️",
+   "q": [
+    "A gear needs 12 evenly spaced teeth. How far should each copy rotate?",
+    "Un engrenage a besoin de 12 dents bien réparties. De combien tourner chaque copie ?",
+    "Ein Zahnrad braucht 12 gleichmäßig verteilte Zähne. Um wie viel muss jede Kopie gedreht werden?",
+    "En Zahnrad brauch 12 gläichméisseg verdeelten Zänn. Ëm wéi vill muss all Kopie gedréint ginn?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So it fits and can turn (tolerance)",
+     "Pour qu'elle entre et tourne (tolérance)",
+     "Damit er passt und sich drehen kann (Toleranz)",
+     "Fir datt e passt a sech dréine kann (Toleranz)"
+    ],
+    [
+     "To save colour",
+     "Pour économiser de la couleur",
+     "Um Farbe zu sparen",
+     "Fir Faarf ze spueren"
+    ]
+   ],
+   "pic": "🔑",
+   "q": [
+    "Why do we make the key's shaft a little smaller than the hole?",
+    "Pourquoi faire la tige de la clé un peu plus petite que le trou ?",
+    "Warum machen wir den Schaft des Schlüssels etwas kleiner als das Loch?",
+    "Firwat maache mir de Schaft vum Schlëssel e bësse méi kleng wéi d'Lach?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Build directly on the surface of another shape",
+     "Construire directement sur la surface d'une autre forme",
+     "Direkt auf der Oberfläche einer anderen Form bauen",
+     "Direkt op der Uewerfläch vun enger anerer Form bauen"
+    ],
+    [
+     "Print the design",
+     "Imprimer le modèle",
+     "Das Design drucken",
+     "Den Design drécken"
+    ]
+   ],
+   "pic": "⬜",
+   "q": [
+    "What does the workplane tool let you do?",
+    "Que permet l'outil plan de travail ?",
+    "Was kann man mit dem Arbeitsebene-Werkzeug machen?",
+    "Wat kann een mam Aarbechtsebene-Tool maachen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Cuts the 3D model into thin layers for the printer",
+     "Découpe le modèle 3D en fines couches pour l'imprimante",
+     "Schneidet das 3D-Modell in dünne Schichten für den Drucker",
+     "Schneit dat 3D-Modell an dënn Schichte fir den Drécker"
+    ],
+    [
+     "Colours the model",
+     "Colorie le modèle",
+     "Färbt das Modell",
+     "Fierft d'Modell"
+    ]
+   ],
+   "pic": "🍰",
+   "q": [
+    "What does slicing software do?",
+    "Que fait un logiciel de tranchage ?",
+    "Was macht Slicer-Software?",
+    "Wat mécht Slicer-Software?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "It may fail, so drop it to z = 0 first",
+     "L'impression peut rater : il faut d'abord la poser à z = 0",
+     "Der Druck kann misslingen, also zuerst auf z = 0 setzen",
+     "Den Drock ka schif goen, also fir d'éischt op z = 0 setzen"
+    ],
+    [
+     "Nothing, it's fine",
+     "Rien, c'est bon",
+     "Nichts, alles gut",
+     "Näischt, alles an der Rei"
+    ]
+   ],
+   "pic": "🛬",
+   "q": [
+    "A part is floating above the workplane. What will happen when it prints?",
+    "Une pièce flotte au-dessus du plan de travail. Que se passera-t-il à l'impression ?",
+    "Ein Teil schwebt über der Arbeitsebene. Was passiert beim Drucken?",
+    "En Deel schwieft iwwer der Aarbechtsebene. Wat geschitt beim Drécken?"
+   ]
+  }
+ ],
+ "slug": "y4-3-1-hugo-cabret-3d-design-and-printing-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-PRO-TR-07",
+   "E2-SYS-HW-11",
+   "E3-ALG-PS-01",
+   "E3-PRO-PD-04",
+   "E3-PRO-PD-05",
+   "E3-SOC-CE-19",
+   "E3-SOC-HU-18",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "AP4",
+   "AP7",
+   "CA1",
+   "CA2",
+   "CA3",
+   "CA4",
+   "CA5",
+   "CS1",
+   "CS3"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.4.b",
+   "1.4.c",
+   "1.4.d",
+   "1.5.b",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "u": "hugo"
+}

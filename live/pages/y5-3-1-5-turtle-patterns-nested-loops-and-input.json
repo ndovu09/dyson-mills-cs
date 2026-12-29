@@ -1,0 +1,392 @@
+{
+ "act": [
+  {
+   "id": "YxCMAkMwhBY",
+   "title": [
+    "Making repeating shapes with Python turtle",
+    "Créer des formes répétées avec Python turtle",
+    "Sich wiederholende Formen mit Python turtle zeichnen",
+    "Formen déi sech widderhuelen mat Python turtle zeechnen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "IZIrwxq8Z0A",
+   "title": [
+    "Using variables and input to create shapes in Python turtle",
+    "Utiliser des variables et input pour créer des formes avec Python turtle",
+    "Mit Variablen und input Formen in Python turtle erstellen",
+    "Mat Variabelen an input Formen am Python turtle maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "code": "import turtle\n\nfor i in range(2):          # how many shapes\n    for j in range(3):      # draw one triangle\n        turtle.forward(100)\n        turtle.right(120)\n    turtle.penup()          # move to the next place\n    turtle.forward(120)\n    turtle.pendown()\n",
+   "instr": [
+    "Run it: two triangles in a row. Then change it to draw a row of four squares.",
+    "Lance-le : deux triangles côte à côte. Puis change-le pour dessiner une rangée de quatre carrés.",
+    "Starte es: zwei Dreiecke nebeneinander. Ändere es dann so, dass es eine Reihe von vier Quadraten zeichnet.",
+    "Start et: zwee Dräiecker nieftenee. Änner et dann, fir eng Rei vu véier Quadrater ze zeechnen."
+   ],
+   "tasks": [
+    {
+     "code": "(right|rt|left|lt)\\s*\\(\\s*90",
+     "l": [
+      "Change the shape to a square",
+      "Change la forme en carré",
+      "Mach aus der Form ein Quadrat",
+      "Maach aus der Form e Quadrat"
+     ]
+    },
+    {
+     "code": "^for\\s+\\w+\\s+in\\s+range\\s*\\(\\s*4\\s*\\)",
+     "l": [
+      "Repeat it 4 times",
+      "Répète-la 4 fois",
+      "Wiederhole sie 4-mal",
+      "Widderhuel se 4 Mol"
+     ]
+    },
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "A row of shapes",
+    "Une rangée de formes",
+    "Eine Reihe von Formen",
+    "Eng Rei vu Formen"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "import turtle\n\nn = 10                      # a variable for the size\nfor i in range(5):          # how many shapes\n    for j in range(3):      # draw one triangle\n        turtle.forward(n)\n        turtle.right(120)\n    n = n + 10              # make the next one bigger\n",
+   "instr": [
+    "n starts at 10 and grows by 10 each time. Run it, then change it to draw growing squares that all start in the same corner.",
+    "n commence à 10 et augmente de 10 à chaque fois. Lance-le, puis change-le pour dessiner des carrés qui grandissent et partent tous du même coin.",
+    "n beginnt bei 10 und wächst jedes Mal um 10. Starte es und ändere es dann so, dass wachsende Quadrate entstehen, die alle in derselben Ecke beginnen.",
+    "n fänkt bei 10 un a wiisst all Kéier ëm 10. Start et, an änner et dann, fir wuessend Quadrater ze zeechnen, déi all am selwechten Eck ufänken."
+   ],
+   "tasks": [
+    {
+     "code": "(right|rt|left|lt)\\s*\\(\\s*90",
+     "l": [
+      "Make the shapes squares",
+      "Fais des carrés",
+      "Mach Quadrate daraus",
+      "Maach Quadrater draus"
+     ]
+    },
+    {
+     "code": "n\\s*=\\s*n\\s*\\+",
+     "l": [
+      "Keep the line that makes n bigger",
+      "Garde la ligne qui fait grandir n",
+      "Behalte die Zeile, die n größer macht",
+      "Behal d'Zeil, déi n méi grouss mécht"
+     ]
+    },
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Growing shapes",
+    "Des formes qui grandissent",
+    "Wachsende Formen",
+    "Formen, déi wuessen"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "import turtle\n\nsides = int(input(\"How many sides would you like your shape to have? \"))\nfor i in range(sides):\n    turtle.pencolor(\"red\")\n    turtle.forward(50)\n    turtle.right(360 / sides)\n",
+   "instr": [
+    "Run it and choose a number of sides. Then also ask which pen colour to use. Careful: a colour is text, so it does not need int( ).",
+    "Lance-le et choisis un nombre de côtés. Puis demande aussi la couleur du crayon. Attention : une couleur est du texte, elle n'a pas besoin de int( ).",
+    "Starte es und wähle eine Anzahl Seiten. Frag dann auch nach der Stiftfarbe. Vorsicht: Eine Farbe ist Text und braucht kein int( ).",
+    "Start et a wiel eng Zuel vu Säiten. Fro dann och no der Faarf vum Bläistëft. Opgepasst: Eng Faarf ass Text a brauch keen int( )."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "Run it and answer the question",
+      "Lance-le et réponds à la question",
+      "Starte es und beantworte die Frage",
+      "Start et a beäntwer d'Fro"
+     ],
+     "out": "How many sides"
+    },
+    {
+     "code": "pencolor\\s*\\(\\s*[A-Za-z_]\\w*\\s*\\)",
+     "l": [
+      "Ask for the colour with input and use it in pencolor( )",
+      "Demande la couleur avec input et utilise-la dans pencolor( )",
+      "Frag mit input nach der Farbe und benutze sie in pencolor( )",
+      "Fro mat input no der Faarf a benotz se a pencolor( )"
+     ]
+    },
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Ask the user",
+    "Demande à l'utilisateur",
+    "Frag den Nutzer",
+    "Fro de Benotzer"
+   ],
+   "type": "python"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "input gives text; use int(input(…)) to get a number",
+       "input donne du texte ; utilise int(input(…)) pour avoir un nombre",
+       "input liefert Text; mit int(input(…)) bekommst du eine Zahl",
+       "input gëtt Text; mat int(input(…)) kriss du eng Zuel"
+      ],
+      [
+       "360 is too big",
+       "360 est trop grand",
+       "360 ist zu groß",
+       "360 ass ze grouss"
+      ]
+     ],
+     "pic": "⌨️",
+     "q": [
+      "sides = input(\"Sides? \") and then turtle.rt(360 / sides) gives an error. Why?",
+      "sides = input(\"Sides? \") puis turtle.rt(360 / sides) donne une erreur. Pourquoi ?",
+      "sides = input(\"Sides? \") und dann turtle.rt(360 / sides) ergibt einen Fehler. Warum?",
+      "sides = input(\"Sides? \") an dann turtle.rt(360 / sides) gëtt e Feeler. Firwat?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "12",
+       "12",
+       "12",
+       "12"
+      ],
+      [
+       "7",
+       "7",
+       "7",
+       "7"
+      ],
+      [
+       "3",
+       "3",
+       "3",
+       "3"
+      ]
+     ],
+     "pic": "🔁",
+     "q": [
+      "for i in range(3): with for j in range(4): inside it. How many times do the inner lines run?",
+      "for i in range(3): avec for j in range(4): dedans. Combien de fois les lignes intérieures s'exécutent-elles ?",
+      "for i in range(3): mit for j in range(4): darin. Wie oft laufen die inneren Zeilen?",
+      "for i in range(3): mat for j in range(4): dobannen. Wéi dacks lafen déi bannescht Zeilen?"
+     ]
+    }
+   ],
+   "title": [
+    "Check your thinking",
+    "Vérifie ton raisonnement",
+    "Prüfe dein Denken",
+    "Iwwerpréif däin Denken"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can put a loop inside a loop to repeat a shape.",
+   "Je sais mettre une boucle dans une boucle pour répéter une forme.",
+   "Ich kann eine Schleife in eine Schleife setzen, um eine Form zu wiederholen.",
+   "Ech kann eng Schleef an eng Schleef setzen, fir eng Form ze widderhuelen."
+  ],
+  [
+   "I can change a variable each time round a loop to make a pattern grow.",
+   "Je sais modifier une variable à chaque tour de boucle pour faire grandir un motif.",
+   "Ich kann eine Variable bei jedem Schleifendurchlauf ändern, damit ein Muster wächst.",
+   "Ech kann eng Variabel bei all Ronn vun der Schleef änneren, fir datt e Muster wiisst."
+  ],
+  [
+   "I can ask for a number with int(input()) and use it in my drawing.",
+   "Je sais demander un nombre avec int(input()) et l'utiliser dans mon dessin.",
+   "Ich kann mit int(input()) nach einer Zahl fragen und sie in meiner Zeichnung benutzen.",
+   "Ech kann mat int(input()) no enger Zuel froen a se a menger Zeechnung benotzen."
+  ]
+ ],
+ "goal": [
+  "To repeat shapes with nested loops, change them with variables, and let the user choose with input.",
+  "Répéter des formes avec des boucles imbriquées, les modifier avec des variables et laisser l'utilisateur choisir avec input.",
+  "Formen mit verschachtelten Schleifen wiederholen, mit Variablen verändern und den Nutzer mit input wählen lassen.",
+  "Forme mat verschachtelte Schleefe widderhuelen, mat Variabelen änneren an de Benotzer mat input wiele loossen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A nested loop is a loop inside a loop. The inner loop draws one shape; the outer loop repeats the whole shape. Lift the pen and move between shapes so they don't sit on top of each other.",
+   "Une boucle imbriquée est une boucle dans une boucle. La boucle intérieure dessine une forme ; la boucle extérieure répète toute la forme. Lève le crayon et avance entre les formes pour qu'elles ne se superposent pas.",
+   "Eine verschachtelte Schleife ist eine Schleife in einer Schleife. Die innere Schleife zeichnet eine Form, die äußere wiederholt die ganze Form. Heb zwischen den Formen den Stift und geh weiter, damit sie nicht übereinander liegen.",
+   "Eng verschachtelt Schleef ass eng Schleef an enger Schleef. Déi bannescht Schleef zeechent eng Form, déi baussenzeg widderhëlt déi ganz Form. Hief tëscht de Forme de Bläistëft a géi weider, fir datt se net openeen leien."
+  ],
+  [
+   "A variable can change while the program runs: n = 10 before the loop and n = n + 10 inside it makes every shape bigger than the one before.",
+   "Une variable peut changer pendant le programme : n = 10 avant la boucle et n = n + 10 dedans rend chaque forme plus grande que la précédente.",
+   "Eine Variable kann sich während des Programms ändern: n = 10 vor der Schleife und n = n + 10 darin macht jede Form größer als die vorige.",
+   "Eng Variabel kann sech während dem Programm änneren: n = 10 virun der Schleef an n = n + 10 dobannen mécht all Form méi grouss wéi déi virdrun."
+  ],
+  [
+   "input always gives text, even when you type a number. To use the answer as a number, wrap it in int(): sides = int(input(\"How many sides? \")). Then turtle.rt(360 / sides) works for any shape.",
+   "input donne toujours du texte, même quand on tape un nombre. Pour utiliser la réponse comme nombre, entoure-la de int() : sides = int(input(\"How many sides? \")). Alors turtle.rt(360 / sides) marche pour n'importe quelle forme.",
+   "input liefert immer Text, auch wenn du eine Zahl tippst. Um die Antwort als Zahl zu benutzen, pack sie in int(): sides = int(input(\"How many sides? \")). Dann klappt turtle.rt(360 / sides) für jede Form.",
+   "input gëtt ëmmer Text, och wann s du eng Zuel tipps. Fir d'Äntwert als Zuel ze benotzen, pak se an int(): sides = int(input(\"How many sides? \")). Da funktionéiert turtle.rt(360 / sides) fir all Form."
+  ]
+ ],
+ "n": "3.1.5",
+ "next": {
+  "t": [
+   "Subroutines, choices and random colours",
+   "Sous-programmes, choix et couleurs au hasard",
+   "Unterprogramme, Entscheidungen und Zufallsfarben",
+   "Ënnerprogrammer, Choixen a Zoufallsfaarwen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-6-subroutines-choices-and-random-colours/"
+ },
+ "prev": {
+  "t": [
+   "Python turtle: shapes and loops",
+   "Python turtle : formes et boucles",
+   "Python-Turtle: Formen und Schleifen",
+   "Python-Turtle: Formen a Schleefen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-4-python-turtle-shapes-and-loops/"
+ },
+ "share": [
+  "What is the difference between the inner loop and the outer loop?",
+  "Quelle est la différence entre la boucle intérieure et la boucle extérieure ?",
+  "Was ist der Unterschied zwischen der inneren und der äußeren Schleife?",
+  "Wat ass den Ënnerscheed tëscht der bannenzeger an der baussenzeger Schleef?"
+ ],
+ "slug": "y5-3-1-5-turtle-patterns-nested-loops-and-input",
+ "std": {
+  "c": [
+   "E5-PRO-VD-06",
+   "E5-ALG-PS-01"
+  ],
+  "d": [
+   "AP5",
+   "AP6"
+  ],
+  "i": [
+   "1.5.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Turtle patterns: nested loops, variables and input",
+  "Motifs de tortue : boucles imbriquées, variables et input",
+  "Turtle-Muster: verschachtelte Schleifen, Variablen und input",
+  "Turtle-Musteren: verschachtelt Schleefen, Variabelen an input"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Make the row of four squares, then the growing squares pattern.",
+   "Fais la rangée de quatre carrés, puis le motif des carrés qui grandissent.",
+   "Zeichne die Reihe aus vier Quadraten und dann das Muster der wachsenden Quadrate.",
+   "Maach d'Rei vu véier Quadrater an dann d'Muster vun de wuessende Quadrater."
+  ],
+  [
+   "Make a program that asks for the number of sides and the pen colour, then draws the shape.",
+   "Crée un programme qui demande le nombre de côtés et la couleur du crayon, puis dessine la forme.",
+   "Schreibe ein Programm, das nach Seitenzahl und Stiftfarbe fragt und dann die Form zeichnet.",
+   "Schreif e Programm, dat no der Zuel vu Säiten an der Faarf vum Bläistëft freet an dann d'Form zeechent."
+  ],
+  [
+   "Challenge: draw 20 shapes on top of each other, each with one more side than the last (start with 3). It is possible in only a few lines!",
+   "Défi : dessine 20 formes les unes sur les autres, chacune avec un côté de plus que la précédente (commence à 3). C'est possible en quelques lignes !",
+   "Challenge: Zeichne 20 Formen übereinander, jede mit einer Seite mehr als die vorige (fang mit 3 an). Das geht mit wenigen Zeilen!",
+   "Challenge: Zeechen 20 Formen openeen, all eng mat enger Säit méi wéi déi virdrun (fänk mat 3 un). Dat geet mat e puer Zeilen!"
+  ],
+  [
+   "Take a screenshot of each drawing and put it in your Word document in OneDrive: you add to it every lesson of this unit.",
+   "Fais une capture d'écran de chaque dessin et mets-la dans ton document Word sur OneDrive : tu le complètes à chaque leçon de cette unité.",
+   "Mach von jeder Zeichnung einen Screenshot und füge ihn in dein Word-Dokument in OneDrive ein: Du ergänzt es in jeder Stunde dieser Einheit.",
+   "Maach vun all Zeechnung e Screenshot a setz en an däin Word-Dokument op OneDrive: Du ergänz et an all Stonn vun dëser Eenheet."
+  ]
+ ],
+ "tn": {
+  "goal": "I can repeat shapes with nested loops, change them with variables, and let the user choose with input.\n\nSC\nI can put a loop inside a loop to repeat a shape.\nI can change a variable each time round a loop to make a pattern grow.\nI can ask for a number with int(input()) and use it in my drawing.",
+  "kq": "What does the inner loop do and what does the outer loop do? Why do we need int() around input()?",
+  "res": null,
+  "resT": "Lesson page (editor and turtle window)\nIDLE\nVideos: Making repeating shapes with Python turtle; Using variables and input to create shapes in Python turtle",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; predict how many lines a loop of 3 inside a loop of 4 draws.\n10–20 min · Teach: nested loops with two triangles in a row; penup, forward and pendown between shapes (video: Making repeating shapes with Python turtle).\n20–30 min · Teach: a variable that grows (n = 10, n = n + 10); then sides = int(input(...)) and turtle.right(360 / sides) (video: Using variables and input to create shapes in Python turtle).\n30–50 min · Pupils make the row of four squares, the growing squares and the shape that asks for sides and colour, with a screenshot of each.\n50–60 min · Plenary: show the most interesting pattern; why does a colour not need int()?",
+  "ud": "Support: change the numbers in the lesson-page programs before writing your own.\nChallenge: draw 20 shapes, each with one more side than the last, in only a few lines.",
+  "week": "5"
+ },
+ "u": "python",
+ "words": [
+  "loop",
+  "variable",
+  "inputw",
+  "integer"
+ ]
+}

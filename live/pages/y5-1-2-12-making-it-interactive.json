@@ -1,0 +1,395 @@
+{
+ "act": [
+  {
+   "fix": [
+    {
+     "b": 1,
+     "s": "q1",
+     "wrong": "r1"
+    },
+    {
+     "b": 0,
+     "s": "r1",
+     "wrong": "t"
+    },
+    {
+     "b": 0,
+     "s": "w2",
+     "wrong": "q1"
+    }
+   ],
+   "instr": [
+    "Play the quiz. Some buttons go to the wrong slide. Use “Fix the links” to correct them, then test every route.",
+    "Joue au quiz. Certains boutons mènent à la mauvaise diapositive. Utilise « Réparer les liens », puis teste tous les parcours.",
+    "Spiele das Quiz. Manche Knöpfe führen zur falschen Folie. Repariere sie im Modus „Links reparieren“ und teste dann jeden Weg.",
+    "Spill de Quiz. E puer Knäppercher féieren op déi falsch Folie. Fléck se am Modus „Linke flécken“ an test dann all Wee."
+   ],
+   "slides": [
+    {
+     "btns": [
+      {
+       "l": [
+        "Start",
+        "Commencer",
+        "Start",
+        "Start"
+       ],
+       "to": "q1"
+      }
+     ],
+     "e": "🌐",
+     "id": "t",
+     "text": [
+      "Click Start. Choose an answer on each slide.",
+      "Clique sur Commencer. Choisis une réponse sur chaque diapositive.",
+      "Klicke auf Start. Wähle auf jeder Folie eine Antwort.",
+      "Klick op Start. Wiel op all Folie eng Äntwert."
+     ],
+     "title": [
+      "How well do you know the internet?",
+      "Connais-tu bien Internet ?",
+      "Wie gut kennst du das Internet?",
+      "Wéi gutt kenns du den Internet?"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "In packets",
+        "En paquets",
+        "In Paketen",
+        "A Päck"
+       ],
+       "to": "r1"
+      },
+      {
+       "l": [
+        "By post",
+        "Par la poste",
+        "Per Post",
+        "Mat der Post"
+       ],
+       "to": "w1"
+      }
+     ],
+     "e": "📦",
+     "id": "q1",
+     "title": [
+      "How does data travel?",
+      "Comment les données voyagent-elles ?",
+      "Wie reisen Daten?",
+      "Wéi reesen Donnéeën?"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Next question",
+        "Question suivante",
+        "Nächste Frage",
+        "Nächst Fro"
+       ],
+       "to": "q2"
+      }
+     ],
+     "e": "✅",
+     "id": "r1",
+     "title": [
+      "Correct! Packets can take different routes.",
+      "Bravo ! Les paquets peuvent prendre des chemins différents.",
+      "Richtig! Pakete können verschiedene Wege nehmen.",
+      "Richteg! Päck kënne verschidde Weeër huelen."
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Try again",
+        "Réessayer",
+        "Nochmal",
+        "Nach eng Kéier"
+       ],
+       "to": "q1"
+      }
+     ],
+     "e": "❌",
+     "id": "w1",
+     "title": [
+      "Not quite. Think about how a photo is split up.",
+      "Pas tout à fait. Pense à la façon dont une photo est découpée.",
+      "Nicht ganz. Denk daran, wie ein Foto aufgeteilt wird.",
+      "Net ganz. Denk drun, wéi eng Foto opgedeelt gëtt."
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "LAN",
+        "LAN",
+        "LAN",
+        "LAN"
+       ],
+       "to": "r2"
+      },
+      {
+       "l": [
+        "WAN",
+        "WAN",
+        "WAN",
+        "WAN"
+       ],
+       "to": "w2"
+      }
+     ],
+     "e": "🏫",
+     "id": "q2",
+     "title": [
+      "Our school network is a…",
+      "Le réseau de notre école est un…",
+      "Unser Schulnetzwerk ist ein…",
+      "Eist Schoulnetzwierk ass e…"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Back to start",
+        "Retour au début",
+        "Zurück zum Anfang",
+        "Zréck un den Ufank"
+       ],
+       "to": "t"
+      }
+     ],
+     "e": "🏆",
+     "id": "r2",
+     "title": [
+      "Well done! You finished the quiz.",
+      "Bravo ! Tu as fini le quiz.",
+      "Super! Du hast das Quiz geschafft.",
+      "Super! Du hues de Quiz gepackt."
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Try again",
+        "Réessayer",
+        "Nochmal",
+        "Nach eng Kéier"
+       ],
+       "to": "q2"
+      }
+     ],
+     "e": "❌",
+     "id": "w2",
+     "title": [
+      "Not quite. A LAN covers one building.",
+      "Pas tout à fait. Un LAN couvre un seul bâtiment.",
+      "Nicht ganz. Ein LAN umfasst ein Gebäude.",
+      "Net ganz. E LAN deckt ee Gebai of."
+     ]
+    }
+   ],
+   "start": "t",
+   "title": [
+    "Fix the quiz links",
+    "Répare les liens du quiz",
+    "Repariere die Quiz-Links",
+    "Fléck d'Quiz-Linken"
+   ],
+   "type": "kiosk"
+  },
+  {
+   "items": [
+    [
+     "I drew a map of my slides with arrows",
+     "J'ai dessiné une carte de mes diapositives avec des flèches",
+     "Ich habe eine Karte meiner Folien mit Pfeilen gezeichnet",
+     "Ech hunn eng Kaart vu menge Folie mat Feiler gezeechent"
+    ],
+    [
+     "Every question has a right and a wrong route",
+     "Chaque question a un bon et un mauvais parcours",
+     "Jede Frage hat einen richtigen und einen falschen Weg",
+     "All Fro huet e richtegen an e falsche Wee"
+    ],
+    [
+     "Every “try again” slide links back to its question",
+     "Chaque diapositive « réessaie » renvoie à sa question",
+     "Jede „Nochmal“-Folie führt zu ihrer Frage zurück",
+     "All „Nach eng Kéier“-Folie féiert zréck op hir Fro"
+    ],
+    [
+     "I tested every button in Slide Show",
+     "J'ai testé chaque bouton en mode Diaporama",
+     "Ich habe jeden Knopf in der Bildschirmpräsentation getestet",
+     "Ech hunn all Knäppchen an der Bildschirmpresentatioun getest"
+    ]
+   ],
+   "title": [
+    "Plan before you build",
+    "Planifie avant de construire",
+    "Erst planen, dann bauen",
+    "Fir d'éischt plangen, dann bauen"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can plan which slide each button goes to.",
+   "Je sais planifier vers quelle diapositive va chaque bouton.",
+   "Ich kann planen, zu welcher Folie jeder Knopf führt.",
+   "Ech kann plangen, op wéi eng Folie all Knäppchen féiert."
+  ],
+  [
+   "I can link buttons and text to slides.",
+   "Je sais lier des boutons et du texte à des diapositives.",
+   "Ich kann Knöpfe und Text mit Folien verlinken.",
+   "Ech kann Knäppercher an Text mat Folie verlinken."
+  ],
+  [
+   "I can test every route through my quiz.",
+   "Je sais tester tous les parcours de mon quiz.",
+   "Ich kann jeden Weg durch mein Quiz testen.",
+   "Ech kann all Wee duerch mäi Quiz testen."
+  ]
+ ],
+ "goal": [
+  "To plan and build an interactive internet quiz using hyperlinks, action buttons and Zoom.",
+  "Planifier et construire un quiz interactif sur Internet avec des liens hypertexte, des boutons d'action et Zoom.",
+  "Ein interaktives Internet-Quiz mit Hyperlinks, Interaktiven Schaltflächen und Zoom planen und bauen.",
+  "En interaktiven Internet-Quiz mat Hyperlinken, Aktiounsknäppercher an Zoom plangen a bauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "In Year 3 you made a kiosk presentation with action buttons. Now plan a branching quiz first: each question slide links to a “correct” slide or a “try again” slide, and every slide needs a way back.",
+   "En Year 3, tu as créé une présentation en mode kiosque avec des boutons d'action. Maintenant, planifie d'abord un quiz à embranchements : chaque question renvoie vers une diapositive « bravo » ou « réessaie », et chaque diapositive a besoin d'un chemin de retour.",
+   "In Year 3 hast du eine Kiosk-Präsentation mit Interaktiven Schaltflächen gemacht. Plane jetzt zuerst ein verzweigtes Quiz: Jede Frage führt zu einer „Richtig“- oder „Nochmal“-Folie, und jede Folie braucht einen Weg zurück.",
+   "Am Year 3 hues du eng Kiosk-Presentatioun mat Aktiounsknäppercher gemaach. Plang elo fir d'éischt e verzweigte Quiz: All Fro féiert op eng „Richteg“- oder „Nach eng Kéier“-Folie, an all Folie brauch e Wee zréck."
+  ],
+  [
+   "Insert > Link > Place in This Document links text or shapes to a slide. Insert > Zoom > Summary Zoom makes a menu of clickable slides.",
+   "Insertion > Lien > Emplacement dans ce document relie du texte ou des formes à une diapositive. Insertion > Zoom > Zoom de résumé crée un menu de diapositives cliquables.",
+   "Einfügen > Link > Aktuelles Dokument verlinkt Text oder Formen mit einer Folie. Einfügen > Zoom > Zusammenfassungszoom macht ein Menü aus anklickbaren Folien.",
+   "Asetzen > Link > Plaz an dësem Dokument verlinkt Text oder Formen mat enger Folie. Asetzen > Zoom > Resumé-Zoom mécht e Menü aus Folien, op déi een klicke kann."
+  ]
+ ],
+ "n": "1.2.12",
+ "next": {
+  "t": [
+   "Presenting like a professional",
+   "Présenter comme un professionnel",
+   "Präsentieren wie Profis",
+   "Presentéiere wéi Profien"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-13-presenting-like-a-professional/"
+ },
+ "prev": {
+  "t": [
+   "Animating a packet's journey",
+   "Animer le trajet d'un paquet",
+   "Den Weg eines Pakets animieren",
+   "De Wee vun engem Pak animéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-11-animating-a-packets-journey/"
+ },
+ "share": [
+  "Swap computers: can your partner find a broken link in your quiz?",
+  "Échangez vos ordinateurs : ton camarade trouve-t-il un lien cassé dans ton quiz ?",
+  "Tauscht die Computer: Findet dein Partner einen kaputten Link in deinem Quiz?",
+  "Tauscht d'Computeren: Fënnt däi Partner e futtise Link an dengem Quiz?"
+ ],
+ "slug": "y5-1-2-12-making-it-interactive",
+ "std": {
+  "c": [
+   "E4-ALG-PS-01",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "AP1",
+   "AP7",
+   "CA2"
+  ],
+  "i": [
+   "1.5.c",
+   "1.6.a"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Making it interactive",
+  "La rendre interactive",
+  "Interaktiv machen",
+  "Interaktiv maachen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your internet PowerPoint from OneDrive.",
+   "Ouvre ton PowerPoint sur Internet depuis OneDrive.",
+   "Öffne deine Internet-PowerPoint aus OneDrive.",
+   "Maach däi PowerPoint iwwer den Internet aus OneDrive op."
+  ],
+  [
+   "At the end of your presentation, add a three-question quiz about the internet with right and wrong answer slides.",
+   "À la fin de ta présentation, ajoute un quiz de trois questions sur Internet avec des diapositives de bonne et de mauvaise réponse.",
+   "Füge am Ende deiner Präsentation ein Quiz mit drei Fragen zum Internet hinzu, mit Folien für richtige und falsche Antworten.",
+   "Setz um Enn vun denger Presentatioun e Quiz mat dräi Froen iwwer den Internet derbäi, mat Folie fir richteg a falsch Äntwerten."
+  ],
+  [
+   "Add a Summary Zoom menu slide at the start so the audience can jump to any section.",
+   "Ajoute au début une diapositive de menu avec un Zoom de résumé pour aller à n'importe quelle partie.",
+   "Füge am Anfang eine Menüfolie mit Zusammenfassungszoom hinzu, damit man zu jedem Teil springen kann.",
+   "Setz um Ufank eng Menüfolie mat Resumé-Zoom derbäi, fir datt een op all Deel spréngen kann."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nInteractive quiz with hyperlinks, action buttons and Summary Zoom (builds on the Year 3 kiosk unit).",
+  "kq": "How do I plan a branching quiz? How do I test every route?",
+  "res": null,
+  "resT": "Lesson page\nPaper for slide maps\nPowerPoint",
+  "teach": "Starter: typing warm-up.\n\nMain: pupils fix the broken quiz links on the lesson page. Plan a three-question quiz as a slide map on paper. Model Insert > Link > Place in This Document and Summary Zoom. Pupils build and test the quiz.\n\nPlenary: swap and hunt for broken links.",
+  "ud": "Partly built quiz template; more able pupils add a score slide or a hidden bonus question.",
+  "week": "11 (new lesson, December 2026)"
+ },
+ "u": "internet",
+ "words": [
+  "hyperlink",
+  "algorithm",
+  "debug"
+ ]
+}

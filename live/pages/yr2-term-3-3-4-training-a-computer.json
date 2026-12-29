@@ -1,0 +1,434 @@
+{
+ "act": [
+  {
+   "cats": [
+    {
+     "e": "🍎",
+     "id": "a",
+     "l": [
+      "apple",
+      "pomme",
+      "Apfel",
+      "Apel"
+     ]
+    },
+    {
+     "e": "🍌",
+     "id": "b",
+     "l": [
+      "banana",
+      "banane",
+      "Banane",
+      "Banann"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "id": "two",
+     "l": [
+      "At least 2 examples of each fruit",
+      "Au moins 2 exemples de chaque fruit",
+      "Mindestens 2 Beispiele für jedes Obst",
+      "Mindestens 2 Beispiller vun all Uebst"
+     ]
+    },
+    {
+     "id": "test",
+     "l": [
+      "Test the robot",
+      "Teste le robot",
+      "Teste den Roboter",
+      "Test de Roboter"
+     ]
+    },
+    {
+     "id": "all",
+     "l": [
+      "Every new photo sorted correctly",
+      "Toutes les nouvelles photos bien triées",
+      "Jedes neue Foto richtig sortiert",
+      "All nei Foto richteg sortéiert"
+     ]
+    }
+   ],
+   "instr": [
+    "This robot looks at colour first, then shape. Choose training pictures carefully, then test it. If it makes mistakes, add different examples and test again.",
+    "Ce robot regarde d'abord la couleur, puis la forme. Choisis bien les images d'entraînement, puis teste-le. S'il se trompe, ajoute des exemples différents et teste à nouveau.",
+    "Dieser Roboter achtet zuerst auf die Farbe, dann auf die Form. Wähle die Trainingsbilder sorgfältig und teste ihn. Wenn er Fehler macht, füge andere Beispiele hinzu und teste noch einmal.",
+    "Dëse Roboter kuckt fir d'éischt op d'Faarf, dann op d'Form. Wiel d'Trainingsbiller gutt aus an test en. Wann e Feeler mécht, setz aner Beispiller derbäi an test nach eng Kéier."
+   ],
+   "pool": [
+    {
+     "cat": "a",
+     "e": "🍎",
+     "f": {
+      "col": "red",
+      "shape": "round"
+     },
+     "id": "ar",
+     "l": [
+      "red apple",
+      "pomme rouge",
+      "roter Apfel",
+      "routen Apel"
+     ]
+    },
+    {
+     "cat": "a",
+     "e": "🍏",
+     "f": {
+      "col": "green",
+      "shape": "round"
+     },
+     "id": "ag",
+     "l": [
+      "green apple",
+      "pomme verte",
+      "grüner Apfel",
+      "gréngen Apel"
+     ]
+    },
+    {
+     "cat": "a",
+     "e": "🟡",
+     "f": {
+      "col": "yellow",
+      "shape": "round"
+     },
+     "id": "ay",
+     "l": [
+      "yellow apple",
+      "pomme jaune",
+      "gelber Apfel",
+      "gielen Apel"
+     ]
+    },
+    {
+     "cat": "b",
+     "e": "🍌",
+     "f": {
+      "col": "yellow",
+      "shape": "long"
+     },
+     "id": "by",
+     "l": [
+      "yellow banana",
+      "banane jaune",
+      "gelbe Banane",
+      "giel Banann"
+     ]
+    },
+    {
+     "cat": "b",
+     "e": "🟩",
+     "f": {
+      "col": "green",
+      "shape": "long"
+     },
+     "id": "bg",
+     "l": [
+      "green banana",
+      "banane verte",
+      "grüne Banane",
+      "gréng Banann"
+     ]
+    },
+    {
+     "cat": "b",
+     "e": "🟫",
+     "f": {
+      "col": "brown",
+      "shape": "long"
+     },
+     "id": "bb",
+     "l": [
+      "brown spotty banana",
+      "banane brune tachetée",
+      "braune, fleckige Banane",
+      "brong, gespreckelt Banann"
+     ]
+    }
+   ],
+   "test": [
+    {
+     "cat": "a",
+     "e": "🍏",
+     "f": {
+      "col": "green",
+      "shape": "round"
+     },
+     "id": "t1",
+     "l": [
+      "new photo: green apple",
+      "nouvelle photo : pomme verte",
+      "neues Foto: grüner Apfel",
+      "nei Foto: gréngen Apel"
+     ]
+    },
+    {
+     "cat": "b",
+     "e": "🍌",
+     "f": {
+      "col": "yellow",
+      "shape": "long"
+     },
+     "id": "t2",
+     "l": [
+      "new photo: yellow banana",
+      "nouvelle photo : banane jaune",
+      "neues Foto: gelbe Banane",
+      "nei Foto: giel Banann"
+     ]
+    },
+    {
+     "cat": "a",
+     "e": "🟡",
+     "f": {
+      "col": "yellow",
+      "shape": "round"
+     },
+     "id": "t3",
+     "l": [
+      "new photo: yellow apple",
+      "nouvelle photo : pomme jaune",
+      "neues Foto: gelber Apfel",
+      "nei Foto: gielen Apel"
+     ]
+    },
+    {
+     "cat": "b",
+     "e": "🟫",
+     "f": {
+      "col": "brown",
+      "shape": "long"
+     },
+     "id": "t4",
+     "l": [
+      "new photo: brown banana",
+      "nouvelle photo : banane brune",
+      "neues Foto: braune Banane",
+      "nei Foto: brong Banann"
+     ]
+    }
+   ],
+   "title": [
+    "Teach the robot: apple or banana?",
+    "Entraîne le robot : pomme ou banane ?",
+    "Bring dem Roboter bei: Apfel oder Banane?",
+    "Léier dem Roboter: Apel oder Banann?"
+   ],
+   "type": "classify",
+   "w": {
+    "col": 2,
+    "shape": 1
+   }
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🐶",
+        "l": [
+         "dogs",
+         "des chiens",
+         "Hunde",
+         "Hënn"
+        ]
+       },
+       {
+        "e": "🌳",
+        "l": [
+         "trees",
+         "des arbres",
+         "Bäume",
+         "Beem"
+        ]
+       },
+       {
+        "e": "🚗",
+        "l": [
+         "cars",
+         "des voitures",
+         "Autos",
+         "Autoen"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🌈",
+        "l": [
+         "different colours",
+         "couleurs différentes",
+         "verschiedenen Farben",
+         "verschiddene Faarwen"
+        ]
+       },
+       {
+        "e": "📏",
+        "l": [
+         "different sizes",
+         "tailles différentes",
+         "verschiedenen Größen",
+         "verschiddene Gréissten"
+        ]
+       },
+       {
+        "e": "🔄",
+        "l": [
+         "different sides and places",
+         "côtés et endroits différents",
+         "verschiedenen Seiten und Orten",
+         "verschiddene Säiten a Plazen"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "To teach a computer to spot {0}, I need lots of pictures of {1}.",
+      "Pour apprendre à un ordinateur à reconnaître {0}, j'ai besoin de beaucoup d'images de {1}.",
+      "Damit ein Computer {0} erkennt, brauche ich viele Bilder von {1}.",
+      "Fir engem Computer ze léieren, {0} z'erkennen, brauch ech vill Biller vun {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Plan some training data",
+    "Planifie des données d'entraînement",
+    "Plane Trainingsdaten",
+    "Plang Trainingsdonnéeën"
+   ],
+   "type": "build"
+  }
+ ],
+ "can": [
+  [
+   "I can explain what training data is.",
+   "Je sais expliquer ce que sont les données d'entraînement.",
+   "Ich kann erklären, was Trainingsdaten sind.",
+   "Ech kann erklären, wat Trainingsdonnéeë sinn."
+  ],
+  [
+   "I can suggest pictures to train an image sorter.",
+   "Je sais proposer des images pour entraîner un trieur d'images.",
+   "Ich kann Bilder vorschlagen, um einen Bildsortierer zu trainieren.",
+   "Ech kann Biller virschloen, fir e Billersortéierer ze trainéieren."
+  ],
+  [
+   "I know examples should look different from each other.",
+   "Je sais que les exemples doivent être différents les uns des autres.",
+   "Ich weiß, dass die Beispiele unterschiedlich aussehen sollten.",
+   "Ech weess, datt d'Beispiller ënnerschiddlech solle ausgesinn."
+  ]
+ ],
+ "goal": [
+  "To suggest what training data a computer needs to recognise pictures.",
+  "Proposer de quelles données d'entraînement un ordinateur a besoin pour reconnaître des images.",
+  "Vorschlagen, welche Trainingsdaten ein Computer braucht, um Bilder zu erkennen.",
+  "Virschloen, wéi eng Trainingsdonnéeën e Computer brauch, fir Biller z'erkennen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "To teach a computer to recognise pictures, we give it lots of labelled examples: this is an apple, this is a banana. These examples are its training data.",
+   "Pour apprendre à un ordinateur à reconnaître des images, on lui donne beaucoup d'exemples avec une étiquette : ceci est une pomme, ceci est une banane. Ces exemples sont ses données d'entraînement.",
+   "Damit ein Computer Bilder erkennt, geben wir ihm viele beschriftete Beispiele: Das ist ein Apfel, das ist eine Banane. Diese Beispiele sind seine Trainingsdaten.",
+   "Fir engem Computer ze léieren, Biller z'erkennen, gi mir him vill Beispiller mat engem Numm: Dat ass en Apel, dat ass eng Banann. Dës Beispiller sinn seng Trainingsdonnéeën."
+  ],
+  [
+   "Good training data has many examples that look different: red, green and yellow apples, big and small, from different sides.",
+   "De bonnes données d'entraînement ont beaucoup d'exemples différents : des pommes rouges, vertes et jaunes, grandes et petites, vues de différents côtés.",
+   "Gute Trainingsdaten haben viele unterschiedliche Beispiele: rote, grüne und gelbe Äpfel, große und kleine, von verschiedenen Seiten.",
+   "Gutt Trainingsdonnéeën hu vill ënnerschiddlech Beispiller: rout, gréng a giel Äppel, grouss a kleng, vu verschiddene Säiten."
+  ]
+ ],
+ "n": "3.3.4",
+ "next": {
+  "t": [
+   "Will it guess right?",
+   "Va-t-il deviner juste ?",
+   "Rät er richtig?",
+   "Rifft en richteg?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-5-will-it-guess-right/"
+ },
+ "prev": {
+  "t": [
+   "Sorting by patterns",
+   "Trier selon des motifs",
+   "Nach Mustern sortieren",
+   "No Mustere sortéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-3-sorting-by-patterns/"
+ },
+ "share": [
+  "Why do we need lots of different pictures, not just one?",
+  "Pourquoi faut-il beaucoup d'images différentes, et pas une seule ?",
+  "Warum brauchen wir viele verschiedene Bilder und nicht nur eins?",
+  "Firwat brauche mir vill verschidde Biller an net nëmmen eent?"
+ ],
+ "slug": "yr2-term-3-3-4-training-a-computer",
+ "std": {
+  "c": [
+   "E2-ALG-ML-02",
+   "EK-ALG-ML-02"
+  ],
+  "d": [
+   "1-AI4"
+  ],
+  "i": [
+   "1.5.b"
+  ],
+  "n": [
+   "KS1.3"
+  ]
+ },
+ "t": [
+  "Training a computer",
+  "Entraîner un ordinateur",
+  "Einen Computer trainieren",
+  "E Computer trainéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Teacher on the board: open Teachable Machine (Image project).",
+    "L'enseignant au tableau : ouvre Teachable Machine (projet Image).",
+    "Lehrkraft an der Tafel: Teachable Machine öffnen (Bildprojekt).",
+    "D'Léierpersoun um Tableau: Teachable Machine opmaachen (Bildprojet)."
+   ],
+   "link": "Teachable Machine",
+   "url": "https://teachablemachine.withgoogle.com/"
+  },
+  [
+   "Class robot: hold real apples and bananas up to the camera so the computer can learn them (no faces in the pictures). Then show it a new fruit. Did it learn?",
+   "Robot de la classe : montre de vraies pommes et bananes à la caméra pour que l'ordinateur les apprenne (pas de visages sur les images). Puis montre-lui un nouveau fruit. A-t-il appris ?",
+   "Klassenroboter: Haltet echte Äpfel und Bananen vor die Kamera, damit der Computer sie lernt (keine Gesichter auf den Bildern). Zeigt ihm dann neues Obst. Hat er gelernt?",
+   "Klasseroboter: Haalt richteg Äppel a Banannen virun d'Kamera, fir datt de Computer se léiert (keng Gesiichter op de Biller). Weist him dann neit Uebst. Huet en et geléiert?"
+  ],
+  [
+   "Record your answer in Seesaw with the microphone.",
+   "Enregistre ta réponse dans Seesaw avec le micro.",
+   "Nimm deine Antwort in Seesaw mit dem Mikrofon auf.",
+   "Nim deng Äntwert am Seesaw mam Mikro op."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026; NOT part of Louise Firth's planning. Draft KS1 1-AI4: plausible suggestions about the training data needed for a simple image classifier.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: what would you need to show an alien so it could recognise an apple?\n\nMain: teacher-led Teachable Machine (Image project) on the board: train 'apple' and 'banana' classes with real fruit held up to the webcam (keep faces out of shot; the model stays in the browser unless you save it). Pupils complete the apple/banana classifier and the training-data sentence builder.\n\nPlenary: why lots of different pictures?",
+  "ud": "Children choose fruit to show the camera; more able children suggest a third class and its training data.",
+  "week": "Lesson 4 (new, December 2026)"
+ },
+ "u": "ai",
+ "words": [
+  "training_data",
+  "ai",
+  "data"
+ ]
+}

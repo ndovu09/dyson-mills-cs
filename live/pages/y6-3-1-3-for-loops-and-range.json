@@ -1,0 +1,306 @@
+{
+ "act": [
+  {
+   "tasks": [
+    {
+     "in": "^\\s*for\\s+\\w+\\s+in\\s+range\\(",
+     "l": [
+      "Type a for loop (press Enter on an empty line to run it)",
+      "Tape une boucle for (Entrée sur une ligne vide pour la lancer)",
+      "Tippe eine for-Schleife (Enter auf einer leeren Zeile startet sie)",
+      "Tipp eng for-Schleef (Enter op enger eidel Zeil start se)"
+     ]
+    },
+    {
+     "in": "range\\(\\s*\\d+\\s*,\\s*\\d+\\s*\\)",
+     "l": [
+      "Use range with a start and a stop",
+      "Utilise range avec un début et une fin",
+      "Benutze range mit Start und Ende",
+      "Benotz range mat Start an Enn"
+     ]
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "code": "for i in range(1, 6):\n    print(i, \"x 7 =\", i * 7)\n",
+   "instr": [
+    "Run it. Then change it so it asks which table to print and goes up to 12 x.",
+    "Lance-le. Puis change-le pour qu'il demande quelle table afficher et aille jusqu'à 12 x.",
+    "Starte es. Ändere es dann so, dass es fragt, welche Reihe es ausgeben soll, und bis 12 x geht.",
+    "Start et. Änner et dann sou, datt et freet, wéi eng Rei et soll weisen, an datt et bis 12 x geet."
+   ],
+   "tasks": [
+    {
+     "code": "int\\(\\s*input",
+     "l": [
+      "Ask which table with int(input(…))",
+      "Demande quelle table avec int(input(…))",
+      "Frage mit int(input(…)) nach der Reihe",
+      "Fro mat int(input(…)) no der Rei"
+     ]
+    },
+    {
+     "code": "range\\(\\s*1\\s*,\\s*13\\s*\\)",
+     "l": [
+      "Go up to 12 with range(1, 13)",
+      "Va jusqu'à 12 avec range(1, 13)",
+      "Geh mit range(1, 13) bis 12",
+      "Gaang mat range(1, 13) bis 12"
+     ]
+    },
+    {
+     "l": [
+      "Run it and see the 12 x line",
+      "Lance-le et regarde la ligne 12 x",
+      "Starte es und sieh die 12-x-Zeile",
+      "Start et a kuck d'12-x-Zeil"
+     ],
+     "out": "12 x \\d+ = \\d+"
+    }
+   ],
+   "title": [
+    "Times-table machine",
+    "Machine à tables de multiplication",
+    "Einmaleins-Maschine",
+    "Eemol-eens-Maschinn"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "total = 0\nfor i in range(4):\n    mark = int(input(\"Mark? \"))\n\nprint(\"Total:\", total)\n",
+   "instr": [
+    "The loop asks for 4 test marks. Add them up inside the loop and print the total and the average.",
+    "La boucle demande 4 notes. Additionne-les dans la boucle et affiche le total et la moyenne.",
+    "Die Schleife fragt nach 4 Testergebnissen. Addiere sie in der Schleife und gib Summe und Durchschnitt aus.",
+    "D'Schleef freet no 4 Testresultater. Zomméier se an der Schleef a weis d'Zomm an den Duerchschnëtt."
+   ],
+   "tasks": [
+    {
+     "code": "total\\s*(=\\s*total\\s*\\+|\\+=)\\s*mark",
+     "l": [
+      "Add each mark to total inside the loop",
+      "Ajoute chaque note au total dans la boucle",
+      "Addiere jede Note in der Schleife zu total",
+      "Setz all Resultat an der Schleef bei total"
+     ]
+    },
+    {
+     "l": [
+      "Print the total",
+      "Affiche le total",
+      "Gib die Summe aus",
+      "Weis d'Zomm"
+     ],
+     "out": "Total: \\d+"
+    },
+    {
+     "code": "total\\s*/\\s*4|total\\s*//\\s*4",
+     "l": [
+      "Print the average (total / 4)",
+      "Affiche la moyenne (total / 4)",
+      "Gib den Durchschnitt aus (total / 4)",
+      "Weis den Duerchschnëtt (total / 4)"
+     ]
+    }
+   ],
+   "title": [
+    "Class average",
+    "Moyenne de la classe",
+    "Klassendurchschnitt",
+    "Klassenduerchschnëtt"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "for i in range(1, 4):\n    print(i)\n",
+   "instr": [
+    "Make a rocket countdown from 10 to 1, then print Blast off!",
+    "Fais un compte à rebours de fusée de 10 à 1, puis affiche Blast off!",
+    "Mache einen Raketen-Countdown von 10 bis 1 und gib dann Blast off! aus.",
+    "Maach e Rakéiten-Countdown vun 10 bis 1 a weis dann Blast off!"
+   ],
+   "tasks": [
+    {
+     "code": "range\\(\\s*10\\s*,\\s*0\\s*,\\s*-1\\s*\\)",
+     "l": [
+      "Count down with range(10, 0, -1)",
+      "Compte à rebours avec range(10, 0, -1)",
+      "Zähle mit range(10, 0, -1) rückwärts",
+      "Ziel mat range(10, 0, -1) zréck"
+     ]
+    },
+    {
+     "l": [
+      "10 … 1 then Blast off!",
+      "10 … 1 puis Blast off!",
+      "10 … 1 und dann Blast off!",
+      "10 … 1 an dann Blast off!"
+     ],
+     "out": "10[\\s\\S]*\\n1\\nBlast off!"
+    }
+   ],
+   "title": [
+    "Countdown",
+    "Compte à rebours",
+    "Countdown",
+    "Countdown"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can write for i in range(…): with a colon and indentation.",
+   "Je sais écrire for i in range(…): avec deux-points et indentation.",
+   "Ich kann for i in range(…): mit Doppelpunkt und Einrückung schreiben.",
+   "Ech kann for i in range(…): mat Doppelpunkt an Arécken schreiwen."
+  ],
+  [
+   "I can use the loop variable i inside the loop.",
+   "Je sais utiliser la variable de boucle i dans la boucle.",
+   "Ich kann die Schleifenvariable i in der Schleife benutzen.",
+   "Ech kann d'Schleefvariabel i an der Schleef benotzen."
+  ],
+  [
+   "I can explain how a loop makes a program shorter.",
+   "Je sais expliquer comment une boucle raccourcit un programme.",
+   "Ich kann erklären, wie eine Schleife ein Programm kürzer macht.",
+   "Ech kann erklären, wéi eng Schleef e Programm méi kuerz mécht."
+  ]
+ ],
+ "goal": [
+  "To use a for loop to repeat code a set number of times and to build up a total.",
+  "Utiliser une boucle for pour répéter du code un nombre de fois précis et calculer un total.",
+  "Mit einer for-Schleife Code eine bestimmte Anzahl von Malen wiederholen und eine Summe bilden.",
+  "Mat enger for-Schleef Code eng bestëmmten Unzuel Mol widderhuelen an eng Zomm bilden."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "for i in range(5): repeats the indented lines 5 times, and i counts 0, 1, 2, 3, 4. range(1, 11) counts from 1 to 10 (it stops before 11). range(10, 0, -1) counts down.",
+   "for i in range(5): répète les lignes indentées 5 fois, et i compte 0, 1, 2, 3, 4. range(1, 11) compte de 1 à 10 (il s'arrête avant 11). range(10, 0, -1) compte à rebours.",
+   "for i in range(5): wiederholt die eingerückten Zeilen 5-mal, und i zählt 0, 1, 2, 3, 4. range(1, 11) zählt von 1 bis 10 (es hört vor 11 auf). range(10, 0, -1) zählt rückwärts.",
+   "for i in range(5): widderhëlt déi agedréckt Zeilen 5 Mol, an i zielt 0, 1, 2, 3, 4. range(1, 11) zielt vun 1 bis 10 (et hält virun 11 op). range(10, 0, -1) zielt zréck."
+  ],
+  [
+   "A for loop is count-controlled: you know how many times before it starts. To add up inside a loop, start a total at 0 before the loop and add to it each time: total = total + mark.",
+   "Une boucle for est à compteur : on sait combien de fois avant de commencer. Pour additionner dans une boucle, mets total à 0 avant la boucle et ajoute à chaque tour : total = total + mark.",
+   "Eine for-Schleife ist eine Zählschleife: Du weißt vorher, wie oft sie läuft. Zum Aufsummieren setzt du total vor der Schleife auf 0 und addierst jedes Mal: total = total + mark.",
+   "Eng for-Schleef ass eng Zielschleef: Du weess virdrun, wéi dacks se leeft. Fir ze summéiere setz du total virun der Schleef op 0 a sets all Kéier derbäi: total = total + mark."
+  ]
+ ],
+ "n": "3.1.3",
+ "next": {
+  "t": [
+   "Condition-controlled loops: while and a guessing game",
+   "Boucles conditionnelles : while et un jeu de devinettes",
+   "Bedingte Schleifen: while und ein Ratespiel",
+   "Konditiounsschleefen: while an e Rotespill"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-4-while-loops-guessing-game/"
+ },
+ "prev": {
+  "t": [
+   "Smarter conditions: and, or, not",
+   "Conditions plus fines : and, or, not",
+   "Genauere Bedingungen: and, or, not",
+   "Méi genee Konditiounen: and, or, not"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-2-smarter-conditions-and-or-not/"
+ },
+ "share": [
+  "Your times-table program has 2 lines in the loop instead of 12 print lines. Why is that better?",
+  "Ton programme de tables a 2 lignes dans la boucle au lieu de 12 print. Pourquoi est-ce mieux ?",
+  "Dein Einmaleins-Programm hat 2 Zeilen in der Schleife statt 12 print-Zeilen. Warum ist das besser?",
+  "Däi Programm huet 2 Zeilen an der Schleef amplaz 12 print-Zeilen. Firwat ass dat besser?"
+ ],
+ "slug": "y6-3-1-3-for-loops-and-range",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-PRO-VD-06"
+  ],
+  "d": [
+   "AP4"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Count-controlled loops: for and range",
+  "Boucles à compteur : for et range",
+  "Zählschleifen: for und range",
+  "Zielschleefen: for a range"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): type for i in range(5): then (4 spaces) print(i), and press Enter on an empty line. Which numbers appear? Now try range(1, 6).",
+   "🐚 Fenêtre Shell (interactive) : tape for i in range(5): puis (4 espaces) print(i), et appuie sur Entrée sur une ligne vide. Quels nombres apparaissent ? Essaie ensuite range(1, 6).",
+   "🐚 Shell-Fenster (interaktiv): tippe for i in range(5): und dann (4 Leerzeichen) print(i) und drücke Enter auf einer leeren Zeile. Welche Zahlen erscheinen? Probiere dann range(1, 6).",
+   "🐚 Shell-Fënster (interaktiv): tipp for i in range(5): an dann (4 Espacen) print(i) an dréck op Enter op enger eidel Zeil. Wéi eng Zuele kommen? Prouf dann range(1, 6)."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Write a program that prints any times table up to 12 x, then a second program that adds up 5 numbers the user types and prints the average.",
+   "Écris un programme qui affiche n'importe quelle table jusqu'à 12 x, puis un deuxième qui additionne 5 nombres tapés et affiche la moyenne.",
+   "Schreibe ein Programm, das jede Einmaleinsreihe bis 12 x ausgibt, und ein zweites, das 5 eingetippte Zahlen addiert und den Durchschnitt ausgibt.",
+   "Schreif e Programm, deen all Eemol-eens-Rei bis 12 x weist, an en zweeten, deen 5 getippten Zuelen zomméiert an den Duerchschnëtt weist."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "P6.2 I can use more than one variable within a program.\n\nSC\nI can write for i in range(…): with a colon and indentation.\nI can use the loop variable i inside the loop.\nI can explain how a loop makes a program shorter.",
+  "kq": "How many times will this loop run? What values does i take? Why is a loop better than twelve print lines?",
+  "res": null,
+  "resT": "Lesson page\nIDLE",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then show twelve print lines for the 7 times table: is there a quicker way?\n10–20 min · Teach: count-controlled loops; for i in range(5); range(1, 11); range(10, 0, -1); a running total that starts at 0 before the loop.\n20–30 min · Shell practice: type a for loop and predict the numbers.\n30–50 min · Times-table machine, Class average and Countdown on the lesson page; then pupils write any times table up to 12 x in a file, and a program that averages 5 numbers.\n50–60 min · Plenary: why is the loop version better? Link to Scratch and micro:bit repeat blocks.",
+  "ud": "Support: change only the numbers in the times-table program first.\nChallenge: print a times-table grid (a loop inside a loop), or a triangle of stars with \"*\" * i.",
+  "week": "3"
+ },
+ "u": "python",
+ "words": [
+  "loop",
+  "iteration",
+  "variable"
+ ]
+}

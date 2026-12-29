@@ -1,0 +1,228 @@
+{
+ "cans": [
+  [
+   "I can explain how shots, angles and sound help tell a story.",
+   "Je sais expliquer comment les plans, les angles et le son aident à raconter une histoire.",
+   "Ich kann erklären, wie Einstellungen, Winkel und Ton beim Erzählen helfen.",
+   "Ech kann erklären, wéi Astellungen, Wénkelen an Toun hëllefen, eng Geschicht ze erzielen."
+  ],
+  [
+   "I can explain what consent means and always ask before I film someone.",
+   "Je sais expliquer ce qu'est le consentement et je demande toujours avant de filmer quelqu'un.",
+   "Ich kann erklären, was Einverständnis bedeutet, und frage immer, bevor ich jemanden filme.",
+   "Ech kann erklären, wat Averständnis heescht, a froen ëmmer, ier ech een filmen."
+  ],
+  [
+   "I can plan, film and edit a short film in OpenShot.",
+   "Je sais planifier, filmer et monter un court métrage dans OpenShot.",
+   "Ich kann einen Kurzfilm planen, filmen und in OpenShot schneiden.",
+   "Ech kann e Kuerzfilm plangen, filmen an an OpenShot schneiden."
+  ],
+  [
+   "I can credit music and export a finished video.",
+   "Je sais citer la musique et exporter une vidéo terminée.",
+   "Ich kann Musik angeben und ein fertiges Video exportieren.",
+   "Ech kann d'Musek uginn an e fäerdege Video exportéieren."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "Export, final consent check and premiere",
+   "Exporter, dernière vérification du consentement et avant-première",
+   "Exportieren, letzter Einverständnis-Check und Premiere",
+   "Exportéieren, leschten Averständnis-Check a Premiere"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-7-export-final-consent-check-and-premiere/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A close-up",
+     "Un gros plan",
+     "Eine Nahaufnahme",
+     "Eng Noaufnam"
+    ],
+    [
+     "A wide shot",
+     "Un plan d'ensemble",
+     "Eine Totale",
+     "Eng Totale"
+    ]
+   ],
+   "pic": "🎥",
+   "q": [
+    "Which shot shows a person's face and feelings most clearly?",
+    "Quel plan montre le plus clairement le visage et les émotions d'une personne ?",
+    "Welche Einstellung zeigt Gesicht und Gefühle am deutlichsten?",
+    "Wéi eng Astellung weist d'Gesiicht an d'Gefiller am däitlechsten?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Respect it: we do not use the clips with her in them",
+     "Je le respecte : nous n'utilisons pas les clips où elle apparaît",
+     "Ich respektiere das: Wir benutzen die Clips mit ihr nicht",
+     "Ech respektéieren dat: Mir benotzen d'Clippe mat hir net"
+    ],
+    [
+     "Use the clips anyway because she said yes before",
+     "J'utilise quand même les clips, car elle avait dit oui",
+     "Die Clips trotzdem benutzen, weil sie vorher Ja gesagt hat",
+     "D'Clippe trotzdeem benotzen, well si virdru jo gesot huet"
+    ]
+   ],
+   "pic": "🙋",
+   "q": [
+    "Your friend agreed to be filmed last week. Today she says she has changed her mind. What do you do?",
+    "Ton amie a accepté d'être filmée la semaine dernière. Aujourd'hui, elle a changé d'avis. Que fais-tu ?",
+    "Deine Freundin war letzte Woche einverstanden. Heute sagt sie, sie hat es sich anders überlegt. Was tust du?",
+    "Deng Frëndin war d'lescht Woch d'accord. Haut seet si, si huet sech et anescht iwwerluecht. Wat méchs du?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Film the shot again when nobody else is there",
+     "Refaire la prise quand personne d'autre n'est là",
+     "Die Szene noch einmal drehen, wenn niemand sonst da ist",
+     "D'Zeen nach eng Kéier dréinen, wann soss keen do ass"
+    ],
+    [
+     "Keep it: they are only in the background",
+     "La garder : il n'est qu'à l'arrière-plan",
+     "Behalten: Es ist ja nur im Hintergrund",
+     "Halen: Et ass jo nëmmen am Hannergrond"
+    ]
+   ],
+   "pic": "🚶",
+   "q": [
+    "A child from another class walks behind your presenter in the shot. What is best?",
+    "Un enfant d'une autre classe passe derrière ton présentateur. Que vaut-il mieux faire ?",
+    "Ein Kind aus einer anderen Klasse läuft hinter deinem Moderator durchs Bild. Was ist am besten?",
+    "E Kand aus enger anerer Klass leeft hannert dengem Presentateur duerch d'Bild. Wat ass am beschten?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Right-click the clip and choose Slice > Keep Both (Ctrl+K)",
+     "Clic droit sur le clip, puis Slice > Keep Both (Ctrl+K)",
+     "Rechtsklick auf den Clip, dann Slice > Keep Both (Strg+K)",
+     "Riets klicken op de Clip, dann Slice > Keep Both (Ctrl+K)"
+    ],
+    [
+     "Press Export Video",
+     "Cliquer sur Export Video",
+     "Auf Export Video klicken",
+     "Op Export Video klicken"
+    ]
+   ],
+   "pic": "✂️",
+   "q": [
+    "In OpenShot, the play-head is in the middle of a clip. How do you cut it into two parts?",
+    "Dans OpenShot, la tête de lecture est au milieu d'un clip. Comment le couper en deux ?",
+    "In OpenShot steht der Abspielkopf mitten in einem Clip. Wie teilst du ihn in zwei Teile?",
+    "An OpenShot steet de Spillkapp an der Mëtt vun engem Clip. Wéi deels du en an zwee Deeler?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Music with a licence that allows it, credited at the end",
+     "Une musique dont la licence le permet, citée à la fin",
+     "Musik mit einer Lizenz, die es erlaubt, im Abspann angegeben",
+     "Musek mat enger Lizenz, déi et erlaabt, am Generik uginn"
+    ],
+    [
+     "Any song you like from the internet",
+     "N'importe quelle chanson d'Internet",
+     "Jedes Lied aus dem Internet",
+     "All Lidd aus dem Internet"
+    ]
+   ],
+   "pic": "🎵",
+   "q": [
+    "Which music can you use in your film?",
+    "Quelle musique peux-tu utiliser dans ton film ?",
+    "Welche Musik darfst du in deinem Film benutzen?",
+    "Wéi eng Musek däerfs du an dengem Film benotzen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "To turn the project into one video file that plays anywhere",
+     "Pour transformer le projet en un seul fichier vidéo lisible partout",
+     "Damit aus dem Projekt eine Videodatei wird, die überall läuft",
+     "Fir datt aus dem Projet ee Videofichier gëtt, deen iwwerall leeft"
+    ],
+    [
+     "To delete the clips we did not use",
+     "Pour supprimer les clips non utilisés",
+     "Um die nicht benutzten Clips zu löschen",
+     "Fir déi net benotzte Clippen ze läschen"
+    ]
+   ],
+   "pic": "📤",
+   "q": [
+    "Why do we export the film at the end?",
+    "Pourquoi exportons-nous le film à la fin ?",
+    "Warum exportieren wir den Film am Ende?",
+    "Firwat exportéiere mir de Film um Enn?"
+   ]
+  }
+ ],
+ "slug": "y5-3-2-making-a-short-film-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E4-DAT-IM-11",
+   "E5-SOC-CE-19",
+   "E5-SOC-HU-18",
+   "E5-SYS-HW-12",
+   "E5-SYS-IM-15",
+   "E5-SYS-SE-13"
+  ],
+  "d": [
+   "AP1",
+   "CA1",
+   "CA2",
+   "CA3",
+   "CA4",
+   "CA5",
+   "CA6",
+   "DL3",
+   "DL6",
+   "DL7"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.c",
+   "1.2.a",
+   "1.2.b",
+   "1.2.d",
+   "1.3.b",
+   "1.4.a",
+   "1.6.a",
+   "1.6.b",
+   "1.6.c",
+   "1.6.d",
+   "1.7.c"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "u": "video"
+}

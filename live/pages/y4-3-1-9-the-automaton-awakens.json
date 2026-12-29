@@ -1,0 +1,192 @@
+{
+ "act": [
+  {
+   "id": "1YKmzhQO9Uw",
+   "title": [
+    "Finished 3D-printed Hugo Cabret clock",
+    "L'horloge Hugo Cabret imprimée en 3D terminée",
+    "Die fertige 3D-gedruckte Hugo-Cabret-Uhr",
+    "Déi fäerdeg 3D-gedréckten Hugo-Cabret-Auer"
+   ],
+   "type": "video"
+  },
+  {
+   "items": [
+    [
+     "All parts printed and cleaned",
+     "Toutes les pièces imprimées et nettoyées",
+     "Alle Teile gedruckt und gesäubert",
+     "All Deeler gedréckt a gebotzt"
+    ],
+    [
+     "The gear fits on its peg",
+     "L'engrenage tient sur sa tige",
+     "Das Zahnrad passt auf seinen Stift",
+     "D'Zahnrad passt op säi Stëft"
+    ],
+    [
+     "The key fits in the gear",
+     "La clé entre dans l'engrenage",
+     "Der Schlüssel passt ins Zahnrad",
+     "De Schlëssel passt an d'Zahnrad"
+    ],
+    [
+     "Turning the key turns the gear",
+     "Tourner la clé fait tourner l'engrenage",
+     "Den Schlüssel drehen dreht das Zahnrad",
+     "De Schlëssel dréinen dréint d'Zahnrad"
+    ],
+    [
+     "I wrote one thing to improve",
+     "J'ai noté une chose à améliorer",
+     "Ich habe eine Verbesserung notiert",
+     "Ech hunn eng Verbesserung opgeschriwwen"
+    ]
+   ],
+   "title": [
+    "Test your mechanism",
+    "Teste ton mécanisme",
+    "Teste deinen Mechanismus",
+    "Test däi Mechanismus"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can assemble and test my mechanism.",
+   "Je sais assembler et tester mon mécanisme.",
+   "Ich kann meinen Mechanismus zusammenbauen und testen.",
+   "Ech kann mäi Mechanismus zesummebauen an testen."
+  ],
+  [
+   "I can explain differences between the digital and real object.",
+   "Je sais expliquer les différences entre l'objet numérique et réel.",
+   "Ich kann Unterschiede zwischen digitalem und echtem Objekt erklären.",
+   "Ech kann Ënnerscheeder tëscht dem digitalen an dem richtegen Objet erklären."
+  ],
+  [
+   "I can say what I would improve next time.",
+   "Je sais dire ce que j'améliorerais la prochaine fois.",
+   "Ich kann sagen, was ich nächstes Mal verbessern würde.",
+   "Ech kann soen, wat ech déi nächste Kéier géif verbesseren."
+  ]
+ ],
+ "goal": [
+  "To assemble my printed parts, test the mechanism and reflect on the design process.",
+  "Assembler mes pièces imprimées, tester le mécanisme et réfléchir au processus de conception.",
+  "Meine gedruckten Teile zusammenbauen, den Mechanismus testen und über den Designprozess nachdenken.",
+  "Meng gedréckten Deeler zesummebauen, de Mechanismus testen an iwwer den Designprozess nodenken."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Real objects are never exactly like the screen: plastic shrinks a little and edges can be rough. That's why tolerances matter.",
+   "Les objets réels ne sont jamais exactement comme à l'écran : le plastique rétrécit un peu et les bords peuvent être rugueux. D'où l'importance des tolérances.",
+   "Echte Objekte sind nie genau wie am Bildschirm: Kunststoff schrumpft etwas und Kanten sind rau. Deshalb sind Toleranzen wichtig.",
+   "Richteg Objete sinn ni genee wéi um Bildschierm: Plastik schrumpft e bëssen an d'Kante kënne rau sinn. Dofir sinn Toleranze wichteg."
+  ]
+ ],
+ "n": "3.1.9",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Hugo Cabret: 3D design and printing",
+   "Évaluation de fin d'unité: Hugo Cabret : conception et impression 3D",
+   "Abschlusstest der Einheit: Hugo Cabret: 3D-Design und 3D-Druck",
+   "Evaluatioun um Enn vun der Eenheet: Hugo Cabret: 3D-Design an 3D-Drock"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-hugo-cabret-3d-design-and-printing-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "The blueprint: exporting and slicing",
+   "Le plan : exporter et trancher",
+   "Die Blaupause: Exportieren und Slicen",
+   "De Bauplang: Exportéieren a Slicen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-8-exporting-and-slicing/"
+ },
+ "share": [
+  "What is the biggest difference between the printed object in your hand and the one on screen?",
+  "Quelle est la plus grande différence entre l'objet imprimé et celui à l'écran ?",
+  "Was ist der größte Unterschied zwischen dem gedruckten Objekt und dem auf dem Bildschirm?",
+  "Wat ass deen gréissten Ënnerscheed tëscht dem gedréckten Objet an deem um Bildschierm?"
+ ],
+ "slug": "y4-3-1-9-the-automaton-awakens",
+ "std": {
+  "c": [
+   "E3-SOC-HU-18",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "CA5",
+   "CA4"
+  ],
+  "i": [
+   "1.4.d",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "The automaton awakens",
+  "L'automate se réveille",
+  "Der Automat erwacht",
+  "Den Automat erwächt"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Collect your printed parts and assemble your mechanism.",
+   "Récupère tes pièces imprimées et assemble ton mécanisme.",
+   "Hole deine gedruckten Teile und baue deinen Mechanismus zusammen.",
+   "Hol deng gedréckten Deeler a bau däi Mechanismus zesummen."
+  ],
+  [
+   "Test it. If the key doesn't turn the gear, work out why.",
+   "Teste-le. Si la clé ne fait pas tourner l'engrenage, cherche pourquoi.",
+   "Teste ihn. Wenn der Schlüssel das Zahnrad nicht dreht, finde heraus, warum.",
+   "Test en. Wann de Schlëssel d'Zahnrad net dréint, fann eraus firwat."
+  ],
+  [
+   "Write a reflection: what worked, what didn't, and what you'd change.",
+   "Écris un bilan : ce qui a marché, ce qui n'a pas marché, et ce que tu changerais.",
+   "Schreibe eine Reflexion: Was hat geklappt, was nicht und was würdest du ändern?",
+   "Schreif eng Reflexioun: Wat huet geklappt, wat net a wat géifs du änneren?"
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.d (Innovative Designer) - Exhibiting a tolerance for ambiguity and working with open-ended problems (troubleshooting the physical assembly).\n\nCSTA: 1B-CS-03 (Computing Systems) - Determining potential solutions to solve hardware problems (figuring out why a key didn't fit and how to fix it).\n\nUK NC: D&T (Make) - Selecting and using tools to perform practical assembly tasks.\n\nUK NC: D&T (Evaluate) - Evaluating their physical product against their own design criteria and reflecting on the outcome.",
+  "kq": "Stretch Question 1: Now that you have your physical print, what is the biggest difference you notice between the physical object in your hand and the digital object on your screen?\nStretch Question 2: If you were hired by the Paris train station to mass-produce this clockwork mechanism thousands of times, what is the very first thing you would change in your TinkerCAD design to make it better, stronger, or faster to print?",
+  "res": null,
+  "resT": "The Prints: All the completed, physically printed components organized into zip-lock bags for each student (Baseplate, Clock Face, Gear, Key).\nPrinted Resource: Copies of the \"Inventor's Log\" reflection sheet.\nStretch Resource: 1 or 2 pairs of Digital Calipers for the stretch group to measure their physical prints.",
+  "teach": "Week 8: The Automaton Awakens\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): Physical Assembly & Reflection. The 3D printer is running in the background. Students receive their printed components (Baseplate, Clock Face, Gear, Key). Task: Students physically assemble their mechanisms and test if the key turns the gear. They then complete an \"Inventor's Log\" reflecting on the success of their design.\n\nPlenary (10 mins): Spotlight on Evaluation. Instead of focusing purely on a \"perfect\" print, the teacher highlights a student who wrote an excellent, critical reflection—especially praising a student who identified exactly why a part was too tight or too loose and what they would change in TinkerCAD next time to fix it.",
+  "ud": "Support: Provide sentence starters for their \"Inventor's Log\" reflection to guide their thinking (e.g., \"My key fit into the gear because...\" or \"If I did this again, I would change...\").\n\nStretch: Give these students a pair of digital calipers. Have them physically measure their printed gear and key, and compare those physical measurements to the digital measurements on their TinkerCAD screen to calculate if the plastic shrank or expanded during printing.",
+  "week": "8"
+ },
+ "u": "hugo",
+ "words": [
+  "prototype",
+  "tolerance",
+  "evaluate",
+  "feedback"
+ ]
+}

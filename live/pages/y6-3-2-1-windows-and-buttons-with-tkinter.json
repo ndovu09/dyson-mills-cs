@@ -1,0 +1,440 @@
+{
+ "act": [
+  {
+   "code": "from tkinter import *\n\ndef say_hello():\n    message.config(text=\"Hello, Year 6!\")\n\nwindow = Tk()\nwindow.title(\"My first app\")\nwindow.geometry(\"300x150\")\n\nmessage = Label(window, text=\"Click the button\", font=(\"Arial\", 16))\nmessage.pack(pady=10)\n\nbutton = Button(window, text=\"Say hello\", command=say_hello)\nbutton.pack()\n\nwindow.mainloop()\n",
+   "instr": [
+    "Type this into a new file in IDLE, save it as hello_app.py and press F5. Click the button!",
+    "Tape ceci dans un nouveau fichier IDLE, enregistre-le sous hello_app.py et appuie sur F5. Clique sur le bouton !",
+    "Tippe das in eine neue Datei in IDLE, speichere sie als hello_app.py und drücke F5. Klick auf den Knopf!",
+    "Tipp dat an en neie Fichier an IDLE, späicher en als hello_app.py an dréck op F5. Klick op de Knäppchen!"
+   ],
+   "title": [
+    "My first app",
+    "Ma première application",
+    "Meine erste App",
+    "Meng éischt App"
+   ],
+   "type": "code"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "🏷️",
+      "l": [
+       "Label",
+       "Label",
+       "Label",
+       "Label"
+      ]
+     },
+     [
+      "shows text or a number",
+      "affiche du texte ou un nombre",
+      "zeigt Text oder eine Zahl",
+      "weist Text oder eng Zuel"
+     ]
+    ],
+    [
+     {
+      "e": "🔘",
+      "l": [
+       "Button",
+       "Button",
+       "Button",
+       "Button"
+      ]
+     },
+     [
+      "something to click that calls a function",
+      "un élément à cliquer qui appelle une fonction",
+      "etwas zum Klicken, das eine Funktion aufruft",
+      "eppes fir ze klicken, dat eng Funktioun opruffe"
+     ]
+    ],
+    [
+     {
+      "e": "⌨️",
+      "l": [
+       "Entry",
+       "Entry",
+       "Entry",
+       "Entry"
+      ]
+     },
+     [
+      "a box the user can type in",
+      "une case où l'utilisateur peut écrire",
+      "ein Feld, in das der Nutzer tippen kann",
+      "e Feld, an dat de Benotzer tippe kann"
+     ]
+    ],
+    [
+     {
+      "e": "🖼️",
+      "l": [
+       "Canvas",
+       "Canvas",
+       "Canvas",
+       "Canvas"
+      ]
+     },
+     [
+      "an area to draw shapes on",
+      "une zone pour dessiner des formes",
+      "eine Fläche zum Zeichnen von Formen",
+      "eng Fläch fir Formen drop ze zeechnen"
+     ]
+    ],
+    [
+     {
+      "e": "🔁",
+      "l": [
+       "mainloop()",
+       "mainloop()",
+       "mainloop()",
+       "mainloop()"
+      ]
+     },
+     [
+      "keeps the window open, waiting for events",
+      "garde la fenêtre ouverte, en attente d'événements",
+      "hält das Fenster offen und wartet auf Ereignisse",
+      "hält d'Fënster op a waart op Evenementer"
+     ]
+    ]
+   ],
+   "title": [
+    "Widget jobs",
+    "Le rôle des widgets",
+    "Was Widgets tun",
+    "Wat Widgets maachen"
+   ],
+   "type": "match"
+  },
+  {
+   "steps": [
+    {
+     "e": "📚",
+     "l": [
+      "from tkinter import *",
+      "from tkinter import *",
+      "from tkinter import *",
+      "from tkinter import *"
+     ]
+    },
+    {
+     "e": "🪟",
+     "l": [
+      "window = Tk()",
+      "window = Tk()",
+      "window = Tk()",
+      "window = Tk()"
+     ]
+    },
+    {
+     "e": "🏷️",
+     "l": [
+      "window.title(\"Quiz time\")",
+      "window.title(\"Quiz time\")",
+      "window.title(\"Quiz time\")",
+      "window.title(\"Quiz time\")"
+     ]
+    },
+    {
+     "e": "✏️",
+     "l": [
+      "question = Label(window, text=\"Ready?\")",
+      "question = Label(window, text=\"Ready?\")",
+      "question = Label(window, text=\"Ready?\")",
+      "question = Label(window, text=\"Ready?\")"
+     ]
+    },
+    {
+     "e": "📦",
+     "l": [
+      "question.pack()",
+      "question.pack()",
+      "question.pack()",
+      "question.pack()"
+     ]
+    },
+    {
+     "e": "🔁",
+     "l": [
+      "window.mainloop()",
+      "window.mainloop()",
+      "window.mainloop()",
+      "window.mainloop()"
+     ]
+    }
+   ],
+   "title": [
+    "Parsons puzzle: put the window program in order",
+    "Puzzle de Parsons : remets le programme de fenêtre dans l'ordre",
+    "Parsons-Puzzle: Bring das Fensterprogramm in die richtige Reihenfolge",
+    "Parsons-Puzzle: Bréng de Fënsterprogramm an déi richteg Reiefolleg"
+   ],
+   "type": "order"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "The function runs once straight away, and clicking does nothing",
+       "La fonction s'exécute une fois tout de suite, et le clic ne fait rien",
+       "Die Funktion läuft sofort einmal, und Klicken bewirkt nichts",
+       "D'Funktioun leeft direkt eemol, an e Klick mécht näischt"
+      ],
+      [
+       "Nothing changes",
+       "Rien ne change",
+       "Nichts ändert sich",
+       "Näischt ännert sech"
+      ],
+      [
+       "The window closes",
+       "La fenêtre se ferme",
+       "Das Fenster schließt sich",
+       "D'Fënster geet zou"
+      ]
+     ],
+     "pic": "🔘",
+     "q": [
+      "What happens if you write command=say_hello() with brackets?",
+      "Que se passe-t-il si tu écris command=say_hello() avec des parenthèses ?",
+      "Was passiert, wenn du command=say_hello() mit Klammern schreibst?",
+      "Wat geschitt, wann s du command=say_hello() mat Klamere schreiwes?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "The window flashes up and disappears, or never appears",
+       "La fenêtre apparaît une fraction de seconde puis disparaît, ou n'apparaît jamais",
+       "Das Fenster blitzt kurz auf und verschwindet oder erscheint gar nicht",
+       "D'Fënster blëtzt kuerz op a verschwënnt, oder kënnt guer net"
+      ],
+      [
+       "A bigger window",
+       "Une fenêtre plus grande",
+       "Ein größeres Fenster",
+       "Eng méi grouss Fënster"
+      ],
+      [
+       "Two windows",
+       "Deux fenêtres",
+       "Zwei Fenster",
+       "Zwou Fënsteren"
+      ]
+     ],
+     "pic": "🪟",
+     "q": [
+      "You forgot window.mainloop(). What will you probably see?",
+      "Tu as oublié window.mainloop(). Que verras-tu probablement ?",
+      "Du hast window.mainloop() vergessen. Was siehst du wahrscheinlich?",
+      "Du hues window.mainloop() vergiess. Wat gesäis du wahrscheinlech?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "The user clicks a button",
+       "L'utilisateur clique sur un bouton",
+       "Der Nutzer klickt auf einen Knopf",
+       "De Benotzer klickt op e Knäppchen"
+      ],
+      [
+       "A variable called score",
+       "Une variable appelée score",
+       "Eine Variable namens score",
+       "Eng Variabel mam Numm score"
+      ],
+      [
+       "The word import",
+       "Le mot import",
+       "Das Wort import",
+       "D'Wuert import"
+      ]
+     ],
+     "pic": "⚡",
+     "q": [
+      "Which of these is an event?",
+      "Lequel de ces éléments est un événement ?",
+      "Was davon ist ein Ereignis?",
+      "Wat dovun ass en Evenement?"
+     ]
+    }
+   ],
+   "title": [
+    "Event check",
+    "Vérification des événements",
+    "Ereignis-Check",
+    "Evenement-Check"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can make a window with Tk(), give it a title and start it with mainloop().",
+   "Je sais créer une fenêtre avec Tk(), lui donner un titre et la lancer avec mainloop().",
+   "Ich kann mit Tk() ein Fenster machen, ihm einen Titel geben und es mit mainloop() starten.",
+   "Ech kann mat Tk() eng Fënster maachen, hir en Titel ginn a se mat mainloop() starten."
+  ],
+  [
+   "I can add a Label and a Button and place them with pack().",
+   "Je sais ajouter un Label et un Button et les placer avec pack().",
+   "Ich kann ein Label und einen Button hinzufügen und mit pack() platzieren.",
+   "Ech kann e Label an e Button derbäisetzen a se mat pack() placéieren."
+  ],
+  [
+   "I can connect a button to my own function with command=.",
+   "Je sais relier un bouton à ma propre fonction avec command=.",
+   "Ich kann einen Knopf mit command= mit meiner eigenen Funktion verbinden.",
+   "Ech kann e Knäppchen mat command= mat menger eegener Funktioun verbannen."
+  ]
+ ],
+ "goal": [
+  "To build my first window with a label and a button using tkinter, and to explain how an event-driven program waits for the user.",
+  "Construire ma première fenêtre avec une étiquette et un bouton grâce à tkinter, et expliquer comment un programme événementiel attend l'utilisateur.",
+  "Mit tkinter mein erstes Fenster mit Beschriftung und Knopf bauen und erklären, wie ein ereignisgesteuertes Programm auf den Nutzer wartet.",
+  "Mat tkinter meng éischt Fënster mat Beschrëftung an Knäppchen bauen an erklären, wéi en evenementgesteierte Programm op de Benotzer waart."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "So far our programs have talked to us in the Shell. Most apps use a GUI (graphical user interface) instead: windows, buttons and boxes. Python comes with a library called tkinter for making them. from tkinter import * brings it in, and window = Tk() makes a window.",
+   "Jusqu'ici, nos programmes nous parlaient dans le Shell. La plupart des applications utilisent plutôt une interface graphique (GUI) : fenêtres, boutons et cases. Python est livré avec une bibliothèque appelée tkinter pour les créer. from tkinter import * l'importe, et window = Tk() crée une fenêtre.",
+   "Bisher haben unsere Programme in der Shell mit uns gesprochen. Die meisten Apps nutzen stattdessen eine grafische Benutzeroberfläche (GUI): Fenster, Knöpfe und Felder. Python bringt dafür die Bibliothek tkinter mit. from tkinter import * holt sie herein, und window = Tk() macht ein Fenster.",
+   "Bis elo hunn eis Programmer an der Shell mat eis geschwat. Déi meescht Appen benotzen amplaz e grafescht Benotzerinterface (GUI): Fënsteren, Knäppercher a Felder. Python bréngt dofir d'Bibliothéik tkinter mat. from tkinter import * hëlt se eran, a window = Tk() mécht eng Fënster."
+  ],
+  [
+   "The parts of a window are called widgets. A Label shows text and a Button can be clicked. You make a widget, telling it which window it belongs to, and then place it with pack(): message = Label(window, text=\"Hello\") then message.pack().",
+   "Les éléments d'une fenêtre s'appellent des widgets. Un Label affiche du texte et un Button peut être cliqué. On crée un widget en lui disant à quelle fenêtre il appartient, puis on le place avec pack() : message = Label(window, text=\"Hello\") puis message.pack().",
+   "Die Teile eines Fensters heißen Widgets. Ein Label zeigt Text, ein Button kann angeklickt werden. Du erstellst ein Widget, sagst ihm, zu welchem Fenster es gehört, und platzierst es mit pack(): message = Label(window, text=\"Hello\") und dann message.pack().",
+   "D'Deeler vun enger Fënster heeschen Widgets. E Label weist Text an op e Button ka geklickt ginn. Du méchs e Widget, sees him, zu wéi enger Fënster et gehéiert, a placéiers et dann mat pack(): message = Label(window, text=\"Hello\") an dann message.pack()."
+  ],
+  [
+   "A GUI program is event-driven. window.mainloop() keeps the window open and waits. When something happens, like a click (an event), tkinter calls the function you chose: Button(window, text=\"Go\", command=say_hello). Write command=say_hello without brackets: you are handing over the function's name so tkinter can call it later.",
+   "Un programme avec GUI est événementiel. window.mainloop() garde la fenêtre ouverte et attend. Quand il se passe quelque chose, comme un clic (un événement), tkinter appelle la fonction que tu as choisie : Button(window, text=\"Go\", command=say_hello). Écris command=say_hello sans parenthèses : tu donnes le nom de la fonction pour que tkinter l'appelle plus tard.",
+   "Ein GUI-Programm ist ereignisgesteuert. window.mainloop() hält das Fenster offen und wartet. Wenn etwas passiert, etwa ein Klick (ein Ereignis), ruft tkinter die Funktion auf, die du gewählt hast: Button(window, text=\"Go\", command=say_hello). Schreibe command=say_hello ohne Klammern: Du übergibst den Namen der Funktion, damit tkinter sie später aufrufen kann.",
+   "E GUI-Programm ass evenementgesteiert. window.mainloop() hält d'Fënster op a waart. Wann eppes geschitt, wéi e Klick (en Evenement), rifft tkinter d'Funktioun op, déi s du gewielt hues: Button(window, text=\"Go\", command=say_hello). Schreif command=say_hello ouni Klameren: du gëss den Numm vun der Funktioun weider, fir datt tkinter se méi spéit opruffe kann."
+  ],
+  [
+   "tkinter windows open on the computer, not on this web page, so build these programs in IDLE. The practice editors on this page run the logic (no windows).",
+   "Les fenêtres tkinter s'ouvrent sur l'ordinateur, pas sur cette page web : construis donc ces programmes dans IDLE. Les éditeurs d'entraînement de cette page exécutent la logique (sans fenêtres).",
+   "tkinter-Fenster öffnen sich am Computer, nicht auf dieser Webseite. Baue diese Programme also in IDLE. Die Übungseditoren auf dieser Seite führen die Logik aus (ohne Fenster).",
+   "tkinter-Fënstere ginn um Computer op, net op dëser Websäit, bau dës Programmer also an IDLE. D'Übungseditoren op dëser Säit lafen d'Logik (ouni Fënsteren)."
+  ]
+ ],
+ "n": "3.2.1",
+ "next": {
+  "t": [
+   "Drawing on a canvas",
+   "Dessiner sur un canevas",
+   "Zeichnen auf einer Zeichenfläche",
+   "Zeechnen op enger Zeechefläch"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-2-drawing-on-a-canvas/"
+ },
+ "prev": null,
+ "share": [
+  "What is the same and what is different about a program that waits for clicks, compared with one that asks questions with input()?",
+  "Qu'est-ce qui est pareil et qu'est-ce qui est différent entre un programme qui attend des clics et un programme qui pose des questions avec input() ?",
+  "Was ist gleich und was ist anders bei einem Programm, das auf Klicks wartet, im Vergleich zu einem, das mit input() Fragen stellt?",
+  "Wat ass d'selwecht a wat ass anescht bei engem Programm, deen op Klicks waart, am Verglach mat engem, deen mat input() Froe stellt?"
+ ],
+ "slug": "y6-3-2-1-windows-and-buttons-with-tkinter",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-ALG-PS-01",
+   "MS-PRO-PD-13"
+  ],
+  "d": [
+   "AP3",
+   "AP6"
+  ],
+  "i": [
+   "1.5.c",
+   "1.5.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Windows and buttons with tkinter",
+  "Fenêtres et boutons avec tkinter",
+  "Fenster und Knöpfe mit tkinter",
+  "Fënsteren a Knäppercher mat tkinter"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "Build hello_app.py from the code above and test it. Then make a new file, clicker.py: a Label showing 0 and a \"+1\" button. Use a variable count, a function add_one() with global count, and message.config(text=str(count)) to update the label. Then add a Reset button. More challenge: a \"−1\" button that never goes below 0, and colours with bg= and fg=.",
+   "Construis hello_app.py à partir du code ci-dessus et teste-le. Puis crée un nouveau fichier, clicker.py : un Label qui affiche 0 et un bouton « +1 ». Utilise une variable count, une fonction add_one() avec global count, et message.config(text=str(count)) pour mettre l'étiquette à jour. Ajoute ensuite un bouton Reset. Plus difficile : un bouton « −1 » qui ne descend jamais sous 0, et des couleurs avec bg= et fg=.",
+   "Baue hello_app.py aus dem Code oben und teste es. Erstelle dann eine neue Datei clicker.py: ein Label mit 0 und einen Knopf „+1“. Nutze eine Variable count, eine Funktion add_one() mit global count und message.config(text=str(count)), um das Label zu aktualisieren. Füge dann einen Reset-Knopf hinzu. Mehr Herausforderung: ein Knopf „−1“, der nie unter 0 geht, und Farben mit bg= und fg=.",
+   "Bau hello_app.py aus dem Code uewen an test et. Maach dann en neie Fichier clicker.py: e Label, dat 0 weist, an e Knäppchen „+1“. Benotz eng Variabel count, eng Funktioun add_one() mat global count a message.config(text=str(count)), fir d'Label ze aktualiséieren. Setz dann e Reset-Knäppchen derbäi. Méi Erausfuerderung: e Knäppchen „−1“, dat ni ënner 0 geet, a Faarwe mat bg= a fg=."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can build a window with a label and a button using tkinter, and explain how an event-driven program waits for the user.\n\nSC\nI can make a window with Tk(), give it a title and start it with mainloop().\nI can add a Label and a Button and place them with pack().\nI can connect a button to my own function with command=.",
+  "kq": "What is a GUI? What is an event? Why is there no () after the function name in command=?",
+  "res": null,
+  "resT": "Lesson page\nIDLE (tkinter comes with Python on Windows; check it opens a window on the school computers before the unit)\nTeacher preview from the school's Yr 6 Term 3 Python OneNote: Learn Tkinter in 20 Minutes (YouTube: _lSNIrR1nZU), for teachers to watch before the unit",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice at ndovu.org.uk/type; then show three apps and ask pupils to name the widgets (buttons, boxes, labels).\n10–20 min · Teach: from tkinter import *, Tk(), title, Label, Button, pack(), mainloop(). Live-code hello_app.py and deliberately write command=say_hello() to show the function running once and the button doing nothing.\n20–30 min · Widget matching, Parsons puzzle and event quiz on the lesson page.\n30–52 min · Pupils type hello_app.py, then build clicker.py (count, global, config) and add a Reset button.\n52–60 min · Plenary: compare an event-driven program with one that uses input().",
+  "ud": "Support: start from hello_app.py and only change the text and colours; pair with a confident typist.\nChallenge: a −1 button that never goes below 0, or a second label that says \"Wow!\" when the count reaches 10.",
+  "week": "1"
+ },
+ "u": "pygui",
+ "words": [
+  "gui",
+  "widget",
+  "event",
+  "function"
+ ]
+}

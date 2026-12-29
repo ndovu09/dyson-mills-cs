@@ -1,0 +1,1815 @@
+{
+ "source": "https://ndovu.org.uk/cs/",
+ "taken": "2026-12-29T12:46:20.763Z",
+ "note": "Lesson data (var PAGE) from each live lesson page, for comparing with the repository sources.",
+ "pages": {
+  "yr2-term-1-1-using-seesaw": {
+   "id": 90002,
+   "type": "post",
+   "title": "Yr2 Term 1.1 Using Seesaw",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-using-seesaw/",
+   "modified": "2026-12-29T11:19:51",
+   "h": "28d5cbb2b4"
+  },
+  "yr2-term-1-1-1-scanning-qr-codes": {
+   "id": 90003,
+   "type": "post",
+   "title": "Yr2 Term 1.1.1 Scanning QR codes",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-1-scanning-qr-codes/",
+   "modified": "2026-12-29T11:19:55",
+   "h": "7b6ddf2a3a"
+  },
+  "yr2-term-1-1-2-responding-with-a-photo": {
+   "id": 90004,
+   "type": "post",
+   "title": "Yr2 Term 1.1.2 Responding with a photo",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-2-responding-with-a-photo/",
+   "modified": "2026-12-29T11:19:59",
+   "h": "138a3edbe4"
+  },
+  "yr2-term-1-1-3-responding-with-a-video": {
+   "id": 90005,
+   "type": "post",
+   "title": "Yr2 Term 1.1.3 Responding with a video",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-3-responding-with-a-video/",
+   "modified": "2026-12-29T11:20:02",
+   "h": "f3d9aaf73c"
+  },
+  "yr2-term-1-1-8-my-dinosaur-project": {
+   "id": 90006,
+   "type": "post",
+   "title": "Yr2 Term 1.1.8 My dinosaur project",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-8-my-dinosaur-project/",
+   "modified": "2026-12-29T11:20:18",
+   "h": "f740d5cdd7"
+  },
+  "yr2-term-1-2-robot-algorithms": {
+   "id": 90008,
+   "type": "post",
+   "title": "Yr2 Term 1.2 Robot algorithms",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-robot-algorithms/",
+   "modified": "2026-12-29T11:20:25",
+   "h": "949059758f"
+  },
+  "yr2-term-1-2-1-robot-rules": {
+   "id": 90009,
+   "type": "post",
+   "title": "Yr2 Term 1.2.1 Robot rules",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-1-robot-rules/",
+   "modified": "2026-12-29T11:20:29",
+   "h": "79de2bdfaf"
+  },
+  "yr2-term-1-2-2-human-robots": {
+   "id": 90010,
+   "type": "post",
+   "title": "Yr2 Term 1.2.2 Human robots",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-2-human-robots/",
+   "modified": "2026-12-29T11:20:31",
+   "h": "6dc1a918dd"
+  },
+  "yr2-term-1-1-using-seesaw-end-of-unit-assessment": {
+   "id": 90011,
+   "type": "post",
+   "title": "Yr2 Term 1.1 End-of-unit assessment: Using Seesaw",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-using-seesaw-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:20",
+   "h": "67304bf5e8"
+  },
+  "yr2-term-1-2-4-planning-a-luxembourg-bee-bot-mat": {
+   "id": 90012,
+   "type": "post",
+   "title": "Yr2 Term 1.2.4 Planning a Luxembourg Bee-Bot mat",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-4-planning-a-luxembourg-bee-bot-mat/",
+   "modified": "2026-12-29T11:20:33",
+   "h": "3b75926cf8"
+  },
+  "yr2-term-1-2-5-making-the-bee-bot-grid": {
+   "id": 90013,
+   "type": "post",
+   "title": "Yr2 Term 1.2.5 Making the grid",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-5-making-the-bee-bot-grid/",
+   "modified": "2026-12-29T11:20:34",
+   "h": "74ade8b4bc"
+  },
+  "yr2-term-1-2-6-obstacles-and-routes": {
+   "id": 90014,
+   "type": "post",
+   "title": "Yr2 Term 1.2.6 Obstacles and routes",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-6-obstacles-and-routes/",
+   "modified": "2026-12-29T11:20:36",
+   "h": "e3e2bb614d"
+  },
+  "yr2-term-1-2-7-challenge-cards-and-debugging": {
+   "id": 90015,
+   "type": "post",
+   "title": "Yr2 Term 1.2.7 Challenge cards and debugging",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-7-challenge-cards-and-debugging/",
+   "modified": "2026-12-29T11:20:38",
+   "h": "94c699b2aa"
+  },
+  "yr2-term-1-2-robot-algorithms-end-of-unit-assessment": {
+   "id": 90016,
+   "type": "post",
+   "title": "Yr2 Term 1.2 End-of-unit assessment: Robot algorithms",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-robot-algorithms-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:39",
+   "h": "ceac55a5b7"
+  },
+  "yr2-term-2-1-digital-photography": {
+   "id": 90018,
+   "type": "post",
+   "title": "Yr2 Term 2.1 Digital photography",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-digital-photography/",
+   "modified": "2026-12-29T11:20:42",
+   "h": "b719e7473e"
+  },
+  "yr2-term-2-1-1-taking-photographs": {
+   "id": 90019,
+   "type": "post",
+   "title": "Yr2 Term 2.1.1 Taking photographs",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-1-taking-photographs/",
+   "modified": "2026-12-29T11:20:43",
+   "h": "d78b37ee4d"
+  },
+  "yr2-term-2-1-2-portrait-or-landscape": {
+   "id": 90020,
+   "type": "post",
+   "title": "Yr2 Term 2.1.2 Portrait or landscape?",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-2-portrait-or-landscape/",
+   "modified": "2026-12-29T11:20:45",
+   "h": "5b40c94ddc"
+  },
+  "yr2-term-2-1-3-what-makes-a-good-photograph": {
+   "id": 90021,
+   "type": "post",
+   "title": "Yr2 Term 2.1.3 What makes a good photograph?",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-3-what-makes-a-good-photograph/",
+   "modified": "2026-12-29T11:20:46",
+   "h": "a07d96b42a"
+  },
+  "yr2-term-2-1-4-light-and-focus": {
+   "id": 90022,
+   "type": "post",
+   "title": "Yr2 Term 2.1.4 Light and focus",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-4-light-and-focus/",
+   "modified": "2026-12-29T11:20:48",
+   "h": "e00a4a3c5a"
+  },
+  "yr2-term-2-1-5-editing-photos": {
+   "id": 90023,
+   "type": "post",
+   "title": "Yr2 Term 2.1.5 Editing photos",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-5-editing-photos/",
+   "modified": "2026-12-29T11:20:49",
+   "h": "f3765c25a3"
+  },
+  "yr2-term-2-1-6-is-it-real": {
+   "id": 90024,
+   "type": "post",
+   "title": "Yr2 Term 2.1.6 Is it real?",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-6-is-it-real/",
+   "modified": "2026-12-29T11:20:51",
+   "h": "21747b2f2f"
+  },
+  "yr2-term-2-1-digital-photography-end-of-unit-assessment": {
+   "id": 90025,
+   "type": "post",
+   "title": "Yr2 Term 2.1 End-of-unit assessment: Digital photography",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-1-digital-photography-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:52",
+   "h": "bb92215466"
+  },
+  "yr2-term-2-2-programming-animations": {
+   "id": 90027,
+   "type": "post",
+   "title": "Yr2 Term 2.2 Programming animations",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-programming-animations/",
+   "modified": "2026-12-29T11:20:54",
+   "h": "e81406476f"
+  },
+  "yr2-term-2-2-1-moving-a-sprite": {
+   "id": 90028,
+   "type": "post",
+   "title": "Yr2 Term 2.2.1 Moving a sprite",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-1-moving-a-sprite/",
+   "modified": "2026-12-29T11:20:55",
+   "h": "28401dea5c"
+  },
+  "yr2-term-2-2-2-start-and-end-blocks": {
+   "id": 90029,
+   "type": "post",
+   "title": "Yr2 Term 2.2.2 Start and end blocks",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-2-start-and-end-blocks/",
+   "modified": "2026-12-29T11:20:55",
+   "h": "faa44fcdcf"
+  },
+  "yr2-term-2-2-3-adding-a-background": {
+   "id": 90030,
+   "type": "post",
+   "title": "Yr2 Term 2.2.3 Adding a background",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-3-adding-a-background/",
+   "modified": "2026-12-29T11:20:56",
+   "h": "0912bbf8c0"
+  },
+  "yr2-term-2-2-4-changing-values": {
+   "id": 90031,
+   "type": "post",
+   "title": "Yr2 Term 2.2.4 Changing values",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-4-changing-values/",
+   "modified": "2026-12-29T11:20:56",
+   "h": "3b803b1cef"
+  },
+  "yr2-term-2-2-5-designing-a-space-race": {
+   "id": 90032,
+   "type": "post",
+   "title": "Yr2 Term 2.2.5 Designing a space race",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-5-designing-a-space-race/",
+   "modified": "2026-12-29T11:20:56",
+   "h": "036496a260"
+  },
+  "yr2-term-2-2-6-building-and-testing-the-space-race": {
+   "id": 90033,
+   "type": "post",
+   "title": "Yr2 Term 2.2.6 Building and testing the space race",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-6-building-and-testing-the-space-race/",
+   "modified": "2026-12-29T11:20:57",
+   "h": "4d7cef5e16"
+  },
+  "yr2-term-2-2-programming-animations-end-of-unit-assessment": {
+   "id": 90034,
+   "type": "post",
+   "title": "Yr2 Term 2.2 End-of-unit assessment: Programming animations",
+   "link": "https://ndovu.org.uk/cs/yr2-term-2-2-programming-animations-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:57",
+   "h": "501a2f8eb5"
+  },
+  "yr2-term-3-1-digital-music": {
+   "id": 90036,
+   "type": "post",
+   "title": "Yr2 Term 3.1 Digital music",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-digital-music/",
+   "modified": "2026-12-29T11:20:57",
+   "h": "80d5389ef1"
+  },
+  "yr2-term-3-1-1-how-music-makes-us-feel": {
+   "id": 90037,
+   "type": "post",
+   "title": "Yr2 Term 3.1.1 How music makes us feel",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-1-how-music-makes-us-feel/",
+   "modified": "2026-12-29T11:20:58",
+   "h": "9e46f853ee"
+  },
+  "yr2-term-3-1-2-rhythms-and-patterns": {
+   "id": 90038,
+   "type": "post",
+   "title": "Yr2 Term 3.1.2 Rhythms and patterns",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-2-rhythms-and-patterns/",
+   "modified": "2026-12-29T11:18:06",
+   "h": "0308c02973"
+  },
+  "yr2-term-3-1-3-pitch-and-shapes": {
+   "id": 90039,
+   "type": "post",
+   "title": "Yr2 Term 3.1.3 Pitch and shapes",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-3-pitch-and-shapes/",
+   "modified": "2026-12-29T11:20:58",
+   "h": "fb2ea810e8"
+  },
+  "yr2-term-3-1-4-notes-and-tempo": {
+   "id": 90040,
+   "type": "post",
+   "title": "Yr2 Term 3.1.4 Notes and tempo",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-4-notes-and-tempo/",
+   "modified": "2026-12-29T11:20:58",
+   "h": "61f5900a55"
+  },
+  "yr2-term-3-1-5-animal-music": {
+   "id": 90041,
+   "type": "post",
+   "title": "Yr2 Term 3.1.5 Animal music",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-5-animal-music/",
+   "modified": "2026-12-29T11:20:59",
+   "h": "cf78ed384c"
+  },
+  "yr2-term-3-1-6-firework-music": {
+   "id": 90042,
+   "type": "post",
+   "title": "Yr2 Term 3.1.6 Firework music",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-6-firework-music/",
+   "modified": "2026-12-29T11:20:59",
+   "h": "e8ee3cb1f7"
+  },
+  "yr2-term-3-1-digital-music-end-of-unit-assessment": {
+   "id": 90043,
+   "type": "post",
+   "title": "Yr2 Term 3.1 End-of-unit assessment: Digital music",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-1-digital-music-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:21:00",
+   "h": "12cdcbf406"
+  },
+  "yr2-term-3-2-pictograms": {
+   "id": 90045,
+   "type": "post",
+   "title": "Yr2 Term 3.2 Pictograms",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-2-pictograms/",
+   "modified": "2026-12-29T11:21:00",
+   "h": "5278841939"
+  },
+  "yr2-term-3-2-1-our-favourite-fruit": {
+   "id": 90046,
+   "type": "post",
+   "title": "Yr2 Term 3.2.1 Our favourite fruit",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-2-1-our-favourite-fruit/",
+   "modified": "2026-12-29T11:21:00",
+   "h": "6001d862e3"
+  },
+  "yr2-term-3-2-2-sorting-by-attribute": {
+   "id": 90047,
+   "type": "post",
+   "title": "Yr2 Term 3.2.2 Sorting by attribute",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-2-2-sorting-by-attribute/",
+   "modified": "2026-12-29T11:21:01",
+   "h": "7b0450f2dd"
+  },
+  "yr2-term-3-2-3-personal-data-and-collecting-data": {
+   "id": 90048,
+   "type": "post",
+   "title": "Yr2 Term 3.2.3 Personal data and collecting data",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-2-3-personal-data-and-collecting-data/",
+   "modified": "2026-12-29T11:21:01",
+   "h": "550163b900"
+  },
+  "yr2-term-3-2-4-making-our-pictogram": {
+   "id": 90049,
+   "type": "post",
+   "title": "Yr2 Term 3.2.4 Making our pictogram",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-2-4-making-our-pictogram/",
+   "modified": "2026-12-29T11:21:01",
+   "h": "14726f418e"
+  },
+  "yr2-term-3-2-5-my-own-data-question": {
+   "id": 90050,
+   "type": "post",
+   "title": "Yr2 Term 3.2.5 My own data question",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-2-5-my-own-data-question/",
+   "modified": "2026-12-29T11:21:02",
+   "h": "42a446b515"
+  },
+  "yr2-term-3-2-pictograms-end-of-unit-assessment": {
+   "id": 90051,
+   "type": "post",
+   "title": "Yr2 Term 3.2 End-of-unit assessment: Pictograms",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-2-pictograms-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:21:02",
+   "h": "d336203bba"
+  },
+  "yr2-term-3-3-clever-machines-exploring-ai": {
+   "id": 90053,
+   "type": "post",
+   "title": "Yr2 Term 3.3 Clever machines? Exploring AI",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-clever-machines-exploring-ai/",
+   "modified": "2026-12-29T11:21:02",
+   "h": "1487f0d719"
+  },
+  "yr2-term-3-3-1-robot-or-person": {
+   "id": 90054,
+   "type": "post",
+   "title": "Yr2 Term 3.3.1 Robot or person?",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-1-robot-or-person/",
+   "modified": "2026-12-29T11:21:03",
+   "h": "d56a70091a"
+  },
+  "yr2-term-3-3-2-ai-all-around-us": {
+   "id": 90055,
+   "type": "post",
+   "title": "Yr2 Term 3.3.2 AI all around us",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-2-ai-all-around-us/",
+   "modified": "2026-12-29T11:21:03",
+   "h": "b450f1fa53"
+  },
+  "yr2-term-3-3-3-sorting-by-patterns": {
+   "id": 90056,
+   "type": "post",
+   "title": "Yr2 Term 3.3.3 Sorting by patterns",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-3-sorting-by-patterns/",
+   "modified": "2026-12-29T11:21:03",
+   "h": "4ce70643ce"
+  },
+  "yr2-term-3-3-4-training-a-computer": {
+   "id": 90057,
+   "type": "post",
+   "title": "Yr2 Term 3.3.4 Training a computer",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-4-training-a-computer/",
+   "modified": "2026-12-29T11:21:04",
+   "h": "c643d33fac"
+  },
+  "yr2-term-3-3-5-will-it-guess-right": {
+   "id": 90058,
+   "type": "post",
+   "title": "Yr2 Term 3.3.5 Will it guess right?",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-5-will-it-guess-right/",
+   "modified": "2026-12-29T11:21:04",
+   "h": "2548399034"
+  },
+  "yr2-term-3-3-6-ai-can-be-wrong": {
+   "id": 90059,
+   "type": "post",
+   "title": "Yr2 Term 3.3.6 AI can be wrong, and when to switch off",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-6-ai-can-be-wrong/",
+   "modified": "2026-12-29T11:21:05",
+   "h": "da8a9025de"
+  },
+  "yr2-term-3-3-clever-machines-exploring-ai-end-of-unit-assessment": {
+   "id": 90060,
+   "type": "post",
+   "title": "Yr2 Term 3.3 End-of-unit assessment: Clever machines? Exploring AI",
+   "link": "https://ndovu.org.uk/cs/yr2-term-3-3-clever-machines-exploring-ai-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:21:05",
+   "h": "ccc5d28e61"
+  },
+  "year-3-computing-hub": {
+   "id": 93001,
+   "type": "page",
+   "title": "Year 3 Computing",
+   "link": "https://ndovu.org.uk/cs/year-3-computing-hub/",
+   "modified": "2026-12-29T11:21:19",
+   "h": "b76c7e2767"
+  },
+  "y3-2-1-1-meet-the-microbit": {
+   "id": 93002,
+   "type": "post",
+   "title": "Yr3 Term 2.1.1 Meet the micro:bit",
+   "link": "https://ndovu.org.uk/cs/y3-2-1-1-meet-the-microbit/",
+   "modified": "2026-12-29T11:19:54",
+   "h": "7c61f807bd"
+  },
+  "y3-2-1-2-rock-paper-scissors": {
+   "id": 93003,
+   "type": "post",
+   "title": "Yr3 Term 2.1.2 Rock, Paper, Scissors",
+   "link": "https://ndovu.org.uk/cs/y3-2-1-2-rock-paper-scissors/",
+   "modified": "2026-12-29T11:19:58",
+   "h": "53b64d0e8d"
+  },
+  "y3-2-1-3-remixing-a-dice-game": {
+   "id": 93004,
+   "type": "post",
+   "title": "Yr3 Term 2.1.3 Remixing: make a dice game",
+   "link": "https://ndovu.org.uk/cs/y3-2-1-3-remixing-a-dice-game/",
+   "modified": "2026-12-29T11:20:02",
+   "h": "dfdc230bd8"
+  },
+  "y3-2-1-4-crashy-bird": {
+   "id": 93005,
+   "type": "post",
+   "title": "Yr3 Term 2.1.4 Crashy Bird: decomposition and coordinates",
+   "link": "https://ndovu.org.uk/cs/y3-2-1-4-crashy-bird/",
+   "modified": "2026-12-29T11:20:06",
+   "h": "6811cfcdef"
+  },
+  "y3-2-1-5-hot-potato": {
+   "id": 93006,
+   "type": "post",
+   "title": "Yr3 Term 2.1.5 Hot Potato: a timer variable",
+   "link": "https://ndovu.org.uk/cs/y3-2-1-5-hot-potato/",
+   "modified": "2026-12-29T11:20:09",
+   "h": "85629ac196"
+  },
+  "y3-2-1-programming-the-microbit-end-of-unit-assessment": {
+   "id": 93007,
+   "type": "post",
+   "title": "Yr3 Term 2.1 End-of-unit assessment: Programming the BBC micro:bit",
+   "link": "https://ndovu.org.uk/cs/y3-2-1-programming-the-microbit-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:12",
+   "h": "950157aff5"
+  },
+  "y3-2-2-interactive-quiz-in-kiosk-mode": {
+   "id": 93009,
+   "type": "post",
+   "title": "Yr3 Term 2.2 An interactive quiz in PowerPoint kiosk mode",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-interactive-quiz-in-kiosk-mode/",
+   "modified": "2026-12-29T11:20:17",
+   "h": "cd068e2070"
+  },
+  "y3-2-2-1-planning-the-quiz-and-title-page": {
+   "id": 93010,
+   "type": "post",
+   "title": "Yr3 Term 2.2.1 Planning the quiz and the title page",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-1-planning-the-quiz-and-title-page/",
+   "modified": "2026-12-29T11:20:20",
+   "h": "0bc6274dcf"
+  },
+  "y3-2-2-2-action-buttons-and-kiosk-mode": {
+   "id": 93011,
+   "type": "post",
+   "title": "Yr3 Term 2.2.2 Action buttons and kiosk mode",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-2-action-buttons-and-kiosk-mode/",
+   "modified": "2026-12-29T11:20:23",
+   "h": "739e3520db"
+  },
+  "y3-2-2-3-researching-and-information-pages": {
+   "id": 93012,
+   "type": "post",
+   "title": "Yr3 Term 2.2.3 Researching and information pages",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-3-researching-and-information-pages/",
+   "modified": "2026-12-29T11:20:25",
+   "h": "2a30f52119"
+  },
+  "y3-2-2-4-quiz-pages-and-bug-hunt": {
+   "id": 93013,
+   "type": "post",
+   "title": "Yr3 Term 2.2.4 Quiz pages and bug hunt",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-4-quiz-pages-and-bug-hunt/",
+   "modified": "2026-12-29T11:20:28",
+   "h": "eb96b4a7a1"
+  },
+  "y3-2-2-5-finishing-and-improving-the-quiz": {
+   "id": 93014,
+   "type": "post",
+   "title": "Yr3 Term 2.2.5 Finishing and improving the quiz",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-5-finishing-and-improving-the-quiz/",
+   "modified": "2026-12-29T11:20:30",
+   "h": "d485bc1cba"
+  },
+  "y3-2-2-6-quiz-carousel-and-evaluation": {
+   "id": 93015,
+   "type": "post",
+   "title": "Yr3 Term 2.2.6 Quiz carousel and evaluation",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-6-quiz-carousel-and-evaluation/",
+   "modified": "2026-12-29T11:20:32",
+   "h": "2316a60d02"
+  },
+  "y3-2-2-interactive-quiz-in-kiosk-mode-end-of-unit-assessment": {
+   "id": 93016,
+   "type": "post",
+   "title": "Yr3 Term 2.2 End-of-unit assessment: An interactive quiz in PowerPoint kiosk mode",
+   "link": "https://ndovu.org.uk/cs/y3-2-2-interactive-quiz-in-kiosk-mode-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:33",
+   "h": "0bf7255139"
+  },
+  "y3-3-1-making-a-game-in-kodu": {
+   "id": 93018,
+   "type": "post",
+   "title": "Yr3 Term 3.1 Making a game in Kodu",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-making-a-game-in-kodu/",
+   "modified": "2026-12-29T11:20:36",
+   "h": "5c88755607"
+  },
+  "y3-3-1-1-creating-a-new-world": {
+   "id": 93019,
+   "type": "post",
+   "title": "Yr3 Term 3.1.1 Creating a new world",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-1-creating-a-new-world/",
+   "modified": "2026-12-29T11:20:38",
+   "h": "c092010ab5"
+  },
+  "y3-3-1-2-programming-characters": {
+   "id": 93020,
+   "type": "post",
+   "title": "Yr3 Term 3.1.2 Adding and programming characters",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-2-programming-characters/",
+   "modified": "2026-12-29T11:20:39",
+   "h": "955afe761e"
+  },
+  "y3-3-1-3-challenges-and-camera-view": {
+   "id": 93021,
+   "type": "post",
+   "title": "Yr3 Term 3.1.3 Adding challenges and changing the camera view",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-3-challenges-and-camera-view/",
+   "modified": "2026-12-29T11:20:41",
+   "h": "87f6716754"
+  },
+  "y3-3-1-4-scores-and-variables": {
+   "id": 93022,
+   "type": "post",
+   "title": "Yr3 Term 3.1.4 Scores and variables",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-4-scores-and-variables/",
+   "modified": "2026-12-29T11:20:41",
+   "h": "e9804dc669"
+  },
+  "y3-3-1-5-health-and-game-over": {
+   "id": 93023,
+   "type": "post",
+   "title": "Yr3 Term 3.1.5 Health, winning and losing",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-5-health-and-game-over/",
+   "modified": "2026-12-29T11:20:43",
+   "h": "a993f8a3a1"
+  },
+  "y3-3-1-6-completing-and-sharing": {
+   "id": 93024,
+   "type": "post",
+   "title": "Yr3 Term 3.1.6 Completing and sharing our games",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-6-completing-and-sharing/",
+   "modified": "2026-12-29T11:20:44",
+   "h": "22e168a9f9"
+  },
+  "y3-3-1-making-a-game-in-kodu-end-of-unit-assessment": {
+   "id": 93025,
+   "type": "post",
+   "title": "Yr3 Term 3.1 End-of-unit assessment: Making a game in Kodu",
+   "link": "https://ndovu.org.uk/cs/y3-3-1-making-a-game-in-kodu-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:46",
+   "h": "eefad29e7b"
+  },
+  "y3-3-2-3d-design-with-tinkercad": {
+   "id": 93027,
+   "type": "post",
+   "title": "Yr3 Term 3.2 3D design with Tinkercad",
+   "link": "https://ndovu.org.uk/cs/y3-3-2-3d-design-with-tinkercad/",
+   "modified": "2026-12-29T11:20:49",
+   "h": "5666cf0898"
+  },
+  "y3-3-2-1-making-a-name-tag": {
+   "id": 93028,
+   "type": "post",
+   "title": "Yr3 Term 3.2.1 Introduction to Tinkercad: a name tag",
+   "link": "https://ndovu.org.uk/cs/y3-3-2-1-making-a-name-tag/",
+   "modified": "2026-12-29T11:20:50",
+   "h": "34d290aca0"
+  },
+  "y3-3-2-2-designing-an-explorer-mobile": {
+   "id": 93029,
+   "type": "post",
+   "title": "Yr3 Term 3.2.2 Designing an explorer mobile",
+   "link": "https://ndovu.org.uk/cs/y3-3-2-2-designing-an-explorer-mobile/",
+   "modified": "2026-12-29T11:20:51",
+   "h": "d526c5518a"
+  },
+  "y3-3-2-3-designing-the-thurlstone": {
+   "id": 93030,
+   "type": "post",
+   "title": "Yr3 Term 3.2.3 Designing the Thurlstone",
+   "link": "https://ndovu.org.uk/cs/y3-3-2-3-designing-the-thurlstone/",
+   "modified": "2026-12-29T11:20:53",
+   "h": "2ea0f3335b"
+  },
+  "y3-3-2-4-designing-glasses-for-iris": {
+   "id": 93031,
+   "type": "post",
+   "title": "Yr3 Term 3.2.4 Designing glasses for Iris",
+   "link": "https://ndovu.org.uk/cs/y3-3-2-4-designing-glasses-for-iris/",
+   "modified": "2026-12-29T11:20:53",
+   "h": "302199cf27"
+  },
+  "y3-3-2-3d-design-with-tinkercad-end-of-unit-assessment": {
+   "id": 93032,
+   "type": "post",
+   "title": "Yr3 Term 3.2 End-of-unit assessment: 3D design with Tinkercad",
+   "link": "https://ndovu.org.uk/cs/y3-3-2-3d-design-with-tinkercad-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:55",
+   "h": "b333cba1ba"
+  },
+  "year-4-computing-hub": {
+   "id": 94001,
+   "type": "page",
+   "title": "Year 4 Computing",
+   "link": "https://ndovu.org.uk/cs/year-4-computing-hub/",
+   "modified": "2026-12-29T11:21:19",
+   "h": "b76c7e2767"
+  },
+  "y4-2-1-1-cells-rows-columns-and-formulas": {
+   "id": 94002,
+   "type": "post",
+   "title": "Yr4 Term 2.1.1 Cells, rows, columns and formulas",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-1-cells-rows-columns-and-formulas/",
+   "modified": "2026-12-29T11:19:53",
+   "h": "8aa43f0bae"
+  },
+  "y4-2-1-2-collecting-country-data": {
+   "id": 94003,
+   "type": "post",
+   "title": "Yr4 Term 2.1.2 Collecting country data",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-2-collecting-country-data/",
+   "modified": "2026-12-29T11:19:57",
+   "h": "26c8b6aa77"
+  },
+  "y4-2-1-3-making-charts": {
+   "id": 94004,
+   "type": "post",
+   "title": "Yr4 Term 2.1.3 Making charts",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-3-making-charts/",
+   "modified": "2026-12-29T11:20:01",
+   "h": "4bffec1579"
+  },
+  "y4-2-1-4-improving-charts": {
+   "id": 94005,
+   "type": "post",
+   "title": "Yr4 Term 2.1.4 Improving charts",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-4-improving-charts/",
+   "modified": "2026-12-29T11:20:05",
+   "h": "ea0daf7783"
+  },
+  "y4-2-1-5-making-maps-from-data": {
+   "id": 94006,
+   "type": "post",
+   "title": "Yr4 Term 2.1.5 Making maps from data",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-5-making-maps-from-data/",
+   "modified": "2026-12-29T11:20:08",
+   "h": "415224f381"
+  },
+  "y4-2-1-6-what-does-the-data-show": {
+   "id": 94007,
+   "type": "post",
+   "title": "Yr4 Term 2.1.6 What does the data show?",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-6-what-does-the-data-show/",
+   "modified": "2026-12-29T11:20:11",
+   "h": "4b8089db70"
+  },
+  "y4-2-1-spreadsheets-charts-and-maps-end-of-unit-assessment": {
+   "id": 94008,
+   "type": "post",
+   "title": "Yr4 Term 2.1 End-of-unit assessment: Spreadsheets, charts and maps",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-spreadsheets-charts-and-maps-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:14",
+   "h": "aa2c0c2a26"
+  },
+  "y4-2-2-layout-and-audio-editing": {
+   "id": 94010,
+   "type": "post",
+   "title": "Yr4 Term 2.2 Page layout and audio editing",
+   "link": "https://ndovu.org.uk/cs/y4-2-2-layout-and-audio-editing/",
+   "modified": "2026-12-29T11:20:19",
+   "h": "2a0cc196e5"
+  },
+  "y4-2-2-1-designing-a-habitat-report": {
+   "id": 94011,
+   "type": "post",
+   "title": "Yr4 Term 2.2.1 Designing a habitat report",
+   "link": "https://ndovu.org.uk/cs/y4-2-2-1-designing-a-habitat-report/",
+   "modified": "2026-12-29T11:20:22",
+   "h": "0c22864244"
+  },
+  "y4-2-2-2-introducing-audacity-and-writing-a-poem": {
+   "id": 94012,
+   "type": "post",
+   "title": "Yr4 Term 2.2.2 Introducing Audacity and writing a poem",
+   "link": "https://ndovu.org.uk/cs/y4-2-2-2-introducing-audacity-and-writing-a-poem/",
+   "modified": "2026-12-29T11:20:25",
+   "h": "04e83d6968"
+  },
+  "y4-2-2-3-text-to-speech-and-backing-tracks": {
+   "id": 94013,
+   "type": "post",
+   "title": "Yr4 Term 2.2.3 Text to speech and backing tracks",
+   "link": "https://ndovu.org.uk/cs/y4-2-2-3-text-to-speech-and-backing-tracks/",
+   "modified": "2026-12-29T11:20:28",
+   "h": "8e33d51cad"
+  },
+  "y4-2-2-4-mixing-and-exporting-audio": {
+   "id": 94014,
+   "type": "post",
+   "title": "Yr4 Term 2.2.4 Mixing and exporting audio",
+   "link": "https://ndovu.org.uk/cs/y4-2-2-4-mixing-and-exporting-audio/",
+   "modified": "2026-12-29T11:20:30",
+   "h": "2431dcd4bb"
+  },
+  "y4-2-2-layout-and-audio-editing-end-of-unit-assessment": {
+   "id": 94015,
+   "type": "post",
+   "title": "Yr4 Term 2.2 End-of-unit assessment: Page layout and audio editing",
+   "link": "https://ndovu.org.uk/cs/y4-2-2-layout-and-audio-editing-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:31",
+   "h": "c57ef10ac3"
+  },
+  "y4-3-1-hugo-cabret-3d-design-and-printing": {
+   "id": 94017,
+   "type": "post",
+   "title": "Yr4 Term 3.1 Hugo Cabret: 3D design and printing",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-hugo-cabret-3d-design-and-printing/",
+   "modified": "2026-12-29T11:20:34",
+   "h": "fd626e1f29"
+  },
+  "y4-3-1-1-welcome-to-the-station-luggage-tag": {
+   "id": 94018,
+   "type": "post",
+   "title": "Yr4 Term 3.1.1 Welcome to the station: a luggage tag",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-1-welcome-to-the-station-luggage-tag/",
+   "modified": "2026-12-29T11:20:35",
+   "h": "828347f945"
+  },
+  "y4-3-1-2-station-architecture-holes-and-grouping": {
+   "id": 94019,
+   "type": "post",
+   "title": "Yr4 Term 3.1.2 Station architecture: holes and grouping",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-2-station-architecture-holes-and-grouping/",
+   "modified": "2026-12-29T11:20:37",
+   "h": "37d20b0417"
+  },
+  "y4-3-1-3-clock-face-with-the-workplane": {
+   "id": 94020,
+   "type": "post",
+   "title": "Yr4 Term 3.1.3 Enter Hugo: a clock face with the workplane",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-3-clock-face-with-the-workplane/",
+   "modified": "2026-12-29T11:20:39",
+   "h": "73bf2c380f"
+  },
+  "y4-3-1-4-magic-of-mechanisms-gears": {
+   "id": 94021,
+   "type": "post",
+   "title": "Yr4 Term 3.1.4 The magic of mechanisms: gears",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-4-magic-of-mechanisms-gears/",
+   "modified": "2026-12-29T11:20:40",
+   "h": "14657b3d2d"
+  },
+  "y4-3-1-5-master-of-gears-the-second-gear": {
+   "id": 94022,
+   "type": "post",
+   "title": "Yr4 Term 3.1.5 Master of gears: the second gear",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-5-master-of-gears-the-second-gear/",
+   "modified": "2026-12-29T11:20:41",
+   "h": "a20b2fa007"
+  },
+  "y4-3-1-6-the-automatons-key": {
+   "id": 94023,
+   "type": "post",
+   "title": "Yr4 Term 3.1.6 The automaton’s key: tolerances",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-6-the-automatons-key/",
+   "modified": "2026-12-29T11:20:42",
+   "h": "c76705f87d"
+  },
+  "y4-3-1-7-bringing-the-machine-together": {
+   "id": 94024,
+   "type": "post",
+   "title": "Yr4 Term 3.1.7 Bringing the machine together",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-7-bringing-the-machine-together/",
+   "modified": "2026-12-29T11:20:44",
+   "h": "eebf59e25a"
+  },
+  "y4-3-1-8-exporting-and-slicing": {
+   "id": 94025,
+   "type": "post",
+   "title": "Yr4 Term 3.1.8 The blueprint: exporting and slicing",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-8-exporting-and-slicing/",
+   "modified": "2026-12-29T11:20:45",
+   "h": "622a1734fe"
+  },
+  "y4-3-1-9-the-automaton-awakens": {
+   "id": 94026,
+   "type": "post",
+   "title": "Yr4 Term 3.1.9 The automaton awakens",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-9-the-automaton-awakens/",
+   "modified": "2026-12-29T11:20:47",
+   "h": "6e53389585"
+  },
+  "y4-3-1-hugo-cabret-3d-design-and-printing-end-of-unit-assessment": {
+   "id": 94027,
+   "type": "post",
+   "title": "Yr4 Term 3.1 End-of-unit assessment: Hugo Cabret: 3D design and printing",
+   "link": "https://ndovu.org.uk/cs/y4-3-1-hugo-cabret-3d-design-and-printing-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:49",
+   "h": "2972fc0e0e"
+  },
+  "year-5-computing-hub": {
+   "id": 95001,
+   "type": "page",
+   "title": "Year 5 Computing",
+   "link": "https://ndovu.org.uk/cs/year-5-computing-hub/",
+   "modified": "2026-12-29T11:21:19",
+   "h": "b76c7e2767"
+  },
+  "y5-2-1-1-microbit-hardware": {
+   "id": 95002,
+   "type": "post",
+   "title": "Yr5 Term 2.1.1 micro:bit hardware",
+   "link": "https://ndovu.org.uk/cs/y5-2-1-1-microbit-hardware/",
+   "modified": "2026-12-29T11:19:52",
+   "h": "64f4e605b0"
+  },
+  "y5-2-1-2-adapting-a-program-for-a-user": {
+   "id": 95003,
+   "type": "post",
+   "title": "Yr5 Term 2.1.2 Adapting a program for a user",
+   "link": "https://ndovu.org.uk/cs/y5-2-1-2-adapting-a-program-for-a-user/",
+   "modified": "2026-12-29T11:19:56",
+   "h": "49569fe038"
+  },
+  "y5-2-1-3-step-counter-or-music": {
+   "id": 95004,
+   "type": "post",
+   "title": "Yr5 Term 2.1.3 A step counter or a music program",
+   "link": "https://ndovu.org.uk/cs/y5-2-1-3-step-counter-or-music/",
+   "modified": "2026-12-29T11:20:00",
+   "h": "178df67edb"
+  },
+  "y5-2-1-microbit-programs-for-users-end-of-unit-assessment": {
+   "id": 95005,
+   "type": "post",
+   "title": "Yr5 Term 2.1 End-of-unit assessment: micro:bit programs for real users",
+   "link": "https://ndovu.org.uk/cs/y5-2-1-microbit-programs-for-users-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:04",
+   "h": "c88c090ca9"
+  },
+  "y5-2-2-building-a-website-with-html": {
+   "id": 95007,
+   "type": "post",
+   "title": "Yr5 Term 2.2 Building a website with HTML and CSS",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-building-a-website-with-html/",
+   "modified": "2026-12-29T11:20:10",
+   "h": "dbb00231ec"
+  },
+  "y5-2-2-1-introducing-html-and-css": {
+   "id": 95008,
+   "type": "post",
+   "title": "Yr5 Term 2.2.1 Introducing HTML and CSS",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-1-introducing-html-and-css/",
+   "modified": "2026-12-29T11:20:13",
+   "h": "9f680a0e09"
+  },
+  "y5-2-2-2-text-lists-and-comments": {
+   "id": 95009,
+   "type": "post",
+   "title": "Yr5 Term 2.2.2 Text, lists and comments",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-2-text-lists-and-comments/",
+   "modified": "2026-12-29T11:20:16",
+   "h": "8bfb388d4a"
+  },
+  "y5-2-2-3-style-sheets": {
+   "id": 95010,
+   "type": "post",
+   "title": "Yr5 Term 2.2.3 Style sheets",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-3-style-sheets/",
+   "modified": "2026-12-29T11:20:19",
+   "h": "51ae3481b9"
+  },
+  "y5-2-2-4-adding-images": {
+   "id": 95011,
+   "type": "post",
+   "title": "Yr5 Term 2.2.4 Adding images",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-4-adding-images/",
+   "modified": "2026-12-29T11:20:22",
+   "h": "19f347c38f"
+  },
+  "y5-2-2-5-adding-links": {
+   "id": 95012,
+   "type": "post",
+   "title": "Yr5 Term 2.2.5 Adding links",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-5-adding-links/",
+   "modified": "2026-12-29T11:20:24",
+   "h": "ee06aa13ce"
+  },
+  "y5-2-2-6-testing-and-presenting-our-sites": {
+   "id": 95013,
+   "type": "post",
+   "title": "Yr5 Term 2.2.6 Testing and presenting our sites",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-6-testing-and-presenting-our-sites/",
+   "modified": "2026-12-29T11:20:26",
+   "h": "8531135d37"
+  },
+  "y5-2-2-building-a-website-with-html-end-of-unit-assessment": {
+   "id": 95014,
+   "type": "post",
+   "title": "Yr5 Term 2.2 End-of-unit assessment: Building a website with HTML and CSS",
+   "link": "https://ndovu.org.uk/cs/y5-2-2-building-a-website-with-html-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:29",
+   "h": "a26a467819"
+  },
+  "year-6-computing-hub": {
+   "id": 96001,
+   "type": "page",
+   "title": "Year 6 Computing",
+   "link": "https://ndovu.org.uk/cs/year-6-computing-hub/",
+   "modified": "2026-12-29T11:21:20",
+   "h": "b76c7e2767"
+  },
+  "y6-2-1-1-what-is-data": {
+   "id": 96002,
+   "type": "post",
+   "title": "Yr6 Term 2.1.1 What is data? The Domesday Book",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-1-what-is-data/",
+   "modified": "2026-12-29T11:19:52",
+   "h": "30b1d21cf5"
+  },
+  "y6-2-1-2-formatting-data": {
+   "id": 96003,
+   "type": "post",
+   "title": "Yr6 Term 2.1.2 Formatting and structuring data",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-2-formatting-data/",
+   "modified": "2026-12-29T11:19:55",
+   "h": "1cf6ee0e33"
+  },
+  "y6-2-1-3-formulas-and-totals": {
+   "id": 96004,
+   "type": "post",
+   "title": "Yr6 Term 2.1.3 Formulas and totals",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-3-formulas-and-totals/",
+   "modified": "2026-12-29T11:19:59",
+   "h": "01265e71a2"
+  },
+  "y6-2-1-4-sorting-and-charts": {
+   "id": 96005,
+   "type": "post",
+   "title": "Yr6 Term 2.1.4 Sorting data and making charts",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-4-sorting-and-charts/",
+   "modified": "2026-12-29T11:20:03",
+   "h": "42273f3ac7"
+  },
+  "y6-2-1-5-classifying-data-and-averages": {
+   "id": 96006,
+   "type": "post",
+   "title": "Yr6 Term 2.1.5 Classifying data and averages",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-5-classifying-data-and-averages/",
+   "modified": "2026-12-29T11:20:07",
+   "h": "6238e0bf8a"
+  },
+  "y6-2-1-6-my-data-investigation": {
+   "id": 96007,
+   "type": "post",
+   "title": "Yr6 Term 2.1.6 My data investigation",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-6-my-data-investigation/",
+   "modified": "2026-12-29T11:20:10",
+   "h": "330e02e72b"
+  },
+  "y6-2-1-7-data-that-trains-ai": {
+   "id": 96008,
+   "type": "post",
+   "title": "Yr6 Term 2.1.7 Data that trains AI",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-7-data-that-trains-ai/",
+   "modified": "2026-12-29T11:20:13",
+   "h": "d2165c11d1"
+  },
+  "y6-2-1-data-and-spreadsheets-the-domesday-book-end-of-unit-assessment": {
+   "id": 96009,
+   "type": "post",
+   "title": "Yr6 Term 2.1 End-of-unit assessment: Data and spreadsheets: the Domesday Book",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-data-and-spreadsheets-the-domesday-book-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:16",
+   "h": "0824bd3395"
+  },
+  "y6-2-2-building-a-multi-page-website": {
+   "id": 96011,
+   "type": "post",
+   "title": "Yr6 Term 2.2 Building a multi-page website",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-building-a-multi-page-website/",
+   "modified": "2026-12-29T11:20:21",
+   "h": "9b5ad799d2"
+  },
+  "y6-2-2-1-plan-a-website-recap-and-site-map": {
+   "id": 96012,
+   "type": "post",
+   "title": "Yr6 Term 2.2.1 Plan a website: recap and site map",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-1-plan-a-website-recap-and-site-map/",
+   "modified": "2026-12-29T11:20:23",
+   "h": "ce156fb9ec"
+  },
+  "y6-2-2-2-page-structure-header-nav-main-footer": {
+   "id": 96013,
+   "type": "post",
+   "title": "Yr6 Term 2.2.2 Page structure: header, nav, main and footer",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-2-page-structure-header-nav-main-footer/",
+   "modified": "2026-12-29T11:20:26",
+   "h": "76b43ccb47"
+  },
+  "y6-2-2-3-css-classes-ids-and-colour-schemes": {
+   "id": 96014,
+   "type": "post",
+   "title": "Yr6 Term 2.2.3 CSS: classes, ids and colour schemes",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-3-css-classes-ids-and-colour-schemes/",
+   "modified": "2026-12-29T11:20:29",
+   "h": "af9ac2b99c"
+  },
+  "y6-2-2-4-the-box-model-and-images": {
+   "id": 96015,
+   "type": "post",
+   "title": "Yr6 Term 2.2.4 The box model and images with credit",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-4-the-box-model-and-images/",
+   "modified": "2026-12-29T11:20:31",
+   "h": "0396e8dac9"
+  },
+  "y6-2-2-5-a-navigation-bar-with-flexbox": {
+   "id": 96016,
+   "type": "post",
+   "title": "Yr6 Term 2.2.5 A navigation bar with flexbox",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-5-a-navigation-bar-with-flexbox/",
+   "modified": "2026-12-29T11:20:32",
+   "h": "c74be5a1ed"
+  },
+  "y6-2-2-6-folders-relative-links-and-new-pages": {
+   "id": 96017,
+   "type": "post",
+   "title": "Yr6 Term 2.2.6 Folders, relative links and new pages",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-6-folders-relative-links-and-new-pages/",
+   "modified": "2026-12-29T11:20:34",
+   "h": "c50b73979b"
+  },
+  "y6-2-2-7-accessible-and-responsive-pages": {
+   "id": 96018,
+   "type": "post",
+   "title": "Yr6 Term 2.2.7 Accessible pages that work on phones",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-7-accessible-and-responsive-pages/",
+   "modified": "2026-12-29T11:20:35",
+   "h": "68b4038c1c"
+  },
+  "y6-2-2-8-validating-testing-and-presenting": {
+   "id": 96019,
+   "type": "post",
+   "title": "Yr6 Term 2.2.8 Validating, testing and presenting",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-8-validating-testing-and-presenting/",
+   "modified": "2026-12-29T11:20:37",
+   "h": "7befaa5b4d"
+  },
+  "y6-2-2-9-a-page-with-a-partner-class": {
+   "id": 96020,
+   "type": "post",
+   "title": "Yr6 Term 2.2.9 A web page with a partner class",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-9-a-page-with-a-partner-class/",
+   "modified": "2026-12-29T11:20:38",
+   "h": "e42acdf8f8"
+  },
+  "y6-2-2-building-a-multi-page-website-end-of-unit-assessment": {
+   "id": 96021,
+   "type": "post",
+   "title": "Yr6 Term 2.2 End-of-unit assessment: Building a multi-page website",
+   "link": "https://ndovu.org.uk/cs/y6-2-2-building-a-multi-page-website-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:40",
+   "h": "52194e1d8f"
+  },
+  "y6-3-1-text-based-programming-with-python": {
+   "id": 96023,
+   "type": "post",
+   "title": "Yr6 Term 3.1 Python 2: loops, lists and functions",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-text-based-programming-with-python/",
+   "modified": "2026-12-29T11:20:42",
+   "h": "2656c46e40"
+  },
+  "y6-3-1-1-python-recap-the-code-detective": {
+   "id": 96024,
+   "type": "post",
+   "title": "Yr6 Term 3.1.1 Python recap: the code detective",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-1-python-recap-the-code-detective/",
+   "modified": "2026-12-29T11:20:43",
+   "h": "a9c1e6a126"
+  },
+  "y6-3-1-2-smarter-conditions-and-or-not": {
+   "id": 96025,
+   "type": "post",
+   "title": "Yr6 Term 3.1.2 Smarter conditions: and, or, not",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-2-smarter-conditions-and-or-not/",
+   "modified": "2026-12-29T11:20:45",
+   "h": "021d62cfde"
+  },
+  "y6-3-1-3-for-loops-and-range": {
+   "id": 96026,
+   "type": "post",
+   "title": "Yr6 Term 3.1.3 Count-controlled loops: for and range",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-3-for-loops-and-range/",
+   "modified": "2026-12-29T11:20:47",
+   "h": "1d3e1acfd2"
+  },
+  "y6-3-1-4-while-loops-guessing-game": {
+   "id": 96027,
+   "type": "post",
+   "title": "Yr6 Term 3.1.4 Condition-controlled loops: while and a guessing game",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-4-while-loops-guessing-game/",
+   "modified": "2026-12-29T11:20:48",
+   "h": "16c3532d27"
+  },
+  "y6-3-1-5-lists-magic-8-ball-2": {
+   "id": 96028,
+   "type": "post",
+   "title": "Yr6 Term 3.1.5 Lists: Magic 8 Ball 2.0",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-5-lists-magic-8-ball-2/",
+   "modified": "2026-12-29T11:20:50",
+   "h": "d8c6d4c360"
+  },
+  "y6-3-1-6-functions-with-parameters-and-return": {
+   "id": 96029,
+   "type": "post",
+   "title": "Yr6 Term 3.1.6 Functions with parameters and return",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-6-functions-with-parameters-and-return/",
+   "modified": "2026-12-29T11:20:51",
+   "h": "9176b352e9"
+  },
+  "y6-3-1-7-password-generator": {
+   "id": 96030,
+   "type": "post",
+   "title": "Yr6 Term 3.1.7 A random password generator",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-7-password-generator/",
+   "modified": "2026-12-29T11:20:52",
+   "h": "9562db2d85"
+  },
+  "y6-3-1-8-the-big-adventure": {
+   "id": 96031,
+   "type": "post",
+   "title": "Yr6 Term 3.1.8 The big adventure",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-8-the-big-adventure/",
+   "modified": "2026-12-29T11:20:53",
+   "h": "13a66be638"
+  },
+  "y6-3-1-text-based-programming-with-python-end-of-unit-assessment": {
+   "id": 96032,
+   "type": "post",
+   "title": "Yr6 Term 3.1 End-of-unit assessment: Python 2: loops, lists and functions",
+   "link": "https://ndovu.org.uk/cs/y6-3-1-text-based-programming-with-python-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:54",
+   "h": "99d371c162"
+  },
+  "year-2-computing-2": {
+   "id": 96321,
+   "type": "page",
+   "title": "Year 2 Computing",
+   "link": "https://ndovu.org.uk/cs/year-2-computing-2/",
+   "modified": "2026-12-29T11:21:20",
+   "h": "b76c7e2767"
+  },
+  "yr2-term-1-1-4-responding-with-a-voice-recording": {
+   "id": 96322,
+   "type": "post",
+   "title": "Yr2 Term 1.1.4 Responding with a voice recording",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-4-responding-with-a-voice-recording/",
+   "modified": "2026-12-29T11:20:06",
+   "h": "eed3db2900"
+  },
+  "yr2-term-1-1-5-adding-text": {
+   "id": 96323,
+   "type": "post",
+   "title": "Yr2 Term 1.1.5 Adding text",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-5-adding-text/",
+   "modified": "2026-12-29T11:20:09",
+   "h": "a97ee1ecd9"
+  },
+  "yr2-term-1-1-6-adding-shapes": {
+   "id": 96324,
+   "type": "post",
+   "title": "Yr2 Term 1.1.6 Adding shapes",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-6-adding-shapes/",
+   "modified": "2026-12-29T11:20:12",
+   "h": "6e00ba9082"
+  },
+  "yr2-term-1-1-7-changing-the-background": {
+   "id": 96325,
+   "type": "post",
+   "title": "Yr2 Term 1.1.7 Changing the background",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-1-7-changing-the-background/",
+   "modified": "2026-12-29T11:20:15",
+   "h": "2cb8c9e9e9"
+  },
+  "yr2-term-1-2-3-order-matters": {
+   "id": 96326,
+   "type": "post",
+   "title": "Yr2 Term 1.2.3 Order matters",
+   "link": "https://ndovu.org.uk/cs/yr2-term-1-2-3-order-matters/",
+   "modified": "2026-12-29T11:20:32",
+   "h": "e5326f7880"
+  },
+  "y3-2-1-programming-the-microbit": {
+   "id": 96328,
+   "type": "post",
+   "title": "Yr3 Term 2.1 Programming the BBC micro:bit",
+   "link": "https://ndovu.org.uk/cs/y3-2-1-programming-the-microbit/",
+   "modified": "2026-12-29T11:19:43",
+   "h": "a0adbb8c58"
+  },
+  "y4-2-1-spreadsheets-charts-and-maps": {
+   "id": 96330,
+   "type": "post",
+   "title": "Yr4 Term 2.1 Spreadsheets, charts and maps",
+   "link": "https://ndovu.org.uk/cs/y4-2-1-spreadsheets-charts-and-maps/",
+   "modified": "2026-12-29T11:19:42",
+   "h": "e645beeb25"
+  },
+  "y5-2-1-microbit-programs-for-users": {
+   "id": 96332,
+   "type": "post",
+   "title": "Yr5 Term 2.1 micro:bit programs for real users",
+   "link": "https://ndovu.org.uk/cs/y5-2-1-microbit-programs-for-users/",
+   "modified": "2026-12-29T11:19:42",
+   "h": "7c9aabde82"
+  },
+  "y6-2-1-data-and-spreadsheets-the-domesday-book": {
+   "id": 96334,
+   "type": "post",
+   "title": "Yr6 Term 2.1 Data and spreadsheets: the Domesday Book",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-data-and-spreadsheets-the-domesday-book/",
+   "modified": "2026-12-29T11:19:41",
+   "h": "d073d25427"
+  },
+  "y3-1-2-maze-game-in-scratch": {
+   "id": 96336,
+   "type": "post",
+   "title": "Yr3 Term 1.2 Programming a maze game in Scratch",
+   "link": "https://ndovu.org.uk/cs/y3-1-2-maze-game-in-scratch/",
+   "modified": "2026-12-29T11:19:44",
+   "h": "d603d94da2"
+  },
+  "y3-1-2-5-improving-and-personalising-the-game": {
+   "id": 96337,
+   "type": "post",
+   "title": "Yr3 Term 1.2.5 Improving and personalising the game",
+   "link": "https://ndovu.org.uk/cs/y3-1-2-5-improving-and-personalising-the-game/",
+   "modified": "2026-12-29T11:19:54",
+   "h": "bb46edfad7"
+  },
+  "y3-1-2-6-testing-and-evaluating-games": {
+   "id": 96338,
+   "type": "post",
+   "title": "Yr3 Term 1.2.6 Testing and evaluating games",
+   "link": "https://ndovu.org.uk/cs/y3-1-2-6-testing-and-evaluating-games/",
+   "modified": "2026-12-29T11:19:58",
+   "h": "cc6c0b3303"
+  },
+  "y3-1-2-maze-game-in-scratch-end-of-unit-assessment": {
+   "id": 96339,
+   "type": "post",
+   "title": "Yr3 Term 1.2 End-of-unit assessment: Programming a maze game in Scratch",
+   "link": "https://ndovu.org.uk/cs/y3-1-2-maze-game-in-scratch-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:01",
+   "h": "245a08e1af"
+  },
+  "y4-1-2-healthy-attention-and-how-computers-work": {
+   "id": 96342,
+   "type": "post",
+   "title": "Yr4 Term 1.2 Healthy attention online and how computers work",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-healthy-attention-and-how-computers-work/",
+   "modified": "2026-12-29T11:19:43",
+   "h": "889706b10a"
+  },
+  "y4-1-2-4-storage": {
+   "id": 96343,
+   "type": "post",
+   "title": "Yr4 Term 1.2.4 Storage: keeping data for later",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-4-storage/",
+   "modified": "2026-12-29T11:19:53",
+   "h": "f65ee078d4"
+  },
+  "y4-1-2-5-inside-a-computer": {
+   "id": 96344,
+   "type": "post",
+   "title": "Yr4 Term 1.2.5 Inside a computer",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-5-inside-a-computer/",
+   "modified": "2026-12-29T11:19:58",
+   "h": "0d3d742f5c"
+  },
+  "y4-1-2-6-software-and-operating-systems": {
+   "id": 96345,
+   "type": "post",
+   "title": "Yr4 Term 1.2.6 Software and operating systems",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-6-software-and-operating-systems/",
+   "modified": "2026-12-29T11:20:01",
+   "h": "298b207ae5"
+  },
+  "y4-1-2-7-computers-all-around-us": {
+   "id": 96346,
+   "type": "post",
+   "title": "Yr4 Term 1.2.7 Computers all around us",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-7-computers-all-around-us/",
+   "modified": "2026-12-29T11:20:05",
+   "h": "5e0bdb9ec8"
+  },
+  "y4-1-2-8-store-test-and-improve": {
+   "id": 96347,
+   "type": "post",
+   "title": "Yr4 Term 1.2.8 Store, test and improve",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-8-store-test-and-improve/",
+   "modified": "2026-12-29T11:20:08",
+   "h": "26e2222f09"
+  },
+  "y4-1-2-9-healthy-and-unhealthy-attention": {
+   "id": 96348,
+   "type": "post",
+   "title": "Yr4 Term 1.2.9 Healthy and unhealthy attention",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-9-healthy-and-unhealthy-attention/",
+   "modified": "2026-12-29T11:20:12",
+   "h": "4f13399032"
+  },
+  "y4-1-2-10-good-and-bad-attention": {
+   "id": 96349,
+   "type": "post",
+   "title": "Yr4 Term 1.2.10 Good and bad attention",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-10-good-and-bad-attention/",
+   "modified": "2026-12-29T11:20:15",
+   "h": "dd4c3a0360"
+  },
+  "y4-1-2-11-attention-from-people-online": {
+   "id": 96350,
+   "type": "post",
+   "title": "Yr4 Term 1.2.11 Attention from people online",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-11-attention-from-people-online/",
+   "modified": "2026-12-29T11:20:17",
+   "h": "085ae6b4e7"
+  },
+  "y4-1-2-healthy-attention-and-how-computers-work-end-of-unit-assessment": {
+   "id": 96351,
+   "type": "post",
+   "title": "Yr4 Term 1.2 End-of-unit assessment: Healthy attention online and how computers work",
+   "link": "https://ndovu.org.uk/cs/y4-1-2-healthy-attention-and-how-computers-work-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:20",
+   "h": "717ec852c5"
+  },
+  "y5-1-2-how-the-internet-works": {
+   "id": 96354,
+   "type": "post",
+   "title": "Yr5 Term 1.2 How the internet works",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-how-the-internet-works/",
+   "modified": "2026-12-29T11:19:42",
+   "h": "9aab9c2a8e"
+  },
+  "y5-1-2-3-wired-and-wireless": {
+   "id": 96355,
+   "type": "post",
+   "title": "Yr5 Term 1.2.3 Getting connected: wired and wireless",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-3-wired-and-wireless/",
+   "modified": "2026-12-29T11:19:53",
+   "h": "08b44bc297"
+  },
+  "y5-1-2-4-web-browsers": {
+   "id": 96356,
+   "type": "post",
+   "title": "Yr5 Term 1.2.4 Web browsers",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-4-web-browsers/",
+   "modified": "2026-12-29T11:19:56",
+   "h": "94c66e45ec"
+  },
+  "y5-1-2-5-search-engines": {
+   "id": 96357,
+   "type": "post",
+   "title": "Yr5 Term 1.2.5 How search engines work",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-5-search-engines/",
+   "modified": "2026-12-29T11:20:00",
+   "h": "762dd24096"
+  },
+  "y5-1-2-6-ai-answers": {
+   "id": 96358,
+   "type": "post",
+   "title": "Yr5 Term 1.2.6 AI answers: can we trust them?",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-6-ai-answers/",
+   "modified": "2026-12-29T11:20:05",
+   "h": "503cef4e17"
+  },
+  "y5-1-2-7-timeline-of-the-internet": {
+   "id": 96359,
+   "type": "post",
+   "title": "Yr5 Term 1.2.7 A timeline of the internet",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-7-timeline-of-the-internet/",
+   "modified": "2026-12-29T11:20:08",
+   "h": "967e8ed09a"
+  },
+  "y5-1-2-8-peer-evaluation": {
+   "id": 96360,
+   "type": "post",
+   "title": "Yr5 Term 1.2.8 Sharing and peer evaluation",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-8-peer-evaluation/",
+   "modified": "2026-12-29T11:20:11",
+   "h": "43cfef8bb3"
+  },
+  "y5-1-2-9-designing-slides-for-your-audience": {
+   "id": 96361,
+   "type": "post",
+   "title": "Yr5 Term 1.2.9 Designing slides for your audience",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-9-designing-slides-for-your-audience/",
+   "modified": "2026-12-29T11:20:14",
+   "h": "83fbde181c"
+  },
+  "y5-1-2-10-diagrams-pictures-and-alt-text": {
+   "id": 96362,
+   "type": "post",
+   "title": "Yr5 Term 1.2.10 Diagrams, pictures and alt text",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-10-diagrams-pictures-and-alt-text/",
+   "modified": "2026-12-29T11:20:16",
+   "h": "4658f7ea63"
+  },
+  "y5-1-2-11-animating-a-packets-journey": {
+   "id": 96363,
+   "type": "post",
+   "title": "Yr5 Term 1.2.11 Animating a packet’s journey",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-11-animating-a-packets-journey/",
+   "modified": "2026-12-29T11:20:19",
+   "h": "44372c5776"
+  },
+  "y5-1-2-12-making-it-interactive": {
+   "id": 96364,
+   "type": "post",
+   "title": "Yr5 Term 1.2.12 Making it interactive",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-12-making-it-interactive/",
+   "modified": "2026-12-29T11:20:22",
+   "h": "0a67a1fad9"
+  },
+  "y5-1-2-13-presenting-like-a-professional": {
+   "id": 96365,
+   "type": "post",
+   "title": "Yr5 Term 1.2.13 Presenting like a professional",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-13-presenting-like-a-professional/",
+   "modified": "2026-12-29T11:20:24",
+   "h": "e567f8b090"
+  },
+  "y5-1-2-how-the-internet-works-end-of-unit-assessment": {
+   "id": 96366,
+   "type": "post",
+   "title": "Yr5 Term 1.2 End-of-unit assessment: How the internet works",
+   "link": "https://ndovu.org.uk/cs/y5-1-2-how-the-internet-works-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:27",
+   "h": "c32bd8ae1e"
+  },
+  "y6-1-2-digital-life-and-the-microbit": {
+   "id": 96369,
+   "type": "post",
+   "title": "Yr6 Term 1.2 Digital life, computational thinking and the micro:bit",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-digital-life-and-the-microbit/",
+   "modified": "2026-12-29T11:19:41",
+   "h": "cd922e60f0"
+  },
+  "y6-1-2-5-what-is-computational-thinking": {
+   "id": 96370,
+   "type": "post",
+   "title": "Yr6 Term 1.2.5 What is computational thinking?",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-5-what-is-computational-thinking/",
+   "modified": "2026-12-29T11:19:52",
+   "h": "26288a5863"
+  },
+  "y6-1-2-6-computational-thinking-paper-planes": {
+   "id": 96371,
+   "type": "post",
+   "title": "Yr6 Term 1.2.6 Computational thinking 2: better paper planes",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-6-computational-thinking-paper-planes/",
+   "modified": "2026-12-29T11:19:56",
+   "h": "32626545ab"
+  },
+  "y6-1-2-7-microbit-challenges": {
+   "id": 96372,
+   "type": "post",
+   "title": "Yr6 Term 1.2.7 micro:bit challenges",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-7-microbit-challenges/",
+   "modified": "2026-12-29T11:20:00",
+   "h": "bfc3048516"
+  },
+  "y6-1-2-8-microbit-sensors": {
+   "id": 96373,
+   "type": "post",
+   "title": "Yr6 Term 1.2.8 micro:bit sensors",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-8-microbit-sensors/",
+   "modified": "2026-12-29T11:20:03",
+   "h": "a52f659601"
+  },
+  "y6-1-2-9-decisions-with-sensors": {
+   "id": 96374,
+   "type": "post",
+   "title": "Yr6 Term 1.2.9 Decisions with sensors",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-9-decisions-with-sensors/",
+   "modified": "2026-12-29T11:20:07",
+   "h": "8aed87bfc5"
+  },
+  "y6-1-2-10-live-data-and-graphs": {
+   "id": 96375,
+   "type": "post",
+   "title": "Yr6 Term 1.2.10 Live data and graphs",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-10-live-data-and-graphs/",
+   "modified": "2026-12-29T11:20:10",
+   "h": "96cadc4c6f"
+  },
+  "y6-1-2-11-radio-messages": {
+   "id": 96376,
+   "type": "post",
+   "title": "Yr6 Term 1.2.11 Radio messages",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-11-radio-messages/",
+   "modified": "2026-12-29T11:20:13",
+   "h": "de4e693988"
+  },
+  "y6-1-2-12-my-usb-gadget-project": {
+   "id": 96377,
+   "type": "post",
+   "title": "Yr6 Term 1.2.12 My USB gadget project",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-12-my-usb-gadget-project/",
+   "modified": "2026-12-29T11:20:15",
+   "h": "7ad3f0a1f0"
+  },
+  "y6-1-2-13-my-digital-life": {
+   "id": 96378,
+   "type": "post",
+   "title": "Yr6 Term 1.2.13 My digital life",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-13-my-digital-life/",
+   "modified": "2026-12-29T11:20:18",
+   "h": "257f8f0188"
+  },
+  "y6-1-2-digital-life-and-the-microbit-end-of-unit-assessment": {
+   "id": 96379,
+   "type": "post",
+   "title": "Yr6 Term 1.2 End-of-unit assessment: Digital life, computational thinking and the micro:bit",
+   "link": "https://ndovu.org.uk/cs/y6-1-2-digital-life-and-the-microbit-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:20:21",
+   "h": "2ad4809b69"
+  },
+  "y5-3-1-introduction-to-python": {
+   "id": 97414,
+   "type": "post",
+   "title": "Yr5 Term 3.1 Introduction to Python",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-introduction-to-python/",
+   "modified": "2026-12-29T11:19:47",
+   "h": "cc693f6c1f"
+  },
+  "y5-3-1-1-meet-python": {
+   "id": 97415,
+   "type": "post",
+   "title": "Yr5 Term 3.1.1 Meet Python: the Shell and maths",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-1-meet-python/",
+   "modified": "2026-12-29T11:19:47",
+   "h": "7f5e8869d1"
+  },
+  "y5-3-1-2-printing-text-and-fixing-errors": {
+   "id": 97416,
+   "type": "post",
+   "title": "Yr5 Term 3.1.2 Printing text and fixing errors",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-2-printing-text-and-fixing-errors/",
+   "modified": "2026-12-29T11:19:46",
+   "h": "ae28ee70a1"
+  },
+  "y5-3-1-3-variables-and-comments": {
+   "id": 97417,
+   "type": "post",
+   "title": "Yr5 Term 3.1.3 Variables and comments",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-3-variables-and-comments/",
+   "modified": "2026-12-29T11:19:46",
+   "h": "90176b677b"
+  },
+  "y5-3-1-4-python-turtle-shapes-and-loops": {
+   "id": 97418,
+   "type": "post",
+   "title": "Yr5 Term 3.1.4 Python turtle: shapes and loops",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-4-python-turtle-shapes-and-loops/",
+   "modified": "2026-12-29T11:19:46",
+   "h": "622e714535"
+  },
+  "y5-3-1-5-turtle-patterns-nested-loops-and-input": {
+   "id": 97419,
+   "type": "post",
+   "title": "Yr5 Term 3.1.5 Turtle patterns: nested loops, variables and input",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-5-turtle-patterns-nested-loops-and-input/",
+   "modified": "2026-12-29T11:19:45",
+   "h": "ef5320839b"
+  },
+  "y5-3-1-6-subroutines-choices-and-random-colours": {
+   "id": 97420,
+   "type": "post",
+   "title": "Yr5 Term 3.1.6 Subroutines, choices and random colours",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-6-subroutines-choices-and-random-colours/",
+   "modified": "2026-12-29T11:18:08",
+   "h": "09e065b7f9"
+  },
+  "y5-3-1-introduction-to-python-end-of-unit-assessment": {
+   "id": 97421,
+   "type": "post",
+   "title": "Yr5 Term 3.1 End-of-unit assessment: Introduction to Python",
+   "link": "https://ndovu.org.uk/cs/y5-3-1-introduction-to-python-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:19:45",
+   "h": "b197c1b7e1"
+  },
+  "y6-2-1-8-a-flat-file-database": {
+   "id": 97449,
+   "type": "post",
+   "title": "Yr6 Term 2.1.8 From spreadsheet to database: records and fields",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-8-a-flat-file-database/",
+   "modified": "2026-12-29T11:19:44",
+   "h": "e5d98dc86c"
+  },
+  "y6-2-1-9-searching-a-database": {
+   "id": 97450,
+   "type": "post",
+   "title": "Yr6 Term 2.1.9 Searching a database with AND and OR",
+   "link": "https://ndovu.org.uk/cs/y6-2-1-9-searching-a-database/",
+   "modified": "2026-12-29T11:19:44",
+   "h": "98014506dc"
+  },
+  "y5-3-2-making-a-short-film": {
+   "id": 97472,
+   "type": "post",
+   "title": "Yr5 Term 3.2 Making a short film",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-making-a-short-film/",
+   "modified": "2026-12-29T11:19:51",
+   "h": "ce02aa612d"
+  },
+  "y5-3-2-1-reading-a-film-shots-angles-and-sound": {
+   "id": 97473,
+   "type": "post",
+   "title": "Yr5 Term 3.2.1 Reading a film: shots, angles and sound",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-1-reading-a-film-shots-angles-and-sound/",
+   "modified": "2026-12-29T11:19:50",
+   "h": "5ec86961b8"
+  },
+  "y5-3-2-2-consent-asking-before-we-film": {
+   "id": 97474,
+   "type": "post",
+   "title": "Yr5 Term 3.2.2 Consent: asking before we film",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-2-consent-asking-before-we-film/",
+   "modified": "2026-12-29T11:19:50",
+   "h": "d1c0f431d3"
+  },
+  "y5-3-2-3-planning-our-film-storyboard-and-shot-list": {
+   "id": 97475,
+   "type": "post",
+   "title": "Yr5 Term 3.2.3 Planning our film: storyboard and shot list",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-3-planning-our-film-storyboard-and-shot-list/",
+   "modified": "2026-12-29T11:19:49",
+   "h": "4a1efac929"
+  },
+  "y5-3-2-4-filming-on-the-ipad": {
+   "id": 97476,
+   "type": "post",
+   "title": "Yr5 Term 3.2.4 Filming on the iPad",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-4-filming-on-the-ipad/",
+   "modified": "2026-12-29T11:19:49",
+   "h": "361f7aec7e"
+  },
+  "y5-3-2-5-editing-in-openshot-import-trim-and-slice": {
+   "id": 97477,
+   "type": "post",
+   "title": "Yr5 Term 3.2.5 Editing in OpenShot: import, trim and slice",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-5-editing-in-openshot-import-trim-and-slice/",
+   "modified": "2026-12-29T11:19:49",
+   "h": "da2b910214"
+  },
+  "y5-3-2-6-titles-transitions-and-music": {
+   "id": 97478,
+   "type": "post",
+   "title": "Yr5 Term 3.2.6 Titles, transitions and music",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-6-titles-transitions-and-music/",
+   "modified": "2026-12-29T11:19:48",
+   "h": "f182a932e3"
+  },
+  "y5-3-2-7-export-final-consent-check-and-premiere": {
+   "id": 97479,
+   "type": "post",
+   "title": "Yr5 Term 3.2.7 Export, final consent check and premiere",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-7-export-final-consent-check-and-premiere/",
+   "modified": "2026-12-29T11:19:48",
+   "h": "ec268c2e2c"
+  },
+  "y5-3-2-making-a-short-film-end-of-unit-assessment": {
+   "id": 97480,
+   "type": "post",
+   "title": "Yr5 Term 3.2 End-of-unit assessment: Making a short film",
+   "link": "https://ndovu.org.uk/cs/y5-3-2-making-a-short-film-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:19:47",
+   "h": "40426865b4"
+  },
+  "y6-3-2-python-3-windows-buttons-and-objects": {
+   "id": 97523,
+   "type": "post",
+   "title": "Yr6 Term 3.2 Python 3: windows, buttons and objects",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-python-3-windows-buttons-and-objects/",
+   "modified": "2026-12-29T11:19:40",
+   "h": "59631b5238"
+  },
+  "y6-3-2-1-windows-and-buttons-with-tkinter": {
+   "id": 97524,
+   "type": "post",
+   "title": "Yr6 Term 3.2.1 Windows and buttons with tkinter",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-1-windows-and-buttons-with-tkinter/",
+   "modified": "2026-12-29T11:19:40",
+   "h": "89f3210f61"
+  },
+  "y6-3-2-2-drawing-on-a-canvas": {
+   "id": 97525,
+   "type": "post",
+   "title": "Yr6 Term 3.2.2 Drawing on a canvas",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-2-drawing-on-a-canvas/",
+   "modified": "2026-12-29T11:19:40",
+   "h": "82d2d0d0d9"
+  },
+  "y6-3-2-3-keys-and-events-etch-a-sketch": {
+   "id": 97526,
+   "type": "post",
+   "title": "Yr6 Term 3.2.3 Keys and events: Etch-a-Sketch",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-3-keys-and-events-etch-a-sketch/",
+   "modified": "2026-12-29T11:19:39",
+   "h": "0ba9788b27"
+  },
+  "y6-3-2-4-entry-boxes-and-a-calculator": {
+   "id": 97527,
+   "type": "post",
+   "title": "Yr6 Term 3.2.4 Entry boxes and a calculator",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-4-entry-boxes-and-a-calculator/",
+   "modified": "2026-12-29T11:19:39",
+   "h": "153a087c38"
+  },
+  "y6-3-2-5-objects-and-classes": {
+   "id": 97528,
+   "type": "post",
+   "title": "Yr6 Term 3.2.5 Objects and classes",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-5-objects-and-classes/",
+   "modified": "2026-12-29T11:19:38",
+   "h": "2b5cac08a2"
+  },
+  "y6-3-2-6-objects-on-the-move-bouncing-balls": {
+   "id": 97529,
+   "type": "post",
+   "title": "Yr6 Term 3.2.6 Objects on the move: bouncing balls",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-6-objects-on-the-move-bouncing-balls/",
+   "modified": "2026-12-29T11:19:38",
+   "h": "331ee753e8"
+  },
+  "y6-3-2-7-pong-project-with-classes": {
+   "id": 97530,
+   "type": "post",
+   "title": "Yr6 Term 3.2.7 Project: Pong with Ball and Bat classes",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-7-pong-project-with-classes/",
+   "modified": "2026-12-29T11:19:38",
+   "h": "662130ed4e"
+  },
+  "y6-3-2-python-3-windows-buttons-and-objects-end-of-unit-assessment": {
+   "id": 97531,
+   "type": "post",
+   "title": "Yr6 Term 3.2 End-of-unit assessment: Python 3: windows, buttons and objects",
+   "link": "https://ndovu.org.uk/cs/y6-3-2-python-3-windows-buttons-and-objects-end-of-unit-assessment/",
+   "modified": "2026-12-29T11:19:37",
+   "h": "3cd7d0afa6"
+  }
+ }
+}

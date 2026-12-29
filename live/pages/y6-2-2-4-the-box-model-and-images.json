@@ -1,0 +1,220 @@
+{
+ "act": [
+  {
+   "id": "e7ehPISeW_A",
+   "title": [
+    "Cropping a picture and adding it as a layer in GIMP (optional)",
+    "Recadrer une image et l'ajouter comme calque dans GIMP (facultatif)",
+    "Ein Bild zuschneiden und als Ebene in GIMP einfügen (freiwillig)",
+    "E Bild zouschneiden an als Ebene a GIMP derbäisetzen (fräiwëlleg)"
+   ],
+   "type": "video"
+  },
+  {
+   "css": "body {\n  font-family: Arial, sans-serif;\n  background: #f4f1ea;\n}\n.card {\n  background: white;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>The Vikings</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <main>\n    <section class=\"card\">\n      <h2>Longships</h2>\n      <p>Viking longships could sail in shallow rivers.</p>\n    </section>\n    <section class=\"card\">\n      <h2>Homes</h2>\n      <p>Vikings lived in longhouses with one big room.</p>\n    </section>\n  </main>\n\n</body>\n</html>",
+   "tasks": [
+    {
+     "css": "\\.card\\s*\\{[^}]*padding\\s*:",
+     "l": [
+      "Add padding inside the cards",
+      "Ajoute du padding dans les cartes",
+      "Füge padding in den Karten hinzu",
+      "Setz padding an d'Kaarten"
+     ]
+    },
+    {
+     "css": "\\.card\\s*\\{[^}]*border\\s*:",
+     "l": [
+      "Give the cards a border",
+      "Donne une bordure aux cartes",
+      "Gib den Karten einen Rahmen",
+      "Gëff de Kaarten e Rumm"
+     ]
+    },
+    {
+     "css": "\\.card\\s*\\{[^}]*margin\\s*:",
+     "l": [
+      "Add a margin so the cards don't touch",
+      "Ajoute une marge pour séparer les cartes",
+      "Füge margin hinzu, damit sich die Karten nicht berühren",
+      "Setz margin, fir datt d'Kaarte sech net beréieren"
+     ]
+    },
+    {
+     "l": [
+      "Add an image with alt text inside a <figure>",
+      "Ajoute une image avec texte alternatif dans une <figure>",
+      "Füge ein Bild mit Alternativtext in eine <figure> ein",
+      "Setz e Bild mat Alternativtext an eng <figure>"
+     ],
+     "sel": "figure img[alt]"
+    },
+    {
+     "l": [
+      "Credit the licence in a <figcaption>",
+      "Indique la licence dans une <figcaption>",
+      "Gib die Lizenz in einer <figcaption> an",
+      "Gëff d'Lizenz an enger <figcaption> un"
+     ],
+     "text": "<figcaption>[^<]*(CC BY|CC0|Creative Commons|public domain)"
+    }
+   ],
+   "title": [
+    "Card sections",
+    "Des sections en cartes",
+    "Abschnitte als Karten",
+    "Sektiounen als Kaarten"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain margin, border and padding.",
+   "Je sais expliquer margin, border et padding.",
+   "Ich kann margin, border und padding erklären.",
+   "Ech kann margin, border a padding erklären."
+  ],
+  [
+   "I can use them to make sections look like cards.",
+   "Je sais les utiliser pour que les sections ressemblent à des cartes.",
+   "Ich kann damit Abschnitte wie Karten aussehen lassen.",
+   "Ech kann domat Sektioune wéi Kaarten ausgesi loossen."
+  ],
+  [
+   "I can add an image in a figure with alt text and a licence credit.",
+   "Je sais ajouter une image dans une figure avec texte alternatif et licence.",
+   "Ich kann ein Bild in einer figure mit Alternativtext und Lizenzangabe einfügen.",
+   "Ech kann e Bild an enger figure mat Alternativtext a Lizenzugab asetzen."
+  ]
+ ],
+ "goal": [
+  "To control spacing with margin, border and padding, and add credited images in figures.",
+  "Gérer les espacements avec margin, border et padding, et ajouter des images avec leur source dans des figures.",
+  "Abstände mit margin, border und padding steuern und Bilder mit Quellenangabe in figures einfügen.",
+  "Ofstänn mat margin, border a padding steieren a Biller mat Quellenugab an figures setzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Every element is a box. padding is the space inside, between the content and the border; border is the line around it; margin is the space outside, between this box and the next.",
+   "Chaque élément est une boîte. padding est l'espace à l'intérieur, entre le contenu et la bordure ; border est le trait autour ; margin est l'espace à l'extérieur, entre cette boîte et la suivante.",
+   "Jedes Element ist eine Box. padding ist der Abstand innen zwischen Inhalt und Rahmen, border ist die Linie drumherum, margin ist der Abstand außen zur nächsten Box.",
+   "All Element ass eng Këscht. padding ass d'Plaz bannen, tëscht Inhalt a Rumm; border ass d'Linn ronderëm; margin ass d'Plaz dobaussen, bis bei déi nächst Këscht."
+  ],
+  [
+   "Only use images you have permission to use (your own, public domain or Creative Commons). Put them in a <figure> with a <figcaption> that gives the credit: “Photo: A. Person, CC BY 4.0”.",
+   "N'utilise que des images autorisées (les tiennes, du domaine public ou Creative Commons). Mets-les dans une <figure> avec une <figcaption> qui donne la source : « Photo : A. Person, CC BY 4.0 ».",
+   "Benutze nur erlaubte Bilder (eigene, gemeinfreie oder Creative Commons). Setze sie in eine <figure> mit einer <figcaption>, die die Quelle nennt: „Foto: A. Person, CC BY 4.0“.",
+   "Benotz just erlaabt Biller (deng eegen, Public Domain oder Creative Commons). Setz se an eng <figure> mat enger <figcaption>, déi d'Quell nennt: „Foto: A. Person, CC BY 4.0“."
+  ]
+ ],
+ "n": "2.2.4",
+ "next": {
+  "t": [
+   "A navigation bar with flexbox",
+   "Une barre de navigation avec flexbox",
+   "Eine Navigationsleiste mit Flexbox",
+   "Eng Navigatiounsleescht mat Flexbox"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-5-a-navigation-bar-with-flexbox/"
+ },
+ "prev": {
+  "t": [
+   "CSS: classes, ids and colour schemes",
+   "CSS : classes, ids et palettes de couleurs",
+   "CSS: Klassen, IDs und Farbschemata",
+   "CSS: Klassen, IDen a Faarfschemaen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-3-css-classes-ids-and-colour-schemes/"
+ },
+ "share": [
+  "What is the difference between margin and padding? Show it on your page.",
+  "Quelle est la différence entre margin et padding ? Montre-la sur ta page.",
+  "Was ist der Unterschied zwischen margin und padding? Zeige ihn auf deiner Seite.",
+  "Wat ass den Ënnerscheed tëscht margin a padding? Weis en op denger Säit."
+ ],
+ "slug": "y6-2-2-4-the-box-model-and-images",
+ "std": {
+  "c": [
+   "MS-PRO-PD-14",
+   "E5-ALG-PS-01"
+  ],
+  "d": [
+   "CA2",
+   "CA3",
+   "DL6"
+  ],
+  "i": [
+   "1.2.a",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "The box model and images with credit",
+  "Le modèle de boîte et les images avec la source",
+  "Das Box-Modell und Bilder mit Quellenangabe",
+  "De Box-Modell a Biller mat Quellenugab"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Use the box model to space out your pages. Find Creative Commons images for your topic, save them in an images folder, and add them with alt text and a credit.",
+   "Utilise le modèle de boîte pour aérer tes pages. Trouve des images Creative Commons pour ton sujet, range-les dans un dossier images et ajoute-les avec texte alternatif et source.",
+   "Nutze das Box-Modell, um deine Seiten luftiger zu machen. Finde Creative-Commons-Bilder zu deinem Thema, speichere sie in einem Ordner images und füge sie mit Alternativtext und Quelle ein.",
+   "Benotz de Box-Modell, fir deng Säite méi lofteg ze maachen. Fann Creative-Commons-Biller fir däin Thema, späicher se an engem Dossier images a setz se mat Alternativtext a Quell an."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can control spacing with margin, border and padding, and add credited images in figures.\n\nSC\nI can explain margin, border and padding.\nI can use them to make sections look like cards.\nI can add an image in a figure with alt text and a licence credit.",
+  "kq": "What is the difference between margin and padding? Which images are we allowed to use, and how do we credit them?",
+  "res": null,
+  "resT": "Lesson page\nNotepad and Chrome\nCreative Commons image search (for example Wikimedia Commons)\nVideo (optional): Cropping a picture and adding it as a layer in GIMP",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; draw the box model on the board (content, padding, border, margin).\n10–20 min · Teach: margin, border and padding; Creative Commons and public domain images; figure and figcaption for credits (recap from Year 5).\n20–35 min · Card sections on the lesson page.\n35–55 min · Pupils space out their own pages, find Creative Commons images, save them in an images folder and add them with alt text and a credit.\n55–60 min · Plenary: show margin and padding on your page.",
+  "ud": "Support: a ready-made .card rule to adapt.\nChallenge: use border-radius and a box-shadow, and explain what each does.",
+  "week": "4"
+ },
+ "u": "html",
+ "words": [
+  "boxmodel",
+  "alttext",
+  "creativecommons"
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🔴",
+     "id": "m",
+     "l": [
+      "Mars",
+      "Mars",
+      "Mars",
+      "Mars"
+     ]
+    },
+    {
+     "e": "🟡",
+     "id": "v",
+     "l": [
+      "Venus",
+      "Vénus",
+      "Venus",
+      "Venus"
+     ]
+    }
+   ],
+   "instr": [
+    "Listen to both pieces with your class. Then sort the words.",
+    "Écoute les deux morceaux avec ta classe. Puis trie les mots.",
+    "Hör dir beide Stücke mit deiner Klasse an. Sortiere dann die Wörter.",
+    "Lauschter déi zwee Stécker mat denger Klass. Sortéier dann d'Wierder."
+   ],
+   "items": [
+    {
+     "bin": "m",
+     "l": [
+      "loud",
+      "fort",
+      "laut",
+      "haart"
+     ]
+    },
+    {
+     "bin": "v",
+     "l": [
+      "quiet",
+      "doux",
+      "leise",
+      "lues"
+     ]
+    },
+    {
+     "bin": "m",
+     "l": [
+      "deep",
+      "grave",
+      "tief",
+      "déif"
+     ]
+    },
+    {
+     "bin": "v",
+     "l": [
+      "gentle",
+      "tendre",
+      "sanft",
+      "sanft"
+     ]
+    },
+    {
+     "bin": "m",
+     "l": [
+      "dark",
+      "sombre",
+      "dunkel",
+      "däischter"
+     ]
+    },
+    {
+     "bin": "v",
+     "l": [
+      "smooth",
+      "fluide",
+      "weich",
+      "weich"
+     ]
+    },
+    {
+     "bin": "m",
+     "l": [
+      "strong",
+      "puissant",
+      "kräftig",
+      "kräfteg"
+     ]
+    },
+    {
+     "bin": "v",
+     "l": [
+      "soft",
+      "léger",
+      "zart",
+      "zaart"
+     ]
+    },
+    {
+     "bin": "m",
+     "l": [
+      "scary",
+      "effrayant",
+      "unheimlich",
+      "onheemlech"
+     ]
+    },
+    {
+     "bin": "v",
+     "l": [
+      "relaxed",
+      "détendu",
+      "entspannt",
+      "entspaant"
+     ]
+    }
+   ],
+   "title": [
+    "Which words fit Mars and Venus?",
+    "Quels mots vont avec Mars et Vénus ?",
+    "Welche Wörter passen zu Mars und Venus?",
+    "Wéi eng Wierder passen zu Mars a Venus?"
+   ],
+   "type": "sort"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🔴",
+        "l": [
+         "Mars",
+         "Mars",
+         "Mars",
+         "Mars"
+        ]
+       },
+       {
+        "e": "🟡",
+        "l": [
+         "Venus",
+         "Vénus",
+         "Venus",
+         "Venus"
+        ]
+       },
+       {
+        "e": "🟠",
+        "l": [
+         "Jupiter",
+         "Jupiter",
+         "Jupiter",
+         "Jupiter"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "exciting",
+         "excitant",
+         "spannend",
+         "spannend"
+        ]
+       },
+       {
+        "l": [
+         "calm",
+         "calme",
+         "ruhig",
+         "roueg"
+        ]
+       },
+       {
+        "l": [
+         "happy",
+         "joyeux",
+         "fröhlich",
+         "frou"
+        ]
+       },
+       {
+        "l": [
+         "powerful",
+         "puissant",
+         "mächtig",
+         "mächteg"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "I like {0} because it sounds {1}.",
+      "J'aime {0} parce que ça sonne {1}.",
+      "Ich mag {0}, weil es {1} klingt.",
+      "Ech hu {0} gär, well et {1} klénkt."
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "e": "🔴",
+        "l": [
+         "Mars",
+         "Mars",
+         "Mars",
+         "Mars"
+        ]
+       },
+       {
+        "e": "🟡",
+        "l": [
+         "Venus",
+         "Vénus",
+         "Venus",
+         "Venus"
+        ]
+       },
+       {
+        "e": "🟠",
+        "l": [
+         "Jupiter",
+         "Jupiter",
+         "Jupiter",
+         "Jupiter"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "too loud",
+         "trop fort",
+         "zu laut",
+         "ze haart"
+        ]
+       },
+       {
+        "l": [
+         "too slow",
+         "trop lent",
+         "zu langsam",
+         "ze lues"
+        ]
+       },
+       {
+        "l": [
+         "scary",
+         "effrayant",
+         "unheimlich",
+         "onheemlech"
+        ]
+       },
+       {
+        "l": [
+         "boring",
+         "ennuyeux",
+         "langweilig",
+         "langweileg"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "I do not like {0} because it sounds {1}.",
+      "Je n'aime pas {0} parce que ça sonne {1}.",
+      "Ich mag {0} nicht, weil es {1} klingt.",
+      "Ech hunn {0} net gär, well et {1} klénkt."
+     ]
+    }
+   ],
+   "title": [
+    "My favourite planet music",
+    "Ma musique de planète préférée",
+    "Meine Lieblings-Planetenmusik",
+    "Meng Léiwlings-Planéitemusek"
+   ],
+   "type": "build"
+  }
+ ],
+ "can": [
+  [
+   "I can hear simple differences between pieces of music.",
+   "J'entends des différences simples entre des morceaux.",
+   "Ich höre einfache Unterschiede zwischen Musikstücken.",
+   "Ech héieren einfach Ënnerscheeder tëscht Musekstécker."
+  ],
+  [
+   "I can describe music using adjectives.",
+   "Je sais décrire une musique avec des adjectifs.",
+   "Ich kann Musik mit Adjektiven beschreiben.",
+   "Ech kann Musek mat Adjektiver beschreiwen."
+  ],
+  [
+   "I can say what I do and don't like about a piece of music.",
+   "Je sais dire ce que j'aime et ce que je n'aime pas dans un morceau.",
+   "Ich kann sagen, was mir an einem Musikstück gefällt und was nicht.",
+   "Ech kann soen, wat mir un engem Musekstéck gefält a wat net."
+  ]
+ ],
+ "goal": [
+  "To say how music can make us feel.",
+  "Dire ce que la musique peut nous faire ressentir.",
+  "Sagen, welche Gefühle Musik in uns weckt.",
+  "Soen, wéi eng Gefiller Musek an eis erwächt."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Gustav Holst wrote a set of music called The Planets. Each piece is named after a planet.",
+   "Gustav Holst a écrit une suite intitulée Les Planètes. Chaque morceau porte le nom d'une planète.",
+   "Gustav Holst schrieb eine Musik mit dem Namen Die Planeten. Jedes Stück ist nach einem Planeten benannt.",
+   "De Gustav Holst huet eng Musek mam Numm D'Planéite geschriwwen. All Stéck heescht no engem Planéit."
+  ],
+  [
+   "Mars, the Bringer of War is loud with a marching beat. Venus, the Bringer of Peace is slow and quiet.",
+   "Mars, celui qui apporte la guerre est fort, avec un rythme de marche. Vénus, celle qui apporte la paix est lente et douce.",
+   "Mars, der Kriegsbringer ist laut, mit Marschrhythmus. Venus, die Friedensbringerin ist langsam und leise.",
+   "Mars, de Bréngener vum Krich ass haart, mat engem Marschrhythmus. Venus, d'Bréngerin vum Fridden ass lues a roueg."
+  ],
+  [
+   "People can feel different things about the same music. That's OK!",
+   "Une même musique peut faire ressentir des choses différentes à chacun. C'est normal !",
+   "Dieselbe Musik kann bei Menschen verschiedene Gefühle wecken. Das ist in Ordnung!",
+   "Déi selwecht Musek ka bei Leit ënnerschiddlech Gefiller erwächen. Dat ass an der Rei!"
+  ]
+ ],
+ "n": "3.1.1",
+ "next": {
+  "t": [
+   "Rhythms and patterns",
+   "Rythmes et motifs",
+   "Rhythmen und Muster",
+   "Rhythmen a Musteren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-2-rhythms-and-patterns/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Programming animations",
+   "Évaluation de fin d'unité: Programmer des animations",
+   "Abschlusstest der Einheit: Animationen programmieren",
+   "Evaluatioun um Enn vun der Eenheet: Animatioune programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-programming-animations-end-of-unit-assessment/"
+ },
+ "share": [
+  "Which piece do you like the most? Why?",
+  "Quel morceau préfères-tu ? Pourquoi ?",
+  "Welches Stück magst du am liebsten? Warum?",
+  "Wéi e Stéck hues du am léifsten? Firwat?"
+ ],
+ "slug": "yr2-term-3-1-1-how-music-makes-us-feel",
+ "std": {
+  "c": [
+   "E1-SOC-CE-16"
+  ],
+  "d": [
+   "1-CS3"
+  ],
+  "i": [
+   "1.3.d",
+   "1.6.c",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS1.5"
+  ]
+ },
+ "t": [
+  "How music makes us feel",
+  "Ce que la musique nous fait ressentir",
+  "Wie Musik uns fühlen lässt",
+  "Wéi Musek eis spiere léisst"
+ ],
+ "task": [
+  [
+   "Listen to Mars and Venus with your class. What do you notice?",
+   "Écoute Mars et Vénus avec ta classe. Que remarques-tu ?",
+   "Hör dir Mars und Venus mit deiner Klasse an. Was fällt dir auf?",
+   "Lauschter Mars a Venus mat denger Klass. Wat fält dir op?"
+  ],
+  [
+   "With a partner, cut out the word cards and sort them under Mars or Venus.",
+   "Avec un camarade, découpe les cartes et classe-les sous Mars ou Vénus.",
+   "Schneide mit einem Partner die Wortkarten aus und sortiere sie unter Mars oder Venus.",
+   "Schneid mat engem Partner d'Wuertkaarten aus a sortéier se ënner Mars oder Venus."
+  ],
+  [
+   "Listen to Jupiter. Could any of your words describe it?",
+   "Écoute Jupiter. Certains de tes mots peuvent-ils le décrire ?",
+   "Hör dir Jupiter an. Passen einige deiner Wörter?",
+   "Lauschter Jupiter. Passen e puer vun denge Wierder?"
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To say how music can make us feel. Success Criteria: I can identify simple differences in pieces of music I can describe music using adjectives I can say what I do and don’t like about a piece of music Learning Outcomes: CSTA 1A‑DA‑06: Collect and present the same data in various visual formats 1A‑IC‑17: Work respectfully and responsibly with others online. 1A‑CS‑01: Select and operate appropriate software to perform a variety of tasks, and recognize that users have different needs and preferences for the technology they use ISTE 1.6.c Creative Communicator: Use digital tools to visually communicate complex ideas to others. 1.1.c Empowered Learner: Use technology to seek feedback that informs and improves their practice and to demonstrate their learning in a variety of ways. 1.3.d Knowledge Constructor: Build knowledge by exploring real-world issues and gain experience in applying their learning in authentic settings. KS1 National Curriculum Use technology purposefully to create, organise, store, manipulate and retrieve digital content Recognise common uses of information technology beyond school",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: Share information about Gustav Holst and The Planets from PowerPoint. Main Learning: Play the children the first two minutes of Mars and then Venus, the first two pieces from The Planets by Gustav Holst. (Linked on PowerPoint- purple circle with arrow) Think, pair and share- What do they notice about the music as they listen to it. Some examples could be: Mars was very loud, whereas Venus was much quieter Mars had a marching beat, while Venus was gentler and floaty like a dancer Mars sounded scary, like a battle scene from a movie or gaming soundtrack Venus was quiet and relaxing Collect ideas on IWB or large sheet of paper. Read the brief explanation (Slide 4) about the Mars and Venus pieces on PowerPoint. Ask the children: “Can you identify which piece is which, having listened to the music? What clues help you?” Then, tell the children that the titles of the pieces are Mars, the Bringer of War and Venus, the Bringer of Peace, respectively. Establish with the children that Holst chose the titles deliberately to represent the difference in the planets: Mars is louder and has a marching rhythm (like war), whereas Venus is slower and quieter (like peace). Do not go into too much detail at this stage, because the activity will help the children identify how each piece makes them feel. Individual Learning Provide the children with a ‘sorting word cards activity’. In pairs, the children are to cut out the cards and glue on the appropriate planet. The children can then add any more ideas from the IWB/ large sheet of paper of their own. Listen to another piece from Gustav Holst’s The Planets suite: Jupiter, the Bringer of Jollity. Ask children what they think ‘jollity’ means. Prompt children to think about the words that they have used already to describe Mars and Venus. Could any of the words describe this piece? How is this piece similar or different to the other pieces? Have the children heard any of this music before? Now that children have heard three different pieces of music, then invite them to give an opinion of what they like and do not like about each piece of music (sentence stem sheet with the school planning), using the sentence starters provided in the worksheet. Plenary: Tell children that you can use computers to make music. Explain that in the following lessons, children will be making music on a computer or iPad using our own Music maker (ndovu.org.uk/cs/music-maker). It runs in the browser and sends nothing off the device.",
+  "ud": "Support Allow supported groups to listen to shorter sections and replay them multiple times with adult help. Provide headphones for clearer listening without distraction. Greater Depth Challenge the children to think of synonyms for the emotions cards. EAL Provide sentence stems: “This music is…” “Mars sounds…” “I feel…” “I like/don’t like this because…” Evidence of Learning Sorted word card sheet. Resources PowerPoint iPads QR Code Prompt (if wanted) Sorting word cards activity Which piece of music do you like the most?",
+  "week": "Week 1"
+ },
+ "u": "music",
+ "words": [
+  "music",
+  "loud",
+  "quiet",
+  "feeling"
+ ]
+}

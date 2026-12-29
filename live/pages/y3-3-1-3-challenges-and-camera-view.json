@@ -1,0 +1,256 @@
+{
+ "act": [
+  {
+   "id": "PHc98Jx9yjI",
+   "title": [
+    "Adding challenges to our Kodu adventure",
+    "Ajouter des défis à notre aventure Kodu",
+    "Unserem Kodu-Abenteuer Herausforderungen hinzufügen",
+    "Eisem Kodu-Abenteuer Erausfuerderungen derbäisetzen"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Follow the character",
+       "Suivre le personnage",
+       "Der Figur folgen",
+       "Der Figur nogoen"
+      ],
+      [
+       "Fixed far away",
+       "Fixe et lointaine",
+       "Fest und weit weg",
+       "Fest a wäit ewech"
+      ]
+     ],
+     "pic": "🏎️",
+     "q": [
+      "A fast racing game where you steer a car.",
+      "Un jeu de course rapide où tu diriges une voiture.",
+      "Ein schnelles Rennspiel, bei dem du ein Auto lenkst.",
+      "E séiert Rennspill, wou s du en Auto stéiers."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "First-person",
+       "À la première personne",
+       "Ich-Perspektive",
+       "Ech-Perspektiv"
+      ],
+      [
+       "Fixed, from above",
+       "Fixe, vue de dessus",
+       "Fest, von oben",
+       "Fest, vun uewen"
+      ]
+     ],
+     "pic": "🗺️",
+     "q": [
+      "A puzzle where you must see the whole maze at once.",
+      "Une énigme où il faut voir tout le labyrinthe.",
+      "Ein Rätsel, bei dem man das ganze Labyrinth sehen muss.",
+      "E Rätsel, wou een dat ganzt Labyrinth gesi muss."
+     ]
+    }
+   ],
+   "title": [
+    "Which camera view?",
+    "Quelle vue de caméra ?",
+    "Welche Kameraansicht?",
+    "Wéi eng Kamera-Usiicht?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "items": [
+    [
+     "A path across water",
+     "Un chemin sur l'eau",
+     "Ein Weg über das Wasser",
+     "E Wee iwwer d'Waasser"
+    ],
+    [
+     "A character that chases you",
+     "Un personnage qui te poursuit",
+     "Eine Figur, die dich jagt",
+     "Eng Figur, déi dech verfollegt"
+    ],
+    [
+     "Apples hidden behind hills",
+     "Des pommes cachées derrière les collines",
+     "Äpfel hinter Hügeln versteckt",
+     "Äppel hannert Hiwwele verstoppt"
+    ],
+    [
+     "A timer",
+     "Un minuteur",
+     "Ein Timer",
+     "En Timer"
+    ],
+    [
+     "Interactive trees or walls",
+     "Des arbres ou murs interactifs",
+     "Interaktive Bäume oder Mauern",
+     "Interaktiv Beem oder Maueren"
+    ]
+   ],
+   "title": [
+    "Ideas for challenges",
+    "Idées de défis",
+    "Ideen für Herausforderungen",
+    "Iddie fir Erausfuerderungen"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can break my game into three challenges.",
+   "Je sais découper mon jeu en trois défis.",
+   "Ich kann mein Spiel in drei Herausforderungen zerlegen.",
+   "Ech kann mäi Spill an dräi Erausfuerderungen zerleeën."
+  ],
+  [
+   "I can add objects that make the game harder.",
+   "Je sais ajouter des objets qui rendent le jeu plus difficile.",
+   "Ich kann Objekte einbauen, die das Spiel schwerer machen.",
+   "Ech kann Objeten abauen, déi d'Spill méi schwéier maachen."
+  ],
+  [
+   "I can choose a camera view and explain why.",
+   "Je sais choisir une vue de caméra et expliquer pourquoi.",
+   "Ich kann eine Kameraansicht wählen und begründen.",
+   "Ech kann eng Kamera-Usiicht wielen a begrënnen."
+  ]
+ ],
+ "goal": [
+  "To make my game more challenging and choose a camera view that helps the player.",
+  "Rendre mon jeu plus difficile et choisir une vue de caméra qui aide le joueur.",
+  "Mein Spiel herausfordernder machen und eine hilfreiche Kameraansicht wählen.",
+  "Mäi Spill méi usprochsvoll maachen an eng Kamera-Usiicht wielen, déi dem Spiller hëlleft."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A good game has a clear goal and challenges that get a little harder. Decompose: what are the three problems the player must solve?",
+   "Un bon jeu a un but clair et des défis un peu plus durs à chaque fois. Décompose : quels sont les trois problèmes à résoudre ?",
+   "Ein gutes Spiel hat ein klares Ziel und Herausforderungen, die etwas schwerer werden. Zerlege: Welche drei Probleme muss der Spieler lösen?",
+   "E gutt Spill huet e kloert Zil an Erausfuerderungen, déi e bësse méi schwéier ginn. Zerleeë: Wéi eng dräi Problemer muss de Spiller léisen?"
+  ],
+  [
+   "The camera view changes how the player sees the world: following the character, fixed, or first-person.",
+   "La vue de la caméra change ce que voit le joueur : qui suit le personnage, fixe ou à la première personne.",
+   "Die Kameraansicht ändert, wie der Spieler die Welt sieht: der Figur folgend, fest oder aus der Ich-Perspektive.",
+   "D'Kamera-Usiicht ännert, wéi de Spiller d'Welt gesäit: der Figur no, fest oder aus der Ech-Perspektiv."
+  ]
+ ],
+ "n": "3.1.3",
+ "next": {
+  "t": [
+   "Scores and variables",
+   "Scores et variables",
+   "Punkte und Variablen",
+   "Punkten a Variabelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-4-scores-and-variables/"
+ },
+ "prev": {
+  "t": [
+   "Adding and programming characters",
+   "Ajouter et programmer des personnages",
+   "Figuren hinzufügen und programmieren",
+   "Figuren derbäisetzen a programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-2-programming-characters/"
+ },
+ "share": [
+  "What are the three separate challenges your player needs to solve to win?",
+  "Quels sont les trois défis que ton joueur doit relever pour gagner ?",
+  "Welche drei Herausforderungen muss dein Spieler lösen, um zu gewinnen?",
+  "Wéi eng dräi Erausfuerderungen muss däi Spiller léisen, fir ze gewannen?"
+ ],
+ "slug": "y3-3-1-3-challenges-and-camera-view",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E3-ALG-PS-01"
+  ],
+  "d": [
+   "AP1",
+   "CA2"
+  ],
+  "i": [
+   "1.5.c",
+   "1.4.b"
+  ],
+  "n": [
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Adding challenges and changing the camera view",
+  "Ajouter des défis et changer la vue de la caméra",
+  "Herausforderungen und Kameraansicht",
+  "Erausfuerderungen a Kamera-Usiicht"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accuracy first, then speed.",
+    "Échauffement de frappe : précision d'abord, puis vitesse.",
+    "Tipp-Aufwärmen: zuerst genau, dann schnell.",
+    "Tipp-Opwiermen: fir d'éischt genee, dann séier."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Use sections 5 and 6 of your teacher's guide. Add at least two new challenges to your world.",
+   "Utilise les sections 5 et 6 du guide de ton enseignant. Ajoute au moins deux nouveaux défis.",
+   "Benutze die Abschnitte 5 und 6 im Leitfaden deiner Lehrkraft. Füge mindestens zwei neue Herausforderungen hinzu.",
+   "Benotz d'Sektiounen 5 a 6 vum Guide vun dengem Enseignant. Setz mindestens zwou nei Erausfuerderungen derbäi."
+  ],
+  [
+   "Try different camera views and pick the best one for your game.",
+   "Essaie différentes vues de caméra et choisis la meilleure.",
+   "Probiere verschiedene Kameraansichten und wähle die beste.",
+   "Prouf verschidde Kamera-Usiichten a wiel déi bescht."
+  ],
+  [
+   "Save your world with a clear name.",
+   "Enregistre ton monde avec un nom clair.",
+   "Speichere deine Welt mit einem klaren Namen.",
+   "Späicher deng Welt mat engem däitlechen Numm."
+  ]
+ ],
+ "tn": {
+  "goal": "UK Nat. Curr.\"Solve problems by decomposing them into smaller parts.\"\n\nCSTA (L1B)1B-AP-11: Decompose (break down) problems into smaller, manageable subproblems to facilitate the program development process.\n\nISTE1.4.a (Innovative Designer): Know and use a deliberate design process for generating ideas... or solving authentic problems.",
+  "kq": "Focus: Decomposition & User Experience (UX)\nDecomposition: \"What are the three separate problems or challenges your player needs to solve to win?\" (Aligns with CSTA 1B-AP-11: Decomposing problems ).\nUser Experience: \"How does changing the camera view from 'First Person' to 'Bird's Eye' change how easy it is to play your game?\" (Aligns with ISTE 1.4.a: Deliberate design process ).\nDesign: \"Why might we want to hide an object behind a hill? How does that change what the player does?\"",
+  "res": null,
+  "resT": "ICT room / Kodu",
+  "teach": "Adding challenges and changing camera view\n\nStarter\n\nStart with the typing app (ndovu.org.uk/type) continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIn this lesson the children will mostly be using sections 5 and 6 of the guide, they should be working to make their game more challenging by adding other elements that enhance the game play. This could be interactive trees, changes to the landform or other new elements they want to add. The video gives some ideas but its likely they will have their own creative ideas.\n\nDecomposition Activity: Ask students to list the 3 distinct \"problems\" their game needs to solve this week (e.g., \"1. The player can't see the enemy. 2. The hill is too flat. 3. The game is too easy.\").\n\nThe second element is to change the camera view, the children need to know how to do this – even if they then revert to the original game view. \n\nVisual Programming: Explicitly link the camera angle change to \"User Experience (UX)\" design—how does the change affect how the player feels?\n\nThis is particularly important if they want to make things more difficult to see which works well with obstacles in the first person view.\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "3"
+ },
+ "u": "kodu",
+ "words": [
+  "decompose",
+  "camera",
+  "obstacleW"
+ ]
+}

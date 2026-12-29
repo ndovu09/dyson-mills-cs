@@ -1,0 +1,282 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Don't answer, and tell an adult",
+       "Ne pas répondre et en parler à un adulte",
+       "Nicht antworten und es einem Erwachsenen sagen",
+       "Net äntweren an et engem Erwuessene soen"
+      ],
+      [
+       "Tell them",
+       "Le lui dire",
+       "Es verraten",
+       "Et him soen"
+      ]
+     ],
+     "pic": "🕹️",
+     "q": [
+      "A player you don't know says: “Which school do you go to?”",
+      "Un joueur inconnu demande : « Tu vas dans quelle école ? »",
+      "Ein unbekannter Spieler fragt: „Auf welche Schule gehst du?“",
+      "En onbekannte Spiller freet: „Op wéi eng Schoul gees du?“"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "That's a warning sign: stop and tell",
+       "C'est un signal d'alerte : arrête et parles-en",
+       "Das ist ein Warnzeichen: aufhören und erzählen",
+       "Dat ass e Warnzeechen: ophalen a soen"
+      ],
+      [
+       "That's fine",
+       "C'est normal",
+       "Das ist in Ordnung",
+       "Dat ass an der Rei"
+      ]
+     ],
+     "pic": "💬",
+     "q": [
+      "Someone says: “Let's chat in a private app instead.”",
+      "Quelqu'un dit : « Parlons plutôt sur une appli privée. »",
+      "Jemand sagt: „Lass uns lieber in einer privaten App chatten.“",
+      "Een seet: „Komm mir chatte léiwer an enger privater App.“"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Healthy attention",
+       "Attention saine",
+       "Gesunde Aufmerksamkeit",
+       "Gesond Opmierksamkeet"
+      ],
+      [
+       "Unhealthy attention",
+       "Attention malsaine",
+       "Ungesunde Aufmerksamkeit",
+       "Ongesond Opmierksamkeet"
+      ]
+     ],
+     "pic": "👍",
+     "q": [
+      "A classmate likes your drawing and says it's cool.",
+      "Un camarade aime ton dessin et dit qu'il est génial.",
+      "Ein Mitschüler mag dein Bild und sagt, es ist cool.",
+      "E Klassekomerod fënnt däi Bild cool."
+     ]
+    }
+   ],
+   "title": [
+    "Is it okay?",
+    "Est-ce normal ?",
+    "Ist das okay?",
+    "Ass dat ok?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "steps": [
+    {
+     "e": "✋",
+     "l": [
+      "Stop replying",
+      "Arrête de répondre",
+      "Hör auf zu antworten",
+      "Hal op mat äntweren"
+     ]
+    },
+    {
+     "e": "📸",
+     "l": [
+      "Take a screenshot if you can",
+      "Fais une capture d'écran si tu peux",
+      "Mach einen Screenshot, wenn du kannst",
+      "Maach e Screenshot, wann s du kanns"
+     ]
+    },
+    {
+     "e": "🚫",
+     "l": [
+      "Block and report",
+      "Bloque et signale",
+      "Blockieren und melden",
+      "Blockéier a mell"
+     ]
+    },
+    {
+     "e": "🧑‍🏫",
+     "l": [
+      "Tell a trusted adult",
+      "Parles-en à un adulte de confiance",
+      "Erzähle es einer Vertrauensperson",
+      "So et engem Erwuessenen, deem s du vertraus"
+     ]
+    }
+   ],
+   "title": [
+    "Something online worries you. What do you do?",
+    "Quelque chose t'inquiète en ligne. Que fais-tu ?",
+    "Online macht dir etwas Sorgen. Was tust du?",
+    "Online mécht dir eppes Suergen. Wat méchs du?"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can spot warning signs in online chats.",
+   "Je sais repérer des signaux d'alerte dans les discussions en ligne.",
+   "Ich kann Warnzeichen in Online-Chats erkennen.",
+   "Ech kann Warnzeechen an Online-Chats erkennen."
+  ],
+  [
+   "I know personal information I must keep private.",
+   "Je connais les informations personnelles à garder privées.",
+   "Ich weiß, welche persönlichen Informationen privat bleiben müssen.",
+   "Ech weess, wéi eng perséinlech Informatioune privat musse bleiwen."
+  ],
+  [
+   "I know who I can tell.",
+   "Je sais à qui en parler.",
+   "Ich weiß, wem ich es erzählen kann.",
+   "Ech weess, wiem ech et soe kann."
+  ]
+ ],
+ "goal": [
+  "To recognise when attention from people online is not okay, and what to do.",
+  "Reconnaître quand l'attention de quelqu'un en ligne n'est pas normale, et quoi faire.",
+  "Erkennen, wann Aufmerksamkeit von Menschen im Netz nicht in Ordnung ist, und was man tut.",
+  "Erkennen, wéini Opmierksamkeet vu Leit online net an der Rei ass, a wat een da mécht."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Chatting while gaming or using apps can be fun. Lots of followers or likes is not always a good thing: you don't really know everyone.",
+   "Discuter en jouant ou sur les applis peut être amusant. Beaucoup d'abonnés ou de « j'aime », ce n'est pas toujours bien : tu ne connais pas vraiment tout le monde.",
+   "Chatten beim Spielen oder in Apps kann Spaß machen. Viele Follower oder Likes sind nicht immer gut: Du kennst nicht alle wirklich.",
+   "Beim Spillen oder an Appen ze chatte ka Spaass maachen. Vill Follower oder Likes sinn net ëmmer gutt: Du kenns net jiddereen wierklech."
+  ],
+  [
+   "Warning signs: asking for secrets, photos or where you live, gifts, or asking to move to a private chat. Stop and tell a trusted adult.",
+   "Signaux d'alerte : demander des secrets, des photos ou ton adresse, offrir des cadeaux, ou vouloir passer en discussion privée. Arrête et parles-en à un adulte de confiance.",
+   "Warnzeichen: nach Geheimnissen, Fotos oder deiner Adresse fragen, Geschenke, oder in einen privaten Chat wechseln wollen. Hör auf und erzähle es einer Vertrauensperson.",
+   "Warnzeechen: no Geheimnisser, Fotoen oder denger Adress froen, Kaddoen, oder an e private Chat wiessele wëllen. Hal op a so et engem Erwuessenen, deem s du vertraus."
+  ]
+ ],
+ "n": "1.2.11",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Healthy attention online and how computers work",
+   "Évaluation de fin d'unité: Attention saine en ligne et fonctionnement des ordinateurs",
+   "Abschlusstest der Einheit: Gesunde Aufmerksamkeit im Netz und wie Computer funktionieren",
+   "Evaluatioun um Enn vun der Eenheet: Gesond Opmierksamkeet online a wéi Computere funktionéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-healthy-attention-and-how-computers-work-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Good and bad attention",
+   "Bonne et mauvaise attention",
+   "Gute und schlechte Aufmerksamkeit",
+   "Gutt a schlecht Opmierksamkeet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-10-good-and-bad-attention/"
+ },
+ "share": [
+  "Why might someone online want to move a chat somewhere private?",
+  "Pourquoi quelqu'un en ligne voudrait-il passer en discussion privée ?",
+  "Warum will jemand online einen Chat vielleicht an einen privaten Ort verlegen?",
+  "Firwat wëll een online e Chat vläicht op eng privat Plaz verleeën?"
+ ],
+ "slug": "y4-1-2-11-attention-from-people-online",
+ "std": {
+  "c": [
+   "E3-SYS-SE-13",
+   "E2-SYS-SE-12"
+  ],
+  "d": [
+   "DL3",
+   "DL5",
+   "DL7"
+  ],
+  "i": [
+   "1.2.d",
+   "1.2.c"
+  ],
+  "n": [
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Attention from people online",
+  "L'attention des gens en ligne",
+  "Aufmerksamkeit von Menschen im Netz",
+  "Opmierksamkeet vu Leit online"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Read the poem on the slides together. What do you think each line is about?",
+   "Lisez ensemble le poème des diapositives. De quoi parle chaque ligne selon vous ?",
+   "Lest gemeinsam das Gedicht auf den Folien. Worum geht es in jeder Zeile?",
+   "Liest zesummen d'Gedicht op de Folien. Ëm wat geet et an all Zeil?"
+  ],
+  {
+   "l": [
+    "Explore the Thinkuknow pages for 8 to 10 year olds.",
+    "Explore les pages Thinkuknow pour les 8 à 10 ans.",
+    "Erkunde die Thinkuknow-Seiten für 8- bis 10-Jährige.",
+    "Entdeck d'Thinkuknow-Säite fir 8 bis 10 Joer al Kanner."
+   ],
+   "link": "Thinkuknow 8–10",
+   "url": "https://www.thinkuknow.co.uk/8_10/"
+  },
+  [
+   "If anything online worries you: stop, block, report and tell a trusted adult.",
+   "Si quelque chose t'inquiète en ligne : arrête, bloque, signale et parles-en à un adulte de confiance.",
+   "Wenn dir online etwas Sorgen macht: aufhören, blockieren, melden und einer Vertrauensperson erzählen.",
+   "Wann dir online eppes Suerge mécht: ophalen, blockéieren, mellen an et engem Erwuessenen, deem s du vertraus, soen."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE 1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online.\n\nCS - Computing Systems\n1B-CS-01 - Describe how internal and external parts of computing devices function to form a system.\n1B-CS-02 - Model how computer hardware and software work together as a system to accomplish tasks.",
+  "kq": "",
+  "res": null,
+  "resT": "Log in details\nComputers\nSeesaw logins\nHeadphones",
+  "teach": "Starter:\n\nChildren login to the computers (with support) and then open the typing app (ndovu.org.uk/type), they will continue from where they think they got up to last time. Use this time to support other children logging in whilst keeping an eye on whether the children are using their fingers correctly. When they are all logged in give the class 5 minutes before bringing them together for the main task.\n\nMain activity: \nShow the poem on page 18 of the slides\n \nAsk the following: \n \n1. Is the poem about being online or on tablet/phone or about being at school? \n \nExplain this activity will be about chatting and being on the internet and some of the attention that they might experience from people online. \n \n2. What do they think each line is about? [Can write on print outs/ use sticky notes or discuss as a class with it on a screen. \n \nExplanation for each line \n \nChat to, just a few- It can feel exciting to talk to people when on your tablet or phone when playing games, on apps or whilst watching things. Having lots of friends follow or like you is not always a good thing as they might not be people you can trust. When you chat to a few people that you know it can help to keep you safe and to enjoy your time together online. \n \nOn my phone, never alone- Watching and playing things on phones and on tablets/* i-pads can be really fun, and it can be really nice to share this with people at home. Instead of playing or watching things on your own, in your bedroom show people at home and tell them about what you have been learning or doing. *i-pad is often used as a generic term by children for a tablet device so please use as appropriate for your group \n \nNew friends; it depends- It can be flattering when someone sends a friend request or wants to follow/subscribe to you, but sharing your life and things about yourself are not for everyone to see or know. Never be online friends with people you haven’t met offline. \n \nNobody sees my body- On your i-pad/tablet or phone it is really important that even if you are dared to show your body on your camera that you can say no as it is private and not for anyone else to see. Even if they give you lots of attention or someone tries to trick you into showing by making you do a handstand or challenge you to change your clothes really quickly, you should say NO, and always tell someone you trust if this happens. \n \nExciting dare; take good care- Sometimes if you are talking to people or playing a game on your ipad/tablet or phone; you might be dared to do things which can seem like fun. Some people ask you to do dares so they can force you to do more and more things that might make you worried or upset. It’s important that you say no when something doesn’t feel right – it can be as impressive as doing a dare. And if possible tell an adult you trust. \n \nComments and views; are ok to lose- When people give you lots of comments, compliments and views it can feel really good. But sometimes they will be because they want something from you and might want you to do something you might be embarrassed for your mum or dad to see. It is ok to just get comments and views from people you know, like and trust a small number of comments from people you know really mean a lot. \n \nTrust who you know; not just those that follow- Knowing who to trust online can be hard, it can feel like people we know from, apps or games on the i-pad are people we can trust, however that is not always true. It can help to know who you can talk to if you are not sure about who is following, or connecting with you on your phone or tablet. Always ask someone at home if they are happy for the person that has sent a friend request or followed you to make contact?\n\nHardware\nV. Extend (30 - 60 minutes)\nAssign the Extend activity for center or extension partner work.\nhttps://app.seesaw.me/#/activities/library?premium_activity=prompt.709bef82-8979-4f62-89df-341d1b50c9e2&tab=school\nPage 1: Click the speaker to listen.\nPage 2: Student partners work together to review their Connect activity video game hardware drawing. They will use common classroom materials to build a model prototype and explain what their video game hardware could do.\nPage 3: The partners will find another student to test the video game hardware model prototype. They can use the questions and record or take notes of their test.\nPage 4: Students will use the testing feedback to improve their model and record the changes they made.\n\nPlenary:\n\nDiscuss successes and areas the children have struggled, mirror something onto the board that a child has done well with or needs help from the rest of the class to work through. (In the first lesson you may not have time for a plenary).",
+  "ud": "Teacher to assist as needed. \n\nMore able pupils to support nearby peers. Consider seating plan or ICT buddy system.",
+  "week": "3"
+ },
+ "u": "esafety",
+ "words": [
+  "attention",
+  "private",
+  "trusted",
+  "block_report"
+ ]
+}

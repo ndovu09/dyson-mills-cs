@@ -1,0 +1,272 @@
+{
+ "act": [
+  {
+   "pairs": [
+    [
+     {
+      "l": [
+       "https",
+       "https",
+       "https",
+       "https"
+      ]
+     },
+     [
+      "the secure protocol",
+      "le protocole sécurisé",
+      "das sichere Protokoll",
+      "de séchere Protokoll"
+     ]
+    ],
+    [
+     {
+      "l": [
+       "www.example.lu",
+       "www.example.lu",
+       "www.example.lu",
+       "www.example.lu"
+      ]
+     },
+     [
+      "the domain name",
+      "le nom de domaine",
+      "der Domainname",
+      "den Domännumm"
+     ]
+    ],
+    [
+     {
+      "l": [
+       ".lu",
+       ".lu",
+       ".lu",
+       ".lu"
+      ]
+     },
+     [
+      "the country code for Luxembourg",
+      "le code du pays (Luxembourg)",
+      "die Länderkennung für Luxemburg",
+      "de Landcode fir Lëtzebuerg"
+     ]
+    ],
+    [
+     {
+      "l": [
+       "/page",
+       "/page",
+       "/page",
+       "/page"
+      ]
+     },
+     [
+      "the page on the site",
+      "la page du site",
+      "die Seite auf der Website",
+      "d'Säit op der Websäit"
+     ]
+    ]
+   ],
+   "title": [
+    "Parts of a URL",
+    "Les parties d'une URL",
+    "Teile einer URL",
+    "Deeler vun enger URL"
+   ],
+   "type": "match"
+  },
+  {
+   "steps": [
+    {
+     "e": "⌨️",
+     "l": [
+      "You type the web address",
+      "Tu tapes l'adresse web",
+      "Du tippst die Webadresse",
+      "Du tipps d'Webadress"
+     ]
+    },
+    {
+     "e": "📨",
+     "l": [
+      "The browser sends a request to the web server",
+      "Le navigateur envoie une demande au serveur",
+      "Der Browser schickt eine Anfrage an den Webserver",
+      "De Browser schéckt eng Ufro un de Webserver"
+     ]
+    },
+    {
+     "e": "🗄️",
+     "l": [
+      "The server sends back the page's files",
+      "Le serveur renvoie les fichiers de la page",
+      "Der Server schickt die Dateien der Seite zurück",
+      "De Server schéckt d'Fichiere vun der Säit zréck"
+     ]
+    },
+    {
+     "e": "🖥️",
+     "l": [
+      "The browser displays the page",
+      "Le navigateur affiche la page",
+      "Der Browser zeigt die Seite an",
+      "De Browser weist d'Säit"
+     ]
+    }
+   ],
+   "title": [
+    "What happens when you visit a page?",
+    "Que se passe-t-il quand tu visites une page ?",
+    "Was passiert, wenn du eine Seite besuchst?",
+    "Wat geschitt, wann s du eng Säit besichs?"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can name some web browsers.",
+   "Je sais nommer des navigateurs web.",
+   "Ich kann einige Webbrowser nennen.",
+   "Ech kann e puer Webbrowser nennen."
+  ],
+  [
+   "I can explain what happens when I type a web address.",
+   "Je sais expliquer ce qui se passe quand je tape une adresse web.",
+   "Ich kann erklären, was passiert, wenn ich eine Webadresse eintippe.",
+   "Ech kann erklären, wat geschitt, wann ech eng Webadress antippen."
+  ],
+  [
+   "I can find the parts of a URL.",
+   "Je sais trouver les parties d'une URL.",
+   "Ich kann die Teile einer URL finden.",
+   "Ech kann d'Deeler vun enger URL fannen."
+  ]
+ ],
+ "goal": [
+  "To find out what web browsers are and how they work.",
+  "Découvrir ce que sont les navigateurs web et comment ils fonctionnent.",
+  "Herausfinden, was Webbrowser sind und wie sie funktionieren.",
+  "Erausfannen, wat Webbrowser sinn a wéi se funktionéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A browser (like Chrome, Edge, Firefox or Safari) asks a web server for a page, then turns the HTML code it gets back into the page you see.",
+   "Un navigateur (Chrome, Edge, Firefox ou Safari) demande une page à un serveur web, puis transforme le code HTML reçu en page visible.",
+   "Ein Browser (Chrome, Edge, Firefox oder Safari) fragt einen Webserver nach einer Seite und verwandelt den HTML-Code in die Seite, die du siehst.",
+   "E Browser (Chrome, Edge, Firefox oder Safari) freet e Webserver no enger Säit a mécht aus dem HTML-Code déi Säit, déi s du gesäis."
+  ],
+  [
+   "A URL like https://www.example.lu/page has parts: the protocol (https), the domain name (www.example.lu) and the page path.",
+   "Une URL comme https://www.example.lu/page a des parties : le protocole (https), le nom de domaine (www.example.lu) et le chemin de la page.",
+   "Eine URL wie https://www.example.lu/page hat Teile: das Protokoll (https), den Domainnamen (www.example.lu) und den Seitenpfad.",
+   "Eng URL wéi https://www.example.lu/page huet Deeler: de Protokoll (https), den Domännumm (www.example.lu) an de Säitepad."
+  ]
+ ],
+ "n": "1.2.4",
+ "next": {
+  "t": [
+   "How search engines work",
+   "Comment fonctionnent les moteurs de recherche",
+   "Wie Suchmaschinen funktionieren",
+   "Wéi Sichmaschinne funktionéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-5-search-engines/"
+ },
+ "prev": {
+  "t": [
+   "Getting connected: wired and wireless",
+   "Se connecter : filaire et sans fil",
+   "Verbunden sein: mit und ohne Kabel",
+   "Verbonne sinn: mat an ouni Kabel"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-3-wired-and-wireless/"
+ },
+ "share": [
+  "What is the difference between a browser and a search engine?",
+  "Quelle différence entre un navigateur et un moteur de recherche ?",
+  "Was ist der Unterschied zwischen Browser und Suchmaschine?",
+  "Wat ass den Ënnerscheed tëscht Browser a Sichmaschinn?"
+ ],
+ "slug": "y5-1-2-4-web-browsers",
+ "std": {
+  "c": [
+   "E3-SYS-NT-14",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "CS4"
+  ],
+  "i": [
+   "1.1.d"
+  ],
+  "n": [
+   "KS2.4"
+  ]
+ },
+ "t": [
+  "Web browsers",
+  "Les navigateurs web",
+  "Webbrowser",
+  "Webbrowser"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Follow section 3 in OneNote (Yr5 – The Internet).",
+   "Suis la section 3 dans OneNote (Yr5 – The Internet).",
+   "Folge Abschnitt 3 in OneNote (Yr5 – The Internet).",
+   "Folleg der Sektioun 3 an OneNote (Yr5 – The Internet)."
+  ],
+  [
+   "Make slides about web browsers. The second video shows a timeline of browsers you could use.",
+   "Crée des diapositives sur les navigateurs. La deuxième vidéo montre une frise des navigateurs.",
+   "Erstelle Folien über Webbrowser. Das zweite Video zeigt eine Zeitleiste der Browser.",
+   "Maach Folien iwwer Webbrowser. Deen zweete Video weist eng Zäitlinn vun de Browseren."
+  ],
+  [
+   "Add a reference (the link) for every fact you use.",
+   "Ajoute une référence (le lien) pour chaque information utilisée.",
+   "Füge für jede Information eine Quellenangabe (den Link) hinzu.",
+   "Setz fir all Informatioun eng Quellenugab (de Link) derbäi."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "1A-DA-05 - Store, copy, search, retrieve, modify, and delete information using a computing device and define the information stored as data.\n1B-AP-14 - Observe intellectual property rights and give appropriate attribution when creating or remixing programs.\n1B-IC-18 - Discuss computing technologies that have changed the world, and express how those technologies influence, and are influenced by, cultural practices.\n1B-IC-21 - Use public domain or creative commons media, and refrain from copying or using material created by others without permission.\n1.2. Digital Citizen Students recognize the responsibilities and opportunities for\ncontributing to their digital communities. \nStudents:\n1.2.a. Manage their digital identity and understand the lasting impact of their online behaviors on themselves and others and make safe, legal and ethical decisions in the digital world.",
+  "kq": "",
+  "res": null,
+  "resT": "PowerPoint\nOneNote\nHeadphones",
+  "teach": "Research and create pages about Web browsers\n\nStarter:\n\nChildren to login and open the typing app (ndovu.org.uk/type), they should continue their typing practice from the previous lesson. Teachers to emphasis the importance of finger position unless supporting children who need help getting logged on. When all children are logged in – give all children another few minutes before bringing them together to start the main task.\n\nMain:\n\nUse section 3 to discover about what web browsers are and how they work – use this information to produce some additional PowerPoint pages about browsers – the second video shows the time line of development of the different browsers which some children may find useful to extract information from.\n\nPlenary:\n\nRecap the main session, if any children encountered specific difficulties or achieved something exceptional use the screen sharing software to allow them to share this with the rest of the class.",
+  "ud": "HA to support peers sat near them.\n\nTeacher support for LA whilst other children to use OneNote and follow instructions independently.",
+  "week": "3"
+ },
+ "u": "internet",
+ "words": [
+  "browser",
+  "url",
+  "www"
+ ]
+}

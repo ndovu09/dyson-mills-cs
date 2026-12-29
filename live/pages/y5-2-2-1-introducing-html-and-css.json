@@ -1,0 +1,227 @@
+{
+ "act": [
+  {
+   "id": "YXbIeU5BxAM",
+   "title": [
+    "Starting web editing with Notepad",
+    "Commencer à créer une page web avec le Bloc-notes",
+    "Mit dem Editor eine Webseite beginnen",
+    "Mam Editor eng Websäit ufänken"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "mJk0DD24Txw",
+   "title": [
+    "Using Notepad and Chrome to build the structure and text of our web pages",
+    "Construire la structure et le texte de nos pages web avec le Bloc-notes et Chrome",
+    "Mit Editor und Chrome Aufbau und Text unserer Webseiten erstellen",
+    "Mam Editor a Chrome d'Struktur an den Text vun eise Websäite maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>My website</title>\n</head>\n<body>\n  <h1>My topic</h1>\n\n</body>\n</html>",
+   "instr": [
+    "Change the heading to your topic and add a paragraph with <p> … </p>.",
+    "Change le titre pour ton sujet et ajoute un paragraphe avec <p> … </p>.",
+    "Ändere die Überschrift in dein Thema und füge einen Absatz mit <p> … </p> hinzu.",
+    "Änner d'Iwwerschrëft an däin Thema a setz en Abschnitt mat <p> … </p> derbäi."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "Change the h1 heading to your own topic",
+      "Change le titre h1 pour ton sujet",
+      "Ändere die h1-Überschrift in dein Thema",
+      "Änner d'h1-Iwwerschrëft an däin Thema"
+     ],
+     "text": "<h1>(?!\\s*My topic\\s*<)[^<]+</h1>"
+    },
+    {
+     "l": [
+      "Add a paragraph <p>",
+      "Ajoute un paragraphe <p>",
+      "Füge einen Absatz <p> hinzu",
+      "Setz en Abschnitt <p> derbäi"
+     ],
+     "sel": "p"
+    },
+    {
+     "l": [
+      "Change the page title in <title>",
+      "Change le titre de la page dans <title>",
+      "Ändere den Seitentitel in <title>",
+      "Änner de Säitentitel an <title>"
+     ],
+     "text": "<title>(?!\\s*My website\\s*<)[^<]+</title>"
+    }
+   ],
+   "title": [
+    "Your first web page",
+    "Ta première page web",
+    "Deine erste Webseite",
+    "Deng éischt Websäit"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain what HTML is.",
+   "Je sais expliquer ce qu'est le HTML.",
+   "Ich kann erklären, was HTML ist.",
+   "Ech kann erklären, wat HTML ass."
+  ],
+  [
+   "I can write opening and closing tags.",
+   "Je sais écrire des balises ouvrantes et fermantes.",
+   "Ich kann öffnende und schließende Tags schreiben.",
+   "Ech kann opmaachend an zoumaachend Tags schreiwen."
+  ],
+  [
+   "I can create index.html.",
+   "Je sais créer index.html.",
+   "Ich kann index.html erstellen.",
+   "Ech kann index.html erstellen."
+  ]
+ ],
+ "goal": [
+  "To understand that websites are written in HTML and create a basic page.",
+  "Comprendre que les sites sont écrits en HTML et créer une page simple.",
+  "Verstehen, dass Websites in HTML geschrieben sind, und eine einfache Seite erstellen.",
+  "Verstoen, datt Websäiten an HTML geschriwwe sinn, an eng einfach Säit maachen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "HTML uses tags in angle brackets. Most come in pairs: <h1> opens a heading and </h1> closes it.",
+   "Le HTML utilise des balises entre chevrons. La plupart vont par deux : <h1> ouvre un titre et </h1> le ferme.",
+   "HTML benutzt Tags in spitzen Klammern. Die meisten kommen paarweise: <h1> öffnet eine Überschrift, </h1> schließt sie.",
+   "HTML benotzt Tags a spatze Klameren. Déi meescht kommen zu zwee: <h1> mécht eng Iwwerschrëft op an </h1> mécht se zou."
+  ],
+  [
+   "The home page of a website is usually called index.html. The browser reads the code and shows the page.",
+   "La page d'accueil s'appelle en général index.html. Le navigateur lit le code et affiche la page.",
+   "Die Startseite einer Website heißt meist index.html. Der Browser liest den Code und zeigt die Seite.",
+   "D'Startsäit vun enger Websäit heescht meeschtens index.html. De Browser liest de Code a weist d'Säit."
+  ],
+  [
+   "We write HTML in Notepad and look at it in Chrome. The first time you save, choose File > Save as, set “Save as type” to All files, type a name ending in .html (for example index.html) and save it in your site folder in OneDrive. Style sheets are saved the same way, ending in .css.",
+   "On écrit le HTML dans le Bloc-notes et on le regarde dans Chrome. La première fois, choisis Fichier > Enregistrer sous, mets « Type » sur Tous les fichiers, tape un nom qui finit par .html (par exemple index.html) et enregistre-le dans le dossier de ton site sur OneDrive. Les feuilles de style s'enregistrent de la même façon, avec .css.",
+   "Wir schreiben HTML im Editor (Notepad) und sehen es uns in Chrome an. Beim ersten Speichern wählst du Datei > Speichern unter, stellst „Dateityp“ auf Alle Dateien, tippst einen Namen mit .html am Ende (zum Beispiel index.html) und speicherst ihn im Ordner deiner Website in OneDrive. Stylesheets speicherst du genauso, mit .css am Ende.",
+   "Mir schreiwen HTML am Notepad a kucken et am Chrome. Fir d'éischt Kéier wiels du Fichier > Späicheren ënner, setz „Typ“ op All Fichieren, tipp en Numm, deen op .html ophält (zum Beispill index.html), a späicher en am Dossier vun denger Websäit op OneDrive. Stylesheets späichers du d'selwecht, mat .css um Enn."
+  ]
+ ],
+ "n": "2.2.1",
+ "next": {
+  "t": [
+   "Text, lists and comments",
+   "Texte, listes et commentaires",
+   "Text, Listen und Kommentare",
+   "Text, Lëschten a Kommentaren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-2-text-lists-and-comments/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: micro:bit programs for real users",
+   "Évaluation de fin d'unité: Des programmes micro:bit pour de vrais utilisateurs",
+   "Abschlusstest der Einheit: micro:bit-Programme für echte Nutzer",
+   "Evaluatioun um Enn vun der Eenheet: micro:bit-Programmer fir richteg Benotzer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-1-microbit-programs-for-users-end-of-unit-assessment/"
+ },
+ "share": [
+  "Why do most HTML tags need a closing tag?",
+  "Pourquoi la plupart des balises HTML ont-elles besoin d'une balise fermante ?",
+  "Warum brauchen die meisten HTML-Tags ein schließendes Tag?",
+  "Firwat brauchen déi meescht HTML-Tags en zoumaachenden Tag?"
+ ],
+ "slug": "y5-2-2-1-introducing-html-and-css",
+ "std": {
+  "c": [
+   "E4-ALG-PS-01",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP3",
+   "CA2"
+  ],
+  "i": [
+   "1.6.a",
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Introducing HTML and CSS",
+  "Découvrir HTML et CSS",
+  "HTML und CSS kennenlernen",
+  "HTML a CSS kenne léieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you'll need accurate typing for code!",
+    "Échauffement de frappe : il faut taper précisément pour coder !",
+    "Tipp-Aufwärmen: Für Code musst du genau tippen!",
+    "Tipp-Opwiermen: Fir Code muss du genee tippen!"
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Choose a topic for your website, linked to science or humanities.",
+   "Choisis un sujet pour ton site, lié aux sciences ou aux sciences humaines.",
+   "Wähle ein Thema für deine Website aus Sachkunde oder Geschichte.",
+   "Wiel en Thema fir deng Websäit aus de Wëssenschaften oder der Geschicht."
+  ],
+  [
+   "Open Notepad (Start, then type Notepad) and Chrome, and put the two windows side by side.",
+   "Ouvre le Bloc-notes (Démarrer, puis tape Bloc-notes) et Chrome, et place les deux fenêtres côte à côte.",
+   "Öffne den Editor Notepad (Start, dann Editor tippen) und Chrome und stelle beide Fenster nebeneinander.",
+   "Maach den Notepad (Start, dann Notepad tippen) an de Chrome op a stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Watch the Introduction and HTML and CSS videos, then create index.html.",
+   "Regarde les vidéos d'introduction et HTML et CSS, puis crée index.html.",
+   "Sieh dir die Videos zur Einführung und zu HTML und CSS an und erstelle index.html.",
+   "Kuck d'Videoen zur Aféierung an zu HTML a CSS a maach index.html."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I know that websites are written in HTML\n\nSC\n\nTo understand the basics of HTML\n\nTo create a basic site using HTML\n\nTo be able to change file extensions.",
+  "kq": "",
+  "res": null,
+  "resT": "ICT room / Notepad / OneDrive / Chrome",
+  "teach": "Introduce HTML and CSS: Create Index.html as the start of the website\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nBefore starting think of a topic the children should produce their website about – links with Science or Humanities will allow them to also consolidate their learning beyond computing.\n\nIntroduce the topic of HTML and CSS – the coding needed to make websites work. Use the videos in Introduction and HTML and CSS to give the children a grounding in the topic before starting to make their own webpages.\n\nMost webdesign these days is done with a WSIWYG editor (what you see if what you get) we are going back to basics and using text – there are two reasons for this – 1. You don’t need to buy any software and 2. It helps build a basic understanding of HTML and CSS which comes up a lot in GCSE and beyond.\n\nRun carefully through 3. Creating a webpage ensuring that they understand that they are editing it in one program and opening it in another. If they can grasp this the following lessons will be much easier.\n\nThe ideal end of this lesson is for every child to be able to open a browser window with a small amount of text – if some children are grasping this quickly allow them to progress through the following sections in the OneNote whilst you support those needing more input. \n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "1"
+ },
+ "u": "html",
+ "words": [
+  "html",
+  "tag",
+  "website",
+  "browser"
+ ]
+}

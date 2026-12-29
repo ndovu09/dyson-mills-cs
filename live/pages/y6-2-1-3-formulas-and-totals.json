@@ -1,0 +1,301 @@
+{
+ "act": [
+  {
+   "id": "SfyQ89wwQpU",
+   "title": [
+    "Creating a simple formula in Excel",
+    "Créer une formule simple dans Excel",
+    "Eine einfache Formel in Excel erstellen",
+    "Eng einfach Formel an Excel maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "cells": {
+    "A1": [
+     "Village",
+     "Village",
+     "Dorf",
+     "Duerf"
+    ],
+    "A2": "Ashby",
+    "A3": "Brockley",
+    "A4": "Cranford",
+    "A5": "Dunmow",
+    "A6": [
+     "Total",
+     "Total",
+     "Summe",
+     "Total"
+    ],
+    "B1": [
+     "Households",
+     "Foyers",
+     "Haushalte",
+     "Stéit"
+    ],
+    "B2": "24",
+    "B3": "15",
+    "B4": "32",
+    "B5": "9",
+    "C1": [
+     "Ploughs",
+     "Charrues",
+     "Pflüge",
+     "Plou"
+    ],
+    "C2": "6",
+    "C3": "4",
+    "C4": "9",
+    "C5": "2",
+    "D1": [
+     "Value (shillings)",
+     "Valeur (shillings)",
+     "Wert (Schilling)",
+     "Wäert (Schilling)"
+    ],
+    "D2": "60",
+    "D3": "40",
+    "D4": "100",
+    "D5": "20",
+    "E1": [
+     "Tax (10%)",
+     "Impôt (10 %)",
+     "Steuer (10 %)",
+     "Steier (10 %)"
+    ]
+   },
+   "chart": {
+    "labels": "A2:A5",
+    "title": [
+     "Value (shillings)",
+     "Valeur (shillings)",
+     "Wert (Schilling)",
+     "Wäert (Schilling)"
+    ],
+    "values": "D2:D5"
+   },
+   "cols": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "instr": [
+    "(example figures for practice) Add a total row, then a tax column at 10% of each village's value (=D2*0.1).",
+    "(chiffres d'exemple pour s'entraîner) Ajoute une ligne de total, puis une colonne d'impôt à 10 % de la valeur (=D2*0.1).",
+    "(Beispielzahlen zum Üben) Füge eine Summenzeile hinzu, dann eine Steuerspalte mit 10 % des Werts (=D2*0.1).",
+    "(Beispillzuelen fir ze üben) Setz eng Zommenzeil derbäi, dann eng Steierkolonn mat 10 % vum Wäert (=D2*0.1)."
+   ],
+   "lock": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "A6",
+    "E1"
+   ],
+   "rows": 6,
+   "tasks": [
+    {
+     "cell": "D6",
+     "expect": 220,
+     "formula": true,
+     "l": [
+      "D6: total value with =SUM(D2:D5)",
+      "D6 : valeur totale avec =SUM(D2:D5)",
+      "D6: Gesamtwert mit =SUM(D2:D5)",
+      "D6: Gesamtwäert mat =SUM(D2:D5)"
+     ]
+    },
+    {
+     "cell": "B6",
+     "expect": 80,
+     "formula": true,
+     "l": [
+      "B6: total households",
+      "B6 : total des foyers",
+      "B6: Haushalte gesamt",
+      "B6: Stéit am Ganzen"
+     ]
+    },
+    {
+     "cell": "E2",
+     "expect": 6,
+     "formula": true,
+     "l": [
+      "E2: Ashby's tax =D2*0.1",
+      "E2 : impôt d'Ashby =D2*0.1",
+      "E2: Steuer von Ashby =D2*0.1",
+      "E2: Steier vun Ashby =D2*0.1"
+     ]
+    }
+   ],
+   "title": [
+    "Total the villages",
+    "Additionne les villages",
+    "Summiere die Dörfer",
+    "Zomméier d'Dierfer"
+   ],
+   "type": "sheet"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can write a SUM formula.",
+   "Je sais écrire une formule SUM.",
+   "Ich kann eine SUM-Formel schreiben.",
+   "Ech kann eng SUM-Formel schreiwen."
+  ],
+  [
+   "I can use cell references correctly.",
+   "Je sais utiliser les références de cellules correctement.",
+   "Ich kann Zellbezüge richtig benutzen.",
+   "Ech kann Zellbezéier richteg benotzen."
+  ],
+  [
+   "I can explain why spreadsheets recalculate automatically.",
+   "Je sais expliquer pourquoi le tableur recalcule tout seul.",
+   "Ich kann erklären, warum Tabellen automatisch neu rechnen.",
+   "Ech kann erklären, firwat Tabellen automatesch nei rechnen."
+  ]
+ ],
+ "goal": [
+  "To use formulas to calculate totals.",
+  "Utiliser des formules pour calculer des totaux.",
+  "Mit Formeln Summen berechnen.",
+  "Mat Formelen Zomme berechnen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "=SUM(D2:D5) adds every cell from D2 to D5. Using cell references (not typed numbers) means totals update when the data changes.",
+   "=SUM(D2:D5) additionne toutes les cellules de D2 à D5. Utiliser des références (pas des nombres tapés) met les totaux à jour quand les données changent.",
+   "=SUM(D2:D5) addiert alle Zellen von D2 bis D5. Mit Zellbezügen (statt getippter Zahlen) aktualisieren sich Summen, wenn sich Daten ändern.",
+   "=SUM(D2:D5) rechent all Zellen vun D2 bis D5 zesummen. Mat Zellbezéier (amplaz getippten Zuelen) aktualiséiere sech d'Zommen, wann d'Donnéeë sech änneren."
+  ]
+ ],
+ "n": "2.1.3",
+ "next": {
+  "t": [
+   "Sorting data and making charts",
+   "Trier des données et créer des graphiques",
+   "Daten sortieren und Diagramme erstellen",
+   "Donnéeë sortéieren a Grafike maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-4-sorting-and-charts/"
+ },
+ "prev": {
+  "t": [
+   "Formatting and structuring data",
+   "Mettre en forme et structurer les données",
+   "Daten formatieren und strukturieren",
+   "Donnéeë formatéieren a strukturéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-2-formatting-data/"
+ },
+ "share": [
+  "Why is =SUM(D2:D5) better than typing 60+40+100+20?",
+  "Pourquoi =SUM(D2:D5) vaut-il mieux que taper 60+40+100+20 ?",
+  "Warum ist =SUM(D2:D5) besser als 60+40+100+20 einzutippen?",
+  "Firwat ass =SUM(D2:D5) besser wéi 60+40+100+20 anzetippen?"
+ ],
+ "slug": "y6-2-1-3-formulas-and-totals",
+ "std": {
+  "c": [
+   "E4-DAT-DC-09",
+   "E5-PRO-VD-06"
+  ],
+  "d": [
+   "DA3",
+   "DA2"
+  ],
+  "i": [
+   "1.5.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Formulas and totals",
+  "Formules et totaux",
+  "Formeln und Summen",
+  "Formelen a Zommen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open this lesson in the Class Notebook and Excel.",
+   "Ouvre ce cours dans le bloc-notes et dans Excel.",
+   "Öffne diese Stunde im Kursnotizbuch und in Excel.",
+   "Maach dës Stonn am Klassennotizbuch an am Excel op."
+  ],
+  [
+   "Write SUM formulas for your Domesday data. Change one number: what happens to the total?",
+   "Écris des formules SUM pour tes données. Change un nombre : que devient le total ?",
+   "Schreibe SUM-Formeln für deine Domesday-Daten. Ändere eine Zahl: Was passiert mit der Summe?",
+   "Schreif SUM-Formele fir deng Domesday-Donnéeën. Änner eng Zuel: Wat geschitt mat der Zomm?"
+  ],
+  [
+   "Challenge: apply a tax rate using the Medieval Tax sheet.",
+   "Défi : applique un taux d'impôt avec la fiche Medieval Tax.",
+   "Aufgabe: Wende mit dem Blatt Medieval Tax einen Steuersatz an.",
+   "Challenge: Wend mam Blat Medieval Tax e Steiersaz un."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Lesson 3\nLG: To use formulas to calculate totals.\nSuccess Criteria:\n• Write a SUM formula\n• Use cell references correctly",
+  "kq": "",
+  "res": null,
+  "resT": "Excel / Google Sheets, formula prompt cards",
+  "teach": "Starter: Mental maths recap and introduction to formulas (equals sign first).\nMain: Teacher models SUM formulas using Domesday data.\nPlenary: Discuss how spreadsheets automatically recalculate results.",
+  "ud": "Formula prompts and guided support available.\nChallenge: Apply a tax rate and explain how changes affect totals.",
+  "week": "Lesson 3 LG:"
+ },
+ "u": "sheets",
+ "words": [
+  "formula",
+  "cell"
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "The top of the head is cut off.",
+       "Le haut de la tête est coupé.",
+       "Der Kopf ist oben abgeschnitten.",
+       "De Kapp ass uewen ofgeschnidden."
+      ],
+      [
+       "It is too dark.",
+       "Elle est trop sombre.",
+       "Es ist zu dunkel.",
+       "Et ass ze däischter."
+      ],
+      [
+       "It is blurry.",
+       "Elle est floue.",
+       "Es ist unscharf.",
+       "Et ass onschaarf."
+      ]
+     ],
+     "pic": "scene:cut",
+     "q": [
+      "What is wrong?",
+      "Qu'est-ce qui ne va pas ?",
+      "Was ist falsch?",
+      "Wat ass falsch?"
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "It is too close.",
+       "C'est trop près.",
+       "Es ist zu nah.",
+       "Et ass ze no."
+      ],
+      [
+       "The background is messy and has wires in front.",
+       "L'arrière-plan est encombré, avec des fils devant.",
+       "Der Hintergrund ist unruhig, mit Drähten davor.",
+       "Den Hannergrond ass knaschteg, mat Drot dovir."
+      ],
+      [
+       "It is upside down.",
+       "Elle est à l'envers.",
+       "Es steht auf dem Kopf.",
+       "Et steet op der Kopp."
+      ]
+     ],
+     "pic": "scene:clutter",
+     "q": [
+      "What is wrong?",
+      "Qu'est-ce qui ne va pas ?",
+      "Was ist falsch?",
+      "Wat ass falsch?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "It is blurry, out of focus.",
+       "Elle est floue.",
+       "Es ist unscharf.",
+       "Et ass onschaarf."
+      ],
+      [
+       "The head is cut off.",
+       "La tête est coupée.",
+       "Der Kopf ist abgeschnitten.",
+       "De Kapp ass ofgeschnidden."
+      ],
+      [
+       "It is in landscape.",
+       "Elle est en paysage.",
+       "Es ist im Querformat.",
+       "Et ass am Breetformat."
+      ]
+     ],
+     "pic": "scene:blur",
+     "q": [
+      "What is wrong?",
+      "Qu'est-ce qui ne va pas ?",
+      "Was ist falsch?",
+      "Wat ass falsch?"
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "It is too far away.",
+       "C'est trop loin.",
+       "Es ist zu weit weg.",
+       "Et ass ze wäit ewech."
+      ],
+      [
+       "The camera was much too close.",
+       "L'appareil était beaucoup trop près.",
+       "Die Kamera war viel zu nah.",
+       "D'Kamera war vill ze no."
+      ],
+      [
+       "It is too bright.",
+       "Elle est trop claire.",
+       "Es ist zu hell.",
+       "Et ass ze hell."
+      ]
+     ],
+     "pic": "scene:close",
+     "q": [
+      "What is wrong?",
+      "Qu'est-ce qui ne va pas ?",
+      "Was ist falsch?",
+      "Wat ass falsch?"
+     ]
+    }
+   ],
+   "title": [
+    "What is wrong with this photo?",
+    "Qu'est-ce qui ne va pas dans cette photo ?",
+    "Was stimmt mit diesem Foto nicht?",
+    "Wat ass mat dëser Foto net an der Rei?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "instr": [
+    "Move and zoom the frame so all the pencils fit and fill the photo. Then take the photo.",
+    "Déplace et zoome le cadre pour que tous les crayons y entrent et remplissent la photo. Puis prends la photo.",
+    "Verschiebe und zoome den Rahmen, bis alle Stifte drin sind und das Foto füllen. Mach dann das Foto.",
+    "Réckel a zoom de Kader, bis all Stëfter dra sinn an d'Foto fëllen. Maach dann d'Foto."
+   ],
+   "mode": "frame",
+   "scene": "pencils",
+   "target": {
+    "h": 170,
+    "w": 200,
+    "x": 140,
+    "y": 115
+   },
+   "title": [
+    "Frame the pencils",
+    "Cadre les crayons",
+    "Die Stifte ins Bild setzen",
+    "D'Stëfter an d'Bild setzen"
+   ],
+   "type": "photo"
+  },
+  {
+   "f0": {
+    "w": 150,
+    "x": 20,
+    "y": 10
+   },
+   "instr": [
+    "This time the camera is upright. Fit the whole tower in.",
+    "Cette fois, l'appareil est à la verticale. Fais entrer toute la tour.",
+    "Diesmal ist die Kamera hochkant. Bring den ganzen Turm ins Bild.",
+    "Dës Kéier ass d'Kamera héich. Bréng de ganzen Tuerm an d'Bild."
+   ],
+   "mode": "frame",
+   "portrait": 1,
+   "scene": "tower",
+   "target": {
+    "h": 210,
+    "w": 70,
+    "x": 205,
+    "y": 5
+   },
+   "title": [
+    "Frame the tower (portrait)",
+    "Cadre la tour (portrait)",
+    "Den Turm ins Bild setzen (Hochformat)",
+    "Den Tuerm an d'Bild setzen (Héichformat)"
+   ],
+   "type": "photo"
+  }
+ ],
+ "can": [
+  [
+   "I can say what is wrong with a photograph.",
+   "Je sais dire ce qui ne va pas dans une photo.",
+   "Ich kann sagen, was an einem Foto falsch ist.",
+   "Ech kann soen, wat un enger Foto falsch ass."
+  ],
+  [
+   "I can talk about how to take a good photograph.",
+   "Je sais expliquer comment prendre une bonne photo.",
+   "Ich kann erklären, wie man ein gutes Foto macht.",
+   "Ech kann erklären, wéi een eng gutt Foto mécht."
+  ],
+  [
+   "I can improve a photograph by taking it again.",
+   "Je sais améliorer une photo en la reprenant.",
+   "Ich kann ein Foto verbessern, indem ich es noch einmal mache.",
+   "Ech kann eng Foto verbesseren, andeems ech se nach eng Kéier maachen."
+  ]
+ ],
+ "goal": [
+  "To describe what makes a good photograph.",
+  "Décrire ce qui fait une bonne photo.",
+  "Beschreiben, was ein gutes Foto ausmacht.",
+  "Beschreiwen, wat eng gutt Foto ausmécht."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Positioning: is it clear what the main subject of the photo is?",
+   "Position : voit-on clairement le sujet principal de la photo ?",
+   "Position: Ist klar, was das Hauptmotiv ist?",
+   "Positioun: Ass kloer, wat d'Haaptmotiv ass?"
+  ],
+  [
+   "Framing: have you included everything you wanted to?",
+   "Cadrage : as-tu mis dans la photo tout ce que tu voulais ?",
+   "Bildausschnitt: Ist alles drauf, was du zeigen wolltest?",
+   "Bildausschnëtt: Ass alles drop, wat s du weise wollts?"
+  ],
+  [
+   "Detail: are you close enough to see the detail?",
+   "Détail : es-tu assez près pour voir les détails ?",
+   "Details: Bist du nah genug, um die Details zu sehen?",
+   "Detailer: Bass du no genuch, fir d'Detailer ze gesinn?"
+  ],
+  [
+   "Good photographers don't always get it right the first time. They look and try again.",
+   "Les bons photographes ne réussissent pas toujours du premier coup. Ils regardent et recommencent.",
+   "Gute Fotografen schaffen es nicht immer beim ersten Mal. Sie schauen und versuchen es noch einmal.",
+   "Gutt Fotografen packen et net ëmmer beim éischte Mol. Si kucken a probéieren et nach eng Kéier."
+  ]
+ ],
+ "n": "2.1.3",
+ "next": {
+  "t": [
+   "Light and focus",
+   "Lumière et mise au point",
+   "Licht und Fokus",
+   "Liicht a Fokus"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-4-light-and-focus/"
+ },
+ "prev": {
+  "t": [
+   "Portrait or landscape?",
+   "Portrait ou paysage ?",
+   "Hoch- oder Querformat?",
+   "Héich- oder Breetformat?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-2-portrait-or-landscape/"
+ },
+ "share": [
+  "Which of your photos did you improve? What did you change?",
+  "Laquelle de tes photos as-tu améliorée ? Qu'as-tu changé ?",
+  "Welches deiner Fotos hast du verbessert? Was hast du geändert?",
+  "Wéi eng vun denge Fotoen hues du verbessert? Wat hues du geännert?"
+ ],
+ "slug": "yr2-term-2-1-3-what-makes-a-good-photograph",
+ "std": {
+  "c": [
+   "E1-PRO-TR-07"
+  ],
+  "d": [
+   "1-CA1",
+   "1-CA2"
+  ],
+  "i": [
+   "1.4.c",
+   "1.6.a"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "What makes a good photograph?",
+  "Qu'est-ce qu'une bonne photo ?",
+  "Was macht ein gutes Foto aus?",
+  "Wat mécht eng gutt Foto aus?"
+ ],
+ "task": [
+  [
+   "Use the paper frame to plan each photo. Will it be portrait or landscape?",
+   "Utilise le cadre en papier pour préparer chaque photo. Portrait ou paysage ?",
+   "Plane jedes Foto mit dem Papierrahmen. Hoch- oder Querformat?",
+   "Plang all Foto mam Pabeierkader. Héich- oder Breetformat?"
+  ],
+  [
+   "In pairs, photograph a classroom display, the view from the window and a group of coloured pencils.",
+   "À deux, photographiez un affichage de la classe, la vue depuis la fenêtre et des crayons de couleur.",
+   "Fotografiert zu zweit eine Wand im Klassenzimmer, den Blick aus dem Fenster und eine Gruppe Buntstifte.",
+   "Fotograféiert zu zwee eng Wand an der Klass, d'Vue duerch d'Fënster an e Grupp Fuerwestëfter."
+  ],
+  [
+   "Check each photo. If it could be better, take it again.",
+   "Vérifie chaque photo. Si elle peut être meilleure, reprends-la.",
+   "Prüfe jedes Foto. Wenn es besser geht, mach es noch einmal.",
+   "Préif all Foto. Wann et besser geet, maach se nach eng Kéier."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To describe what makes a good photograph. Success Criteria: I can identify what is wrong with a photograph. I can discuss how to take a good photograph. I can improve a photograph by retaking it.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning Introduce the learning objective and success criteria. Show slides 2-5 For each image, encourage learners to think about how it could be improved. As this is largely subjective, there could be a range of responses, but some of the more likely are: Slide 2: The image has been poorly framed: the top of the boy’s head is out of shot. Slide 3: The background is cluttered, the telephone wires interfere with the main subject, and the angle it’s been taken from is low. Slide 4: The image is blurry (or out of focus — this is explored further in Lesson 5). Slide 5: The main subject is close to the camera, which distorts the image. Show slide 6. Explain that taking a good photograph is a skill, and photographers don’t always get it right the first time. Explain that there are steps that can help: Positioning: Is it obvious what the main subject of the photograph is? Framing: How well is the subject matter framed? Detail: Are you close enough that you can see the detail? Paired Learning Show slide 7. Set learners the task of taking three photographs, using the principles of positioning, framing, and detail. While using a paper frame to plan the picture. Take photos of: A picture of a classroom display A view out of the classroom window A group of coloured pencils Plenary Use slide 8 to help the children review their pictures. Could they be improved?",
+  "ud": "Support Accessing the camera app Challenge and greater depth. Consider aspects of composition: Why was the photo taken from that angle? IS there a better angle? EAL Reinforcement with key language Evidence of Learning Photos the children have taken to be uploaded to Seesaw Resources iPads Paper Frames",
+  "week": "Week 3"
+ },
+ "u": "photo",
+ "words": [
+  "frame",
+  "subject",
+  "focus"
+ ]
+}

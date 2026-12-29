@@ -1,0 +1,188 @@
+{
+ "act": [
+  {
+   "bug": [
+    2,
+    4
+   ],
+   "cats": [
+    {
+     "l": "dog",
+     "start": 6
+    },
+    {
+     "l": "cat",
+     "start": 4
+    },
+    {
+     "l": "fish",
+     "start": 2
+    },
+    {
+     "l": "rabbit",
+     "start": 3
+    },
+    {
+     "l": "bird",
+     "start": 1
+    }
+   ],
+   "fixed": 1,
+   "instr": [
+    "Here is a finished tally chart and pictogram. Find the mistake!",
+    "Voici un tableau de comptage et un pictogramme terminés. Trouve l'erreur !",
+    "Hier sind eine fertige Strichliste und ein Piktogramm. Finde den Fehler!",
+    "Hei sinn eng fäerdeg Strécherlëscht an e Piktogramm. Fann de Feeler!"
+   ],
+   "ptitle": [
+    "Favourite pets in our class",
+    "Animaux préférés de la classe",
+    "Lieblingshaustiere unserer Klasse",
+    "Léiwlingshausdéiere vun eiser Klass"
+   ],
+   "scale": 1,
+   "type": "tally"
+  }
+ ],
+ "can": [
+  [
+   "I can create a pictogram from my tally chart.",
+   "Je sais créer un pictogramme à partir de mon tableau de comptage.",
+   "Ich kann aus meiner Strichliste ein Piktogramm erstellen.",
+   "Ech kann aus menger Strécherlëscht e Piktogramm erstellen."
+  ],
+  [
+   "I can check the pictogram matches the tally.",
+   "Je sais vérifier que le pictogramme correspond au comptage.",
+   "Ich kann prüfen, ob das Piktogramm zur Strichliste passt.",
+   "Ech kann préiwen, ob d'Piktogramm zur Strécherlëscht passt."
+  ],
+  [
+   "I can answer most and least questions.",
+   "Je sais répondre aux questions « le plus » et « le moins ».",
+   "Ich kann Fragen zu am meisten und am wenigsten beantworten.",
+   "Ech kann Froen iwwer am meeschten an am mannsten beäntweren."
+  ]
+ ],
+ "goal": [
+  "To present my class data in a pictogram and check it is right.",
+  "Présenter les données de ma classe dans un pictogramme et vérifier qu'il est juste.",
+  "Die Daten meiner Klasse in einem Piktogramm zeigen und prüfen, ob es stimmt.",
+  "D'Donnéeë vu menger Klass an engem Piktogramm weisen a préiwen, ob et stëmmt."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A pictogram shares data with other people. Only collect data that is not personal, like favourite colours or pets.",
+   "Un pictogramme partage des données avec d'autres. Ne récolte que des données non personnelles, comme des couleurs ou des animaux préférés.",
+   "Ein Piktogramm teilt Daten mit anderen. Sammle nur Daten, die nicht persönlich sind, wie Lieblingsfarben oder Haustiere.",
+   "E Piktogramm deelt Donnéeë mat aneren. Sammel nëmmen Donnéeën, déi net perséinlech sinn, wéi Léiwlingsfaarwen oder Hausdéieren."
+  ],
+  [
+   "Count carefully: each picture must match one tally mark.",
+   "Compte bien : chaque image doit correspondre à un trait.",
+   "Zähl genau: Jedes Bild muss zu einem Strich passen.",
+   "Zéil genee: All Bild muss zu engem Strëch passen."
+  ],
+  [
+   "Check your work. Does the pictogram match the tally chart? If not, fix it.",
+   "Vérifie ton travail. Le pictogramme correspond-il au comptage ? Sinon, corrige.",
+   "Prüfe deine Arbeit. Passt das Piktogramm zur Strichliste? Wenn nicht, verbessere es.",
+   "Préif deng Aarbecht. Passt d'Piktogramm zur Strécherlëscht? Wann net, verbesser et."
+  ]
+ ],
+ "n": "3.2.4",
+ "next": {
+  "t": [
+   "My own data question",
+   "Ma propre question de données",
+   "Meine eigene Datenfrage",
+   "Meng eege Donnéeëfro"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-5-my-own-data-question/"
+ },
+ "prev": {
+  "t": [
+   "Personal data and collecting data",
+   "Données personnelles et collecte de données",
+   "Persönliche Daten und Daten sammeln",
+   "Perséinlech Donnéeën an Donnéeë sammelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-3-personal-data-and-collecting-data/"
+ },
+ "share": [
+  "Which is the most popular in your pictogram? Which is the least?",
+  "Qu'est-ce qui est le plus populaire dans ton pictogramme ? Et le moins ?",
+  "Was ist in deinem Piktogramm am beliebtesten? Was am wenigsten?",
+  "Wat ass an dengem Piktogramm am beléiftsten? Wat am mannsten?"
+ ],
+ "slug": "yr2-term-3-2-4-making-our-pictogram",
+ "std": {
+  "c": [
+   "E1-DAT-DC-08"
+  ],
+  "d": [
+   "1-CA1",
+   "1-CA2"
+  ],
+  "i": [
+   "1.5.b",
+   "1.6.c"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Making our pictogram",
+  "Créer notre pictogramme",
+  "Unser Piktogramm erstellen",
+  "Eist Piktogramm erstellen"
+ ],
+ "task": [
+  [
+   "Recap: what is personal data? Should we share it?",
+   "Rappel : que sont les données personnelles ? Faut-il les partager ?",
+   "Wiederholung: Was sind persönliche Daten? Sollen wir sie teilen?",
+   "Widderhuelung: Wat si perséinlech Donnéeën? Solle mir se deelen?"
+  ],
+  {
+   "l": [
+    "Open our data website, choose Pictogram and make your pictogram. Give it a title.",
+    "Ouvre notre site de données, choisis Pictogramme et crée ton pictogramme. Donne-lui un titre.",
+    "Öffne unsere Daten-Website, wähle Piktogramm und erstelle dein Piktogramm. Gib ihm einen Titel.",
+    "Maach eis Donnéeën-Websäit op, wiel Piktogramm a maach däi Piktogramm. Gëff him en Titel."
+   ],
+   "link": [
+    "Dyson-Mills Data",
+    "Dyson-Mills Data (données)",
+    "Dyson-Mills Data (Daten)",
+    "Dyson-Mills Data (Donnéeën)"
+   ],
+   "url": "https://ndovu.org.uk/data/"
+  },
+  [
+   "Check your pictogram matches your tally chart, then take a screenshot for Seesaw.",
+   "Vérifie que ton pictogramme correspond à ton comptage, puis fais une capture pour Seesaw.",
+   "Prüfe, ob dein Piktogramm zur Strichliste passt, und mach dann einen Screenshot für Seesaw.",
+   "Préif, ob däi Piktogramm zur Strécherlëscht passt, a maach dann e Screenshot fir Seesaw."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To select data by attributes and make comparisons Success Criteria: I can tally objects using a common attribute I can create a pictogram to arrange objects by an attribute I can answer more than/less than, most/least questions about an attribute",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning: Recap the e-safety points about data: Pictograms share data. They share generic data and not specific to anyone or anything. What is personal data? Should they share their or anyone else’s personal data? Why? Recap last week’s lesson about collecting data about our classmates. Explain that this week using the programme to create our pictogram. Paired Learning Activity: Children to create their own pictogram using the data from last week. Remind them to use a title. Plenary Ask the children a series of questions about their pictogram e.g. Which is the most/least popular? Does the data on the tally match the data being represented in the pictogram.",
+  "ud": "Support Accessing website on iPads Navigating programme Greater Depth Challenge children to verify their pictogram against their tally chart: “Does the pictogram match the tally? How do you know?” Ask them to spot and correct any errors. EAL Support with new vocabulary: tally chart, data, pictogram, attribute, sort, criteria Evidence of Learning Screen shot uploaded to seesaw. Resources iPads QR code to link to website. Tally chart sheet from last week",
+  "week": "Week 4 (Week 4 Knowledge Content)"
+ },
+ "u": "picto",
+ "words": [
+  "pictogramw",
+  "tally",
+  "most",
+  "least",
+  "personal"
+ ]
+}

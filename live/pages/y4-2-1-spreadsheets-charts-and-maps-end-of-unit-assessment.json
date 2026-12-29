@@ -1,0 +1,234 @@
+{
+ "cans": [
+  [
+   "I can name cells, rows and columns.",
+   "Je sais nommer les cellules, lignes et colonnes.",
+   "Ich kann Zellen, Zeilen und Spalten benennen.",
+   "Ech kann Zellen, Zeilen a Kolonnen nennen."
+  ],
+  [
+   "I can write a simple formula.",
+   "Je sais écrire une formule simple.",
+   "Ich kann eine einfache Formel schreiben.",
+   "Ech kann eng einfach Formel schreiwen."
+  ],
+  [
+   "I can choose and improve a chart.",
+   "Je sais choisir et améliorer un graphique.",
+   "Ich kann ein Diagramm auswählen und verbessern.",
+   "Ech kann eng Grafik auswielen a verbesseren."
+  ],
+  [
+   "I can use data to support a claim.",
+   "Je sais utiliser des données pour appuyer une affirmation.",
+   "Ich kann eine Aussage mit Daten belegen.",
+   "Ech kann eng Aussoe mat Donnéeë beleeën."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Designing a habitat report",
+   "Créer un documentaire sur les habitats",
+   "Einen Sachtext über Lebensräume gestalten",
+   "E Sachtext iwwer Liewensraim gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-1-designing-a-habitat-report/"
+ },
+ "prev": {
+  "t": [
+   "What does the data show?",
+   "Que montrent les données ?",
+   "Was zeigen die Daten?",
+   "Wat weisen d'Donnéeën?"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-6-what-does-the-data-show/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "Column B, row 3",
+     "Colonne B, ligne 3",
+     "Spalte B, Zeile 3",
+     "Kolonn B, Zeil 3"
+    ],
+    [
+     "Row B, column 3",
+     "Ligne B, colonne 3",
+     "Zeile B, Spalte 3",
+     "Zeil B, Kolonn 3"
+    ]
+   ],
+   "pic": "▦",
+   "q": [
+    "What is cell B3?",
+    "Qu'est-ce que la cellule B3 ?",
+    "Was ist die Zelle B3?",
+    "Wat ass d'Zell B3?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "=SUM(B2:B5)",
+     "=SUM(B2:B5)",
+     "=SUM(B2:B5)",
+     "=SUM(B2:B5)"
+    ],
+    [
+     "SUM B2 B5",
+     "SUM B2 B5",
+     "SUM B2 B5",
+     "SUM B2 B5"
+    ],
+    [
+     "=B2-B5",
+     "=B2-B5",
+     "=B2-B5",
+     "=B2-B5"
+    ]
+   ],
+   "pic": "🧮",
+   "q": [
+    "Which formula adds up B2 to B5?",
+    "Quelle formule additionne B2 à B5 ?",
+    "Welche Formel addiert B2 bis B5?",
+    "Wéi eng Formel rechent B2 bis B5 zesummen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "It updates automatically",
+     "Il se met à jour tout seul",
+     "Es aktualisiert sich automatisch",
+     "Et aktualiséiert sech automatesch"
+    ],
+    [
+     "It stays the same",
+     "Il ne change pas",
+     "Es bleibt gleich",
+     "Et bleift d'selwecht"
+    ]
+   ],
+   "pic": "🔁",
+   "q": [
+    "You change a number used in a formula. What happens to the answer?",
+    "Tu changes un nombre utilisé dans une formule. Que devient le résultat ?",
+    "Du änderst eine Zahl, die eine Formel benutzt. Was passiert mit dem Ergebnis?",
+    "Du ännerst eng Zuel, déi eng Formel benotzt. Wat geschitt mam Resultat?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "a bar chart",
+     "un diagramme en barres",
+     "ein Balkendiagramm",
+     "e Balkendiagramm"
+    ],
+    [
+     "a line graph",
+     "une courbe",
+     "ein Liniendiagramm",
+     "eng Kurv"
+    ]
+   ],
+   "pic": "📊",
+   "q": [
+    "To compare the populations of 5 countries, the best chart is…",
+    "Pour comparer la population de 5 pays, le meilleur graphique est…",
+    "Um die Bevölkerung von 5 Ländern zu vergleichen, ist das beste Diagramm…",
+    "Fir d'Bevëlkerung vu 5 Länner ze vergläichen, ass déi bescht Grafik…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So readers know what the data shows",
+     "Pour que le lecteur sache ce que montrent les données",
+     "Damit Leser wissen, was die Daten zeigen",
+     "Fir datt d'Lieser wëssen, wat d'Donnéeë weisen"
+    ],
+    [
+     "To make the file bigger",
+     "Pour rendre le fichier plus gros",
+     "Damit die Datei größer wird",
+     "Fir datt de Fichier méi grouss gëtt"
+    ]
+   ],
+   "pic": "🏷️",
+   "q": [
+    "Why do charts need labels and a title?",
+    "Pourquoi un graphique a-t-il besoin d'étiquettes et d'un titre ?",
+    "Warum brauchen Diagramme Beschriftungen und einen Titel?",
+    "Firwat brauche Grafiken Beschrëftungen an en Titel?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Check the source and compare with another trusted one",
+     "Vérifier la source et comparer avec une autre source fiable",
+     "Die Quelle prüfen und mit einer anderen vertrauenswürdigen vergleichen",
+     "D'Quell préiwen a mat enger anerer zouverlässeger vergläichen"
+    ],
+    [
+     "Trust any number you see",
+     "Croire n'importe quel nombre",
+     "Jeder Zahl glauben",
+     "All Zuel gleewen"
+    ]
+   ],
+   "pic": "📚",
+   "q": [
+    "How can you check data is accurate?",
+    "Comment vérifier que des données sont exactes ?",
+    "Wie kannst du prüfen, ob Daten stimmen?",
+    "Wéi kanns du préiwen, ob Donnéeë stëmmen?"
+   ]
+  }
+ ],
+ "slug": "y4-2-1-spreadsheets-charts-and-maps-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E3-DAT-DC-09",
+   "E3-DAT-DI-10",
+   "E3-SOC-CE-19",
+   "E4-DAT-DC-09",
+   "E5-DAT-DI-10"
+  ],
+  "d": [
+   "CA3",
+   "CA6",
+   "DA1",
+   "DA2",
+   "DA3",
+   "DA4",
+   "DA5",
+   "DA6"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.3.b",
+   "1.5.a",
+   "1.5.b",
+   "1.6.c",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.5",
+   "KS2.6"
+  ]
+ },
+ "u": "sheets"
+}

@@ -1,0 +1,264 @@
+{
+ "act": [
+  {
+   "id": "C9YqasWbkNU",
+   "title": [
+    "Introducing Python and basic maths functions",
+    "Découvrir Python et les calculs de base",
+    "Einführung in Python und einfache Rechenfunktionen",
+    "Aféierung an Python an einfach Rechefunktiounen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "w6dCWIqil6c",
+   "title": [
+    "Introducing the non-interactive window in Python",
+    "Découvrir la fenêtre non interactive de Python",
+    "Das nicht-interaktive Fenster in Python kennenlernen",
+    "Déi net-interaktiv Fënster am Python kenneléieren"
+   ],
+   "type": "video"
+  },
+  {
+   "tasks": [
+    {
+     "in": "\\*",
+     "l": [
+      "Multiply two numbers with *",
+      "Multiplie deux nombres avec *",
+      "Multipliziere zwei Zahlen mit *",
+      "Multiplizéier zwou Zuele mat *"
+     ]
+    },
+    {
+     "in": "^[^/]*\\d\\s*/\\s*\\d",
+     "l": [
+      "Divide with / and look at the answer",
+      "Divise avec / et regarde la réponse",
+      "Teile mit / und sieh dir die Antwort an",
+      "Deel mat / a kuck d'Äntwert"
+     ]
+    },
+    {
+     "in": "//|%",
+     "l": [
+      "Try // (whole number) and % (remainder)",
+      "Essaie // (nombre entier) et % (reste)",
+      "Probiere // (ganze Zahl) und % (Rest)",
+      "Prouf // (ganz Zuel) an % (Rescht)"
+     ]
+    },
+    {
+     "in": "^\\s*print\\(",
+     "l": [
+      "Type a print( ) line",
+      "Tape une ligne print( )",
+      "Tippe eine print( )-Zeile",
+      "Tipp eng print( )-Zeil"
+     ]
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "code": "print(\"Hello, world!\")\nprint(12 * 7)\n",
+   "instr": [
+    "Run the program. Then make it print three lines about you and one calculation.",
+    "Lance le programme. Puis fais-lui afficher trois lignes sur toi et un calcul.",
+    "Starte das Programm. Lass es dann drei Zeilen über dich und eine Rechnung ausgeben.",
+    "Start de Programm. Looss en dann dräi Zeilen iwwer dech an eng Rechnung weisen."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "Run the program",
+      "Lance le programme",
+      "Starte das Programm",
+      "Start de Programm"
+     ],
+     "out": "Hello"
+    },
+    {
+     "code": "print\\(\\s*[\"'][^\"']*[\"']\\s*\\)[\\s\\S]*print\\(\\s*[\"'][^\"']*[\"']\\s*\\)[\\s\\S]*print\\(\\s*[\"']",
+     "l": [
+      "Print three lines of text",
+      "Affiche trois lignes de texte",
+      "Gib drei Textzeilen aus",
+      "Weis dräi Zeilen Text"
+     ]
+    },
+    {
+     "code": "print\\([^\"')]*\\d\\s*[-+*/%]",
+     "l": [
+      "Print the answer to a calculation",
+      "Affiche le résultat d'un calcul",
+      "Gib das Ergebnis einer Rechnung aus",
+      "Weis d'Resultat vun enger Rechnung"
+     ]
+    }
+   ],
+   "title": [
+    "My first program",
+    "Mon premier programme",
+    "Mein erstes Programm",
+    "Mäin éischte Programm"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can do maths in the Shell with + - * / // and %.",
+   "Je sais calculer dans le Shell avec + - * / // et %.",
+   "Ich kann in der Shell mit + - * / // und % rechnen.",
+   "Ech kann an der Shell mat + - * / // an % rechnen."
+  ],
+  [
+   "I can print text with print().",
+   "Je sais afficher du texte avec print().",
+   "Ich kann mit print() Text ausgeben.",
+   "Ech kann mat print() Text weisen."
+  ],
+  [
+   "I can explain the difference between the Shell and a file.",
+   "Je sais expliquer la différence entre le Shell et un fichier.",
+   "Ich kann den Unterschied zwischen Shell und Datei erklären.",
+   "Ech kann den Ënnerscheed tëscht Shell a Fichier erklären."
+  ]
+ ],
+ "goal": [
+  "To use the Python Shell for maths and write my first program that prints text.",
+  "Utiliser le Shell de Python pour calculer et écrire mon premier programme qui affiche du texte.",
+  "Die Python-Shell zum Rechnen benutzen und mein erstes Programm schreiben, das Text ausgibt.",
+  "D'Python-Shell fir ze rechne benotzen a mäin éischte Programm schreiwen, deen Text weist."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Python is a text-based programming language. Real programmers, scientists and game makers use it. Instead of dragging blocks, we type instructions, so spelling, brackets and quote marks must be exact: that is called syntax.",
+   "Python est un langage de programmation textuel. De vrais programmeurs, scientifiques et créateurs de jeux l'utilisent. Au lieu de glisser des blocs, on tape des instructions : l'orthographe, les parenthèses et les guillemets doivent être exacts. C'est la syntaxe.",
+   "Python ist eine textbasierte Programmiersprache. Echte Programmierer, Forscher und Spieleentwickler benutzen sie. Statt Blöcke zu ziehen, tippen wir Anweisungen, deshalb müssen Schreibweise, Klammern und Anführungszeichen genau stimmen: das nennt man Syntax.",
+   "Python ass eng textbaséiert Programméiersprooch. Richteg Programméierer, Fuerscher a Spillentwéckler benotzen se. Amplaz Bléck ze zéien, tippe mir Uweisungen, dofir mussen Schreifweis, Klameren a Gänseféisser genee stëmmen: dat nennt een Syntax."
+  ],
+  [
+   "In Python, * means multiply and / means divide. // divides and keeps only the whole number, and % gives the remainder: 7 // 2 is 3 and 7 % 2 is 1.",
+   "En Python, * veut dire multiplier et / diviser. // divise et garde seulement le nombre entier, et % donne le reste : 7 // 2 fait 3 et 7 % 2 fait 1.",
+   "In Python heißt * mal und / geteilt. // teilt und behält nur die ganze Zahl, % gibt den Rest: 7 // 2 ist 3 und 7 % 2 ist 1.",
+   "Am Python heescht * mol an / gedeelt. // deelt a behält just déi ganz Zuel, % gëtt de Rescht: 7 // 2 ass 3 an 7 % 2 ass 1."
+  ],
+  [
+   "IDLE has two windows. The Shell (>>>) is interactive: type one line and Python answers straight away, but nothing is saved. A file (File > New File) is non-interactive: you write the whole program, save it as .py and press F5 to run all of it. Use the Shell to try ideas and the file for programs you keep.",
+   "IDLE a deux fenêtres. Le Shell (>>>) est interactif : tu tapes une ligne et Python répond tout de suite, mais rien n'est enregistré. Un fichier (File > New File) n'est pas interactif : tu écris tout le programme, tu l'enregistres en .py et tu appuies sur F5 pour tout lancer. Le Shell sert à essayer, le fichier sert aux programmes que tu gardes.",
+   "IDLE hat zwei Fenster. Die Shell (>>>) ist interaktiv: Du tippst eine Zeile und Python antwortet sofort, aber nichts wird gespeichert. Eine Datei (File > New File) ist nicht interaktiv: Du schreibst das ganze Programm, speicherst es als .py und startest alles mit F5. Die Shell ist zum Ausprobieren, die Datei für Programme, die du behältst.",
+   "IDLE huet zwou Fënsteren. D'Shell (>>>) ass interaktiv: Du tipps eng Zeil a Python äntwert direkt, mee näischt gëtt gespäichert. E Fichier (File > New File) ass net interaktiv: Du schreifs de ganze Programm, späichers en als .py a starts alles mat F5. D'Shell ass fir auszeprobéieren, de Fichier fir Programmer, déi s du behäls."
+  ]
+ ],
+ "n": "3.1.1",
+ "next": {
+  "t": [
+   "Printing text and fixing errors",
+   "Afficher du texte et corriger les erreurs",
+   "Text ausgeben und Fehler beheben",
+   "Text weisen a Feeler verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-2-printing-text-and-fixing-errors/"
+ },
+ "prev": null,
+ "share": [
+  "How is typing code different from using blocks? What is easier, and what is harder?",
+  "En quoi taper du code est-il différent des blocs ? Qu'est-ce qui est plus facile, plus difficile ?",
+  "Wie unterscheidet sich getippter Code von Blöcken? Was ist leichter, was schwerer?",
+  "Wéi ënnerscheet sech getippte Code vu Bléck? Wat ass méi einfach, wat méi schwéier?"
+ ],
+ "slug": "y5-3-1-1-meet-python",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP3"
+  ],
+  "i": [
+   "1.5.d",
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS3.3",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Meet Python: the Shell and maths",
+  "Découvrir Python : le Shell et les calculs",
+  "Python kennenlernen: die Shell und Rechnen",
+  "De Python kennen léieren: d'Shell a rechnen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): type 12 * 7, 7 / 2, 7 // 2 and 7 % 2. What does each sign do?",
+   "🐚 Fenêtre Shell (interactive) : tape 12 * 7, 7 / 2, 7 // 2 et 7 % 2. Que fait chaque signe ?",
+   "🐚 Shell-Fenster (interaktiv): tippe 12 * 7, 7 / 2, 7 // 2 und 7 % 2. Was macht jedes Zeichen?",
+   "🐚 Shell-Fënster (interaktiv): tipp 12 * 7, 7 / 2, 7 // 2 an 7 % 2. Wat mécht all Zeechen?"
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "In your file, print three lines about yourself, then run it with F5.",
+   "Dans ton fichier, affiche trois lignes sur toi, puis lance-le avec F5.",
+   "Gib in deiner Datei drei Zeilen über dich aus und starte sie mit F5.",
+   "Weis an dengem Fichier dräi Zeilen iwwer dech a start en mat F5."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can use the Python Shell for maths and print text in a program.\n\nSC\nI can do maths in the Shell with + - * / // and %.\nI can print text with print().\nI can explain the difference between the interactive Shell and a saved file.",
+  "kq": "How is typing code different from dragging blocks? What does each maths sign do? Why do we save programs in a file?",
+  "res": null,
+  "resT": "Lesson page\nIDLE (Python 3)\nOneDrive folder for .py files\nVideos: Introducing Python and basic maths functions; Introducing the non-interactive window",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: log on and typing practice at ndovu.org.uk/type (Python needs accurate typing).\n10–20 min · Teach: what Python is and who uses it; open IDLE together and show the Shell (>>>). Model 12 * 7, 7 / 2, 7 // 2 and 7 % 2 and ask pupils to predict before you press Enter.\n20–30 min · Pupils try the Shell practice on the lesson page, then in IDLE.\n30–50 min · Model File > New File, a print line, saving as a .py file in OneDrive and running with F5. Pupils write a program that prints three lines about themselves and one calculation.\n50–60 min · Plenary: show two pupils' programs on the board. How is typing code different from blocks?",
+  "ud": "Support: a printed card of the maths signs; pair a confident typist with a pupil who types slowly.\nChallenge: work out the number of minutes in a week with one calculation, then the seconds in a year.",
+  "week": "1"
+ },
+ "u": "python",
+ "words": [
+  "python",
+  "printw",
+  "syntax"
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "📥",
+     "id": "in",
+     "l": [
+      "Input",
+      "Entrée",
+      "Eingabe",
+      "Input"
+     ]
+    },
+    {
+     "e": "📤",
+     "id": "out",
+     "l": [
+      "Output",
+      "Sortie",
+      "Ausgabe",
+      "Output"
+     ]
+    }
+   ],
+   "instr": [
+    "Input devices put information in. Output devices give information out. Sort them.",
+    "Les périphériques d'entrée font entrer des informations ; ceux de sortie les font sortir. Trie-les.",
+    "Eingabegeräte geben Informationen hinein, Ausgabegeräte geben sie heraus. Sortiere sie.",
+    "Agabeapparater ginn Informatiounen eran, Ausgabeapparater ginn se eraus. Sortéier se."
+   ],
+   "items": [
+    {
+     "bin": "in",
+     "e": "🎤",
+     "l": [
+      "microphone",
+      "micro",
+      "Mikrofon",
+      "Mikro"
+     ]
+    },
+    {
+     "bin": "in",
+     "e": "📷",
+     "l": [
+      "camera",
+      "appareil photo",
+      "Kamera",
+      "Kamera"
+     ]
+    },
+    {
+     "bin": "in",
+     "e": "⌨️",
+     "l": [
+      "keyboard",
+      "clavier",
+      "Tastatur",
+      "Tastatur"
+     ]
+    },
+    {
+     "bin": "out",
+     "e": "🔊",
+     "l": [
+      "speaker",
+      "haut-parleur",
+      "Lautsprecher",
+      "Lautsprecher"
+     ]
+    },
+    {
+     "bin": "out",
+     "e": "🎧",
+     "l": [
+      "headphones",
+      "casque",
+      "Kopfhörer",
+      "Kopfhörer"
+     ]
+    },
+    {
+     "bin": "out",
+     "e": "🖨️",
+     "l": [
+      "printer",
+      "imprimante",
+      "Drucker",
+      "Drécker"
+     ]
+    }
+   ],
+   "title": [
+    "Input or output?",
+    "Entrée ou sortie ?",
+    "Eingabe oder Ausgabe?",
+    "Input oder Output?"
+   ],
+   "type": "sort"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ],
+      [
+       "🔤 Text",
+       "🔤 Texte",
+       "🔤 Text",
+       "🔤 Text"
+      ]
+     ],
+     "pic": "🎨",
+     "q": [
+      "You want to show your drawing.",
+      "Tu veux montrer ton dessin.",
+      "Du willst deine Zeichnung zeigen.",
+      "Du wëlls deng Zeechnung weisen."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ],
+      [
+       "🔷 Shapes",
+       "🔷 Formes",
+       "🔷 Formen",
+       "🔷 Formen"
+      ]
+     ],
+     "pic": "🦖",
+     "q": [
+      "You want to say a dinosaur fact out loud.",
+      "Tu veux dire à voix haute une information sur un dinosaure.",
+      "Du willst eine Dinosaurier-Information laut sagen.",
+      "Du wëlls eng Informatioun iwwer en Dinosaurier haart soen."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎥 Video",
+       "🎥 Vidéo",
+       "🎥 Video",
+       "🎥 Video"
+      ],
+      [
+       "🔤 Text",
+       "🔤 Texte",
+       "🔤 Text",
+       "🔤 Text"
+      ]
+     ],
+     "pic": "🤸",
+     "q": [
+      "You want to show a friend jumping.",
+      "Tu veux montrer un ami en train de sauter.",
+      "Du willst zeigen, wie ein Freund springt.",
+      "Du wëlls weisen, wéi e Frënd spréngt."
+     ]
+    },
+    {
+     "a": 2,
+     "o": [
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ],
+      [
+       "🎥 Video",
+       "🎥 Vidéo",
+       "🎥 Video",
+       "🎥 Video"
+      ],
+      [
+       "🔤 Text",
+       "🔤 Texte",
+       "🔤 Text",
+       "🔤 Text"
+      ]
+     ],
+     "pic": "✍️",
+     "q": [
+      "You want to write your name.",
+      "Tu veux écrire ton prénom.",
+      "Du willst deinen Namen schreiben.",
+      "Du wëlls däin Numm schreiwen."
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "🔷 Shapes",
+       "🔷 Formes",
+       "🔷 Formen",
+       "🔷 Formen"
+      ],
+      [
+       "📷 Photo",
+       "📷 Photo",
+       "📷 Foto",
+       "📷 Foto"
+      ],
+      [
+       "🎤 Microphone",
+       "🎤 Micro",
+       "🎤 Mikrofon",
+       "🎤 Mikro"
+      ]
+     ],
+     "pic": "💬",
+     "q": [
+      "You want to add a speech bubble.",
+      "Tu veux ajouter une bulle.",
+      "Du willst eine Sprechblase hinzufügen.",
+      "Du wëlls eng Sproochblos derbäisetzen."
+     ]
+    }
+   ],
+   "title": [
+    "Which tool would you use?",
+    "Quel outil choisirais-tu ?",
+    "Welches Werkzeug würdest du nehmen?",
+    "Wéi e Geschir géifs du huelen?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "can": [
+  [
+   "I can scan a QR code to log in to Seesaw.",
+   "Je sais scanner un QR code pour me connecter à Seesaw.",
+   "Ich kann einen QR-Code scannen, um mich bei Seesaw anzumelden.",
+   "Ech kann e QR-Code scannen, fir mech bei Seesaw unzemellen."
+  ],
+  [
+   "I can find and use the microphone tool in Seesaw.",
+   "Je sais trouver et utiliser l'outil micro dans Seesaw.",
+   "Ich kann das Mikrofon-Werkzeug in Seesaw finden und nutzen.",
+   "Ech kann d'Mikro-Geschir am Seesaw fannen a benotzen."
+  ],
+  [
+   "I can respond to an activity with a voice recording.",
+   "Je sais répondre à une activité avec un enregistrement audio.",
+   "Ich kann auf eine Aktivität mit einer Sprachaufnahme antworten.",
+   "Ech kann op eng Aktivitéit mat enger Stëmmopnam äntweren."
+  ]
+ ],
+ "goal": [
+  "To respond to a Seesaw activity by making a voice recording.",
+  "Répondre à une activité Seesaw par un enregistrement audio.",
+  "Auf eine Seesaw-Aktivität mit einer Sprachaufnahme antworten.",
+  "Op eng Seesaw-Aktivitéit mat enger Stëmmopnam äntweren."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A microphone is an input device. It lets the iPad hear and record sounds.",
+   "Le micro est un périphérique d'entrée. Il permet à l'iPad d'entendre et d'enregistrer des sons.",
+   "Ein Mikrofon ist ein Eingabegerät. Damit kann das iPad Geräusche hören und aufnehmen.",
+   "E Mikro ass en Agabeapparat. Domat kann den iPad Geräischer héieren an ophuelen."
+  ],
+  [
+   "Speak clearly, not too fast, and close to the iPad.",
+   "Parle clairement, pas trop vite, et près de l'iPad.",
+   "Sprich deutlich, nicht zu schnell und nah am iPad.",
+   "Schwätz däitlech, net ze séier an no beim iPad."
+  ],
+  [
+   "Find a quiet place so your voice is easy to hear.",
+   "Trouve un endroit calme pour qu'on entende bien ta voix.",
+   "Such dir einen ruhigen Ort, damit man deine Stimme gut hört.",
+   "Sich dir eng roueg Plaz, fir datt een deng Stëmm gutt héiert."
+  ]
+ ],
+ "n": "1.1.4",
+ "next": {
+  "t": [
+   "Adding text",
+   "Ajouter du texte",
+   "Text hinzufügen",
+   "Text derbäisetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-5-adding-text/"
+ },
+ "prev": {
+  "t": [
+   "Responding with a video",
+   "Répondre avec une vidéo",
+   "Mit einem Video antworten",
+   "Mat engem Video äntweren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-3-responding-with-a-video/"
+ },
+ "share": [
+  "What makes a recording easy to hear?",
+  "Qu'est-ce qui rend un enregistrement facile à entendre ?",
+  "Was macht eine Aufnahme gut verständlich?",
+  "Wat mécht eng Opnam gutt ze verstoen?"
+ ],
+ "slug": "yr2-term-1-1-4-responding-with-a-voice-recording",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11"
+  ],
+  "d": [
+   "1-CS3",
+   "1-CA1",
+   "1-DL3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Responding with a voice recording",
+  "Répondre avec un enregistrement audio",
+  "Mit einer Sprachaufnahme antworten",
+  "Mat enger Stëmmopnam äntweren"
+ ],
+ "task": [
+  [
+   "Scan the class QR code and log in to Seesaw.",
+   "Scanne le QR code de la classe et connecte-toi à Seesaw.",
+   "Scanne den QR-Code der Klasse und melde dich bei Seesaw an.",
+   "Scann de QR-Code vun der Klass a mell dech bei Seesaw un."
+  ],
+  [
+   "Find today's activity.",
+   "Trouve l'activité du jour.",
+   "Finde die heutige Aktivität.",
+   "Fann d'Aktivitéit vun haut."
+  ],
+  [
+   "Record a friend saying one thing they have learnt about dinosaurs.",
+   "Enregistre un ami qui dit une chose qu'il a apprise sur les dinosaures.",
+   "Nimm auf, wie ein Freund eine Sache sagt, die er über Dinosaurier gelernt hat.",
+   "Huel op, wéi e Frënd eng Saach seet, déi hien iwwer Dinosaurier geléiert huet."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To respond to an activity in Seesaw by making a voice recording. Success Criteria: I can use the camera to scan a QR code and log in. I can find and use the microphone function within Seesaw. I can respond to a Seesaw Activity.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning: Ask the children how we log in to seesaw. Can they remember? Use a ‘tiny teacher’ to explain to the class. Explain that one of the main ways we record our learning is on seesaw and that sometimes we need to do this by making a voice recording. Using Apple Airplay or the visualizer, show the children how to access the activities that have been assigned. You could ask on the children to come and demonstrate and be a ‘Tiny Teacher’. Then, model how to make an audio recording using the microphone function. It would be a good idea to model with a TA how to work as a pair. Individual Activity: Children to make a short audio recording of a friend stating something that have already learnt about dinosaurs.",
+  "ud": "Support The children may need help to access the correct area within Seesaw. Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. Sentence stem on activity. EAL Basic language building e.g iPad, open, app, share, microphone, activity, seesaw Evidence of Learning Activity on Seesaw has been responded to. Resources iPads Seesaw activity assigned (PDF saved with the school planning)",
+  "week": "Week 5"
+ },
+ "u": "seesaw",
+ "words": [
+  "microphone",
+  "record",
+  "activity"
+ ]
+}

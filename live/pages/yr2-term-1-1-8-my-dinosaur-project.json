@@ -1,0 +1,247 @@
+{
+ "act": [
+  {
+   "goals": [
+    {
+     "id": "text",
+     "l": [
+      "Type the dinosaur's name",
+      "Écris le nom du dinosaure",
+      "Schreib den Namen des Dinosauriers",
+      "Schreif den Numm vum Dinosaurier"
+     ]
+    },
+    {
+     "id": "font",
+     "l": [
+      "Change the font",
+      "Change la police",
+      "Ändere die Schriftart",
+      "Änner d'Schrëft"
+     ]
+    },
+    {
+     "id": "shape1",
+     "l": [
+      "Add a shape",
+      "Ajoute une forme",
+      "Füge eine Form hinzu",
+      "Setz eng Form derbäi"
+     ]
+    },
+    {
+     "id": "bg",
+     "l": [
+      "Change the background",
+      "Change l'arrière-plan",
+      "Ändere den Hintergrund",
+      "Änner den Hannergrond"
+     ]
+    }
+   ],
+   "instr": [
+    "Add a dinosaur sticker, type its name, add shapes and choose a background.",
+    "Ajoute un autocollant de dinosaure, écris son nom, ajoute des formes et choisis un arrière-plan.",
+    "Füge einen Dinosaurier-Sticker hinzu, schreib seinen Namen, füge Formen hinzu und wähle einen Hintergrund.",
+    "Setz en Dinosaurier-Sticker derbäi, schreif säin Numm, setz Formen derbäi a wiel en Hannergrond."
+   ],
+   "stickers": [
+    "🦖",
+    "🦕",
+    "🌋",
+    "🥚",
+    "🌴"
+   ],
+   "title": [
+    "Make a dinosaur fact card",
+    "Crée une carte sur un dinosaure",
+    "Gestalte eine Dinosaurier-Karte",
+    "Gestalt eng Dinosaurierkaart"
+   ],
+   "tools": [
+    "text",
+    "shapes",
+    "bg"
+   ],
+   "type": "studio"
+  },
+  {
+   "items": [
+    [
+     "📷 I took a photo of a dinosaur.",
+     "📷 J'ai pris une photo d'un dinosaure.",
+     "📷 Ich habe einen Dinosaurier fotografiert.",
+     "📷 Ech hunn en Dinosaurier fotograféiert."
+    ],
+    [
+     "🔤 I typed its name and changed the colour, size and font.",
+     "🔤 J'ai écrit son nom et changé la couleur, la taille et la police.",
+     "🔤 Ich habe seinen Namen geschrieben und Farbe, Größe und Schriftart geändert.",
+     "🔤 Ech hunn säin Numm geschriwwen a Faarf, Gréisst a Schrëft geännert."
+    ],
+    [
+     "🎤 I recorded a fact with my voice or a video.",
+     "🎤 J'ai enregistré une information avec ma voix ou une vidéo.",
+     "🎤 Ich habe eine Information mit meiner Stimme oder als Video aufgenommen.",
+     "🎤 Ech hunn eng Informatioun mat menger Stëmm oder als Video opgeholl."
+    ],
+    [
+     "🔷 I added shapes.",
+     "🔷 J'ai ajouté des formes.",
+     "🔷 Ich habe Formen hinzugefügt.",
+     "🔷 Ech hunn Forme derbäigesat."
+    ],
+    [
+     "🎨 I changed the background.",
+     "🎨 J'ai changé l'arrière-plan.",
+     "🎨 Ich habe den Hintergrund geändert.",
+     "🎨 Ech hunn den Hannergrond geännert."
+    ]
+   ],
+   "title": [
+    "My project checklist",
+    "Ma liste de contrôle",
+    "Meine Projekt-Checkliste",
+    "Meng Projet-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "can": [
+  [
+   "I can add a photo and a video or voice recording.",
+   "Je sais ajouter une photo et une vidéo ou un enregistrement audio.",
+   "Ich kann ein Foto und ein Video oder eine Sprachaufnahme hinzufügen.",
+   "Ech kann eng Foto an e Video oder eng Stëmmopnam derbäisetzen."
+  ],
+  [
+   "I can add text and change its colour, size and font.",
+   "Je sais ajouter du texte et changer sa couleur, sa taille et sa police.",
+   "Ich kann Text hinzufügen und Farbe, Größe und Schriftart ändern.",
+   "Ech kann Text derbäisetzen a Faarf, Gréisst a Schrëft änneren."
+  ],
+  [
+   "I can add shapes and change the background.",
+   "Je sais ajouter des formes et changer l'arrière-plan.",
+   "Ich kann Formen hinzufügen und den Hintergrund ändern.",
+   "Ech kann Forme derbäisetzen an den Hannergrond änneren."
+  ]
+ ],
+ "goal": [
+  "To use all the Seesaw skills I have learnt in this unit.",
+  "Utiliser toutes les compétences Seesaw apprises dans cette unité.",
+  "Alle Seesaw-Fähigkeiten aus dieser Einheit nutzen.",
+  "All d'Seesaw-Fäegkeeten aus dëser Eenheet notzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Today you are the expert! You will use every tool you have learnt.",
+   "Aujourd'hui, c'est toi l'expert ! Tu vas utiliser tous les outils appris.",
+   "Heute bist du der Profi! Du nutzt alle Werkzeuge, die du gelernt hast.",
+   "Haut bass du de Profi! Du benotz all d'Geschir, dat s du geléiert hues."
+  ],
+  [
+   "Plan first: which dinosaur, which fact and which colours?",
+   "Prépare d'abord : quel dinosaure, quelle information et quelles couleurs ?",
+   "Plane zuerst: welcher Dinosaurier, welche Information und welche Farben?",
+   "Plang als éischt: wéi en Dinosaurier, wéi eng Informatioun a wéi eng Faarwen?"
+  ],
+  [
+   "Check your work with the checklist before you tap the green tick.",
+   "Vérifie ton travail avec la liste avant de toucher la coche verte.",
+   "Prüfe deine Arbeit mit der Checkliste, bevor du auf den grünen Haken tippst.",
+   "Préif deng Aarbecht mat der Checklëscht, ier s du op de gréngen Haken tipps."
+  ]
+ ],
+ "n": "1.1.8",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Using Seesaw",
+   "Évaluation de fin d'unité: Utiliser Seesaw",
+   "Abschlusstest der Einheit: Seesaw benutzen",
+   "Evaluatioun um Enn vun der Eenheet: Seesaw benotzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-using-seesaw-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Changing the background",
+   "Changer l'arrière-plan",
+   "Den Hintergrund ändern",
+   "Den Hannergrond änneren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-7-changing-the-background/"
+ },
+ "share": [
+  "Which Seesaw tool do you like best? Show a friend how to use it.",
+  "Quel outil Seesaw préfères-tu ? Montre à un ami comment l'utiliser.",
+  "Welches Seesaw-Werkzeug magst du am liebsten? Zeig einem Freund, wie es geht.",
+  "Wéi e Seesaw-Geschir hues du am léifsten? Weis engem Frënd, wéi et geet."
+ ],
+ "slug": "yr2-term-1-1-8-my-dinosaur-project",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11",
+   "E1-SOC-CE-16"
+  ],
+  "d": [
+   "1-CA1",
+   "1-DL1",
+   "1-CS3"
+  ],
+  "i": [
+   "1.6.b",
+   "1.6.d",
+   "1.4.c"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.6"
+  ]
+ },
+ "t": [
+  "My dinosaur project",
+  "Mon projet dinosaure",
+  "Mein Dinosaurier-Projekt",
+  "Mäin Dinosaurier-Projet"
+ ],
+ "task": [
+  [
+   "Take a photo of a dinosaur.",
+   "Prends une photo d'un dinosaure.",
+   "Fotografiere einen Dinosaurier.",
+   "Fotograféier en Dinosaurier."
+  ],
+  [
+   "Type its name and change the colour, size and font.",
+   "Écris son nom et change la couleur, la taille et la police.",
+   "Schreib seinen Namen und ändere Farbe, Größe und Schriftart.",
+   "Schreif säin Numm an änner Faarf, Gréisst a Schrëft."
+  ],
+  [
+   "Record a fact about it, then add shapes and change the background.",
+   "Enregistre une information sur lui, puis ajoute des formes et change l'arrière-plan.",
+   "Nimm eine Information darüber auf, füge dann Formen hinzu und ändere den Hintergrund.",
+   "Huel eng Informatioun doriwwer op, setz dann Formen derbäi an änner den Hannergrond."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To use the different skills, I have learnt his half term. Success Criteria: I can scan a QR code. I can add a photo I can add a video/voice recording I can add shapes I can change the background I can add text and changes, the colour, size and font.",
+  "res": null,
+  "seesaw": "https://app.seesaw.me/pages/shared_activity?prompt_id=prompt.bc24d4e8-8545-48e9-9a7f-4b134ab816e9&share_token=Q4t-TjjlRDOBECwhzagA9g",
+  "teach": "Main Learning: Explain that today we are going to use all the skills we have learnt this half term. Explain that today’s lesson is all about the children show cashing their learning this half term. Show the activity response template and explain they are to: Take a photo of a dinosaur Type the name, changing the colour, size and font Video or voice record themselves (or a friend can) stating a fact about the dinosaur. Add shapes Change the background",
+  "ud": "Support Support with previous skills learnt within this topic. Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. EAL Basic language building e.g. Colour, size and shape words Word mats to support Evidence of Learning Response to activity on Seesaw. Resources iPads SeeSaw activity assigned (PDF saved with the school planning)",
+  "week": "Week 9"
+ },
+ "u": "seesaw",
+ "words": [
+  "photo",
+  "video",
+  "microphone",
+  "text",
+  "shape",
+  "backgroundw"
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "act": [
+  {
+   "pairs": [
+    [
+     {
+      "e": "💡",
+      "l": [
+       "LED display",
+       "Écran de LED",
+       "LED-Anzeige",
+       "LED-Ecran"
+      ]
+     },
+     [
+      "light level (0–255)",
+      "niveau de lumière (0–255)",
+      "Lichtstärke (0–255)",
+      "Liichtniveau (0–255)"
+     ]
+    ],
+    [
+     {
+      "e": "🌡️",
+      "l": [
+       "Processor",
+       "Processeur",
+       "Prozessor",
+       "Prozessor"
+      ]
+     },
+     [
+      "temperature in °C",
+      "température en °C",
+      "Temperatur in °C",
+      "Temperatur a °C"
+     ]
+    ],
+    [
+     {
+      "e": "🫨",
+      "l": [
+       "Accelerometer",
+       "Accéléromètre",
+       "Beschleunigungssensor",
+       "Beschleunigungssensor"
+      ]
+     },
+     [
+      "movement, tilt and shake",
+      "mouvement, inclinaison et secousse",
+      "Bewegung, Neigung und Schütteln",
+      "Bewegung, Neigung a Rëselen"
+     ]
+    ],
+    [
+     {
+      "e": "🧭",
+      "l": [
+       "Compass",
+       "Boussole",
+       "Kompass",
+       "Kompass"
+      ]
+     },
+     [
+      "direction (north)",
+      "direction (le nord)",
+      "Richtung (Norden)",
+      "Richtung (Norden)"
+     ]
+    ]
+   ],
+   "title": [
+    "Sensor and what it measures",
+    "Capteur et ce qu'il mesure",
+    "Sensor und was er misst",
+    "Sensor a wat e moosst"
+   ],
+   "type": "match"
+  },
+  {
+   "actions": [
+    "txt",
+    "temp",
+    "light",
+    "icon",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "forever",
+    "a",
+    "b"
+   ],
+   "goals": [
+    {
+     "id": "fTemp",
+     "l": [
+      "Forever: show the temperature",
+      "Toujours : afficher la température",
+      "Dauerhaft: Temperatur zeigen",
+      "Ëmmer: Temperatur weisen"
+     ]
+    },
+    {
+     "id": "fLight",
+     "l": [
+      "Forever: show the light level",
+      "Toujours : afficher le niveau de lumière",
+      "Dauerhaft: Lichtstärke zeigen",
+      "Ëmmer: Liichtniveau weisen"
+     ]
+    },
+    {
+     "id": "startText",
+     "l": [
+      "On start: show a title such as “TEMP”",
+      "Au démarrage : afficher un titre comme « TEMP »",
+      "Beim Start: einen Titel wie „TEMP“ zeigen",
+      "Beim Start: en Titel wéi „TEMP“ weisen"
+     ]
+    }
+   ],
+   "instr": [
+    "Make the micro:bit show the temperature, then the light level, over and over in a forever loop. Press Start, then drag the sensor sliders to test it.",
+    "Fais afficher au micro:bit la température puis le niveau de lumière, encore et encore, dans une boucle « toujours ». Appuie sur Démarrer, puis fais glisser les curseurs pour tester.",
+    "Lass den micro:bit in einer Dauerschleife immer wieder die Temperatur und dann die Lichtstärke zeigen. Drücke Start und ziehe dann die Sensorregler zum Testen.",
+    "Looss de micro:bit an enger „ëmmer“-Schleef ëmmer erëm d'Temperatur an dann d'Liichtniveau weisen. Dréck op Start a réckel dann d'Sensorregler fir ze testen."
+   ],
+   "sensors": true,
+   "title": [
+    "Read the sensors",
+    "Lis les capteurs",
+    "Sensoren auslesen",
+    "Sensoren ausliesen"
+   ],
+   "type": "microbit",
+   "usb": true
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can name the micro:bit's sensors and what they measure.",
+   "Je sais nommer les capteurs du micro:bit et ce qu'ils mesurent.",
+   "Ich kann die Sensoren des micro:bit nennen und sagen, was sie messen.",
+   "Ech kann d'Sensore vum micro:bit nennen a soen, wat se moossen."
+  ],
+  [
+   "I can show sensor readings in a forever loop.",
+   "Je sais afficher les mesures des capteurs dans une boucle « toujours ».",
+   "Ich kann Sensorwerte in einer Dauerschleife anzeigen.",
+   "Ech kann d'Wäerter vun de Sensoren an enger „ëmmer“-Schleef weisen."
+  ],
+  [
+   "I can explain why a reading might not be accurate.",
+   "Je sais expliquer pourquoi une mesure peut être imprécise.",
+   "Ich kann erklären, warum ein Messwert ungenau sein kann.",
+   "Ech kann erklären, firwat e Moosswäert ongenau ka sinn."
+  ]
+ ],
+ "goal": [
+  "To use the micro:bit's built-in sensors as inputs, powered and programmed by USB.",
+  "Utiliser les capteurs intégrés du micro:bit comme entrées, en l'alimentant et en le programmant par USB.",
+  "Die eingebauten Sensoren des micro:bit als Eingaben nutzen, mit Strom und Programm über USB.",
+  "Déi agebaute Sensore vum micro:bit als Inputen notzen, mat Stroum a Programm iwwer USB."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A sensor turns something in the real world into data. The micro:bit has a light sensor (its LEDs used in reverse), a temperature sensor (inside the processor), an accelerometer (movement) and a compass. Our micro:bits are V1s: the newer V2 also has a microphone, a speaker and a touch logo, but ours do not.",
+   "Un capteur transforme quelque chose du monde réel en données. Le micro:bit a un capteur de lumière (ses LED utilisées à l'envers), un capteur de température (dans le processeur), un accéléromètre (mouvement) et une boussole. Nos micro:bits sont des V1 : la V2, plus récente, a aussi un microphone, un haut-parleur et un logo tactile, mais pas les nôtres.",
+   "Ein Sensor verwandelt etwas aus der echten Welt in Daten. Der micro:bit hat einen Lichtsensor (seine LEDs umgekehrt genutzt), einen Temperatursensor (im Prozessor), einen Beschleunigungssensor (Bewegung) und einen Kompass. Unsere micro:bits sind V1: Der neuere V2 hat zusätzlich ein Mikrofon, einen Lautsprecher und ein Touch-Logo, unsere nicht.",
+   "E Sensor mécht aus eppes an der richteger Welt Donnéeën. De micro:bit huet e Liichtsensor (seng LEDen ëmgedréint benotzt), en Temperatursensor (am Prozessor), en Beschleunigungssensor (Bewegung) an e Kompass. Eis micro:bits sinn V1: Den neie V2 huet nach e Mikro, e Lautsprecher an e Touch-Logo, eiser net."
+  ],
+  [
+   "Because the micro:bit stays plugged in, you can test changes in seconds: Download, watch, change, Download again.",
+   "Comme le micro:bit reste branché, tu peux tester un changement en quelques secondes : télécharger, observer, modifier, télécharger à nouveau.",
+   "Weil der micro:bit eingesteckt bleibt, kannst du Änderungen in Sekunden testen: herunterladen, beobachten, ändern, wieder herunterladen.",
+   "Well de micro:bit ugestach bleift, kanns du Ännerungen a Sekonnen testen: eroflueden, nokucken, änneren, nees eroflueden."
+  ]
+ ],
+ "n": "1.2.8",
+ "next": {
+  "t": [
+   "Decisions with sensors",
+   "Des décisions avec des capteurs",
+   "Entscheidungen mit Sensoren",
+   "Decisioune mat Sensoren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-9-decisions-with-sensors/"
+ },
+ "prev": {
+  "t": [
+   "micro:bit challenges",
+   "Défis micro:bit",
+   "micro:bit-Herausforderungen",
+   "micro:bit-Challengen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-7-microbit-challenges/"
+ },
+ "share": [
+  "Was the temperature reading accurate? How could we check it?",
+  "La mesure de température était-elle juste ? Comment pourrions-nous vérifier ?",
+  "War der Temperaturwert genau? Wie könnten wir das überprüfen?",
+  "War d'Temperatur genee? Wéi kéinte mir dat iwwerpréiwen?"
+ ],
+ "slug": "y6-1-2-8-microbit-sensors",
+ "std": {
+  "c": [
+   "E5-SYS-HW-12",
+   "E3-DAT-DC-09"
+  ],
+  "d": [
+   "CS2",
+   "AP6"
+  ],
+  "i": [
+   "1.1.d",
+   "1.5.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "micro:bit sensors",
+  "Les capteurs du micro:bit",
+  "Die Sensoren des micro:bit",
+  "D'Sensore vum micro:bit"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom (MakeCode) and join your teacher's session.",
+    "Ouvre micro:bit classroom (MakeCode) et rejoins la session de ton enseignant.",
+    "Öffne micro:bit classroom (MakeCode) und tritt der Sitzung deiner Lehrkraft bei.",
+    "Maach micro:bit classroom (MakeCode) op a mell dech bei der Sessioun vun dengem Enseignant un."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Plug your micro:bit into the computer with the USB cable. In MakeCode choose “Connect device” so each Download goes straight onto it. The cable powers it, so no battery pack is needed.",
+   "Branche ton micro:bit à l'ordinateur avec le câble USB. Dans MakeCode, choisis « Connecter l'appareil » pour que chaque téléchargement aille directement dessus. Le câble l'alimente : pas besoin de boîtier de piles.",
+   "Stecke deinen micro:bit mit dem USB-Kabel an den Computer. Wähle in MakeCode „Gerät verbinden“, damit jeder Download direkt darauf landet. Das Kabel versorgt ihn mit Strom, du brauchst also kein Batteriepack.",
+   "Stéiss däi micro:bit mam USB-Kabel un de Computer. Wiel am MakeCode „Apparat verbannen“, fir datt all Download direkt drop geet. De Kabel gëtt him Stroum, du brauchs also kee Batteriepak."
+  ],
+  [
+   "Build the same program in MakeCode. Test the temperature by holding the micro:bit in your warm hand, and the light by covering it.",
+   "Construis le même programme dans MakeCode. Teste la température en tenant le micro:bit dans ta main chaude, et la lumière en le couvrant.",
+   "Baue dasselbe Programm in MakeCode. Teste die Temperatur, indem du den micro:bit in der warmen Hand hältst, und das Licht, indem du ihn abdeckst.",
+   "Bau dee selwechte Programm am MakeCode. Test d'Temperatur, andeems s du de micro:bit an denger waarmer Hand hältst, an d'Liicht, andeems s du en ofdecks."
+  ],
+  [
+   "Record three readings in a table: normal, warm hand, covered.",
+   "Note trois mesures dans un tableau : normal, main chaude, couvert.",
+   "Trage drei Messwerte in eine Tabelle ein: normal, warme Hand, abgedeckt.",
+   "Dréi dräi Moosswäerter an eng Tabell an: normal, waarm Hand, ofgedeckt."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nmicro:bit sensors with one micro:bit per pupil, powered and programmed through the USB cable (no battery packs).",
+  "kq": "What are sensors? Which sensors does the micro:bit have? How accurate are they?",
+  "res": null,
+  "resT": "Lesson page\nmicro:bits (one per pupil) and micro-USB cables\nChrome or Edge for WebUSB",
+  "teach": "Starter: typing warm-up.\n\nMain: hand out micro:bits and USB cables; show MakeCode 'Connect device' (WebUSB in Chrome or Edge) so Download flashes directly. Match sensors to what they measure. Simulator activity on the lesson page, then build forever: show temperature, show light level. Pupils record normal, warm-hand and covered readings.\n\nPlenary: is the temperature accurate? (It is measured inside the processor.)",
+  "ud": "Pairs if any cable or device fails; more able pupils add the compass heading or the acceleration strength.",
+  "week": "8 (new lesson, December 2026)"
+ },
+ "u": "microbit",
+ "words": [
+  "sensor",
+  "input",
+  "loop",
+  "data"
+ ]
+}

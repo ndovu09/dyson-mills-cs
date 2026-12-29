@@ -1,0 +1,351 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "✅",
+     "id": "y",
+     "l": [
+      "Yes",
+      "Oui",
+      "Ja",
+      "Jo"
+     ]
+    },
+    {
+     "e": "❌",
+     "id": "n",
+     "l": [
+      "No",
+      "Non",
+      "Nein",
+      "Neen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "🧺",
+     "l": [
+      "Washing machine with programs",
+      "Lave-linge avec programmes",
+      "Waschmaschine mit Programmen",
+      "Wäschmaschinn mat Programmer"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🚦",
+     "l": [
+      "Traffic lights",
+      "Feux de circulation",
+      "Ampel",
+      "Verkéiersluucht"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "⌚",
+     "l": [
+      "Smartwatch",
+      "Montre connectée",
+      "Smartwatch",
+      "Smartwatch"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🥄",
+     "l": [
+      "Spoon",
+      "Cuillère",
+      "Löffel",
+      "Läffel"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🚲",
+     "l": [
+      "Ordinary bicycle",
+      "Vélo ordinaire",
+      "Normales Fahrrad",
+      "Normale Vëlo"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🚋",
+     "l": [
+      "Tram ticket machine",
+      "Distributeur de billets du tram",
+      "Tram-Fahrkartenautomat",
+      "Tram-Ticketsautomat"
+     ]
+    }
+   ],
+   "title": [
+    "Is there a computer inside?",
+    "Y a-t-il un ordinateur à l'intérieur ?",
+    "Steckt ein Computer darin?",
+    "Ass e Computer dran?"
+   ],
+   "type": "sort"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🎤",
+        "l": [
+         "smart speaker",
+         "l'enceinte connectée",
+         "dem smarten Lautsprecher",
+         "dem smarte Lautsprecher"
+        ]
+       },
+       {
+        "e": "🍿",
+        "l": [
+         "microwave",
+         "le micro-ondes",
+         "der Mikrowelle",
+         "der Mikrowell"
+        ]
+       },
+       {
+        "e": "🚦",
+        "l": [
+         "traffic light",
+         "le feu",
+         "der Ampel",
+         "der Verkéiersluucht"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "Inside the {0} there is a computer.",
+      "Dans {0}, il y a un ordinateur.",
+      "In {0} steckt ein Computer.",
+      "An {0} ass e Computer."
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "e": "🗣️",
+        "l": [
+         "a voice command",
+         "une commande vocale",
+         "ein Sprachbefehl",
+         "e Sproochbefeel"
+        ]
+       },
+       {
+        "e": "🔢",
+        "l": [
+         "buttons for the time",
+         "des boutons pour le temps",
+         "Tasten für die Zeit",
+         "Knäppercher fir d'Zäit"
+        ]
+       },
+       {
+        "e": "🚗",
+        "l": [
+         "a sensor detects a car",
+         "un capteur détecte une voiture",
+         "ein Sensor erkennt ein Auto",
+         "e Sensor erkennt en Auto"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🎵",
+        "l": [
+         "music plays",
+         "de la musique",
+         "Musik spielt",
+         "Musek spillt"
+        ]
+       },
+       {
+        "e": "🔥",
+        "l": [
+         "food heats up and it beeps",
+         "la nourriture chauffe et ça bipe",
+         "das Essen wird warm und es piept",
+         "d'Iesse gëtt waarm an et piipst"
+        ]
+       },
+       {
+        "e": "🟢",
+        "l": [
+         "the light turns green",
+         "le feu passe au vert",
+         "die Ampel wird grün",
+         "d'Luucht gëtt gréng"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "Input: {0}. Output: {1}.",
+      "Entrée : {0}. Sortie : {1}.",
+      "Eingabe: {0}. Ausgabe: {1}.",
+      "Input: {0}. Output: {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Describe an embedded computer",
+    "Décris un ordinateur embarqué",
+    "Beschreibe einen eingebetteten Computer",
+    "Beschreif en agebauten Computer"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can find computers hidden in everyday objects.",
+   "Je sais trouver des ordinateurs cachés dans des objets du quotidien.",
+   "Ich kann versteckte Computer in Alltagsgegenständen finden.",
+   "Ech kann verstoppte Computeren an Alldagsobjete fannen."
+  ],
+  [
+   "I can describe one as input, process and output.",
+   "Je sais en décrire un en entrée, traitement et sortie.",
+   "Ich kann einen als Eingabe, Verarbeitung und Ausgabe beschreiben.",
+   "Ech kann een als Input, Veraarbechtung an Output beschreiwen."
+  ],
+  [
+   "I can explain why people design them.",
+   "Je sais expliquer pourquoi on les conçoit.",
+   "Ich kann erklären, warum Menschen sie entwickeln.",
+   "Ech kann erklären, firwat Leit se entwéckelen."
+  ]
+ ],
+ "goal": [
+  "To recognise embedded computers in everyday objects and describe them as input, process and output.",
+  "Reconnaître les ordinateurs embarqués dans les objets du quotidien et les décrire en entrée, traitement et sortie.",
+  "Eingebettete Computer in Alltagsgegenständen erkennen und als Eingabe, Verarbeitung und Ausgabe beschreiben.",
+  "Agebauten Computeren an Alldagsobjeten erkennen an als Input, Veraarbechtung an Output beschreiwen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "An embedded computer is a small computer built into another object to do one job: a washing machine, a traffic light, a microwave, a car or the Luxembourg tram ticket machine.",
+   "Un ordinateur embarqué est un petit ordinateur intégré à un objet pour faire une seule tâche : lave-linge, feu de circulation, micro-ondes, voiture ou distributeur de billets du tram de Luxembourg.",
+   "Ein eingebetteter Computer ist ein kleiner Computer in einem Gegenstand, der eine Aufgabe erledigt: Waschmaschine, Ampel, Mikrowelle, Auto oder der Fahrkartenautomat der Luxemburger Tram.",
+   "En agebauten Computer ass e klenge Computer an engem Objet, deen eng Aufgab mécht: Wäschmaschinn, Verkéiersluucht, Mikrowell, Auto oder den Ticketsautomat vum Lëtzebuerger Tram."
+  ],
+  [
+   "People design them to save time, keep us safe or save energy. They still follow input → process → output.",
+   "On les conçoit pour gagner du temps, nous protéger ou économiser de l'énergie. Ils suivent toujours entrée → traitement → sortie.",
+   "Menschen entwickeln sie, um Zeit zu sparen, uns zu schützen oder Energie zu sparen. Sie folgen immer Eingabe → Verarbeitung → Ausgabe.",
+   "Leit entwéckele se, fir Zäit ze spueren, eis ze schützen oder Energie ze spueren. Si follegen ëmmer Input → Veraarbechtung → Output."
+  ]
+ ],
+ "n": "1.2.7",
+ "next": {
+  "t": [
+   "Store, test and improve",
+   "Stocker, tester et améliorer",
+   "Speichern, testen und verbessern",
+   "Späicheren, testen a verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-8-store-test-and-improve/"
+ },
+ "prev": {
+  "t": [
+   "Software and operating systems",
+   "Logiciels et systèmes d'exploitation",
+   "Software und Betriebssysteme",
+   "Software a Betribssystemer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-6-software-and-operating-systems/"
+ },
+ "share": [
+  "Which embedded computer would you miss most, and why?",
+  "Quel ordinateur embarqué te manquerait le plus, et pourquoi ?",
+  "Welchen eingebetteten Computer würdest du am meisten vermissen, und warum?",
+  "Wéi en agebauten Computer géif dir am meeschte feelen, a firwat?"
+ ],
+ "slug": "y4-1-2-7-computers-all-around-us",
+ "std": {
+  "c": [
+   "E3-SOC-HU-18",
+   "E2-SYS-HW-11"
+  ],
+  "d": [
+   "CS3",
+   "DL4"
+  ],
+  "i": [
+   "1.3.d"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Computers all around us",
+  "Des ordinateurs partout autour de nous",
+  "Computer überall um uns herum",
+  "Computeren iwwerall ronderëm eis"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Go on a “computer hunt” around the classroom or at home. List five objects with an embedded computer.",
+   "Fais une « chasse aux ordinateurs » dans la classe ou à la maison. Note cinq objets avec un ordinateur embarqué.",
+   "Mache eine „Computerjagd“ im Klassenzimmer oder zu Hause. Notiere fünf Gegenstände mit eingebettetem Computer.",
+   "Maach eng „Computerjuegd“ an der Klass oder doheem. Schreif fënnef Objete mat engem agebauten Computer op."
+  ],
+  [
+   "Pick one and draw its input → process → output diagram.",
+   "Choisis-en un et dessine son schéma entrée → traitement → sortie.",
+   "Wähle einen aus und zeichne sein Eingabe-Verarbeitung-Ausgabe-Diagramm.",
+   "Wiel een eraus a molen säin Diagramm Input → Veraarbechtung → Output."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nEmbedded computers around us.",
+  "kq": "Where are computers hidden in everyday life? Why do people design them?",
+  "res": null,
+  "resT": "Lesson page\nIPO diagram sheet",
+  "teach": "Starter: typing warm-up.\n\nMain: computer hunt around the classroom (or as homework). Sort objects with and without a computer. Use the sentence builder to describe one as input, process, output; draw the diagram.\n\nPlenary: which embedded computer would you miss most?",
+  "ud": "Pairs for the hunt; more able pupils suggest a new embedded device for the school.",
+  "week": "10 (new lesson, December 2026)"
+ },
+ "u": "esafety",
+ "words": [
+  "embedded",
+  "input",
+  "process",
+  "output"
+ ]
+}

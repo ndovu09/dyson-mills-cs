@@ -1,0 +1,413 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🤖",
+     "id": "r",
+     "l": [
+      "Robot",
+      "Robot",
+      "Roboter",
+      "Roboter"
+     ]
+    },
+    {
+     "e": "🚫",
+     "id": "n",
+     "l": [
+      "Not a robot",
+      "Pas un robot",
+      "Kein Roboter",
+      "Kee Roboter"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "r",
+     "e": "🐝",
+     "l": [
+      "Bee-Bot",
+      "Bee-Bot",
+      "Bee-Bot",
+      "Bee-Bot"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🧹",
+     "l": [
+      "robot vacuum cleaner",
+      "aspirateur robot",
+      "Saugroboter",
+      "Staubsaugerroboter"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🦾",
+     "l": [
+      "robot arm in a factory",
+      "bras robotisé d'usine",
+      "Roboterarm in einer Fabrik",
+      "Roboterarm an enger Fabrik"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🧸",
+     "l": [
+      "teddy bear",
+      "ours en peluche",
+      "Teddybär",
+      "Teddybier"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "✏️",
+     "l": [
+      "pencil",
+      "crayon",
+      "Bleistift",
+      "Bläistëft"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "⚽",
+     "l": [
+      "ball",
+      "ballon",
+      "Ball",
+      "Ball"
+     ]
+    }
+   ],
+   "title": [
+    "Robot or not?",
+    "Robot ou pas ?",
+    "Roboter oder nicht?",
+    "Roboter oder net?"
+   ],
+   "type": "sort"
+  },
+  {
+   "bins": [
+    {
+     "e": "✅",
+     "id": "y",
+     "l": [
+      "Good rule",
+      "Bonne règle",
+      "Gute Regel",
+      "Gutt Reegel"
+     ]
+    },
+    {
+     "e": "❌",
+     "id": "x",
+     "l": [
+      "Not safe",
+      "Pas sûr",
+      "Nicht sicher",
+      "Net sécher"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "💧",
+     "l": [
+      "Keep water away from robots",
+      "Tenir l'eau loin des robots",
+      "Wasser von Robotern fernhalten",
+      "Waasser vun de Roboteren ewechhalen"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🤲",
+     "l": [
+      "Carry robots with two hands",
+      "Porter les robots à deux mains",
+      "Roboter mit zwei Händen tragen",
+      "Roboteren mat zwou Hänn droen"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🔋",
+     "l": [
+      "Charge it when the battery is low",
+      "Le charger quand la batterie est faible",
+      "Aufladen, wenn der Akku leer wird",
+      "Oplueden, wann den Akku eidel gëtt"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🔄",
+     "l": [
+      "Take turns",
+      "Chacun son tour",
+      "Abwechseln",
+      "Sech ofwiesselen"
+     ]
+    },
+    {
+     "bin": "x",
+     "e": "🫳",
+     "l": [
+      "Drop the robot on the floor",
+      "Laisser tomber le robot",
+      "Den Roboter fallen lassen",
+      "De Roboter falen loossen"
+     ]
+    },
+    {
+     "bin": "x",
+     "e": "🖐️",
+     "l": [
+      "Put fingers in the wheels",
+      "Mettre les doigts dans les roues",
+      "Finger in die Räder stecken",
+      "D'Fangeren an d'Rieder stiechen"
+     ]
+    },
+    {
+     "bin": "x",
+     "e": "🤾",
+     "l": [
+      "Throw the robot to a friend",
+      "Lancer le robot à un ami",
+      "Den Roboter einem Freund zuwerfen",
+      "De Roboter engem Frënd zouwerfen"
+     ]
+    }
+   ],
+   "title": [
+    "Good rule or not safe?",
+    "Bonne règle ou pas sûr ?",
+    "Gute Regel oder nicht sicher?",
+    "Gutt Reegel oder net sécher?"
+   ],
+   "type": "sort"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "l": [
+         "keep my fingers away from the wheels",
+         "garder mes doigts loin des roues",
+         "meine Finger von den Rädern fernhalten",
+         "meng Fangeren ewech vun de Rieder halen"
+        ]
+       },
+       {
+        "l": [
+         "sit down while it moves",
+         "rester assis pendant qu'il roule",
+         "sitzen bleiben, während er fährt",
+         "sëtze bleiwen, wärend en fiert"
+        ]
+       },
+       {
+        "l": [
+         "ask an adult for help",
+         "demander de l'aide à un adulte",
+         "einen Erwachsenen um Hilfe bitten",
+         "en Erwuessenen ëm Hëllef froen"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "To keep myself safe when using robots, I can {0}.",
+      "Pour être en sécurité avec les robots, je peux {0}.",
+      "Damit ich mit Robotern sicher bin, kann ich {0}.",
+      "Fir mat Roboteren sécher ze sinn, kann ech {0}."
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "l": [
+         "charge them",
+         "les charger",
+         "sie aufladen",
+         "se oplueden"
+        ]
+       },
+       {
+        "l": [
+         "keep water away",
+         "tenir l'eau à l'écart",
+         "Wasser fernhalten",
+         "Waasser ewechhalen"
+        ]
+       },
+       {
+        "l": [
+         "put them back in the box",
+         "les ranger dans la boîte",
+         "sie zurück in die Kiste legen",
+         "se zréck an d'Këscht leeën"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "To keep the robots safe, I can {0}.",
+      "Pour protéger les robots, je peux {0}.",
+      "Damit die Roboter sicher sind, kann ich {0}.",
+      "Fir d'Roboteren ze schützen, kann ech {0}."
+     ]
+    }
+   ],
+   "title": [
+    "My robot rules",
+    "Mes règles pour les robots",
+    "Meine Roboter-Regeln",
+    "Meng Roboter-Reegelen"
+   ],
+   "type": "build"
+  }
+ ],
+ "can": [
+  [
+   "I can say why rules help us.",
+   "Je sais dire pourquoi les règles nous aident.",
+   "Ich kann sagen, warum Regeln uns helfen.",
+   "Ech kann soen, firwat Reegelen eis hëllefen."
+  ],
+  [
+   "I can give examples of robot rules.",
+   "Je sais donner des exemples de règles pour les robots.",
+   "Ich kann Beispiele für Roboter-Regeln nennen.",
+   "Ech kann Beispiller fir Roboter-Reegele ginn."
+  ],
+  [
+   "I can name rules that keep us safe with technology at school and at home.",
+   "Je sais citer des règles qui nous protègent avec la technologie, à l'école et à la maison.",
+   "Ich kann Regeln nennen, die uns mit Technik in der Schule und zu Hause schützen.",
+   "Ech kann Reegelen nennen, déi eis mat Technik an der Schoul an doheem schützen."
+  ]
+ ],
+ "goal": [
+  "To create rules for using technology, like robots, safely and responsibly.",
+  "Créer des règles pour utiliser la technologie, comme les robots, en sécurité et de façon responsable.",
+  "Regeln aufstellen, um Technik wie Roboter sicher und verantwortungsvoll zu nutzen.",
+  "Reegelen opstellen, fir Technik wéi Roboteren sécher a verantwortungsvoll ze benotzen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A robot is a machine with a computer inside. It follows instructions to do a job.",
+   "Un robot est une machine avec un ordinateur à l'intérieur. Il suit des instructions pour faire un travail.",
+   "Ein Roboter ist eine Maschine mit einem Computer darin. Er befolgt Anweisungen, um eine Aufgabe zu erledigen.",
+   "E Roboter ass eng Maschinn mat engem Computer dran. Hie befollegt Instruktiounen, fir eng Aufgab ze maachen."
+  ],
+  [
+   "We keep ourselves, our friends and the robots safe by following rules.",
+   "Nous protégeons nos amis, les robots et nous-mêmes en suivant des règles.",
+   "Wir schützen uns, unsere Freunde und die Roboter, indem wir Regeln befolgen.",
+   "Mir schützen eis, eis Frënn an d'Roboteren, andeems mir Reegele befollegen."
+  ],
+  [
+   "Many robots use rechargeable batteries. Charging them instead of throwing batteries away is better for our planet.",
+   "Beaucoup de robots ont des piles rechargeables. Les recharger au lieu de jeter des piles est meilleur pour la planète.",
+   "Viele Roboter haben Akkus. Sie aufzuladen, statt Batterien wegzuwerfen, ist besser für unseren Planeten.",
+   "Vill Roboteren hunn Akkuen. Se opzelueden, amplaz Batterien ewechzegeheien, ass besser fir eise Planéit."
+  ]
+ ],
+ "n": "1.2.1",
+ "next": {
+  "t": [
+   "Human robots",
+   "Robots humains",
+   "Menschliche Roboter",
+   "Mënschlech Roboteren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-2-human-robots/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Using Seesaw",
+   "Évaluation de fin d'unité: Utiliser Seesaw",
+   "Abschlusstest der Einheit: Seesaw benutzen",
+   "Evaluatioun um Enn vun der Eenheet: Seesaw benotzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-using-seesaw-end-of-unit-assessment/"
+ },
+ "share": [
+  "Do you have any robots at home? What can they do, and what can't they do?",
+  "As-tu des robots à la maison ? Que savent-ils faire et que ne savent-ils pas faire ?",
+  "Hast du Roboter zu Hause? Was können sie und was nicht?",
+  "Hues du Roboteren doheem? Wat kënne se a wat net?"
+ ],
+ "slug": "yr2-term-1-2-1-robot-rules",
+ "std": {
+  "c": [
+   "E1-SYS-IM-13",
+   "E1-SOC-CE-16",
+   "E1-SOC-HU-15"
+  ],
+  "d": [
+   "1-DL1",
+   "1-DL4"
+  ],
+  "i": [
+   "1.2.c",
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS1.6",
+   "KS1.5"
+  ]
+ },
+ "t": [
+  "Robot rules",
+  "Les règles des robots",
+  "Roboter-Regeln",
+  "Roboter-Reegelen"
+ ],
+ "task": [
+  [
+   "Answer the Seesaw activity: record or video your three robot rules.",
+   "Réponds à l'activité Seesaw : enregistre ou filme tes trois règles.",
+   "Beantworte die Seesaw-Aktivität: Nimm deine drei Roboter-Regeln als Ton oder Video auf.",
+   "Äntwer op d'Seesaw-Aktivitéit: Huel deng dräi Roboter-Reegelen als Toun oder Video op."
+  ],
+  [
+   "Explore the school robots with a partner, following our rules.",
+   "Explore les robots de l'école avec un camarade en suivant nos règles.",
+   "Erkunde die Roboter der Schule mit einem Partner und halte dich an unsere Regeln.",
+   "Entdeck d'Roboteren vun der Schoul mat engem Partner a befolleg eis Reegelen."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To create rules for using technology responsibly (robots) Success Criteria: I can discuss how we benefit from these rules. I can give examples of some of these rules. I can identify rules to keep us safe and healthy when we are using technology in and beyond the home.",
+  "res": null,
+  "seesaw": "https://app.seesaw.me/pages/shared_activity?prompt_id=prompt.2c7313fb-025a-40f6-8d46-4bfbe225ef0d&share_token=wRUb_0MkTOmNFZIXUETg0A",
+  "teach": "Introduction Explain to the children that this half term we are going to explore robots and we are going to be engineers and computer scientists. Knowledge harvest: Using a large sheet of paper with a picture of a robot stuck in the middle. Ask the children the following questions to assess their understanding of robots all ready What is a robot? Do you have robots at your house? Do we have robots in school? What can robots do? What can’t they do? Can you name any robots? Main Learning: Class discussion. Like all lessons we need to keep ourselves safe when using the robots. Can we think of one thing we can do to keep us safe when using the robots? Our friends safe? The robots safe? Individual Activity: Show the children the seesaw activity for them to complete (3 simple sentence stems, voice record or video the sentence). Then allow children time to explore some of the robots we have in school.",
+  "ud": "Support Teacher/TA support to use seesaw and forming correct verbal sentences. Challenge and greater depth Questioning from staff to establish if they have robots at home or code at home EAL Reinforce basic grammatical sentences Resources Variety of robots from the STEAM room. Photos of robots for large sheet of paper. Seesaw Activity",
+  "week": "Week 1 (Week 1 Empowered Learner)"
+ },
+ "u": "robots",
+ "words": [
+  "robotw",
+  "rules",
+  "safe",
+  "charge"
+ ]
+}

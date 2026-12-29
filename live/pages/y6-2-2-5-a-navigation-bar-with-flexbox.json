@@ -1,0 +1,231 @@
+{
+ "act": [
+  {
+   "id": "p_jA9qucVaE",
+   "title": [
+    "Adding a navigation bar and additional pages to an HTML site",
+    "Ajouter une barre de navigation et d'autres pages à un site HTML",
+    "Einer HTML-Website eine Navigationsleiste und weitere Seiten hinzufügen",
+    "Enger HTML-Websäit eng Navigatiounsleescht an aner Säiten derbäisetzen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "LmdFYN6_jCM",
+   "title": [
+    "Creating a top navigation bar in HTML",
+    "Créer une barre de navigation en haut en HTML",
+    "Eine obere Navigationsleiste in HTML erstellen",
+    "Eng Navigatiounsleescht uewen an HTML maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "css": "body {\n  font-family: Arial, sans-serif;\n  margin: 0;\n}\nheader {\n  background: #1b4965;\n  color: white;\n  padding: 12px;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>The Vikings</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <header>\n    <h1>The Vikings</h1>\n    <!-- add your nav bar here: a <nav> with a <ul> of links -->\n  </header>\n  <main>\n    <p>Welcome to my website about the Vikings.</p>\n  </main>\n\n</body>\n</html>",
+   "tasks": [
+    {
+     "l": [
+      "A <nav> with a list of at least 3 links",
+      "Un <nav> avec une liste d'au moins 3 liens",
+      "Ein <nav> mit einer Liste aus mindestens 3 Links",
+      "En <nav> mat enger Lëscht vu mindestens 3 Linken"
+     ],
+     "min": 3,
+     "sel": "nav ul li a[href]"
+    },
+    {
+     "l": [
+      "One link goes to index.html (Home)",
+      "Un lien mène à index.html (Accueil)",
+      "Ein Link führt zu index.html (Start)",
+      "Ee Link féiert op index.html (Start)"
+     ],
+     "sel": "nav a[href='index.html']"
+    },
+    {
+     "css": "display\\s*:\\s*flex",
+     "l": [
+      "Lay out the list with display: flex",
+      "Dispose la liste avec display: flex",
+      "Ordne die Liste mit display: flex an",
+      "Uerden d'Lëscht mat display: flex"
+     ]
+    },
+    {
+     "css": "list-style\\s*:\\s*none",
+     "l": [
+      "Remove the bullets with list-style: none",
+      "Enlève les puces avec list-style: none",
+      "Entferne die Punkte mit list-style: none",
+      "Huel d'Punkte mat list-style: none ewech"
+     ]
+    },
+    {
+     "css": "a:hover\\s*\\{[^}]*\\}",
+     "l": [
+      "Add an a:hover style",
+      "Ajoute un style a:hover",
+      "Füge einen a:hover-Stil hinzu",
+      "Setz en a:hover-Stil derbäi"
+     ]
+    }
+   ],
+   "title": [
+    "Flexbox nav bar",
+    "Barre de navigation flexbox",
+    "Flexbox-Navigationsleiste",
+    "Flexbox-Navigatiounsleescht"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can build a nav bar from a list of links.",
+   "Je sais créer une barre de navigation à partir d'une liste de liens.",
+   "Ich kann eine Navigationsleiste aus einer Linkliste bauen.",
+   "Ech kann eng Navigatiounsleescht aus enger Linklëscht bauen."
+  ],
+  [
+   "I can use display: flex and gap to lay out the links.",
+   "Je sais utiliser display: flex et gap pour disposer les liens.",
+   "Ich kann die Links mit display: flex und gap anordnen.",
+   "Ech kann d'Linke mat display: flex a gap uerdnen."
+  ],
+  [
+   "I can add a :hover effect.",
+   "Je sais ajouter un effet :hover.",
+   "Ich kann einen :hover-Effekt hinzufügen.",
+   "Ech kann en :hover-Effekt derbäisetzen."
+  ]
+ ],
+ "goal": [
+  "To build a navigation bar from a list of links and lay it out with flexbox.",
+  "Créer une barre de navigation à partir d'une liste de liens et la disposer avec flexbox.",
+  "Eine Navigationsleiste aus einer Linkliste bauen und mit Flexbox anordnen.",
+  "Eng Navigatiounsleescht aus enger Linklëscht bauen a mat Flexbox uerdnen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A navigation bar is a <nav> with a list of links: <nav><ul><li><a href=\"index.html\">Home</a></li>…</ul></nav>. It goes on every page so visitors can always find their way.",
+   "Une barre de navigation est un <nav> avec une liste de liens : <nav><ul><li><a href=\"index.html\">Accueil</a></li>…</ul></nav>. Elle est sur chaque page pour que les visiteurs s'y retrouvent toujours.",
+   "Eine Navigationsleiste ist ein <nav> mit einer Linkliste: <nav><ul><li><a href=\"index.html\">Start</a></li>…</ul></nav>. Sie steht auf jeder Seite, damit Besucher sich immer zurechtfinden.",
+   "Eng Navigatiounsleescht ass en <nav> mat enger Linklëscht: <nav><ul><li><a href=\"index.html\">Start</a></li>…</ul></nav>. Si steet op all Säit, fir datt d'Besicher sech ëmmer zerechtfannen."
+  ],
+  [
+   "Flexbox lays things out in a row: nav ul { display: flex; gap: 16px; list-style: none; } puts the links side by side with space between and no bullets. a:hover { … } changes a link when the mouse is over it.",
+   "Flexbox dispose les éléments en ligne : nav ul { display: flex; gap: 16px; list-style: none; } met les liens côte à côte, espacés, sans puces. a:hover { … } change un lien quand la souris passe dessus.",
+   "Flexbox ordnet Dinge in einer Reihe an: nav ul { display: flex; gap: 16px; list-style: none; } stellt die Links mit Abstand und ohne Punkte nebeneinander. a:hover { … } ändert einen Link, wenn die Maus darüber ist.",
+   "Flexbox uerdent Saachen an enger Rei: nav ul { display: flex; gap: 16px; list-style: none; } stellt d'Linke mat Ofstand an ouni Punkten niewentenee. a:hover { … } ännert e Link, wann d'Maus driwwer ass."
+  ]
+ ],
+ "n": "2.2.5",
+ "next": {
+  "t": [
+   "Folders, relative links and new pages",
+   "Dossiers, liens relatifs et nouvelles pages",
+   "Ordner, relative Links und neue Seiten",
+   "Dossieren, relativ Linken an nei Säiten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-6-folders-relative-links-and-new-pages/"
+ },
+ "prev": {
+  "t": [
+   "The box model and images with credit",
+   "Le modèle de boîte et les images avec la source",
+   "Das Box-Modell und Bilder mit Quellenangabe",
+   "De Box-Modell a Biller mat Quellenugab"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-4-the-box-model-and-images/"
+ },
+ "share": [
+  "Why should the navigation bar be the same on every page?",
+  "Pourquoi la barre de navigation doit-elle être la même sur chaque page ?",
+  "Warum sollte die Navigationsleiste auf jeder Seite gleich sein?",
+  "Firwat soll d'Navigatiounsleescht op all Säit d'selwecht sinn?"
+ ],
+ "slug": "y6-2-2-5-a-navigation-bar-with-flexbox",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04"
+  ],
+  "d": [
+   "AP3",
+   "CA2",
+   "CA3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "A navigation bar with flexbox",
+  "Une barre de navigation avec flexbox",
+  "Eine Navigationsleiste mit Flexbox",
+  "Eng Navigatiounsleescht mat Flexbox"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Add your nav bar to index.html and to template.html, with a link for every page on your site map. Watch the videos if you get stuck.",
+   "Ajoute ta barre de navigation à index.html et à template.html, avec un lien pour chaque page de ton plan du site. Regarde les vidéos si tu bloques.",
+   "Füge deine Navigationsleiste in index.html und template.html ein, mit einem Link für jede Seite deiner Sitemap. Sieh dir die Videos an, wenn du nicht weiterkommst.",
+   "Setz deng Navigatiounsleescht an index.html an template.html, mat engem Link fir all Säit vun denger Sitemap. Kuck d'Videoen, wann s du net weiderkënns."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can build a navigation bar from a list of links and lay it out with flexbox.\n\nSC\nI can build a nav bar from a list of links.\nI can use display: flex and gap to lay out the links.\nI can add a :hover effect.",
+  "kq": "Why should the navigation bar be the same on every page? What does display: flex do?",
+  "res": null,
+  "resT": "Lesson page\nNotepad and Chrome\nVideos: Adding a navigation bar and additional pages to an HTML site; Creating a top navigation bar in HTML",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; look at the navigation bars of two school websites.\n10–20 min · Teach: nav with ul, li and a; display: flex, gap, list-style: none and a:hover. Use the videos.\n20–35 min · Flexbox nav bar on the lesson page.\n35–55 min · Pupils add their nav bar to index.html and template.html, with a link for every page on their site map.\n55–60 min · Plenary: why should the nav bar be the same on every page?",
+  "ud": "Support: copy the nav bar from the lesson page and change only the link text and file names.\nChallenge: highlight the link of the current page with a class (for example class=\"current\").",
+  "week": "5"
+ },
+ "u": "html",
+ "words": [
+  "navbar",
+  "hyperlink",
+  "css"
+ ]
+}

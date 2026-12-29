@@ -1,0 +1,299 @@
+{
+ "act": [
+  {
+   "id": "Wpz2FvlXkiQ",
+   "title": [
+    "Creating a Scratch Maze, Part Three: improving the game",
+    "Créer un labyrinthe Scratch, 3e partie : améliorer le jeu",
+    "Ein Scratch-Labyrinth erstellen, Teil 3: das Spiel verbessern",
+    "E Scratch-Labyrinth maachen, Deel 3: d'Spill verbesseren"
+   ],
+   "type": "video"
+  },
+  {
+   "steps": [
+    {
+     "e": "⚡",
+     "l": [
+      "Draw a boost sprite and place it in the maze",
+      "Dessine un lutin turbo et place-le dans le labyrinthe",
+      "Zeichne eine Turbo-Figur und setze sie ins Labyrinth",
+      "Mol eng Turbo-Figur a setz se an d'Labyrinth"
+     ]
+    },
+    {
+     "e": "📦",
+     "l": [
+      "Make a variable called speed, set to 5",
+      "Crée une variable « vitesse » à 5",
+      "Erstelle eine Variable „Tempo“ mit dem Wert 5",
+      "Erstell eng Variabel „Vitess“ mam Wäert 5"
+     ]
+    },
+    {
+     "e": "👣",
+     "l": [
+      "Change “move 5 steps” to “move speed steps”",
+      "Remplace « avancer de 5 » par « avancer de vitesse »",
+      "Ändere „gehe 5er-Schritt“ in „gehe Tempo-Schritt“",
+      "Änner „fuer 5 Schrëtt“ an „fuer Vitess Schrëtt“"
+     ]
+    },
+    {
+     "e": "👆",
+     "l": [
+      "If touching the boost, set speed to 10",
+      "Si le turbo est touché, mettre la vitesse à 10",
+      "Wenn Turbo berührt, setze Tempo auf 10",
+      "Wann den Turbo beréiert gëtt, setz d'Vitess op 10"
+     ]
+    },
+    {
+     "e": "🧪",
+     "l": [
+      "Test the game again",
+      "Teste à nouveau le jeu",
+      "Teste das Spiel noch einmal",
+      "Test d'Spill nach eng Kéier"
+     ]
+    }
+   ],
+   "title": [
+    "Decompose a speed boost",
+    "Décompose un turbo",
+    "Zerlege einen Turbo",
+    "Zerleeë en Turbo"
+   ],
+   "type": "order"
+  },
+  {
+   "items": [
+    [
+     "A second level with a new backdrop",
+     "Un deuxième niveau avec un nouvel arrière-plan",
+     "Ein zweites Level mit neuem Bühnenbild",
+     "En zweete Level mat engem neien Hannergrond"
+    ],
+    [
+     "A timer variable",
+     "Une variable chronomètre",
+     "Eine Timer-Variable",
+     "Eng Timer-Variabel"
+    ],
+    [
+     "A second player using W, A, S, D",
+     "Un deuxième joueur avec Z, Q, S, D",
+     "Ein zweiter Spieler mit W, A, S, D",
+     "En zweete Spiller mat W, A, S, D"
+    ],
+    [
+     "Sounds when you win or lose a life",
+     "Des sons quand on gagne ou perd une vie",
+     "Töne beim Gewinnen oder Leben-Verlieren",
+     "Téin beim Gewannen oder Liewe verléieren"
+    ],
+    [
+     "A coin to collect for extra points",
+     "Une pièce à ramasser pour des points",
+     "Eine Münze zum Sammeln für Extrapunkte",
+     "Eng Mënz fir ze sammele fir Extrapunkten"
+    ]
+   ],
+   "title": [
+    "Ideas to improve your game",
+    "Idées pour améliorer ton jeu",
+    "Ideen für dein Spiel",
+    "Iddie fir däi Spill"
+   ],
+   "type": "check"
+  },
+  {
+   "items": [
+    [
+     "Add a second sprite to make it a two-player game.",
+     "Ajoute un deuxième lutin pour faire un jeu à deux joueurs.",
+     "Füge eine zweite Figur hinzu und mach ein Spiel für zwei Spieler.",
+     "Setz eng zweet Figur derbäi a maach e Spill fir zwee Spiller."
+    ],
+    [
+     "Add new objects that make the game easier or harder.",
+     "Ajoute de nouveaux objets qui rendent le jeu plus facile ou plus difficile.",
+     "Füge neue Objekte hinzu, die das Spiel leichter oder schwerer machen.",
+     "Setz nei Objeten derbäi, déi d'Spill méi liicht oder méi schwéier maachen."
+    ],
+    [
+     "Add sound to your game.",
+     "Ajoute du son à ton jeu.",
+     "Füge deinem Spiel Ton hinzu.",
+     "Setz Toun an däi Spill."
+    ],
+    [
+     "Make a new backdrop to celebrate when you win.",
+     "Crée un nouvel arrière-plan pour fêter la victoire.",
+     "Gestalte einen neuen Hintergrund für den Sieg.",
+     "Maach en neien Hannergrond fir de Gewënn ze feieren."
+    ],
+    [
+     "Make a game-over backdrop for when your character runs out of lives.",
+     "Crée un arrière-plan « fin de partie » quand ton personnage n'a plus de vies.",
+     "Gestalte einen Game-over-Hintergrund, wenn deine Figur keine Leben mehr hat.",
+     "Maach e Game-over-Hannergrond, wann deng Figur keng Liewe méi huet."
+    ]
+   ],
+   "title": [
+    "Extension ideas: make your maze even better",
+    "Idées pour aller plus loin : améliore encore ton labyrinthe",
+    "Ideen für mehr: Mach dein Labyrinth noch besser",
+    "Iddie fir méi: Maach däi Labyrinth nach besser"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can choose an improvement for my game.",
+   "Je sais choisir une amélioration pour mon jeu.",
+   "Ich kann eine Verbesserung für mein Spiel auswählen.",
+   "Ech kann eng Verbesserung fir mäi Spill auswielen."
+  ],
+  [
+   "I can decompose it into smaller steps.",
+   "Je sais la décomposer en petites étapes.",
+   "Ich kann sie in kleinere Schritte zerlegen.",
+   "Ech kann se a méi kleng Schrëtt zerleeën."
+  ],
+  [
+   "I can test that the rest of my game still works.",
+   "Je sais vérifier que le reste du jeu fonctionne encore.",
+   "Ich kann testen, ob der Rest meines Spiels noch funktioniert.",
+   "Ech kann testen, ob de Rescht vu mengem Spill nach funktionéiert."
+  ]
+ ],
+ "goal": [
+  "To break a new feature into smaller steps and add it to my game.",
+  "Découper une nouvelle fonction en petites étapes et l'ajouter à mon jeu.",
+  "Eine neue Funktion in kleine Schritte zerlegen und sie in mein Spiel einbauen.",
+  "Eng nei Funktioun a kleng Schrëtt zerleeën an se a mäi Spill abauen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Decomposition: a big idea like “speed boost” becomes small steps: a boost sprite, sensing it, then changing the speed.",
+   "Décomposition : une grande idée comme « turbo » devient de petites étapes : un lutin turbo, le détecter, puis changer la vitesse.",
+   "Zerlegung: Eine große Idee wie „Turbo“ wird zu kleinen Schritten: eine Turbo-Figur, sie fühlen, dann die Geschwindigkeit ändern.",
+   "Zerleeung: Eng grouss Iddi wéi „Turbo“ gëtt zu klenge Schrëtt: eng Turbo-Figur, se detektéieren, dann d'Vitess änneren."
+  ],
+  [
+   "Change one thing at a time and test after each change.",
+   "Change une chose à la fois et teste après chaque changement.",
+   "Ändere immer nur eine Sache und teste nach jeder Änderung.",
+   "Änner ëmmer nëmmen eng Saach an test no all Ännerung."
+  ]
+ ],
+ "n": "1.2.5",
+ "next": {
+  "t": [
+   "Testing and evaluating games",
+   "Tester et évaluer des jeux",
+   "Spiele testen und bewerten",
+   "Spiller testen a bewäerten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-1-2-6-testing-and-evaluating-games/"
+ },
+ "prev": {
+  "t": [
+   "Hardware, software and game expansion",
+   "Matériel, logiciel et extension du jeu",
+   "Hardware, Software und Spielerweiterung",
+   "Hardware, Software an Ausbau vum Spill"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr-3-term-1-2-4/"
+ },
+ "share": [
+  "How does breaking the problem down help us solve it?",
+  "Comment le fait de découper le problème nous aide-t-il à le résoudre ?",
+  "Wie hilft uns das Zerlegen des Problems beim Lösen?",
+  "Wéi hëlleft eis d'Zerleeë vum Problem beim Léisen?"
+ ],
+ "slug": "y3-1-2-5-improving-and-personalising-the-game",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E3-ALG-PS-01",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "AP1",
+   "AP3",
+   "CA3"
+  ],
+  "i": [
+   "1.5.c",
+   "1.4.c",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Improving and personalising the game",
+  "Améliorer et personnaliser le jeu",
+  "Das Spiel verbessern und gestalten",
+  "D'Spill verbesseren a gestalten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: home keys, correct fingers, eyes on the screen.",
+    "Échauffement de frappe : rangée de base, bons doigts, yeux sur l'écran.",
+    "Tipp-Aufwärmen: Grundreihe, richtige Finger, Augen auf dem Bildschirm.",
+    "Tipp-Opwiermen: Grondrei, richteg Fangeren, Aen um Bildschierm."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Finish any steps from the videos first.",
+   "Termine d'abord les étapes des vidéos.",
+   "Beende zuerst die Schritte aus den Videos.",
+   "Maach fir d'éischt d'Schrëtt aus de Videoe fäerdeg."
+  ],
+  [
+   "Choose one improvement, write its steps on paper, then build and test it.",
+   "Choisis une amélioration, écris ses étapes sur papier, puis construis-la et teste-la.",
+   "Wähle eine Verbesserung, schreibe ihre Schritte auf Papier, baue und teste sie dann.",
+   "Wiel eng Verbesserung, schreif hir Schrëtt op Pabeier, bau an test se dann."
+  ],
+  [
+   "Save your project to OneDrive before you log off.",
+   "Enregistre ton projet sur OneDrive avant de te déconnecter.",
+   "Speichere dein Projekt in OneDrive, bevor du dich abmeldest.",
+   "Späicher däi Projet op OneDrive, ier s du dech ofmells."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA 1B-AP-11: Decompose problems into smaller... subproblems. \n\nISTE 1.5.c: Break problems into component parts.",
+  "kq": "* \"You want to add a speed boost? What 3 blocks might you need for that?\" (Decomposition) \n\n* \"If you change the speed, do you need to change anything else?\" \n\n* \"How does breaking the problem down help us solve it?\"",
+  "res": null,
+  "resT": "Scratch app (installed on the computers)\n\nHeadphones (black box at the front of the ICT room)\n\nScratch support videos (Class Notebook / Content Library / 2.Scratch)\n\nICT Room",
+  "teach": "Improving and personalising the game – what can you do to your maze to improve it and take it further.\nStarter:\nBegin the session with children logging in and continuing their work on the typing app (ndovu.org.uk/type) a large focus on using their fingers correctly.\n\nMain:\nFor many children they will need this lesson to complete the instructions covered in the videos – for those who have completed it now is a good time to extend their game? Can they add a second player? Can you add extra obstacles? What else could they do to make their game even more interesting?\n\nPlenary\nShare progress – if any of the class have started to add their own elements now might be a good chance to share them with the class.",
+  "ud": "LA \nThis group will be the main focus of the teacher, either sit them next to more experienced users who can support (without doing their work) or work with them whilst the rest of the class work independently using videos to support.\n\nHA \nCan be used to support .\nHA can also be pushed onto the next set of instructions as when the maze is completed and programmed there is a lot of room for further extension.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "5"
+ },
+ "u": "scratch",
+ "words": [
+  "decompose",
+  "test",
+  "variable"
+ ]
+}

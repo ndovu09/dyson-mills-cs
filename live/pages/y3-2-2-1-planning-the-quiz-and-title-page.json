@@ -1,0 +1,308 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "✅",
+     "id": "y",
+     "l": [
+      "Yes, we can use it",
+      "Oui, on peut l'utiliser",
+      "Ja, wir dürfen es benutzen",
+      "Jo, mir däerfen et benotzen"
+     ]
+    },
+    {
+     "e": "⛔",
+     "id": "n",
+     "l": [
+      "No, or ask first",
+      "Non, ou demander d'abord",
+      "Nein, oder zuerst fragen",
+      "Neen, oder fir d'éischt froen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "🎨",
+     "l": [
+      "A drawing I made myself",
+      "Un dessin que j'ai fait moi-même",
+      "Ein Bild, das ich selbst gemalt habe",
+      "E Bild, dat ech selwer gemoolt hunn"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🆓",
+     "l": [
+      "A photo marked Creative Commons, with credit",
+      "Une photo Creative Commons, avec la source",
+      "Ein Creative-Commons-Foto, mit Quellenangabe",
+      "Eng Creative-Commons-Foto, mat Quellenugab"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "©️",
+     "l": [
+      "A photo marked © from a news website",
+      "Une photo marquée © d'un site d'actualités",
+      "Ein Foto mit © von einer Nachrichtenseite",
+      "Eng Foto mat © vun enger Noriichtesäit"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🎬",
+     "l": [
+      "A picture of a film character",
+      "Une image d'un personnage de film",
+      "Ein Bild einer Filmfigur",
+      "E Bild vun enger Filmfigur"
+     ]
+    }
+   ],
+   "title": [
+    "Can we use this picture?",
+    "Peut-on utiliser cette image ?",
+    "Dürfen wir dieses Bild benutzen?",
+    "Däerfe mir dëst Bild benotzen?"
+   ],
+   "type": "sort"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🦉",
+        "l": [
+         "animals",
+         "les animaux",
+         "Tieren",
+         "Déieren"
+        ]
+       },
+       {
+        "e": "🪐",
+        "l": [
+         "space",
+         "l'espace",
+         "dem Weltall",
+         "dem Weltall"
+        ]
+       },
+       {
+        "e": "🏰",
+        "l": [
+         "Luxembourg",
+         "le Luxembourg",
+         "Luxemburg",
+         "Lëtzebuerg"
+        ]
+       },
+       {
+        "e": "⚽",
+        "l": [
+         "sport",
+         "le sport",
+         "Sport",
+         "Sport"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "3",
+         "3",
+         "3",
+         "3"
+        ]
+       },
+       {
+        "l": [
+         "4",
+         "4",
+         "4",
+         "4"
+        ]
+       },
+       {
+        "l": [
+         "5",
+         "5",
+         "5",
+         "5"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My quiz is about {0} and has {1} questions.",
+      "Mon quiz parle de {0} et a {1} questions.",
+      "Mein Quiz handelt von {0} und hat {1} Fragen.",
+      "Mäi Quiz ass iwwer {0} an huet {1} Froen."
+     ]
+    }
+   ],
+   "title": [
+    "Plan your quiz",
+    "Planifie ton quiz",
+    "Plane dein Quiz",
+    "Plang däi Quiz"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can choose a topic and plan my slides.",
+   "Je sais choisir un sujet et planifier mes diapositives.",
+   "Ich kann ein Thema wählen und meine Folien planen.",
+   "Ech kann en Thema wielen a meng Folie plangen."
+  ],
+  [
+   "I can make a clear title page.",
+   "Je sais créer une page de titre claire.",
+   "Ich kann eine klare Titelseite gestalten.",
+   "Ech kann eng däitlech Titelsäit maachen."
+  ],
+  [
+   "I can explain why we check who owns a picture.",
+   "Je sais expliquer pourquoi on vérifie à qui appartient une image.",
+   "Ich kann erklären, warum wir prüfen, wem ein Bild gehört.",
+   "Ech kann erklären, firwat mir préiwen, wiem e Bild gehéiert."
+  ]
+ ],
+ "goal": [
+  "To plan an interactive quiz and make a title page.",
+  "Planifier un quiz interactif et créer une page de titre.",
+  "Ein interaktives Quiz planen und eine Titelseite gestalten.",
+  "En interaktive Quiz plangen an eng Titelsäit maachen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Our quiz is like a mini website: people click buttons to move from page to page.",
+   "Notre quiz est comme un mini site web : on clique sur des boutons pour aller de page en page.",
+   "Unser Quiz ist wie eine Mini-Website: Man klickt Knöpfe, um von Seite zu Seite zu gehen.",
+   "Eise Quiz ass wéi eng Mini-Websäit: Ee klickt op Knäppercher, fir vu Säit zu Säit ze goen."
+  ],
+  [
+   "Pictures online belong to someone. We use pictures with a Creative Commons licence or ones we made ourselves, and we say where they came from.",
+   "Les images en ligne appartiennent à quelqu'un. Nous utilisons des images sous licence Creative Commons ou faites par nous, et nous indiquons leur source.",
+   "Bilder im Internet gehören jemandem. Wir benutzen Bilder mit Creative-Commons-Lizenz oder eigene Bilder und sagen, woher sie kommen.",
+   "Biller um Internet gehéieren engem. Mir benotze Biller mat Creative-Commons-Lizenz oder eege Biller a soen, wouhier se kommen."
+  ]
+ ],
+ "n": "2.2.1",
+ "next": {
+  "t": [
+   "Action buttons and kiosk mode",
+   "Boutons d'action et mode kiosque",
+   "Interaktive Knöpfe und Kioskmodus",
+   "Aktiounsknäppercher a Kiosk-Modus"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-2-action-buttons-and-kiosk-mode/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Programming the BBC micro:bit",
+   "Évaluation de fin d'unité: Programmer le BBC micro:bit",
+   "Abschlusstest der Einheit: Den BBC micro:bit programmieren",
+   "Evaluatioun um Enn vun der Eenheet: De BBC micro:bit programméieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-programming-the-microbit-end-of-unit-assessment/"
+ },
+ "share": [
+  "If we find a picture on Google, does it belong to us?",
+  "Si on trouve une image sur Google, nous appartient-elle ?",
+  "Wenn wir ein Bild bei Google finden, gehört es dann uns?",
+  "Wa mir e Bild op Google fannen, gehéiert et dann eis?"
+ ],
+ "slug": "y3-2-2-1-planning-the-quiz-and-title-page",
+ "std": {
+  "c": [
+   "E2-SYS-SE-12",
+   "E2-ALG-PS-01"
+  ],
+  "d": [
+   "CA1",
+   "CA2",
+   "DL6"
+  ],
+  "i": [
+   "1.2.c",
+   "1.6.a",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Planning the quiz and the title page",
+  "Planifier le quiz et la page de titre",
+  "Das Quiz planen und die Titelseite",
+  "De Quiz plangen an d'Titelsäit"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Choose your topic and sketch your slides on paper: title, questions, correct and try-again pages.",
+   "Choisis ton sujet et esquisse tes diapositives : titre, questions, pages « correct » et « réessaie ».",
+   "Wähle dein Thema und skizziere deine Folien: Titel, Fragen, Richtig- und Nochmal-Seiten.",
+   "Wiel däin Thema a skizzéier deng Folien: Titel, Froen, Richteg- an Nach-eng-Kéier-Säiten."
+  ],
+  [
+   "Open PowerPoint, choose a design and make your title page.",
+   "Ouvre PowerPoint, choisis un thème et crée ta page de titre.",
+   "Öffne PowerPoint, wähle ein Design und gestalte deine Titelseite.",
+   "Maach PowerPoint op, wiel en Design a maach deng Titelsäit."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "UK NC: \"Use technology safely, respectfully and responsibly.\"\nISTE: 1.2.c (Digital Citizen - Intellectual Property).\nCSTA: 1A-AP-13 (Give attribution).",
+  "kq": "Safety/Ethics: \"If we find a picture on Google, does it belong to us? Why might the school get in trouble if we use a picture without checking who owns it?\" (Links to the 'Creative Commons' focus in your plan).\nDesign/UX: \"When you look at a title page, what is the first thing you should see? How does the colour of your text help (or hurt) how easy it is to read against the background?\"\nTechnical: \"Why is it important to log in and open our files independently rather than waiting for help?\"",
+  "res": null,
+  "resT": "ICT room / PowerPoint",
+  "teach": "Creating the PowerPoint and Title Page.\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\nMain:\nIn this lesson the children will be introduced to the project – that they will be using ‘PowerPoint’ to make an interactive quiz that they can click on and navigate. In this lesson the children need to create the PowerPoint and the title page using the first two support pages in ‘class notebook’. \n\nPut a lot of focus on clarity of writing – is the contrast clear against the picture. In Week 1 or 2, ask students to define who the quiz is for (e.g., \"A Year 2 student learning about plants\").\n\nDon’t allow children to disable the creative commons option – this would be a good chance to talk about copyright. In 2018 a child found an image online and added it to a school PowerPoint – the school loved the PowerPoint and added it to their website – as the child didn’t check the permissions of the image and the school effectively republished it they were sued in the EU high court and were lucky to only get a 400 euro fine (https://www.bbc.com/news/technology-45113092) the maximum for illegal use of images is 2% of the companies turnover or a maximum of 20 million euros.\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "1"
+ },
+ "u": "kiosk",
+ "words": [
+  "slide",
+  "copyright",
+  "design"
+ ]
+}

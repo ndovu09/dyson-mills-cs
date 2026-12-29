@@ -1,0 +1,234 @@
+{
+ "act": [
+  {
+   "css": "body {\n  font-family: Arial, sans-serif;\n  color: #cccccc;\n  background: white;\n}\nnav ul {\n  display: flex;\n  gap: 16px;\n  list-style: none;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Volcanoes</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <nav><ul><li><a href=\"index.html\">Home</a></li><li><a href=\"eruptions.html\">Eruptions</a></li></ul></nav>\n  <main>\n    <h1>Volcanoes</h1>\n    <h4>How do volcanoes form?</h4>\n    <p>Magma rises through cracks in the Earth's crust.</p>\n    <img src=\"volcano.jpg\">\n    <p>To learn about famous eruptions <a href=\"eruptions.html\">click here</a>.</p>\n  </main>\n</body>\n</html>",
+   "tasks": [
+    {
+     "l": [
+      "Add lang=\"en\" to <html>",
+      "Ajoute lang=\"en\" à <html>",
+      "Füge lang=\"en\" zu <html> hinzu",
+      "Setz lang=\"en\" bei <html>"
+     ],
+     "text": "<html[^>]*lang=\"[a-z]{2}\""
+    },
+    {
+     "l": [
+      "Use h2 after h1 (not h4)",
+      "Utilise h2 après h1 (pas h4)",
+      "Benutze h2 nach h1 (nicht h4)",
+      "Benotz h2 no h1 (net h4)"
+     ],
+     "sel": "main h2"
+    },
+    {
+     "l": [
+      "Give the image alt text",
+      "Ajoute un texte alternatif à l'image",
+      "Gib dem Bild Alternativtext",
+      "Gëff dem Bild Alternativtext"
+     ],
+     "sel": "img[alt]"
+    },
+    {
+     "l": [
+      "Replace “click here” with link text that says where it goes",
+      "Remplace « click here » par un texte qui dit où mène le lien",
+      "Ersetze „click here“ durch Linktext, der sagt, wohin er führt",
+      "Ersetz „click here“ duerch Linktext, dee seet, wouhinner e féiert"
+     ],
+     "text": "<a [^>]*>(?!\\s*(click here|here|link)\\s*<)[^<]{8,}</a>\\.?\\s*</p>"
+    },
+    {
+     "css": "body\\s*\\{[^}]*color\\s*:\\s*(#[0-4][0-9a-f]{5}|#[0-4][0-9a-f]{2}\\b|black|navy|darkblue|#000)",
+     "l": [
+      "Make the text dark so it has good contrast",
+      "Mets le texte foncé pour un bon contraste",
+      "Mach den Text dunkel für guten Kontrast",
+      "Maach den Text donkel fir e gudde Kontrast"
+     ]
+    },
+    {
+     "css": "img\\s*\\{[^}]*max-width\\s*:\\s*100%",
+     "l": [
+      "img { max-width: 100%; }",
+      "img { max-width: 100%; }",
+      "img { max-width: 100%; }",
+      "img { max-width: 100%; }"
+     ]
+    },
+    {
+     "css": "@media\\s*\\(\\s*max-width\\s*:\\s*\\d+px\\s*\\)\\s*\\{",
+     "l": [
+      "Add a media query for small screens",
+      "Ajoute une media query pour les petits écrans",
+      "Füge eine Media Query für kleine Bildschirme hinzu",
+      "Setz eng Media Query fir kleng Bildschierme derbäi"
+     ]
+    }
+   ],
+   "title": [
+    "Fix the accessibility problems",
+    "Corrige les problèmes d'accessibilité",
+    "Behebe die Barrierefreiheitsprobleme",
+    "Behief d'Accessibilitéitsproblemer"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can check my site for accessibility: alt text, headings in order, clear link text, contrast and lang.",
+   "Je sais vérifier l'accessibilité de mon site : texte alternatif, titres dans l'ordre, liens clairs, contraste et lang.",
+   "Ich kann meine Website auf Barrierefreiheit prüfen: Alternativtext, Überschriften in Reihenfolge, klarer Linktext, Kontrast und lang.",
+   "Ech kann meng Websäit op Accessibilitéit préiwen: Alternativtext, Iwwerschrëften an der Rei, kloren Linktext, Kontrast a lang."
+  ],
+  [
+   "I can make images shrink to fit with max-width.",
+   "Je sais faire rétrécir les images avec max-width.",
+   "Ich kann Bilder mit max-width passend verkleinern.",
+   "Ech kann Biller mat max-width passend verklengeren."
+  ],
+  [
+   "I can test my site at phone size in the browser and fix it with a media query.",
+   "Je sais tester mon site au format téléphone dans le navigateur et le corriger avec une media query.",
+   "Ich kann meine Website im Browser in Handygröße testen und mit einer Media Query anpassen.",
+   "Ech kann meng Websäit am Browser an Handygréisst testen a mat enger Media Query upassen."
+  ]
+ ],
+ "goal": [
+  "To make my site easy for everyone to use, including on a small screen.",
+  "Rendre mon site facile à utiliser pour tout le monde, y compris sur un petit écran.",
+  "Meine Website für alle leicht benutzbar machen, auch auf einem kleinen Bildschirm.",
+  "Meng Websäit fir jiddereen einfach ze benotze maachen, och op engem klenge Bildschierm."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Accessible means everyone can use it, including people who use screen readers or keyboards. Check: every image has alt text, headings go h1, h2, h3 in order, link text says where it goes (not “click here”), text has good contrast, and <html lang=\"en\"> tells screen readers the language.",
+   "Accessible veut dire que tout le monde peut l'utiliser, y compris avec un lecteur d'écran ou un clavier. Vérifie : chaque image a un texte alternatif, les titres vont h1, h2, h3 dans l'ordre, le texte des liens dit où ils mènent (pas « clique ici »), le texte est bien contrasté, et <html lang=\"en\"> indique la langue aux lecteurs d'écran.",
+   "Barrierefrei heißt, dass alle die Seite benutzen können, auch mit Screenreader oder Tastatur. Prüfe: Jedes Bild hat Alternativtext, Überschriften gehen h1, h2, h3 der Reihe nach, Linktext sagt, wohin er führt (nicht „hier klicken“), Text hat guten Kontrast, und <html lang=\"en\"> nennt Screenreadern die Sprache.",
+   "Accessibel heescht, datt jiddereen d'Säit benotze kann, och mat Screenreader oder Tastatur. Préif: All Bild huet Alternativtext, d'Iwwerschrëfte ginn h1, h2, h3 der Rei no, de Linktext seet, wouhinner e féiert (net „klick hei“), den Text huet e gudde Kontrast, an <html lang=\"en\"> seet de Screenreaderen d'Sprooch."
+  ],
+  [
+   "Responsive means the page works on any screen. img { max-width: 100%; } stops images spilling off a phone. A media query changes styles on small screens: @media (max-width: 600px) { nav ul { flex-direction: column; } }. Press F12 in Chrome, then the phone icon, to see your page at phone size.",
+   "Responsive veut dire que la page marche sur tous les écrans. img { max-width: 100%; } empêche les images de déborder sur un téléphone. Une media query change les styles sur petit écran : @media (max-width: 600px) { nav ul { flex-direction: column; } }. Appuie sur F12 dans Chrome, puis sur l'icône téléphone, pour voir ta page au format téléphone.",
+   "Responsiv heißt, die Seite funktioniert auf jedem Bildschirm. img { max-width: 100%; } verhindert, dass Bilder auf dem Handy überstehen. Eine Media Query ändert Stile auf kleinen Bildschirmen: @media (max-width: 600px) { nav ul { flex-direction: column; } }. Drücke in Chrome F12 und dann das Handy-Symbol, um deine Seite in Handygröße zu sehen.",
+   "Responsiv heescht, d'Säit funktionéiert op all Bildschierm. img { max-width: 100%; } verhënnert, datt Biller um Handy iwwerstinn. Eng Media Query ännert Stiler op klenge Bildschiermer: @media (max-width: 600px) { nav ul { flex-direction: column; } }. Dréck am Chrome op F12 an dann op d'Handy-Symbol, fir deng Säit an Handygréisst ze gesinn."
+  ]
+ ],
+ "n": "2.2.7",
+ "next": {
+  "t": [
+   "Validating, testing and presenting",
+   "Valider, tester et présenter",
+   "Validieren, testen und präsentieren",
+   "Validéieren, testen a presentéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-8-validating-testing-and-presenting/"
+ },
+ "prev": {
+  "t": [
+   "Folders, relative links and new pages",
+   "Dossiers, liens relatifs et nouvelles pages",
+   "Ordner, relative Links und neue Seiten",
+   "Dossieren, relativ Linken an nei Säiten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-6-folders-relative-links-and-new-pages/"
+ },
+ "share": [
+  "Who would find your site hard to use before today's changes, and what did you fix for them?",
+  "Qui aurait eu du mal à utiliser ton site avant les changements d'aujourd'hui, et qu'as-tu corrigé pour eux ?",
+  "Wer hätte deine Website vor den heutigen Änderungen schwer benutzen können, und was hast du für sie verbessert?",
+  "Wien hätt deng Websäit virun den Ännerunge vun haut schwéier kënne benotzen, a wat hues du fir si verbessert?"
+ ],
+ "slug": "y6-2-2-7-accessible-and-responsive-pages",
+ "std": {
+  "c": [
+   "E5-PRO-TR-08",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "CA5",
+   "CA3"
+  ],
+  "i": [
+   "1.6.d",
+   "1.2.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Accessible pages that work on phones",
+  "Des pages accessibles qui marchent sur téléphone",
+  "Barrierearme Seiten, die auf dem Handy funktionieren",
+  "Accessibel Säiten, déi um Handy funktionéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Go through every page of your site with the accessibility checklist in the box above and fix what you find.",
+   "Passe chaque page de ton site au crible avec la liste d'accessibilité ci-dessus et corrige ce que tu trouves.",
+   "Prüfe jede Seite deiner Website mit der Barrierefreiheits-Checkliste oben und behebe, was du findest.",
+   "Préif all Säit vun denger Websäit mat der Accessibilitéits-Checklëscht uewendriwwer a behief, wat s du fënns."
+  ],
+  [
+   "In Chrome press F12, then the phone and tablet icon, and look at your site at phone size. Add max-width for images and a media query if anything doesn't fit.",
+   "Dans Chrome, appuie sur F12 puis sur l'icône téléphone et tablette, et regarde ton site au format téléphone. Ajoute max-width pour les images et une media query si quelque chose ne rentre pas.",
+   "Drücke in Chrome F12, dann das Handy-und-Tablet-Symbol, und sieh dir deine Website in Handygröße an. Füge max-width für Bilder und eine Media Query hinzu, wenn etwas nicht passt.",
+   "Dréck am Chrome op F12, dann op d'Handy-an-Tablet-Symbol, a kuck deng Websäit an Handygréisst. Setz max-width fir Biller an eng Media Query derbäi, wann eppes net passt."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can make my site accessible and make it work on a small screen.\n\nSC\nI can check my site for accessibility: alt text, headings in order, clear link text, contrast and lang.\nI can make images shrink to fit with max-width.\nI can test my site at phone size in the browser and fix it with a media query.",
+  "kq": "Who might find a website hard to use, and why? What changes when a page is shown on a phone?",
+  "res": null,
+  "resT": "Lesson page\nNotepad and Chrome (device view)\nNarrator or another screen reader (teacher demonstration)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; demonstrate a screen reader (for example Narrator in Windows) reading a page with and without alt text.\n10–20 min · Teach: the accessibility checklist; responsive design with max-width and one media query; Chrome device view (F12, then the phone and tablet icon).\n20–35 min · Fix the accessibility problems on the lesson page.\n35–55 min · Pupils check every page of their own site with the checklist and at phone size, and fix what they find.\n55–60 min · Plenary: who would have found your site hard to use, and what did you fix?",
+  "ud": "Support: work through the checklist with a partner, one page at a time.\nChallenge: use the keyboard only (Tab and Enter) to move round the site and fix anything that can't be reached.",
+  "week": "8"
+ },
+ "u": "html",
+ "words": [
+  "accessibility",
+  "responsive",
+  "alttext",
+  "contrast"
+ ]
+}

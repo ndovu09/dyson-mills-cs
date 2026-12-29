@@ -1,5 +1,5 @@
 /* Build Year 2 Custom HTML snippets and a WordPress import file. */
-const fs=require("fs"),path=require("path");
+const I18N=require("./i18n_live.js");const fs=require("fs"),path=require("path");
 const OUT=process.argv[2]||(process.env.DMCS_ROOT?process.env.DMCS_ROOT.replace(/\/?$/,"/"):"/home/claude/")+"y2/out";
 const SH=require("./shared.js");
 const UNITFILES=["u1_seesaw","u2_robots","u3_photo","u4_anim","u5_music","u6_picto","u7_ai"].filter(f=>fs.existsSync(path.join(__dirname,f+".js")));
@@ -62,7 +62,7 @@ function snippet(page,label){
  const st=page.std||{c:[],n:[],d:[],i:[]};
  const S2=Object.assign({},S,{CSTA:pick(CSTA,st.c),NC:pick(SH.NC_KS1,st.n),DRAFT:pick(SH.DRAFT_KS1,st.d),ISTE:pick(ISTE,st.i)});
  {const UU=page.u&&UNITS.find(u=>u.k===page.u);if(UU&&UU.added){S2.CREDIT=CREDIT_ADDED;S2.AINOTE=null;}}
- const blob=noTeams("var PAGE="+JSON.stringify(page)+";var S="+JSON.stringify(S2)+";")+"\n"+ENGINE;
+ const blob=noTeams("var PAGE="+JSON.stringify(I18N(page))+";var S="+JSON.stringify(S2)+";")+"\n"+ENGINE;
  const b64=Buffer.from(blob,"utf8").toString("base64");
  const loader='<script>(function(){var b=atob("'+b64+'");var u=new Uint8Array(b.length);for(var i=0;i!==b.length;i++){u[i]=b.charCodeAt(i);}(new Function(new TextDecoder("utf-8").decode(u)))();})();</script>';
  const fallbackT=page.kind==="hub"?"Year 2 Computing":page.kind==="assess"?"End-of-unit assessment":page.kind==="unit"?SH.TERM[UNITS.find(u=>u.k===page.u).term][0]+": "+UNITS.find(u=>u.k===page.u).t[0]:page.t[0];

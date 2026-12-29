@@ -1,0 +1,187 @@
+{
+ "act": [
+  {
+   "items": [
+    [
+     "Title slide",
+     "Diapositive de titre",
+     "Titelfolie",
+     "Titelfolie"
+    ],
+    [
+     "Slides on networks, browsers and search engines",
+     "Diapositives sur réseaux, navigateurs et moteurs",
+     "Folien zu Netzwerken, Browsern und Suchmaschinen",
+     "Folien iwwer Netzwierker, Browser a Sichmaschinnen"
+    ],
+    [
+     "A timeline",
+     "Une frise chronologique",
+     "Eine Zeitleiste",
+     "Eng Zäitlinn"
+    ],
+    [
+     "A slide on the World Wide Web",
+     "Une diapositive sur le World Wide Web",
+     "Eine Folie zum World Wide Web",
+     "Eng Folie iwwer de World Wide Web"
+    ],
+    [
+     "Facts in my own words",
+     "Informations avec mes mots",
+     "Informationen in eigenen Worten",
+     "Informatiounen an eegene Wierder"
+    ],
+    [
+     "References on every slide",
+     "Des références sur chaque diapositive",
+     "Quellenangaben auf jeder Folie",
+     "Quellenugaben op all Folie"
+    ]
+   ],
+   "title": [
+    "Presentation checklist",
+    "Liste pour la présentation",
+    "Präsentations-Checkliste",
+    "Presentatiouns-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can complete a self-evaluation.",
+   "Je sais remplir une auto-évaluation.",
+   "Ich kann eine Selbstbewertung ausfüllen.",
+   "Ech kann eng Selbstbewäertung ausfëllen."
+  ],
+  [
+   "I can give useful feedback to others.",
+   "Je sais donner un retour utile aux autres.",
+   "Ich kann anderen hilfreiche Rückmeldung geben.",
+   "Ech kann aneren nëtzlecht Feedback ginn."
+  ],
+  [
+   "I can compare my work with my peers'.",
+   "Je sais comparer mon travail avec celui de mes camarades.",
+   "Ich kann meine Arbeit mit der anderer vergleichen.",
+   "Ech kann meng Aarbecht mat där vun aneren vergläichen."
+  ]
+ ],
+ "goal": [
+  "To share my presentation and evaluate my own and others' work.",
+  "Partager ma présentation et évaluer mon travail et celui des autres.",
+  "Meine Präsentation teilen und meine und andere Arbeiten bewerten.",
+  "Meng Presentatioun deelen a meng an aner Aarbechte bewäerten."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Good evaluation looks at content (is it correct and in my own words?), design (is it clear?) and references (can I check where facts came from?).",
+   "Une bonne évaluation regarde le contenu (correct, avec mes mots ?), la présentation (claire ?) et les références (puis-je vérifier les sources ?).",
+   "Gute Bewertung achtet auf Inhalt (richtig, in eigenen Worten?), Gestaltung (klar?) und Quellen (kann ich die Herkunft prüfen?).",
+   "Gutt Bewäertung kuckt op den Inhalt (richteg, an eegene Wierder?), d'Gestaltung (kloer?) an d'Quellen (kann ech d'Hierkonft préiwen?)."
+  ]
+ ],
+ "n": "1.2.8",
+ "next": {
+  "t": [
+   "Designing slides for your audience",
+   "Concevoir des diapositives pour son public",
+   "Folien für das Publikum gestalten",
+   "Folie fir de Publikum gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-9-designing-slides-for-your-audience/"
+ },
+ "prev": {
+  "t": [
+   "A timeline of the internet",
+   "Une frise chronologique d'Internet",
+   "Eine Zeitleiste des Internets",
+   "Eng Zäitlinn vum Internet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-7-timeline-of-the-internet/"
+ },
+ "share": [
+  "What is one thing you learnt from someone else's presentation?",
+  "Qu'as-tu appris grâce à la présentation d'un autre ?",
+  "Was hast du aus der Präsentation eines anderen gelernt?",
+  "Wat hues du aus der Presentatioun vun engem aneren geléiert?"
+ ],
+ "slug": "y5-1-2-8-peer-evaluation",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E5-SOC-CE-19"
+  ],
+  "d": [
+   "CA4",
+   "CA5"
+  ],
+  "i": [
+   "1.7.b",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Sharing and peer evaluation",
+  "Partager et évaluer entre pairs",
+  "Teilen und gegenseitige Bewertung",
+  "Deelen a géigesäiteg Bewäertung"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Share your finished PowerPoint with your teacher.",
+   "Partage ton PowerPoint terminé avec ton enseignant.",
+   "Teile dein fertiges PowerPoint mit deiner Lehrkraft.",
+   "Deel däi fäerdegt PowerPoint mat dengem Enseignant."
+  ],
+  [
+   "Complete the self-evaluation in OneNote (Yr5 – The Internet).",
+   "Remplis l'auto-évaluation dans OneNote (Yr5 – The Internet).",
+   "Fülle die Selbstbewertung in OneNote aus (Yr5 – The Internet).",
+   "Fëll d'Selbstbewäertung am OneNote aus (Yr5 – The Internet)."
+  ],
+  [
+   "Share with 2 or 3 friends: what did they do that you didn't?",
+   "Partage avec 2 ou 3 amis : qu'ont-ils fait que tu n'as pas fait ?",
+   "Teile mit 2 oder 3 Freunden: Was haben sie gemacht, was du nicht gemacht hast?",
+   "Deel mat 2 oder 3 Frënn: Wat hunn si gemaach, wat s du net gemaach hues?"
+  ]
+ ],
+ "tn": {
+  "goal": "1A-DA-05 - Store, copy, search, retrieve, modify, and delete information using a computing device and define the information stored as data.\n1B-NI-04 - Model how information is broken down into smaller pieces, transmitted as packets through multiple devices over networks and the Internet, and reassembled at the destination.\n1B-AP-14 - Observe intellectual property rights and give appropriate attribution when creating or remixing programs.\n1B-IC-18 - Discuss computing technologies that have changed the world, and express how those technologies influence, and are influenced by, cultural practices.\n1B-IC-21 - Use public domain or creative commons media, and refrain from copying or using material created by others without permission.\n1.2. Digital Citizen Students recognize the responsibilities and opportunities for\ncontributing to their digital communities. \nStudents:\n1.2.a. Manage their digital identity and understand the lasting impact of their online behaviors on themselves and others and make safe, legal and ethical decisions in the digital world.\n1.2.b. Demonstrate empathetic, inclusive interactions online and use technology to responsibly contribute to their communities.\n1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online.\n1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online.",
+  "kq": "",
+  "res": null,
+  "resT": "PowerPoint\nOneNote\nHeadphones",
+  "teach": "Peer evaluation – working in pairs or threes children should allow their peers to go through their presentation and evaluate.\n\nStarter:\n\nChildren to login and open the typing app (ndovu.org.uk/type), they should continue their typing practice from the previous lesson. Teachers to emphasis the importance of finger position unless supporting children who need help getting logged on. When all children are logged in – give all children another few minutes before bringing them together to start the main task.\n\nMain:\n\nWith the PowerPoint complete the children will be working today on:\nSharing their completed work with you their teacher.\nCompleting their self-evaluation, found in their area of OneNote under Yr5 – The Internet.\nSharing their work with 2/3 friends to compare and see what they did and didn’t do.\n\nPlenary:\n\nRecap the main session, if any children encountered specific difficulties or achieved something exceptional use the screen sharing software to allow them to share this with the rest of the class.",
+  "ud": "HA to support peers sat near them.\n\nTeacher support for LA whilst other children to use OneNote and follow instructions independently.",
+  "week": "7"
+ },
+ "u": "internet",
+ "words": [
+  "evaluate",
+  "feedback",
+  "reference"
+ ]
+}

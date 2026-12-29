@@ -1,0 +1,322 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "🖧",
+     "l": [
+      "1969: ARPANET sends its first message",
+      "1969 : ARPANET envoie son premier message",
+      "1969: ARPANET sendet die erste Nachricht",
+      "1969: ARPANET schéckt säin éischte Message"
+     ]
+    },
+    {
+     "e": "📧",
+     "l": [
+      "1971: the first email with @",
+      "1971 : le premier e-mail avec @",
+      "1971: die erste E-Mail mit @",
+      "1971: déi éischt E-Mail mat @"
+     ]
+    },
+    {
+     "e": "🕸️",
+     "l": [
+      "1989–1991: the World Wide Web is invented at CERN",
+      "1989–1991 : invention du World Wide Web au CERN",
+      "1989–1991: Das World Wide Web wird am CERN erfunden",
+      "1989–1991: De World Wide Web gëtt um CERN erfonnt"
+     ]
+    },
+    {
+     "e": "🔍",
+     "l": [
+      "1998: Google search launches",
+      "1998 : lancement de Google",
+      "1998: Die Google-Suche startet",
+      "1998: D'Google-Sich start"
+     ]
+    },
+    {
+     "e": "📱",
+     "l": [
+      "2007: the first iPhone",
+      "2007 : le premier iPhone",
+      "2007: das erste iPhone",
+      "2007: den éischten iPhone"
+     ]
+    }
+   ],
+   "title": [
+    "Put the events in order",
+    "Remets les événements dans l'ordre",
+    "Bringe die Ereignisse in die richtige Reihenfolge",
+    "Bréng d'Evenementer an déi richteg Reiefolleg"
+   ],
+   "type": "order"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "📜",
+      "l": [
+       "Ada Lovelace (1843)",
+       "Ada Lovelace (1843)",
+       "Ada Lovelace (1843)",
+       "Ada Lovelace (1843)"
+      ]
+     },
+     [
+      "wrote what is often called the first published computer program",
+      "a écrit ce qu'on appelle souvent le premier programme informatique publié",
+      "schrieb, was oft das erste veröffentlichte Computerprogramm genannt wird",
+      "huet dat geschriwwen, wat dacks den éischte publizéierte Computerprogramm genannt gëtt"
+     ]
+    ],
+    [
+     {
+      "e": "📻",
+      "l": [
+       "Hedy Lamarr (1942)",
+       "Hedy Lamarr (1942)",
+       "Hedy Lamarr (1942)",
+       "Hedy Lamarr (1942)"
+      ]
+     },
+     [
+      "co-invented frequency hopping, an idea later used in wireless communication",
+      "a co-inventé le saut de fréquence, une idée utilisée plus tard dans les communications sans fil",
+      "erfand das Frequenzsprungverfahren mit, eine Idee, die später für Funkverbindungen genutzt wurde",
+      "huet de Frequenzsprong materfonnt, eng Iddi, déi spéider fir Verbindungen ouni Kabel benotzt gouf"
+     ]
+    ],
+    [
+     {
+      "e": "🧑‍💻",
+      "l": [
+       "Grace Hopper (1950s)",
+       "Grace Hopper (années 1950)",
+       "Grace Hopper (1950er)",
+       "Grace Hopper (1950er)"
+      ]
+     },
+     [
+      "helped create programming languages that use words instead of numbers",
+      "a aidé à créer des langages de programmation qui utilisent des mots au lieu de nombres",
+      "half, Programmiersprachen zu entwickeln, die Wörter statt Zahlen nutzen",
+      "huet gehollef, Programméiersproochen ze entwéckelen, déi Wierder amplaz Zuele benotzen"
+     ]
+    ],
+    [
+     {
+      "e": "🤝",
+      "l": [
+       "Vint Cerf and Bob Kahn (1974)",
+       "Vint Cerf et Bob Kahn (1974)",
+       "Vint Cerf und Bob Kahn (1974)",
+       "Vint Cerf a Bob Kahn (1974)"
+      ]
+     },
+     [
+      "designed TCP/IP, the rules computers on the internet use to send packets",
+      "ont conçu TCP/IP, les règles que les ordinateurs d'Internet utilisent pour envoyer des paquets",
+      "entwarfen TCP/IP, die Regeln, mit denen Computer im Internet Pakete senden",
+      "hunn TCP/IP entworf, d'Reegelen, mat deenen d'Computeren um Internet Päck schécken"
+     ]
+    ],
+    [
+     {
+      "e": "🌳",
+      "l": [
+       "Radia Perlman (1985)",
+       "Radia Perlman (1985)",
+       "Radia Perlman (1985)",
+       "Radia Perlman (1985)"
+      ]
+     },
+     [
+      "invented a way for networks to send data without going round in loops",
+      "a inventé une méthode pour que les réseaux envoient les données sans tourner en boucle",
+      "erfand eine Methode, mit der Netzwerke Daten senden, ohne im Kreis zu laufen",
+      "huet eng Method erfonnt, mat där Netzwierker Donnéeë schécken, ouni am Krees ze lafen"
+     ]
+    ],
+    [
+     {
+      "e": "🌐",
+      "l": [
+       "Tim Berners-Lee (1989)",
+       "Tim Berners-Lee (1989)",
+       "Tim Berners-Lee (1989)",
+       "Tim Berners-Lee (1989)"
+      ]
+     },
+     [
+      "invented the World Wide Web at CERN",
+      "a inventé le World Wide Web au CERN",
+      "erfand am CERN das World Wide Web",
+      "huet am CERN de World Wide Web erfonnt"
+     ]
+    ]
+   ],
+   "title": [
+    "Pioneers of computing",
+    "Pionniers de l'informatique",
+    "Pioniere der Informatik",
+    "Pionéier vun der Informatik"
+   ],
+   "type": "match"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can order key events in internet history.",
+   "Je sais ordonner les grandes étapes de l'histoire d'Internet.",
+   "Ich kann wichtige Ereignisse der Internetgeschichte ordnen.",
+   "Ech kann wichteg Evenementer aus der Internetgeschicht uerdnen."
+  ],
+  [
+   "I can use shapes to make a timeline.",
+   "Je sais utiliser des formes pour créer une frise.",
+   "Ich kann mit Formen eine Zeitleiste gestalten.",
+   "Ech kann mat Formen eng Zäitlinn gestalten."
+  ],
+  [
+   "I can explain how the internet has changed lives.",
+   "Je sais expliquer comment Internet a changé nos vies.",
+   "Ich kann erklären, wie das Internet das Leben verändert hat.",
+   "Ech kann erklären, wéi den Internet d'Liewe geännert huet."
+  ]
+ ],
+ "goal": [
+  "To present the history of the internet as a visual timeline.",
+  "Présenter l'histoire d'Internet sous forme de frise visuelle.",
+  "Die Geschichte des Internets als visuelle Zeitleiste darstellen.",
+  "D'Geschicht vum Internet als visuell Zäitlinn weisen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The internet grew from ARPANET (1969). Tim Berners-Lee invented the World Wide Web at CERN in 1989–1991. Smartphones (2007) put the web in our pockets.",
+   "Internet est né d'ARPANET (1969). Tim Berners-Lee a inventé le World Wide Web au CERN en 1989–1991. Les smartphones (2007) l'ont mis dans nos poches.",
+   "Das Internet entstand aus dem ARPANET (1969). Tim Berners-Lee erfand 1989–1991 am CERN das World Wide Web. Smartphones (2007) brachten das Web in unsere Taschen.",
+   "Den Internet ass aus dem ARPANET (1969) entstanen. Den Tim Berners-Lee huet 1989–1991 um CERN de World Wide Web erfonnt. Smartphonen (2007) hunn de Web an eis Täschen bruecht."
+  ],
+  [
+   "Computing was shaped by many people from different backgrounds. The work of some of them, especially women, was overlooked for many years.",
+   "L'informatique a été façonnée par beaucoup de personnes d'horizons différents. Le travail de certaines, surtout des femmes, a longtemps été oublié.",
+   "Die Informatik wurde von vielen Menschen mit unterschiedlicher Herkunft geprägt. Die Arbeit mancher, vor allem von Frauen, wurde lange übersehen.",
+   "D'Informatik gouf vu ville Leit mat ënnerschiddlechem Hannergrond geprägt. D'Aarbecht vu verschiddenen, virun allem vu Fraen, gouf laang iwwersinn."
+  ]
+ ],
+ "n": "1.2.7",
+ "next": {
+  "t": [
+   "Sharing and peer evaluation",
+   "Partager et évaluer entre pairs",
+   "Teilen und gegenseitige Bewertung",
+   "Deelen a géigesäiteg Bewäertung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-8-peer-evaluation/"
+ },
+ "prev": {
+  "t": [
+   "AI answers: can we trust them?",
+   "Réponses de l'IA : peut-on leur faire confiance ?",
+   "KI-Antworten: Können wir ihnen trauen?",
+   "KI-Äntwerten: Kënne mir hinne vertrauen?"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-6-ai-answers/"
+ },
+ "share": [
+  "Which invention on the timeline changed life the most? Why?",
+  "Quelle invention de la frise a le plus changé la vie ? Pourquoi ?",
+  "Welche Erfindung auf der Zeitleiste hat das Leben am meisten verändert? Warum?",
+  "Wéi eng Erfindung op der Zäitlinn huet d'Liewen am meeschte geännert? Firwat?"
+ ],
+ "slug": "y5-1-2-7-timeline-of-the-internet",
+ "std": {
+  "c": [
+   "E5-SYS-IM-15",
+   "E4-SOC-ET-17",
+   "E3-SOC-HI-16",
+   "E4-SOC-HI-16"
+  ],
+  "d": [
+   "CA2",
+   "CS4"
+  ],
+  "i": [
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.4",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "A timeline of the internet",
+  "Une frise chronologique d'Internet",
+  "Eine Zeitleiste des Internets",
+  "Eng Zäitlinn vum Internet"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Follow section 5 in OneNote (Yr5 – The Internet).",
+   "Suis la section 5 dans OneNote (Yr5 – The Internet).",
+   "Folge Abschnitt 5 in OneNote (Yr5 – The Internet).",
+   "Folleg der Sektioun 5 an OneNote (Yr5 – The Internet)."
+  ],
+  [
+   "Use shapes and arrows in PowerPoint to make an interesting timeline of the internet.",
+   "Utilise des formes et des flèches dans PowerPoint pour une frise intéressante.",
+   "Gestalte mit Formen und Pfeilen in PowerPoint eine interessante Zeitleiste.",
+   "Gestalt mat Formen a Feiler am PowerPoint eng interessant Zäitlinn."
+  ],
+  [
+   "Add a reference (the link) for every fact you use.",
+   "Ajoute une référence (le lien) pour chaque information utilisée.",
+   "Füge für jede Information eine Quellenangabe (den Link) hinzu.",
+   "Setz fir all Informatioun eng Quellenugab (de Link) derbäi."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "1A-DA-05 - Store, copy, search, retrieve, modify, and delete information using a computing device and define the information stored as data.\n1B-NI-04 - Model how information is broken down into smaller pieces, transmitted as packets through multiple devices over networks and the Internet, and reassembled at the destination.\n1B-AP-14 - Observe intellectual property rights and give appropriate attribution when creating or remixing programs.\n1B-IC-18 - Discuss computing technologies that have changed the world, and express how those technologies influence, and are influenced by, cultural practices.\n1B-IC-21 - Use public domain or creative commons media, and refrain from copying or using material created by others without permission.\n1.2. Digital Citizen Students recognize the responsibilities and opportunities for\ncontributing to their digital communities. \nStudents:\n1.2.a. Manage their digital identity and understand the lasting impact of their online behaviors on themselves and others and make safe, legal and ethical decisions in the digital world.\n1.2.b. Demonstrate empathetic, inclusive interactions online and use technology to responsibly contribute to their communities.\n1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online.\n1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online.",
+  "kq": "",
+  "res": null,
+  "resT": "PowerPoint\nOneNote\nHeadphones",
+  "teach": "Create a timeline of the Internet\n\nStarter:\n\nChildren to login and open the typing app (ndovu.org.uk/type), they should continue their typing practice from the previous lesson. Teachers to emphasis the importance of finger position unless supporting children who need help getting logged on. When all children are logged in – give all children another few minutes before bringing them together to start the main task.\n\nMain:\n\nUse section 5 – this time the children should focus on creating this as a time line – make use of the shapes within PowerPoint to produce an interesting visualisation of the development of the internet.\n\nPlenary:\n\nRecap the main session, if any children encountered specific difficulties or achieved something exceptional use the screen sharing software to allow them to share this with the rest of the class.",
+  "ud": "HA to support peers sat near them.\n\nTeacher support for LA whilst other children to use OneNote and follow instructions independently.",
+  "week": "5"
+ },
+ "u": "internet",
+ "words": [
+  "internet",
+  "www"
+ ]
+}

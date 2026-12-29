@@ -1,0 +1,170 @@
+{
+ "act": [
+  {
+   "cats": [
+    {
+     "l": "apple"
+    },
+    {
+     "l": "pear"
+    },
+    {
+     "l": "banana"
+    },
+    {
+     "l": "orange"
+    },
+    {
+     "l": "strawberry"
+    }
+   ],
+   "ptitle": [
+    "Our favourite fruit",
+    "Notre fruit préféré",
+    "Unser Lieblingsobst",
+    "Eist Léiwlingsuebst"
+   ],
+   "type": "tally"
+  }
+ ],
+ "can": [
+  [
+   "I can organise data in a tally chart.",
+   "Je sais organiser des données dans un tableau de comptage.",
+   "Ich kann Daten in einer Strichliste ordnen.",
+   "Ech kann Donnéeën an enger Strécherlëscht ordnen."
+  ],
+  [
+   "I can use a tally chart to create a pictogram.",
+   "Je sais utiliser un tableau de comptage pour créer un pictogramme.",
+   "Ich kann mit einer Strichliste ein Piktogramm erstellen.",
+   "Ech kann mat enger Strécherlëscht e Piktogramm erstellen."
+  ],
+  [
+   "I can explain what the pictogram shows.",
+   "Je sais expliquer ce que montre le pictogramme.",
+   "Ich kann erklären, was das Piktogramm zeigt.",
+   "Ech kann erklären, wat d'Piktogramm weist."
+  ]
+ ],
+ "goal": [
+  "To create a pictogram.",
+  "Créer un pictogramme.",
+  "Ein Piktogramm erstellen.",
+  "E Piktogramm erstellen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Data is information we collect, like everyone's favourite fruit.",
+   "Les données sont des informations que l'on récolte, comme le fruit préféré de chacun.",
+   "Daten sind Informationen, die wir sammeln, zum Beispiel das Lieblingsobst von allen.",
+   "Donnéeë sinn Informatiounen, déi mir sammelen, z. B. d'Léiwlingsuebst vun allen."
+  ],
+  [
+   "A tally chart records each choice with a line. Every fifth line crosses the other four.",
+   "Un tableau de comptage note chaque choix par un trait. Le cinquième trait barre les quatre autres.",
+   "Eine Strichliste hält jede Wahl mit einem Strich fest. Jeder fünfte Strich geht quer über die anderen vier.",
+   "Eng Strécherlëscht hält all Wiel mat engem Strëch fest. All fënneften Strëch geet iwwer déi aner véier."
+  ],
+  [
+   "A pictogram shows the same data with pictures, so we can see the answer quickly.",
+   "Un pictogramme montre les mêmes données avec des images, pour voir vite la réponse.",
+   "Ein Piktogramm zeigt dieselben Daten mit Bildern, damit wir die Antwort schnell sehen.",
+   "E Piktogramm weist déi selwecht Donnéeë mat Biller, fir datt mir d'Äntwert séier gesinn."
+  ]
+ ],
+ "n": "3.2.1",
+ "next": {
+  "t": [
+   "Sorting by attribute",
+   "Trier selon un critère",
+   "Nach Merkmalen sortieren",
+   "No Merkmoler sortéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-2-sorting-by-attribute/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Digital music",
+   "Évaluation de fin d'unité: Musique numérique",
+   "Abschlusstest der Einheit: Digitale Musik",
+   "Evaluatioun um Enn vun der Eenheet: Digital Musek"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-digital-music-end-of-unit-assessment/"
+ },
+ "share": [
+  "Which fruit is most popular? Did you predict it?",
+  "Quel fruit est le plus populaire ? L'avais-tu prédit ?",
+  "Welches Obst ist am beliebtesten? Hast du es vorhergesagt?",
+  "Wéi en Uebst ass am beléiftsten? Hues du et virausgesot?"
+ ],
+ "slug": "yr2-term-3-2-1-our-favourite-fruit",
+ "std": {
+  "c": [
+   "E1-DAT-DC-08"
+  ],
+  "d": [
+   "1-CA1"
+  ],
+  "i": [
+   "1.5.b",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Our favourite fruit",
+  "Notre fruit préféré",
+  "Unser Lieblingsobst",
+  "Eist Léiwlingsuebst"
+ ],
+ "task": [
+  [
+   "Stand next to your favourite fruit. Count each group and fill in the tally chart.",
+   "Va à côté de ton fruit préféré. Compte chaque groupe et remplis le tableau de comptage.",
+   "Stell dich zu deinem Lieblingsobst. Zählt jede Gruppe und füllt die Strichliste aus.",
+   "Stell dech bei däi Léiwlingsuebst. Zielt all Grupp a fëllt d'Strécherlëscht aus."
+  ],
+  {
+   "l": [
+    "Open our data website, choose Pictogram and make your pictogram. Give it a title.",
+    "Ouvre notre site de données, choisis Pictogramme et crée ton pictogramme. Donne-lui un titre.",
+    "Öffne unsere Daten-Website, wähle Piktogramm und erstelle dein Piktogramm. Gib ihm einen Titel.",
+    "Maach eis Donnéeën-Websäit op, wiel Piktogramm a maach däi Piktogramm. Gëff him en Titel."
+   ],
+   "link": [
+    "Dyson-Mills Data",
+    "Dyson-Mills Data (données)",
+    "Dyson-Mills Data (Daten)",
+    "Dyson-Mills Data (Donnéeën)"
+   ],
+   "url": "https://ndovu.org.uk/data/"
+  },
+  [
+   "Take a screenshot of your pictogram and upload it to Seesaw.",
+   "Fais une capture d'écran de ton pictogramme et mets-la sur Seesaw.",
+   "Mach einen Screenshot deines Piktogramms und lade ihn in Seesaw hoch.",
+   "Maach e Screenshot vun dengem Piktogramm a lued en op Seesaw erop."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To create a pictogram. Success Criteria: I can organise data in a tally chart I can use a tally chart to create a pictogram I can explain what the pictogram shows",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning: Tell the children that today you would like to find out what the class’s favourite fruit is. Tell the children you have put cards showing five different pieces of fruit around the classroom, and you would like them to stand next to their favourite from the list: apples, pears, bananas, oranges, and strawberries. Allow children time to choose their favourite fruit and stand next to it. If possible, take a photo of the groups scattered around the classroom Ask the children how we might record this information. Allow children to think, pair, and share their ideas. Bring the discussion to the idea of using a tally chart- link to maths from the previous half term. Using the IWB, show the children the website: https://ndovu.org.uk/data/ It would be a good idea to have the website saved as a QR code, so the children can scan and access the website on ipads. Model how to access the pictogram area and then select the fruit template. Explain to the children that they need to present their data in a pictogram and they are going to discover how this program works. Individual Learning Allow the children to create a pictogram showing their classes favourite fruit. Show the children how to create a screen shot, this will then allow them to upload the photo to seesaw. Plenary Allow children to explore the programme without a template and then share what they have discovered via the visualiser.",
+  "ud": "Support Accessing website on iPads Navigating programme Greater Depth Ask children to estimate which fruit will be most popular and why. After creating the pictogram, compare predictions to actual results. EAL Support with new vocabulary: tally chart, data, pictogram Evidence of Learning Screen shot uploaded to seesaw. Resources Pictures of fruit: apples, pear, bananas, oranges and strawberries. QR code to link to website. Tally Chart sheet iPads",
+  "week": "Week 1 (Week 1 Knowledge Content)"
+ },
+ "u": "picto",
+ "words": [
+  "data",
+  "tally",
+  "pictogramw",
+  "title"
+ ]
+}

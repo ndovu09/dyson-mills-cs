@@ -1,0 +1,440 @@
+{
+ "act": [
+  {
+   "id": "1YKmzhQO9Uw",
+   "title": [
+    "Finished 3D-printed Hugo Cabret clock",
+    "L'horloge Hugo Cabret imprimée en 3D terminée",
+    "Die fertige 3D-gedruckte Hugo-Cabret-Uhr",
+    "Déi fäerdeg 3D-gedréckten Hugo-Cabret-Auer"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "7dta40RSOgM",
+   "title": [
+    "Creating and printing a name tag using Tinkercad",
+    "Créer et imprimer un porte-nom avec Tinkercad",
+    "Ein Namensschild mit Tinkercad erstellen und drucken",
+    "En Nummschëld mat Tinkercad maachen an drécken"
+   ],
+   "type": "video"
+  },
+  {
+   "hot": [
+    [
+     "W",
+     [
+      "turns your mouse into a floor-placer (the Workplane tool)",
+      "transforme ta souris en outil pour poser un plan (Workplane)",
+      "macht deine Maus zum Arbeitsebenen-Werkzeug (Workplane)",
+      "mécht deng Maus zum Aarbechtsebenen-Tool (Workplane)"
+     ]
+    ],
+    [
+     "Shift + drag",
+     [
+      "drag a white corner to make a shape bigger without stretching it",
+      "fais glisser un coin blanc pour agrandir une forme sans la déformer",
+      "ziehe eine weiße Ecke, um eine Form zu vergrößern, ohne sie zu verzerren",
+      "zéi e wäissen Eck, fir eng Form méi grouss ze maachen, ouni se ze verzéien"
+     ]
+    ],
+    [
+     "Right-click + drag",
+     [
+      "spins your camera around",
+      "fait tourner ta caméra",
+      "dreht deine Kamera herum",
+      "dréint deng Kamera ronderëm"
+     ]
+    ],
+    [
+     "Ctrl+C, Ctrl+V",
+     [
+      "copy and paste to double your shapes",
+      "copier-coller pour doubler tes formes",
+      "kopieren und einfügen, um Formen zu verdoppeln",
+      "kopéieren an asetzen, fir Formen ze verduebelen"
+     ]
+    ]
+   ],
+   "intro": [
+    "Welcome to 1930s Paris! Today we learn how to move shapes around and resize them in 3D space. Notice how the white handles change the size.",
+    "Bienvenue dans le Paris des années 1930 ! Aujourd'hui, on apprend à déplacer des formes et à changer leur taille en 3D. Regarde comment les poignées blanches changent la taille.",
+    "Willkommen im Paris der 1930er Jahre! Heute lernen wir, Formen im 3D-Raum zu bewegen und ihre Größe zu ändern. Sieh, wie die weißen Griffe die Größe ändern.",
+    "Wëllkomm am Paris vun den 1930er Joren! Haut léiere mir, Formen am 3D-Raum ze beweegen an hir Gréisst z'änneren. Kuck, wéi déi wäiss Grëffer d'Gréisst änneren."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-1024x559.png",
+     "l": [
+      "Your blueprint: this is what you are making today.",
+      "Ton plan : voici ce que tu fabriques aujourd'hui.",
+      "Dein Bauplan: Das baust du heute.",
+      "Däi Bauplang: Dat baus du haut."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-2.png",
+     "l": [
+      "Drag a solid Box onto the Workplane. This is the base of your tag.",
+      "Fais glisser une boîte (Box) pleine sur le plan de travail. C'est la base de ton étiquette.",
+      "Ziehe eine feste Box auf die Arbeitsebene. Das ist die Basis deines Anhängers.",
+      "Zéi eng fest Box op d'Aarbechtsebene. Dat ass d'Basis vun dengem Unhänger."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-3-1024x715.png",
+     "l": [
+      "Click your shape, then use the black squares to make it 120 mm long and 60 mm wide.",
+      "Clique sur ta forme, puis utilise les carrés noirs pour la mettre à 120 mm de long et 60 mm de large.",
+      "Klicke auf deine Form und mache sie mit den schwarzen Quadraten 120 mm lang und 60 mm breit.",
+      "Klick op deng Form a maach se mat de schwaarze Quadrater 120 mm laang an 60 mm breet."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-4.png",
+     "l": [
+      "Use the white square in the middle of the top to change the height to 10 mm.",
+      "Utilise le carré blanc au milieu du dessus pour mettre la hauteur à 10 mm.",
+      "Ändere mit dem weißen Quadrat oben in der Mitte die Höhe auf 10 mm.",
+      "Änner mam wäisse Quadrat uewen an der Mëtt d'Héicht op 10 mm."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-5-623x1024.png",
+     "l": [
+      "Add your name: type it with the Text shape, or add the letters one by one.",
+      "Ajoute ton prénom : tape-le avec la forme Texte, ou ajoute les lettres une par une.",
+      "Füge deinen Namen hinzu: Tippe ihn mit der Text-Form oder setze die Buchstaben einzeln.",
+      "Setz däin Numm derbäi: Tipp en mat der Text-Form oder setz d'Buschtawen een no deem aneren."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-6.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-7.png",
+     "l": [
+      "Resize your name in the same way so it fits on your tag. Lift it with the black cone arrow (or press D) so it sits on top.",
+      "Change la taille de ton prénom de la même façon pour qu'il tienne sur l'étiquette. Soulève-le avec la flèche conique noire (ou appuie sur D) pour qu'il soit posé dessus.",
+      "Ändere die Größe deines Namens genauso, damit er auf den Anhänger passt. Hebe ihn mit dem schwarzen Kegelpfeil an (oder drücke D), damit er oben aufliegt.",
+      "Änner d'Gréisst vun dengem Numm d'selwecht, fir datt en op den Unhänger passt. Hief en mam schwaarze Kegelfeil (oder dréck op D), fir datt en uewen drop läit."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-8-1024x693.png",
+     "l": [
+      "Click outside your shapes and drag a red box over the whole tag to select both parts. Then click Group to join your name to the tag.",
+      "Clique en dehors de tes formes et trace un cadre rouge sur toute l'étiquette pour sélectionner les deux parties. Puis clique sur Group pour attacher ton prénom.",
+      "Klicke neben deine Formen und ziehe ein rotes Rechteck über den ganzen Anhänger, um beide Teile auszuwählen. Klicke dann auf Group, um deinen Namen zu verbinden.",
+      "Klick nieft deng Formen a zéi e rout Rechteck iwwer de ganzen Unhänger, fir allen zwee Deeler auszewielen. Klick dann op Group, fir däin Numm drunzemaachen."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-9-1024x503.png",
+     "l": [
+      "Make it yours: add 1 or 2 objects from the shapes library, resize them and group everything together.",
+      "Personnalise-la : ajoute 1 ou 2 objets de la bibliothèque de formes, ajuste leur taille et groupe tout.",
+      "Mach ihn einzigartig: Füge 1 oder 2 Objekte aus der Formenbibliothek hinzu, passe ihre Größe an und gruppiere alles.",
+      "Maach en eenzegaarteg: Setz 1 oder 2 Objeten aus der Formebibliothéik derbäi, pass hir Gréisst un a gruppéier alles."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: your luggage tag",
+    "Étape par étape : ton étiquette de bagage",
+    "Schritt für Schritt: dein Kofferanhänger",
+    "Schrëtt fir Schrëtt: däin Kofferunhänger"
+   ],
+   "type": "guide"
+  },
+  {
+   "pairs": [
+    [
+     {
+      "e": "↔️",
+      "l": [
+       "x axis",
+       "axe x",
+       "x-Achse",
+       "x-Achs"
+      ]
+     },
+     [
+      "left and right",
+      "gauche et droite",
+      "links und rechts",
+      "lénks a riets"
+     ]
+    ],
+    [
+     {
+      "e": "↕️",
+      "l": [
+       "y axis",
+       "axe y",
+       "y-Achse",
+       "y-Achs"
+      ]
+     },
+     [
+      "forwards and backwards",
+      "avant et arrière",
+      "vorne und hinten",
+      "vir an hannen"
+     ]
+    ],
+    [
+     {
+      "e": "⬆️",
+      "l": [
+       "z axis",
+       "axe z",
+       "z-Achse",
+       "z-Achs"
+      ]
+     },
+     [
+      "up and down (height)",
+      "haut et bas (hauteur)",
+      "oben und unten (Höhe)",
+      "uewen an ënnen (Héicht)"
+     ]
+    ]
+   ],
+   "title": [
+    "Match the axis",
+    "Associe l'axe",
+    "Ordne die Achse zu",
+    "Ordnen d'Achs zou"
+   ],
+   "type": "match"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "z",
+       "z",
+       "z",
+       "z"
+      ],
+      [
+       "x",
+       "x",
+       "x",
+       "x"
+      ]
+     ],
+     "pic": "🏷️",
+     "q": [
+      "You make the luggage tag twice as thick. Which axis changes?",
+      "Tu rends l'étiquette deux fois plus épaisse. Quel axe change ?",
+      "Du machst den Anhänger doppelt so dick. Welche Achse ändert sich?",
+      "Du méchs d'Schëld duebel sou déck. Wéi eng Achs ännert sech?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "It takes longer: more layers",
+       "Plus long : plus de couches",
+       "Es dauert länger: mehr Schichten",
+       "Et dauert méi laang: méi Schichten"
+      ],
+      [
+       "It's quicker",
+       "Plus rapide",
+       "Es geht schneller",
+       "Et geet méi séier"
+      ]
+     ],
+     "pic": "⏱️",
+     "q": [
+      "How might a thicker tag change the printing time?",
+      "Comment une étiquette plus épaisse change-t-elle le temps d'impression ?",
+      "Wie ändert ein dickerer Anhänger die Druckzeit?",
+      "Wéi ännert e méi déckt Schëld d'Drockzäit?"
+     ]
+    }
+   ],
+   "title": [
+    "Think like a designer",
+    "Pense comme un designer",
+    "Denk wie ein Designer",
+    "Denk wéi en Designer"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain the x, y and z axes.",
+   "Je sais expliquer les axes x, y et z.",
+   "Ich kann die x-, y- und z-Achse erklären.",
+   "Ech kann d'x-, y- an z-Achs erklären."
+  ],
+  [
+   "I can make a luggage tag with my nickname.",
+   "Je sais créer une étiquette de bagage avec mon pseudo.",
+   "Ich kann einen Kofferanhänger mit meinem Spitznamen machen.",
+   "Ech kann e Kofferschëld mat mengem Spëtznumm maachen."
+  ],
+  [
+   "I can name and save my design.",
+   "Je sais nommer et enregistrer mon modèle.",
+   "Ich kann mein Design benennen und speichern.",
+   "Ech kann mäin Design nennen a späicheren."
+  ]
+ ],
+ "goal": [
+  "To move and size shapes in 3D using the x, y and z axes.",
+  "Déplacer et dimensionner des formes en 3D avec les axes x, y et z.",
+  "Formen in 3D mit der x-, y- und z-Achse bewegen und skalieren.",
+  "Formen an 3D mat der x-, y- an z-Achs beweegen an d'Gréisst änneren."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "x goes left–right, y goes forwards–backwards, and z goes up–down. Making something thicker changes z.",
+   "x va de gauche à droite, y d'avant en arrière, et z de haut en bas. Rendre un objet plus épais change z.",
+   "x geht links–rechts, y vorne–hinten und z oben–unten. Etwas dicker zu machen ändert z.",
+   "x geet lénks–riets, y vir–hannen an z uewen–ënnen. Eppes méi déck ze maachen ännert z."
+  ],
+  [
+   "Our story is set in a 1930s Paris station, the Gare Montparnasse, where Hugo looks after the clocks.",
+   "Notre histoire se passe dans une gare parisienne des années 1930, la gare Montparnasse, où Hugo s'occupe des horloges.",
+   "Unsere Geschichte spielt in einem Pariser Bahnhof der 1930er Jahre, dem Gare Montparnasse, wo Hugo sich um die Uhren kümmert.",
+   "Eis Geschicht spillt an enger Parisser Gare aus den 1930er Joren, der Gare Montparnasse, wou den Hugo sech ëm d'Aueren këmmert."
+  ],
+  [
+   "This is what we are making: Hugo's clock with a working gear mechanism. See the example in Tinkercad (link below) and the finished clock in the video.",
+   "Voici ce que nous fabriquons : l'horloge de Hugo avec un vrai mécanisme d'engrenages. Regarde l'exemple dans Tinkercad (lien ci-dessous) et l'horloge terminée dans la vidéo.",
+   "Das bauen wir: Hugos Uhr mit funktionierendem Zahnradmechanismus. Sieh dir das Beispiel in Tinkercad (Link unten) und die fertige Uhr im Video an.",
+   "Dat baue mir: dem Hugo seng Auer mat engem Zännradmechanismus, dee funktionéiert. Kuck d'Beispill an Tinkercad (Link ënnen) an déi fäerdeg Auer am Video."
+  ]
+ ],
+ "n": "3.1.1",
+ "next": {
+  "t": [
+   "Station architecture: holes and grouping",
+   "Architecture de la gare : trous et groupement",
+   "Bahnhofsarchitektur: Bohrungen und Gruppieren",
+   "Gare-Architektur: Lächer a Gruppéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-2-station-architecture-holes-and-grouping/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Page layout and audio editing",
+   "Évaluation de fin d'unité: Mise en page et montage audio",
+   "Abschlusstest der Einheit: Seitenlayout und Audiobearbeitung",
+   "Evaluatioun um Enn vun der Eenheet: Säitelayout an Audio-Beaarbechtung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-layout-and-audio-editing-end-of-unit-assessment/"
+ },
+ "share": [
+  "Why do we save our designs with a clear name?",
+  "Pourquoi enregistrer nos modèles avec un nom clair ?",
+  "Warum speichern wir unsere Designs mit einem klaren Namen?",
+  "Firwat späichere mir eis Designen mat engem däitlechen Numm?"
+ ],
+ "slug": "y4-3-1-1-welcome-to-the-station-luggage-tag",
+ "std": {
+  "c": [
+   "E3-SYS-HW-12",
+   "E3-SOC-HU-18"
+  ],
+  "d": [
+   "CA1",
+   "CA2"
+  ],
+  "i": [
+   "1.4.b",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Welcome to the station: a luggage tag",
+  "Bienvenue à la gare : une étiquette de bagage",
+  "Willkommen am Bahnhof: ein Kofferanhänger",
+  "Wëllkomm op der Gare: e Kofferschëld"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Make a luggage tag: a flat box, a hole for the string and your nickname in raised text.",
+   "Crée une étiquette : une boîte plate, un trou pour la ficelle et ton pseudo en relief.",
+   "Mache einen Kofferanhänger: einen flachen Quader, ein Loch für die Schnur und deinen Spitznamen als erhabenen Text.",
+   "Maach e Kofferschëld: e flaache Quader, e Lach fir de Bändel an däi Spëtznumm als erhuewenen Text."
+  ],
+  [
+   "Name your design clearly (for example “2B-Sam-ClockFace”) so you can find it again.",
+   "Nomme ton modèle clairement (par exemple « 2B-Sam-Cadran ») pour le retrouver.",
+   "Benenne dein Design eindeutig (zum Beispiel „2B-Sam-Zifferblatt“), damit du es wiederfindest.",
+   "Gëff dengem Design en däitlechen Numm (z. B. „2B-Sam-Zifferblat“), fir datt s du en erëmfënns."
+  ],
+  {
+   "l": [
+    "Look at the example clock in Tinkercad.",
+    "Regarde l'horloge exemple dans Tinkercad.",
+    "Sieh dir die Beispieluhr in Tinkercad an.",
+    "Kuck d'Beispillauer an Tinkercad."
+   ],
+   "link": [
+    "Tinkercad: Clock 3, Mr Dyson",
+    "Tinkercad : Horloge 3, M. Dyson",
+    "Tinkercad: Uhr 3, Herr Dyson",
+    "Tinkercad: Auer 3, Här Dyson"
+   ],
+   "url": "https://www.tinkercad.com/things/aDQsVjpLuJK-clock-3-mr-dyson?sharecode=r97HBSzr0YQBHioNCWTqyH7mwYBYihf_K2ZA7UDetLs"
+  }
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.b (Innovative Designer) - Selecting and using digital tools (TinkerCAD) to begin the design process.\n\nCSTA: 1B-AP-14 (Algorithms & Programming) - Saving and naming files properly under their own accounts.\n\nUK NC: Computing (Design and Create) - Using software to create digital content.",
+  "kq": "Stretch Question 1: If we make the luggage tag twice as thick, which axis (X, Y, or Z) are we changing? How might making it thicker affect how long it takes the 3D printer to build it?\n\nStretch Question 2: Why is it important to type in exact measurements in millimeters (mm) rather than just clicking and dragging the shape until it \"looks right\"?",
+  "res": null,
+  "resT": "Digital Prep: The \"Support\" group template file assigned in TinkerCAD (a 50x30x3mm locked baseplate).",
+  "teach": "Week 1: Welcome to the Gare Montparnasse\nStarter (10 mins): Students navigate to https://ndovu.org.uk/type/ to practice their keyboard skills and hand positioning while the teacher ensures everyone is successfully logged into their devices and TinkerCAD accounts.\n\nMiddle (35 mins): Exploring 3D Space. Discuss the 1930s Parisian train station setting. The teacher demonstrates dragging out a box, resizing it using the handles, and changing the camera view. Task: Students design a \"Station Master's Luggage Tag\" to exact measurements (e.g., 50mm x 30mm x 3mm) and add a basic shape on top.\n\nPlenary (10 mins): Spotlight on Precision. The teacher projects a piece of work from a student who demonstrated the key skill of the lesson: accurately resizing their luggage tag to the exact requested dimensions without warping or distorting the shape.",
+  "ud": "Support: Fine motor control with a mouse can be hard for Year 4s. The TA can guide a small group, providing a TinkerCAD template where the 50x30x3mm baseplate is already made and locked in place. They just focus on dragging their initial onto it.\n\nStretch: Challenge students who grasp the controls quickly to use the \"Scribble\" tool to draw their own custom shape or signature for the tag, and have them add a small, grouped cylinder hole at the top so a real string could be threaded through it.",
+  "week": "1"
+ },
+ "u": "hugo",
+ "words": [
+  "axis",
+  "design3d",
+  "workplane"
+ ]
+}

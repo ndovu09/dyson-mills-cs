@@ -1,0 +1,195 @@
+{
+ "act": [
+  {
+   "id": "Ii7-J3BXtYA",
+   "title": [
+    "Creating a basic site using HTML",
+    "Créer un site simple en HTML",
+    "Eine einfache Website mit HTML erstellen",
+    "Eng einfach Websäit mat HTML maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>The Romans</title>\n</head>\n<body>\n  <h1>The Romans</h1>\n  <p>The Romans built roads all over Europe.</p>\n\n</body>\n</html>",
+   "tasks": [
+    {
+     "l": [
+      "Add an h2 subheading",
+      "Ajoute un sous-titre h2",
+      "Füge eine h2-Zwischenüberschrift hinzu",
+      "Setz eng h2-Zwëschen-Iwwerschrëft derbäi"
+     ],
+     "sel": "h2"
+    },
+    {
+     "l": [
+      "Add a <ul> list with at least 3 <li> items",
+      "Ajoute une liste <ul> d'au moins 3 <li>",
+      "Füge eine <ul>-Liste mit mindestens 3 <li> hinzu",
+      "Setz eng <ul>-Lëscht mat mindestens 3 <li> derbäi"
+     ],
+     "min": 3,
+     "sel": "ul li"
+    },
+    {
+     "l": [
+      "Add a comment <!-- … -->",
+      "Ajoute un commentaire <!-- … -->",
+      "Füge einen Kommentar <!-- … --> hinzu",
+      "Setz e Kommentar <!-- … --> derbäi"
+     ],
+     "text": "<!--[\\s\\S]*?-->"
+    }
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use headings h1 and h2.",
+   "Je sais utiliser les titres h1 et h2.",
+   "Ich kann die Überschriften h1 und h2 benutzen.",
+   "Ech kann d'Iwwerschrëften h1 an h2 benotzen."
+  ],
+  [
+   "I can make a bullet-point list.",
+   "Je sais créer une liste à puces.",
+   "Ich kann eine Aufzählung erstellen.",
+   "Ech kann eng Lëscht mat Punkte maachen."
+  ],
+  [
+   "I can add a comment that the browser ignores.",
+   "Je sais ajouter un commentaire que le navigateur ignore.",
+   "Ich kann einen Kommentar einfügen, den der Browser ignoriert.",
+   "Ech kann e Kommentar asetzen, deen de Browser ignoréiert."
+  ]
+ ],
+ "goal": [
+  "To add content to my web page and preview it.",
+  "Ajouter du contenu à ma page et la prévisualiser.",
+  "Meiner Webseite Inhalt hinzufügen und sie in der Vorschau ansehen.",
+  "Inhalt op meng Websäit setzen an se an der Virschau ukucken."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "<h2> is a smaller heading than <h1>. A list is <ul> with an <li> for each bullet point.",
+   "<h2> est un titre plus petit que <h1>. Une liste, c'est <ul> avec un <li> par puce.",
+   "<h2> ist eine kleinere Überschrift als <h1>. Eine Liste ist <ul> mit einem <li> pro Punkt.",
+   "<h2> ass eng méi kleng Iwwerschrëft wéi <h1>. Eng Lëscht ass <ul> mat engem <li> fir all Punkt."
+  ],
+  [
+   "Comments look like <!-- note --> and are notes for programmers. The browser doesn't show them.",
+   "Les commentaires s'écrivent <!-- note --> : ce sont des notes pour les programmeurs, invisibles dans le navigateur.",
+   "Kommentare sehen so aus: <!-- Notiz --> und sind Notizen für Programmierer. Der Browser zeigt sie nicht.",
+   "Kommentare gesinn esou aus: <!-- Notiz --> a sinn Notize fir Programméierer. De Browser weist se net."
+  ]
+ ],
+ "n": "2.2.2",
+ "next": {
+  "t": [
+   "Style sheets",
+   "Les feuilles de style",
+   "Stylesheets",
+   "Stylesheets"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-3-style-sheets/"
+ },
+ "prev": {
+  "t": [
+   "Introducing HTML and CSS",
+   "Découvrir HTML et CSS",
+   "HTML und CSS kennenlernen",
+   "HTML a CSS kenne léieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-1-introducing-html-and-css/"
+ },
+ "share": [
+  "Why might programmers leave comments in their code?",
+  "Pourquoi les programmeurs laissent-ils des commentaires dans leur code ?",
+  "Warum hinterlassen Programmierer Kommentare in ihrem Code?",
+  "Firwat loosse Programméierer Kommentaren an hirem Code?"
+ ],
+ "slug": "y5-2-2-2-text-lists-and-comments",
+ "std": {
+  "c": [
+   "E4-ALG-PS-01",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP3",
+   "CA2"
+  ],
+  "i": [
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Text, lists and comments",
+  "Texte, listes et commentaires",
+  "Text, Listen und Kommentare",
+  "Text, Lëschten a Kommentaren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you'll need accurate typing for code!",
+    "Échauffement de frappe : il faut taper précisément pour coder !",
+    "Tipp-Aufwärmen: Für Code musst du genau tippen!",
+    "Tipp-Opwiermen: Fir Code muss du genee tippen!"
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Add headings, paragraphs and a bullet-point list about your topic.",
+   "Ajoute des titres, des paragraphes et une liste à puces sur ton sujet.",
+   "Füge Überschriften, Absätze und eine Aufzählung zu deinem Thema hinzu.",
+   "Setz Iwwerschrëften, Abschnitter an eng Lëscht mat Punkten zu dengem Thema derbäi."
+  ],
+  [
+   "Add a comment above each section saying what it is.",
+   "Ajoute un commentaire au-dessus de chaque section pour dire ce que c'est.",
+   "Füge über jedem Abschnitt einen Kommentar hinzu, was er ist.",
+   "Setz iwwer all Abschnitt e Kommentar, wat en ass."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can add content to my own web page\nI can preview what my web page looks like\n\nSC\n\nTo create text content for my website.\n\nTo use tags effectively to populate my site.\n\nTo preview content successfully in the browser.",
+  "kq": "",
+  "res": null,
+  "resT": "ICT room / Notepad / OneDrive / Chrome",
+  "teach": "Add text, bullet points and comment\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\n\nThis session we are building on the progress of the previous lesson. A key part will be setting the screen up again and reminding the children how to open the file. See the reminders in the OneNote which should help with this.\n\nWe are now looking at adding content into the HTML document we made last time. This will allow us to add titles, text and bullet points about a topic they are covering this term. The keypoint to stress is the need to open and close the tags so all the content is properly formatted. We won’t be adding fonts or colour yet though so don’t go on onto section 6.\n\nBy the end of the lesson all children should have some content working which will allow us to look at stylesheets together the start of the following lesson.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "2"
+ },
+ "u": "html",
+ "words": [
+  "tag",
+  "html"
+ ]
+}

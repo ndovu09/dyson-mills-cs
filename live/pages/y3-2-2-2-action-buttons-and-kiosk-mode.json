@@ -1,0 +1,372 @@
+{
+ "act": [
+  {
+   "slides": [
+    {
+     "btns": [
+      {
+       "l": [
+        "Start",
+        "Commencer",
+        "Start",
+        "Start"
+       ],
+       "to": "q1"
+      }
+     ],
+     "e": "🦉",
+     "id": "t",
+     "text": [
+      "Click Start to begin.",
+      "Clique sur Commencer.",
+      "Klicke auf Start.",
+      "Klick op Start."
+     ],
+     "title": [
+      "Animal quiz",
+      "Quiz des animaux",
+      "Tierquiz",
+      "Déierequiz"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Owl",
+        "Hibou",
+        "Eule",
+        "Eil"
+       ],
+       "to": "r1"
+      },
+      {
+       "l": [
+        "Cow",
+        "Vache",
+        "Kuh",
+        "Kou"
+       ],
+       "to": "w1"
+      }
+     ],
+     "e": "🌙",
+     "id": "q1",
+     "title": [
+      "Which animal is awake at night?",
+      "Quel animal est réveillé la nuit ?",
+      "Welches Tier ist nachts wach?",
+      "Wéi een Déier ass nuets wakreg?"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Next question",
+        "Question suivante",
+        "Nächste Frage",
+        "Nächst Fro"
+       ],
+       "to": "q2"
+      }
+     ],
+     "e": "✅",
+     "id": "r1",
+     "title": [
+      "Correct! Owls hunt at night.",
+      "Bravo ! Les hiboux chassent la nuit.",
+      "Richtig! Eulen jagen nachts.",
+      "Richteg! Eilen jagen nuets."
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Back",
+        "Retour",
+        "Zurück",
+        "Zréck"
+       ],
+       "to": "q1"
+      }
+     ],
+     "e": "❌",
+     "id": "w1",
+     "title": [
+      "Try again!",
+      "Réessaie !",
+      "Versuch es noch einmal!",
+      "Prouf nach eng Kéier!"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Bat",
+        "Chauve-souris",
+        "Fledermaus",
+        "Fliedermaus"
+       ],
+       "to": "r2"
+      },
+      {
+       "l": [
+        "Badger",
+        "Blaireau",
+        "Dachs",
+        "Dachs"
+       ],
+       "to": "w2"
+      }
+     ],
+     "e": "🪽",
+     "id": "q2",
+     "title": [
+      "Which animal can fly?",
+      "Quel animal peut voler ?",
+      "Welches Tier kann fliegen?",
+      "Wéi een Déier ka fléien?"
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Home",
+        "Accueil",
+        "Start",
+        "Start"
+       ],
+       "to": "t"
+      }
+     ],
+     "e": "🏆",
+     "id": "r2",
+     "title": [
+      "Well done! You finished the quiz.",
+      "Bravo ! Tu as fini le quiz.",
+      "Super! Du hast das Quiz geschafft.",
+      "Super! Du hues de Quiz gepackt."
+     ]
+    },
+    {
+     "btns": [
+      {
+       "l": [
+        "Back",
+        "Retour",
+        "Zurück",
+        "Zréck"
+       ],
+       "to": "q2"
+      }
+     ],
+     "e": "❌",
+     "id": "w2",
+     "title": [
+      "Try again!",
+      "Réessaie !",
+      "Versuch es noch einmal!",
+      "Prouf nach eng Kéier!"
+     ]
+    }
+   ],
+   "start": "t",
+   "type": "kiosk"
+  },
+  {
+   "steps": [
+    {
+     "e": "📽️",
+     "l": [
+      "Open the Slide Show tab",
+      "Ouvre l'onglet Diaporama",
+      "Öffne die Registerkarte Bildschirmpräsentation",
+      "Maach den Tab Bildschirmpresentatioun op"
+     ]
+    },
+    {
+     "e": "⚙️",
+     "l": [
+      "Click Set Up Slide Show",
+      "Clique sur Configurer le diaporama",
+      "Klicke auf Bildschirmpräsentation einrichten",
+      "Klick op Bildschirmpresentatioun ariichten"
+     ]
+    },
+    {
+     "e": "🖥️",
+     "l": [
+      "Choose “Browsed at a kiosk (full screen)”",
+      "Choisis « Visionné sur une borne (plein écran) »",
+      "Wähle „An einem Kiosk ansehen (Vollbild)“",
+      "Wiel „Un engem Kiosk ukucken (Vollbild)“"
+     ]
+    },
+    {
+     "e": "✅",
+     "l": [
+      "Click OK and test it",
+      "Clique sur OK et teste",
+      "Klicke auf OK und teste",
+      "Klick op OK an test"
+     ]
+    }
+   ],
+   "title": [
+    "Turn on kiosk mode",
+    "Active le mode kiosque",
+    "Kioskmodus einschalten",
+    "Kiosk-Modus aschalten"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add an action button that links to a slide.",
+   "Je sais ajouter un bouton d'action qui mène à une diapositive.",
+   "Ich kann einen Knopf einfügen, der zu einer Folie führt.",
+   "Ech kann e Knäppchen derbäisetzen, deen op eng Folie féiert."
+  ],
+  [
+   "I can turn on kiosk mode.",
+   "Je sais activer le mode kiosque.",
+   "Ich kann den Kioskmodus einschalten.",
+   "Ech kann de Kiosk-Modus aschalten."
+  ],
+  [
+   "I can explain why kiosk mode helps the user.",
+   "Je sais expliquer pourquoi le mode kiosque aide l'utilisateur.",
+   "Ich kann erklären, warum der Kioskmodus dem Nutzer hilft.",
+   "Ech kann erklären, firwat de Kiosk-Modus dem Benotzer hëlleft."
+  ]
+ ],
+ "goal": [
+  "To link slides with action buttons and set up kiosk mode.",
+  "Relier des diapositives avec des boutons d'action et configurer le mode kiosque.",
+  "Folien mit interaktiven Knöpfen verbinden und den Kioskmodus einrichten.",
+  "Folie mat Aktiounsknäppercher verbannen an de Kiosk-Modus astellen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "An action button is an event: when it is clicked, the slideshow jumps to the slide you chose.",
+   "Un bouton d'action est un événement : quand on clique dessus, le diaporama va à la diapositive choisie.",
+   "Ein interaktiver Knopf ist ein Ereignis: Wenn man ihn anklickt, springt die Präsentation zur gewählten Folie.",
+   "En Aktiounsknäppchen ass en Event: Wann een drop klickt, spréngt d'Presentatioun op déi gewielte Folie."
+  ],
+  [
+   "Kiosk mode switches off the arrow keys and mouse clicks on the background, so users must use your buttons.",
+   "Le mode kiosque désactive les flèches et les clics sur le fond : il faut utiliser tes boutons.",
+   "Der Kioskmodus schaltet die Pfeiltasten und Klicks auf den Hintergrund aus, so müssen Nutzer deine Knöpfe benutzen.",
+   "De Kiosk-Modus schalt d'Feiltasten an d'Klicken op den Hannergrond aus, sou musse Benotzer deng Knäppercher benotzen."
+  ]
+ ],
+ "n": "2.2.2",
+ "next": {
+  "t": [
+   "Researching and information pages",
+   "Recherches et pages d'information",
+   "Recherchieren und Infoseiten",
+   "Recherchéieren an Infosäiten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-3-researching-and-information-pages/"
+ },
+ "prev": {
+  "t": [
+   "Planning the quiz and the title page",
+   "Planifier le quiz et la page de titre",
+   "Das Quiz planen und die Titelseite",
+   "De Quiz plangen an d'Titelsäit"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-1-planning-the-quiz-and-title-page/"
+ },
+ "share": [
+  "Why do we want to stop the user from using the keyboard to change slides?",
+  "Pourquoi empêcher l'utilisateur de changer de diapositive avec le clavier ?",
+  "Warum soll der Nutzer die Folien nicht mit der Tastatur wechseln?",
+  "Firwat soll de Benotzer d'Folien net mat der Tastatur wiesselen?"
+ ],
+ "slug": "y3-2-2-2-action-buttons-and-kiosk-mode",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-PRO-PD-04"
+  ],
+  "d": [
+   "CA2",
+   "AP2"
+  ],
+  "i": [
+   "1.6.b",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Action buttons and kiosk mode",
+  "Boutons d'action et mode kiosque",
+  "Interaktive Knöpfe und Kioskmodus",
+  "Aktiounsknäppercher a Kiosk-Modus"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Add your second slide and an action button from Insert > Shapes > Action buttons.",
+   "Ajoute ta deuxième diapositive et un bouton d'action via Insertion > Formes > Boutons d'action.",
+   "Füge deine zweite Folie und einen Knopf über Einfügen > Formen > Interaktive Schaltflächen hinzu.",
+   "Setz deng zweet Folie an en Aktiounsknäppchen iwwer Asetzen > Formen > Aktiounsknäppercher derbäi."
+  ],
+  [
+   "Link the button to the right slide, then switch on kiosk mode and test.",
+   "Relie le bouton à la bonne diapositive, puis active le mode kiosque et teste.",
+   "Verbinde den Knopf mit der richtigen Folie, schalte dann den Kioskmodus ein und teste.",
+   "Verbann de Knäppchen mat der richteger Folie, schalt dann de Kiosk-Modus an an test."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "UK NC: \"Use logical reasoning to explain how some simple algorithms work.\"\nISTE: 1.4.a (Innovative Designer - deliberate design process).\nCSTA: 1A-CS-01 (Select/operate software), 1B-AP-10 (Events/Conditionals - rudimentary).",
+  "kq": "Concept (Logic): \"In 'Kiosk Mode', we turn off the arrow keys. Why do we want to stop the user from using the keyboard to change slides?\" (Focus on forcing the user to use the interface you built).\nAlgorithm/Flow: \"If a user clicks this button, exactly where do you want them to go? Does the computer know where to go if you don't tell it?\"\nUser Experience: \"How will the person playing your quiz know that the shape you drew is actually a button they can click?\"",
+  "res": null,
+  "resT": "ICT room / PowerPoint",
+  "teach": "Adding the second page and learning about action buttons.\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nRecap the learning from last time and emphasis again about the conversations about creative commons. This lesson we are adding in our second page and starting to add action buttons (depending on classes its highly likely you may find yourself at a different place – as long as the children are working sequentially through the team’s support sheets continue to push them onwards). The big focus today is learning to enable the kiosk mode so we can’t use arrow keys (they need to test this as shown in the OneNote) and then working on and testing the action buttons.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "2"
+ },
+ "u": "kiosk",
+ "words": [
+  "actionbutton",
+  "hyperlink",
+  "kioskw",
+  "event"
+ ]
+}

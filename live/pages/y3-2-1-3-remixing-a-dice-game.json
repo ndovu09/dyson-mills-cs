@@ -1,0 +1,246 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "To put a new number in the box first: “set Roll to pick random 1 to 6” before “show number Roll”.",
+       "De mettre d'abord un nouveau nombre dans la boîte : « définir Lancer à choisir au hasard de 1 à 6 » avant « montrer le nombre Lancer ».",
+       "Zuerst eine neue Zahl in die Kiste zu legen: „setze Wurf auf Zufallszahl 1 bis 6“ vor „zeige Zahl Wurf“.",
+       "Fir d'éischt eng nei Zuel an d'Këscht ze leeën: „setz Wuerf op Zoufallszuel 1 bis 6“ virun „weis Zuel Wuerf“."
+      ],
+      [
+       "To show the number 6 instead.",
+       "De montrer le nombre 6 à la place.",
+       "Stattdessen die Zahl 6 zu zeigen.",
+       "Amplaz d'Zuel 6 ze weisen."
+      ],
+      [
+       "To give the variable a longer name.",
+       "De donner un nom plus long à la variable.",
+       "Der Variable einen längeren Namen zu geben.",
+       "Der Variabel e méi laangen Numm ze ginn."
+      ]
+     ],
+     "pic": "🎲",
+     "q": [
+      "“I made a variable called Roll for my dice. When I shake the micro:bit it always shows 0.” What did I forget?",
+      "« J'ai créé une variable Lancer pour mon dé. Quand je secoue le micro:bit, il montre toujours 0. » Qu'ai-je oublié ?",
+      "„Ich habe für meinen Würfel eine Variable Wurf gemacht. Beim Schütteln zeigt der micro:bit immer 0.“ Was habe ich vergessen?",
+      "„Ech hunn fir mäi Wierfel eng Variabel Wuerf gemaach. Beim Rëselen weist de micro:bit ëmmer 0.“ Wat hunn ech vergiess?"
+     ]
+    }
+   ],
+   "title": [
+    "Debug challenge",
+    "Défi débogage",
+    "Fehlersuche-Challenge",
+    "Feeler-Challenge"
+   ],
+   "type": "quiz"
+  },
+  {
+   "actions": [
+    "icon",
+    "rand",
+    "num",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "shake",
+    "a"
+   ],
+   "goals": [
+    {
+     "id": "startIcon",
+     "l": [
+      "Show an icon on start",
+      "Afficher une icône au démarrage",
+      "Beim Start ein Symbol zeigen",
+      "Beim Start e Symbol weisen"
+     ]
+    },
+    {
+     "id": "dice",
+     "l": [
+      "On shake, show a random number from 1 to 6",
+      "Lorsque secoué, afficher un nombre aléatoire de 1 à 6",
+      "Beim Schütteln eine Zufallszahl von 1 bis 6 zeigen",
+      "Beim Rëselen eng Zoufallszuel vun 1 bis 6 weisen"
+     ]
+    },
+    {
+     "id": "clear",
+     "l": [
+      "Use “clear screen” somewhere (for example on button A)",
+      "Utiliser « effacer l'écran » quelque part (par exemple sur A)",
+      "„Bildschirm löschen“ irgendwo benutzen (zum Beispiel bei Knopf A)",
+      "„Bildschierm läschen“ iergendwou benotzen (z. B. beim Knäppchen A)"
+     ]
+    }
+   ],
+   "type": "microbit"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can change parts of a program to make something new.",
+   "Je sais modifier des parties d'un programme pour créer quelque chose de nouveau.",
+   "Ich kann Teile eines Programms ändern, um etwas Neues zu machen.",
+   "Ech kann Deeler vun engem Programm änneren, fir eppes Neies ze maachen."
+  ],
+  [
+   "I can show a random number from 1 to 6.",
+   "Je sais afficher un nombre aléatoire de 1 à 6.",
+   "Ich kann eine Zufallszahl von 1 bis 6 zeigen.",
+   "Ech kann eng Zoufallszuel vun 1 bis 6 weisen."
+  ],
+  [
+   "I can explain what a variable is.",
+   "Je sais expliquer ce qu'est une variable.",
+   "Ich kann erklären, was eine Variable ist.",
+   "Ech kann erklären, wat eng Variabel ass."
+  ]
+ ],
+ "goal": [
+  "To modify an existing program to make a new game.",
+  "Modifier un programme existant pour créer un nouveau jeu.",
+  "Ein bestehendes Programm verändern, um ein neues Spiel zu machen.",
+  "E bestoende Programm änneren, fir en neit Spill ze maachen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Remixing is like renovating a house instead of building a new one: we reuse code that works and change a few parts.",
+   "Remixer, c'est comme rénover une maison au lieu d'en construire une : on réutilise du code qui marche et on change quelques parties.",
+   "Remixen ist wie ein Haus renovieren, statt ein neues zu bauen: Wir benutzen funktionierenden Code wieder und ändern ein paar Teile.",
+   "Remixen ass wéi en Haus renovéieren amplaz en neit ze bauen: Mir benotze Code, deen funktionéiert, nees an ännere just e puer Deeler."
+  ],
+  [
+   "A variable like “roll” stores the number the dice landed on. It changes every time we shake.",
+   "Une variable comme « lancer » garde le nombre obtenu. Elle change à chaque secousse.",
+   "Eine Variable wie „Wurf“ speichert die gewürfelte Zahl. Sie ändert sich bei jedem Schütteln.",
+   "Eng Variabel wéi „Wuerf“ späichert d'Zuel vum Wierfel. Si ännert sech bei all Rëselen."
+  ]
+ ],
+ "n": "2.1.3",
+ "next": {
+  "t": [
+   "Crashy Bird: decomposition and coordinates",
+   "Crashy Bird : décomposition et coordonnées",
+   "Crashy Bird: Zerlegung und Koordinaten",
+   "Crashy Bird: Zerleeung a Koordinaten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-4-crashy-bird/"
+ },
+ "prev": {
+  "t": [
+   "Rock, Paper, Scissors",
+   "Pierre, feuille, ciseaux",
+   "Schere, Stein, Papier",
+   "Steen, Pabeier, Schéier"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-2-rock-paper-scissors/"
+ },
+ "share": [
+  "Is it faster to build a new house or renovate an old one? How does that apply to our code?",
+  "Est-il plus rapide de construire une maison ou d'en rénover une ? Quel rapport avec notre code ?",
+  "Ist es schneller, ein neues Haus zu bauen oder ein altes zu renovieren? Was hat das mit unserem Code zu tun?",
+  "Ass et méi séier, en neit Haus ze bauen oder en aalt ze renovéieren? Wat huet dat mat eisem Code ze dinn?"
+ ],
+ "slug": "y3-2-1-3-remixing-a-dice-game",
+ "std": {
+  "c": [
+   "E3-PRO-VD-06",
+   "E2-PRO-PD-04",
+   "E2-PRO-RD-06"
+  ],
+  "d": [
+   "AP3",
+   "AP6"
+  ],
+  "i": [
+   "1.4.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Remixing: make a dice game",
+  "Remixer : créer un jeu de dé",
+  "Remixen: ein Würfelspiel machen",
+  "Remixen: e Wierfelspill maachen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom, join your teacher's session and follow this week's instructions.",
+    "Ouvre micro:bit classroom, rejoins la session de ton enseignant et suis les consignes de la semaine.",
+    "Öffne micro:bit classroom, tritt der Sitzung deiner Lehrkraft bei und folge den Anweisungen dieser Woche.",
+    "Maach micro:bit classroom op, mell dech bei der Sessioun vun dengem Enseignant un a folleg den Uweisunge vun dëser Woch."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Open your Rock, Paper, Scissors code. Change it into a dice that shows 1 to 6.",
+   "Ouvre ton code Pierre-feuille-ciseaux. Transforme-le en dé de 1 à 6.",
+   "Öffne deinen Schere-Stein-Papier-Code. Mach daraus einen Würfel von 1 bis 6.",
+   "Maach däi Steen-Pabeier-Schéier-Code op. Maach en Wierfel vun 1 bis 6 draus."
+  ],
+  [
+   "Invent a rule for your own dice game and play it with a partner.",
+   "Invente une règle pour ton propre jeu de dé et joue avec un camarade.",
+   "Erfinde eine Regel für dein eigenes Würfelspiel und spiele es mit einem Partner.",
+   "Erfann eng Reegel fir däi Wierfelspill a spill et mat engem Partner."
+  ],
+  [
+   "Download your code to a real micro:bit and test it. Does it do what you predicted?",
+   "Télécharge ton code sur un vrai micro:bit et teste-le. Fait-il ce que tu avais prévu ?",
+   "Lade deinen Code auf einen echten micro:bit und teste ihn. Tut er, was du vorhergesagt hast?",
+   "Lued däi Code op e richtege micro:bit an test en. Mécht en dat, wat s du virausgesot hues?"
+  ]
+ ],
+ "tn": {
+  "goal": "UK National Curriculum (KS2): \"Work with variables and various forms of input and output.\"\nCSTA Standards:\n1B-AP-12: Modify, remix, or incorporate portions of an existing program into one's own work.\n1B-AP-09: Create programs that use variables to store and modify data. (e.g., storing the dice roll number).\n🌐 ISTE Standards:\n1.4.a (Innovative Designer): Know and use a deliberate design process for generating ideas... or solving authentic problems.",
+  "kq": "Starter: \"Is it faster to build a new house from scratch, or renovate an old one? How does that apply to our code today?\" (Concept of Remixing/Modifying).\nMain Activity: \"We are using a Variable called 'Roll'. Why is it called a 'variable'?\" (Answer: Because the number inside it can vary or change).\nDeepening Understanding: \"If I want a dice with 10 sides instead of 6, which specific number in the code do I change?\"\nPlenary: \"What would happen if we didn't save the random number into a variable? Could we still check it?\"",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room",
+  "teach": "Updating our program\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nReopen the Micro-Bit classroom from last lesson. The children will need access to their previous code. Can you now work out how to modify this code to make your own dice game?\n\nThink this through carefully – you might need to work together and share ideas but you can build this easily with only a few small changes to your existing code.\n\nIf you finish ask the teacher if you can play a whole class dice game.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The OneNote notes may help some.\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+  "week": "3"
+ },
+ "u": "microbit",
+ "words": [
+  "remix",
+  "random",
+  "variable"
+ ]
+}

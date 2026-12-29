@@ -1,0 +1,274 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "📲",
+     "l": [
+      "Open the camera app.",
+      "Ouvre l'appli appareil photo.",
+      "Öffne die Kamera-App.",
+      "Maach d'Kamera-App op."
+     ]
+    },
+    {
+     "e": "🔳",
+     "l": [
+      "Point the camera at the QR code.",
+      "Dirige l'appareil photo vers le QR code.",
+      "Richte die Kamera auf den QR-Code.",
+      "Riicht d'Kamera op de QR-Code."
+     ]
+    },
+    {
+     "e": "⏳",
+     "l": [
+      "Hold still until a link appears.",
+      "Ne bouge plus jusqu'à ce qu'un lien apparaisse.",
+      "Halte still, bis ein Link erscheint.",
+      "Hal roueg, bis e Link erschéngt."
+     ]
+    },
+    {
+     "e": "👆",
+     "l": [
+      "Tap the link to open it.",
+      "Touche le lien pour l'ouvrir.",
+      "Tippe auf den Link, um ihn zu öffnen.",
+      "Tipp op de Link, fir en opzemaachen."
+     ]
+    }
+   ],
+   "title": [
+    "How to scan a QR code",
+    "Comment scanner un QR code",
+    "So scannst du einen QR-Code",
+    "Sou scanns du e QR-Code"
+   ],
+   "type": "order"
+  },
+  {
+   "cards": [
+    {
+     "e": "🦖",
+     "fact": [
+      "Its teeth were as long as bananas!",
+      "Ses dents étaient aussi longues que des bananes !",
+      "Seine Zähne waren so lang wie Bananen!",
+      "Seng Zänn ware sou laang wéi Bananen!"
+     ],
+     "title": [
+      "T. rex",
+      "T. rex",
+      "T. rex",
+      "T. rex"
+     ]
+    },
+    {
+     "e": "🐊",
+     "fact": [
+      "It had a big sail on its back and could swim.",
+      "Il avait une grande voile sur le dos et savait nager.",
+      "Er hatte ein großes Segel auf dem Rücken und konnte schwimmen.",
+      "En hat e grousse Seegel um Réck a konnt schwammen."
+     ],
+     "title": [
+      "Spinosaurus",
+      "Spinosaure",
+      "Spinosaurus",
+      "Spinosaurus"
+     ]
+    },
+    {
+     "e": "🦜",
+     "fact": [
+      "A small dinosaur with feathers, like a bird.",
+      "Un petit dinosaure à plumes, comme un oiseau.",
+      "Ein kleiner Dinosaurier mit Federn, wie ein Vogel.",
+      "E klengen Dinosaurier mat Fiederen, wéi e Vull."
+     ],
+     "title": [
+      "Anchiornis",
+      "Anchiornis",
+      "Anchiornis",
+      "Anchiornis"
+     ]
+    },
+    {
+     "cls": 1,
+     "e": "🟢",
+     "fact": [
+      "This one logs us in to Seesaw. Tell your teacher!",
+      "Celui-ci nous connecte à Seesaw. Dis-le à ton enseignant !",
+      "Damit melden wir uns bei Seesaw an. Sag es deiner Lehrkraft!",
+      "Domat melle mir eis bei Seesaw un. So et dengem Enseignant!"
+     ],
+     "title": [
+      "Our class Seesaw page",
+      "La page Seesaw de la classe",
+      "Die Seesaw-Seite der Klasse",
+      "D'Seesaw-Säit vun der Klass"
+     ]
+    },
+    {
+     "e": "🦕",
+     "fact": [
+      "It had a very long neck and a very long tail.",
+      "Il avait un très long cou et une très longue queue.",
+      "Er hatte einen sehr langen Hals und Schwanz.",
+      "En hat e ganz laangen Hals an e ganz laange Schwanz."
+     ],
+     "title": [
+      "Diplodocus",
+      "Diplodocus",
+      "Diplodocus",
+      "Diplodocus"
+     ]
+    },
+    {
+     "e": "⚠️",
+     "fact": [
+      "Only scan codes your teacher gives you. If something looks strange, tell a trusted adult.",
+      "Ne scanne que les codes donnés par ton enseignant. Si quelque chose semble bizarre, préviens un adulte de confiance.",
+      "Scanne nur Codes von deiner Lehrkraft. Wenn etwas komisch aussieht, sag es einer Vertrauensperson.",
+      "Scann nëmme Codë vun dengem Enseignant. Wann eppes komesch ausgesäit, so et enger Vertrauenspersoun."
+     ],
+     "title": [
+      "A code you don't know",
+      "Un code inconnu",
+      "Ein unbekannter Code",
+      "En onbekannte Code"
+     ]
+    }
+   ],
+   "type": "qrhunt"
+  }
+ ],
+ "can": [
+  [
+   "I can explain what a QR code is.",
+   "Je sais expliquer ce qu'est un QR code.",
+   "Ich kann erklären, was ein QR-Code ist.",
+   "Ech kann erklären, wat e QR-Code ass."
+  ],
+  [
+   "I can find the camera app on the iPad.",
+   "Je sais trouver l'appli appareil photo sur l'iPad.",
+   "Ich kann die Kamera-App auf dem iPad finden.",
+   "Ech kann d'Kamera-App um iPad fannen."
+  ],
+  [
+   "I can scan a QR code.",
+   "Je sais scanner un QR code.",
+   "Ich kann einen QR-Code scannen.",
+   "Ech kann e QR-Code scannen."
+  ]
+ ],
+ "goal": [
+  "To understand what a QR code is and use one to open a video.",
+  "Comprendre ce qu'est un QR code et l'utiliser pour ouvrir une vidéo.",
+  "Verstehen, was ein QR-Code ist, und damit ein Video öffnen.",
+  "Verstoen, wat e QR-Code ass, an domat e Video opmaachen."
+ ],
+ "kind": "lesson",
+ "learn": [
+  [
+   "A tablet is a small computer with a touchscreen. An iPad is one kind of tablet.",
+   "Une tablette est un petit ordinateur avec un écran tactile. L'iPad est une sorte de tablette.",
+   "Ein Tablet ist ein kleiner Computer mit Touchscreen. Ein iPad ist eine Art Tablet.",
+   "En Tablet ass e klenge Computer mat engem Touchscreen. En iPad ass eng Zort Tablet."
+  ],
+  [
+   "A QR code is a special picture. When the camera looks at it, the tablet can open a website, a video or an app.",
+   "Un QR code est une image spéciale. Quand l'appareil photo la regarde, la tablette peut ouvrir un site, une vidéo ou une appli.",
+   "Ein QR-Code ist ein besonderes Bild. Wenn die Kamera ihn ansieht, kann das Tablet eine Website, ein Video oder eine App öffnen.",
+   "E QR-Code ass e speziellt Bild. Wann d'Kamera en ukuckt, kann den Tablet eng Websäit, e Video oder eng App opmaachen."
+  ],
+  [
+   "If you see something online that worries you, stop and tell a trusted adult.",
+   "Si tu vois en ligne quelque chose qui t'inquiète, arrête-toi et parles-en à un adulte de confiance.",
+   "Wenn du im Internet etwas siehst, das dir Sorgen macht, hör auf und sag es einer Vertrauensperson.",
+   "Wann s du um Internet eppes gesäis, wat dir Suerge mécht, hal op a so et enger Vertrauenspersoun."
+  ]
+ ],
+ "n": "1.1.1",
+ "next": {
+  "t": [
+   "Responding with a photo",
+   "Répondre avec une photo",
+   "Mit einem Foto antworten",
+   "Mat enger Foto äntweren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-2-responding-with-a-photo/"
+ },
+ "prev": null,
+ "share": [
+  "Where should we keep our class Seesaw QR code so we can always find it?",
+  "Où devons-nous ranger le QR code Seesaw de la classe pour toujours le retrouver ?",
+  "Wo sollen wir den Seesaw-QR-Code der Klasse aufbewahren, damit wir ihn immer finden?",
+  "Wou solle mir de Seesaw-QR-Code vun der Klass ophalen, fir en ëmmer ze fannen?"
+ ],
+ "slug": "yr2-term-1-1-1-scanning-qr-codes",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11",
+   "E1-SOC-CE-16",
+   "E1-SYS-IM-13"
+  ],
+  "d": [
+   "1-DL1",
+   "1-DL3",
+   "1-CS1"
+  ],
+  "i": [
+   "1.1.d",
+   "1.2.c"
+  ],
+  "n": [
+   "KS1.5",
+   "KS1.6"
+  ]
+ },
+ "t": [
+  "Scanning QR codes",
+  "Scanner des QR codes",
+  "QR-Codes scannen",
+  "QR-Codes scannen"
+ ],
+ "task": [
+  [
+   "Find the camera app on your iPad.",
+   "Trouve l'appli appareil photo sur ton iPad.",
+   "Finde die Kamera-App auf deinem iPad.",
+   "Fann d'Kamera-App op dengem iPad."
+  ],
+  [
+   "Scan the dinosaur QR codes in the classroom and watch the videos.",
+   "Scanne les QR codes de dinosaures dans la classe et regarde les vidéos.",
+   "Scanne die Dinosaurier-QR-Codes im Klassenzimmer und sieh dir die Videos an.",
+   "Scann d'Dinosaurier-QR-Codë an der Klass a kuck d'Videoen."
+  ],
+  [
+   "Find the QR code for our class Seesaw page and tell your teacher.",
+   "Trouve le QR code de la page Seesaw de la classe et dis-le à ton enseignant.",
+   "Finde den QR-Code der Seesaw-Seite unserer Klasse und sag es deiner Lehrkraft.",
+   "Fann de QR-Code vun der Seesaw-Säit vun eiser Klass a so et dengem Enseignant."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To understand what a QR code is and use one to access a video. Success Criteria: I can explain what a QR code is. I can find the correct app on the iPad. I can scan a QR Code.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning: Show the children an iPad. What is this? (a tablet, iPad is a brand name) Do you have one at home? (Note that children may use the term iPad to refer to a tablet). What do you use your tablet for? Discuss the importance of internet safety, including how to respond if they encounter content that is inappropriate or makes them feel uncomfortable. They should tell a trusted adult. Explain to the children that we use them for lots of different learning. Today, we are going to use something called a QR code. Explain a QR code is like a special picture that a phone or tablet can read. When you use the camera to look at it, the phone understands the picture and can take you to a website, show you a message, or open an app. Show the children how to open the camera app and then scan a QR code. Individual Activity: Explain that they are going to play a game, the game is to find the QR code that links to Seesaw. The children should then be allowed time to scan a variety of different QR codes that lead them to videos connected to the overarching theme ‘Dinosaurs’. Explain that one of the QR codes should link to their class page and once this has been identifying they should tell the teacher. Plenary Discuss where to keep the Class Seesaw QR code to allow students to log in. The dinosaur QR codes could be left out in the classroom to allow further independent exploration.",
+  "ud": "Support: Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. Greater Depth: EAL Basic language building e.g iPad, open, app, share Evidence of Learning Photos of exploring QR codes on Seesaw. Resources iPads QR codes- linked to dinosaur facts (nat geo for kids) QR code for class- Class Teacher to prepare.",
+  "week": "Week 2"
+ },
+ "u": "seesaw",
+ "words": [
+  "tablet",
+  "qrcode",
+  "camera",
+  "app",
+  "trusted"
+ ]
+}

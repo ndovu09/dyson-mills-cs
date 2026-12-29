@@ -1,0 +1,519 @@
+{
+ "act": [
+  {
+   "cats": [
+    {
+     "e": "✅",
+     "id": "ok",
+     "l": [
+      "safe",
+      "sûr",
+      "sicher",
+      "sécher"
+     ]
+    },
+    {
+     "e": "🎣",
+     "id": "ph",
+     "l": [
+      "phishing",
+      "hameçonnage",
+      "Phishing",
+      "Phishing"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "id": "wrong",
+     "l": [
+      "See the model make a mistake",
+      "Voir le modèle se tromper",
+      "Sehen, wie das Modell einen Fehler macht",
+      "Gesinn, wéi de Modell e Feeler mécht"
+     ]
+    },
+    {
+     "id": "all",
+     "l": [
+      "Improve the training data until every new message is right",
+      "Améliorer les données jusqu'à ce que tous les nouveaux messages soient justes",
+      "Die Trainingsdaten verbessern, bis jede neue Nachricht stimmt",
+      "D'Trainingsdonnéeë verbesseren, bis all nei Message stëmmt"
+     ]
+    }
+   ],
+   "instr": [
+    "Teach the model with example messages, then test it on new ones. First try with only one example of each kind. Then add more varied examples until it gets every new message right.",
+    "Entraîne le modèle avec des exemples de messages, puis teste-le sur de nouveaux. Essaie d'abord avec un seul exemple de chaque sorte, puis ajoute des exemples plus variés jusqu'à ce qu'il trouve tous les nouveaux messages.",
+    "Trainiere das Modell mit Beispielnachrichten und teste es dann mit neuen. Probiere zuerst nur ein Beispiel pro Sorte. Füge dann vielfältigere Beispiele hinzu, bis es jede neue Nachricht richtig erkennt.",
+    "Trainéier de Modell mat Beispillmessagen an test en dann mat neien. Prouf fir d'éischt mat nëmmen engem Beispill vun all Zort. Setz dann méi verschidde Beispiller derbäi, bis e all nei Message richteg erkennt."
+   ],
+   "pool": [
+    {
+     "cat": "ok",
+     "e": "📧",
+     "f": {
+      "link": "n",
+      "pw": "n",
+      "sender": "known",
+      "urgent": "n"
+     },
+     "id": "p1",
+     "l": [
+      "From Grandma: photos from the weekend",
+      "De Mamie : photos du week-end",
+      "Von Oma: Fotos vom Wochenende",
+      "Vun der Bomi: Fotoe vum Weekend"
+     ]
+    },
+    {
+     "cat": "ok",
+     "e": "🏫",
+     "f": {
+      "link": "y",
+      "pw": "n",
+      "sender": "known",
+      "urgent": "n"
+     },
+     "id": "p2",
+     "l": [
+      "From school: link to the class newsletter",
+      "De l'école : lien vers la lettre de la classe",
+      "Von der Schule: Link zum Klassenbrief",
+      "Vun der Schoul: Link op de Klassebréif"
+     ]
+    },
+    {
+     "cat": "ok",
+     "e": "⏰",
+     "f": {
+      "link": "n",
+      "pw": "n",
+      "sender": "known",
+      "urgent": "y"
+     },
+     "id": "p3",
+     "l": [
+      "From the club: training is cancelled today!",
+      "Du club : l'entraînement est annulé aujourd'hui !",
+      "Vom Verein: Training fällt heute aus!",
+      "Vum Club: Training fält haut aus!"
+     ]
+    },
+    {
+     "cat": "ph",
+     "e": "🎁",
+     "f": {
+      "link": "y",
+      "pw": "n",
+      "sender": "unknown",
+      "urgent": "y"
+     },
+     "id": "p4",
+     "l": [
+      "Unknown sender: you won a prize, click now!",
+      "Expéditeur inconnu : tu as gagné, clique vite !",
+      "Unbekannt: Du hast gewonnen, klick sofort!",
+      "Onbekannt: Du hues gewonnen, klick direkt!"
+     ]
+    },
+    {
+     "cat": "ph",
+     "e": "🔑",
+     "f": {
+      "link": "y",
+      "pw": "y",
+      "sender": "unknown",
+      "urgent": "y"
+     },
+     "id": "p5",
+     "l": [
+      "Unknown sender: type your password to keep your account",
+      "Expéditeur inconnu : tape ton mot de passe pour garder ton compte",
+      "Unbekannt: Gib dein Passwort ein, um dein Konto zu behalten",
+      "Onbekannt: Gëff däi Passwuert an, fir däi Kont ze halen"
+     ]
+    },
+    {
+     "cat": "ph",
+     "e": "🎮",
+     "f": {
+      "link": "n",
+      "pw": "y",
+      "sender": "known",
+      "urgent": "n"
+     },
+     "id": "p6",
+     "l": [
+      "A friend's hacked account: send me your game password",
+      "Compte piraté d'un ami : envoie-moi ton mot de passe de jeu",
+      "Gehacktes Konto eines Freundes: Schick mir dein Spielpasswort",
+      "Gehackte Kont vun engem Frënd: Schéck mir däi Spillpasswuert"
+     ]
+    }
+   ],
+   "test": [
+    {
+     "cat": "ok",
+     "e": "📸",
+     "f": {
+      "link": "n",
+      "pw": "n",
+      "sender": "known",
+      "urgent": "n"
+     },
+     "id": "t1",
+     "l": [
+      "New: from your aunt, holiday pictures",
+      "Nouveau : de ta tante, photos de vacances",
+      "Neu: von deiner Tante, Urlaubsfotos",
+      "Nei: vun denger Tatta, Vakanzefotoen"
+     ]
+    },
+    {
+     "cat": "ph",
+     "e": "💳",
+     "f": {
+      "link": "y",
+      "pw": "y",
+      "sender": "unknown",
+      "urgent": "y"
+     },
+     "id": "t2",
+     "l": [
+      "New: unknown bank asks for your password urgently",
+      "Nouveau : banque inconnue qui demande ton mot de passe d'urgence",
+      "Neu: unbekannte Bank will dringend dein Passwort",
+      "Nei: onbekannt Bank freet dréngend no dengem Passwuert"
+     ]
+    },
+    {
+     "cat": "ph",
+     "e": "👾",
+     "f": {
+      "link": "y",
+      "pw": "y",
+      "sender": "known",
+      "urgent": "n"
+     },
+     "id": "t3",
+     "l": [
+      "New: a classmate's account asks for your login",
+      "Nouveau : le compte d'un camarade demande ton identifiant",
+      "Neu: das Konto eines Mitschülers will deine Anmeldedaten",
+      "Nei: de Kont vun engem Klassekomerod freet no dengem Login"
+     ]
+    },
+    {
+     "cat": "ok",
+     "e": "📅",
+     "f": {
+      "link": "y",
+      "pw": "n",
+      "sender": "known",
+      "urgent": "y"
+     },
+     "id": "t4",
+     "l": [
+      "New: from the teacher, homework link, due tomorrow!",
+      "Nouveau : de l'enseignant, lien des devoirs, pour demain !",
+      "Neu: von der Lehrkraft, Hausaufgabenlink, bis morgen!",
+      "Nei: vun der Léierpersoun, Link fir d'Hausaufgaben, bis muer!"
+     ]
+    }
+   ],
+   "title": [
+    "Train a phishing detector",
+    "Entraîne un détecteur d'hameçonnage",
+    "Trainiere einen Phishing-Erkenner",
+    "Trainéier en Phishing-Erkenner"
+   ],
+   "type": "classify",
+   "w": {
+    "link": 1,
+    "pw": 3,
+    "sender": 2,
+    "urgent": 1
+   }
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "It will make more mistakes: children were missing from the data",
+       "Elle se trompera plus : les enfants manquaient dans les données",
+       "Sie macht mehr Fehler: Kinder fehlten in den Daten",
+       "Si mécht méi Feeler: Kanner hunn an den Donnéeë gefeelt"
+      ],
+      [
+       "It will work perfectly",
+       "Elle marchera parfaitement",
+       "Sie funktioniert perfekt",
+       "Si funktionéiert perfekt"
+      ]
+     ],
+     "pic": "📷",
+     "q": [
+      "A face-recognition app was trained mostly on photos of adults. What will probably happen with children?",
+      "Une appli de reconnaissance faciale a été entraînée surtout avec des photos d'adultes. Que va-t-il sans doute se passer avec des enfants ?",
+      "Eine Gesichtserkennungs-App wurde vor allem mit Fotos von Erwachsenen trainiert. Was passiert wahrscheinlich bei Kindern?",
+      "Eng App fir Gesiichter z'erkennen gouf virun allem mat Fotoe vun Erwuessenen trainéiert. Wat geschitt wahrscheinlech bei Kanner?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "false information presented as fact",
+       "une fausse information présentée comme un fait",
+       "eine falsche Information, die als Tatsache dargestellt wird",
+       "eng falsch Informatioun, déi als Tatsaach duergestallt gëtt"
+      ],
+      [
+       "proof the AI is thinking",
+       "la preuve que l'IA réfléchit",
+       "ein Beweis, dass die KI denkt",
+       "e Beweis, datt d'KI denkt"
+      ]
+     ],
+     "pic": "🗣️",
+     "q": [
+      "An AI answers a question it has no data about, but sounds very sure. This is…",
+      "Une IA répond à une question sur laquelle elle n'a pas de données, mais a l'air très sûre. C'est…",
+      "Eine KI beantwortet eine Frage, zu der sie keine Daten hat, klingt aber sehr sicher. Das ist…",
+      "Eng KI äntwert op eng Fro, iwwer déi se keng Donnéeën huet, kléngt awer ganz sécher. Dat ass…"
+     ]
+    }
+   ],
+   "title": [
+    "Data, bias and false answers",
+    "Données, biais et fausses réponses",
+    "Daten, Bias und falsche Antworten",
+    "Donnéeën, Bias a falsch Äntwerten"
+   ],
+   "type": "quiz"
+  },
+  {
+   "bins": [
+    {
+     "e": "👍",
+     "id": "y",
+     "l": [
+      "AI can help (a person checks)",
+      "L'IA peut aider (une personne vérifie)",
+      "KI kann helfen (ein Mensch prüft)",
+      "KI kann hëllefen (e Mënsch kontrolléiert)"
+     ]
+    },
+    {
+     "e": "✋",
+     "id": "n",
+     "l": [
+      "A person should decide",
+      "Une personne doit décider",
+      "Ein Mensch sollte entscheiden",
+      "E Mënsch soll entscheeden"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "📬",
+     "l": [
+      "Sorting spam emails",
+      "Trier les spams",
+      "Spam-Mails sortieren",
+      "Spam-Mailen sortéieren"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🌍",
+     "l": [
+      "A first translation of a letter",
+      "Une première traduction d'une lettre",
+      "Eine erste Übersetzung eines Briefs",
+      "Eng éischt Iwwersetzung vun engem Bréif"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🏥",
+     "l": [
+      "Deciding a child's medical treatment",
+      "Décider du traitement médical d'un enfant",
+      "Über die Behandlung eines Kindes entscheiden",
+      "Iwwer d'Behandlung vun engem Kand entscheeden"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🏅",
+     "l": [
+      "Choosing who gets a school award",
+      "Choisir qui reçoit un prix de l'école",
+      "Entscheiden, wer einen Schulpreis bekommt",
+      "Entscheeden, wien e Schoulpräis kritt"
+     ]
+    }
+   ],
+   "title": [
+    "Use AI here?",
+    "Utiliser l'IA ici ?",
+    "Hier KI nutzen?",
+    "Hei KI benotzen?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can explain how machine learning uses patterns in data.",
+   "Je sais expliquer comment l'apprentissage automatique utilise des motifs dans les données.",
+   "Ich kann erklären, wie maschinelles Lernen Muster in Daten nutzt.",
+   "Ech kann erklären, wéi maschinellt Léiere Mustere an Donnéeë benotzt."
+  ],
+  [
+   "I can spot missing or biased training data.",
+   "Je sais repérer des données d'entraînement manquantes ou biaisées.",
+   "Ich kann fehlende oder verzerrte Trainingsdaten erkennen.",
+   "Ech kann feelend oder verzerrt Trainingsdonnéeën erkennen."
+  ],
+  [
+   "I can decide when AI should and should not be used.",
+   "Je sais décider quand l'IA devrait ou ne devrait pas être utilisée.",
+   "Ich kann entscheiden, wann KI genutzt werden sollte und wann nicht.",
+   "Ech kann entscheeden, wéini KI benotzt soll ginn a wéini net."
+  ]
+ ],
+ "goal": [
+  "To train and test a simple AI model, and explain how the training data affects its predictions.",
+  "Entraîner et tester un modèle d'IA simple, et expliquer comment les données d'entraînement influencent ses prédictions.",
+  "Ein einfaches KI-Modell trainieren und testen und erklären, wie die Trainingsdaten seine Vorhersagen beeinflussen.",
+  "En einfacht KI-Modell trainéieren an testen an erklären, wéi d'Trainingsdonnéeën seng Viraussoen beaflossen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Machine learning finds patterns in training data and uses them to make predictions about new data. Like a spreadsheet, it is only as good as the data you put in.",
+   "L'apprentissage automatique trouve des motifs dans les données d'entraînement et s'en sert pour faire des prédictions sur de nouvelles données. Comme un tableur, il ne vaut que ce que valent les données qu'on lui donne.",
+   "Maschinelles Lernen findet Muster in Trainingsdaten und nutzt sie für Vorhersagen über neue Daten. Wie eine Tabelle ist es nur so gut wie die Daten, die man hineingibt.",
+   "Maschinellt Léiere fënnt Mustere an Trainingsdonnéeën a benotzt se fir Viraussoen iwwer nei Donnéeën. Wéi eng Tabell ass et nëmme sou gutt wéi d'Donnéeën, déi een erginn."
+  ],
+  [
+   "If examples are missing or one-sided (biased), the model makes mistakes, and it can present a wrong answer as if it were a fact. People must check its results and decide when not to use AI, for example when a decision is about a person's safety.",
+   "Si des exemples manquent ou sont déséquilibrés (biaisés), le modèle se trompe et peut présenter une mauvaise réponse comme un fait. Les personnes doivent vérifier ses résultats et décider quand ne pas utiliser l'IA, par exemple quand une décision concerne la sécurité de quelqu'un.",
+   "Wenn Beispiele fehlen oder einseitig (verzerrt) sind, macht das Modell Fehler und kann eine falsche Antwort wie eine Tatsache darstellen. Menschen müssen die Ergebnisse prüfen und entscheiden, wann KI nicht genutzt wird, zum Beispiel wenn es um die Sicherheit eines Menschen geht.",
+   "Wa Beispiller feelen oder eesäiteg (verzerrt) sinn, mécht de Modell Feeler a kann eng falsch Äntwert duerstellen, wéi wann et eng Tatsaach wier. Leit mussen d'Resultater kontrolléieren an entscheeden, wéini KI net benotzt gëtt, zum Beispill wann et ëm d'Sécherheet vun engem Mënsch geet."
+  ]
+ ],
+ "n": "2.1.7",
+ "next": {
+  "t": [
+   "From spreadsheet to database: records and fields",
+   "Du tableur à la base de données : fiches et champs",
+   "Von der Tabelle zur Datenbank: Datensätze und Felder",
+   "Vun der Tabell bei d'Datebank: Datesätz a Felder"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-8-a-flat-file-database/"
+ },
+ "prev": {
+  "t": [
+   "My data investigation",
+   "Mon enquête de données",
+   "Meine Datenuntersuchung",
+   "Meng Donnéeënënnersichung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-6-my-data-investigation/"
+ },
+ "share": [
+  "What did your chart show about the amount and variety of training data?",
+  "Qu'a montré ton graphique sur la quantité et la variété des données d'entraînement ?",
+  "Was zeigt dein Diagramm über Menge und Vielfalt der Trainingsdaten?",
+  "Wat huet däin Diagramm iwwer d'Quantitéit an d'Vielfalt vun den Trainingsdonnéeë gewisen?"
+ ],
+ "slug": "y6-2-1-7-data-that-trains-ai",
+ "std": {
+  "c": [
+   "E5-ALG-ML-02",
+   "E4-ALG-ML-02",
+   "E5-SOC-HU-18"
+  ],
+  "d": [
+   "AI3",
+   "AI4",
+   "AI5",
+   "AI6",
+   "DL1"
+  ],
+  "i": [
+   "1.5.b",
+   "1.3.b"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Data that trains AI",
+  "Les données qui entraînent l'IA",
+  "Daten, die KI trainieren",
+  "Donnéeën, déi KI trainéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Record your tests in Excel: for each try, write how many training examples you used and how many new messages the model got right. Make a chart of the results.",
+   "Note tes essais dans Excel : pour chaque essai, écris combien d'exemples d'entraînement tu as utilisés et combien de nouveaux messages le modèle a trouvés. Fais un graphique des résultats.",
+   "Trage deine Tests in Excel ein: Schreibe bei jedem Versuch, wie viele Trainingsbeispiele du genutzt hast und wie viele neue Nachrichten das Modell richtig hatte. Erstelle ein Diagramm.",
+   "Dréi deng Tester an Excel an: Schreif bei all Versuch, wéi vill Trainingsbeispiller s du benotzt hues a wéi vill nei Messagen de Modell richteg hat. Maach en Diagramm."
+  ],
+  {
+   "l": [
+    "Extension, with your teacher: train an image model in Teachable Machine with classroom objects (no faces) and test it with tricky examples.",
+    "Pour aller plus loin, avec ton enseignant : entraîne un modèle d'images dans Teachable Machine avec des objets de la classe (pas de visages) et teste-le avec des exemples difficiles.",
+    "Erweiterung, mit der Lehrkraft: Trainiere in Teachable Machine ein Bildmodell mit Gegenständen aus der Klasse (keine Gesichter) und teste es mit kniffligen Beispielen.",
+    "Erweiderung, mat der Léierpersoun: Trainéier an Teachable Machine e Billermodell mat Objeten aus der Klass (keng Gesiichter) an test en mat schwéiere Beispiller."
+   ],
+   "link": "Teachable Machine",
+   "url": "https://teachablemachine.withgoogle.com/"
+  }
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nTraining data for AI: train, test and improve a classifier; bias, missing data and false answers; when not to use AI (draft AI3-AI6, DL1).",
+  "kq": "How does machine learning use data? What happens when training data is missing or biased? When should people, not AI, decide?",
+  "res": null,
+  "resT": "Lesson page\nExcel\nTeachable Machine (optional)",
+  "teach": "Starter: typing warm-up.\n\nMain: explain that machine learning finds patterns in training data. Pupils train the phishing detector on the lesson page with one example of each kind, see mistakes, then add varied examples. They record tries and accuracy in Excel and chart them (links to this unit). Quiz on bias and false answers; sort when AI should or should not be used.\n\nPlenary: what did the chart show?\n\nExtension (teacher-led): Teachable Machine with classroom objects, no faces.",
+  "ud": "Recording table prepared in Excel; more able pupils calculate accuracy as a percentage and explain one source of bias.",
+  "week": "+ (new lesson, December 2026)"
+ },
+ "u": "sheets",
+ "words": [
+  "ai",
+  "training_data",
+  "bias",
+  "phishing"
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "act": [
+  {
+   "id": "C6Xl4O77Nms",
+   "title": [
+    "Creating a text adventure in Python",
+    "Créer une aventure textuelle en Python",
+    "Ein Textabenteuer in Python erstellen",
+    "En Textabenteuer am Python maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "intro": [
+    "Answer each question in your own words, build that part, test it, then tick it.",
+    "Réponds à chaque question avec tes mots, construis cette partie, teste-la, puis coche-la.",
+    "Beantworte jede Frage mit eigenen Worten, baue diesen Teil, teste ihn und hake ihn ab.",
+    "Beäntwer all Fro mat denge Wierder, bau deen Deel, test en a kräiz en un."
+   ],
+   "parts": [
+    {
+     "e": "🗺️",
+     "h": [
+      "Story map",
+      "Carte de l'histoire",
+      "Geschichtenkarte",
+      "Geschichtskaart"
+     ],
+     "hints": [
+      [
+       "Three to five scenes is plenty. Give each one a short name, like hall, cave or tower.",
+       "Trois à cinq scènes suffisent. Donne à chacune un nom court, comme hall, cave ou tower.",
+       "Drei bis fünf Szenen reichen. Gib jeder einen kurzen Namen, wie hall, cave oder tower.",
+       "Dräi bis fënnef Zeene si genuch. Gëff all Zeen e kuerzen Numm, wéi hall, cave oder tower."
+      ],
+      [
+       "Draw boxes for scenes and label each arrow with the word the player types, like left or right.",
+       "Dessine des boîtes pour les scènes et écris sur chaque flèche le mot que tape le joueur, comme left ou right.",
+       "Zeichne Kästen für Szenen und beschrifte jeden Pfeil mit dem Wort, das der Spieler tippt, z. B. left oder right.",
+       "Zeechen Këschte fir d'Zeenen a schreif op all Feil d'Wuert, dat de Spiller tippt, wéi left oder right."
+      ]
+     ],
+     "q": [
+      "What are your scenes, and which choices link them?",
+      "Quelles sont tes scènes, et quels choix les relient ?",
+      "Was sind deine Szenen, und welche Entscheidungen verbinden sie?",
+      "Wat sinn deng Zeenen, a wéi eng Entscheedunge verbannen se?"
+     ],
+     "test": [
+      "Can you follow every arrow on your flowchart to an ending?",
+      "Peux-tu suivre chaque flèche de ton organigramme jusqu'à une fin ?",
+      "Führt jeder Pfeil in deinem Flussdiagramm zu einem Ende?",
+      "Féiert all Feil an dengem Flossdiagramm bei en Enn?"
+     ]
+    },
+    {
+     "e": "🧩",
+     "h": [
+      "Scenes as functions",
+      "Scènes en fonctions",
+      "Szenen als Funktionen",
+      "Zeenen als Funktiounen"
+     ],
+     "hints": [
+      [
+       "Start every scene with def and a name, and call it from the scene before.",
+       "Commence chaque scène par def et un nom, et appelle-la depuis la scène d'avant.",
+       "Beginne jede Szene mit def und einem Namen und rufe sie von der vorherigen Szene auf.",
+       "Fänk all Zeen mat def an engem Numm un a ruff se vun der Zeen virdrun op."
+      ],
+      [
+       "def cave():  print(\"A dark cave...\")  choice = input(\"Go in or back? \")",
+       "def cave():  print(\"A dark cave...\")  choice = input(\"Go in or back? \")",
+       "def cave():  print(\"A dark cave...\")  choice = input(\"Go in or back? \")",
+       "def cave():  print(\"A dark cave...\")  choice = input(\"Go in or back? \")"
+      ]
+     ],
+     "q": [
+      "How will each scene be its own function?",
+      "Comment chaque scène deviendra-t-elle une fonction ?",
+      "Wie wird jede Szene zu einer eigenen Funktion?",
+      "Wéi gëtt all Zeen hir eege Funktioun?"
+     ],
+     "test": [
+      "Call one scene function on its own: does it print and ask correctly?",
+      "Appelle une fonction de scène seule : affiche-t-elle et demande-t-elle correctement ?",
+      "Rufe eine Szenenfunktion allein auf: Gibt sie richtig aus und fragt richtig?",
+      "Ruff eng Zeenefunktioun eleng op: Weist a freet se richteg?"
+     ]
+    },
+    {
+     "e": "🔀",
+     "h": [
+      "Choices",
+      "Choix",
+      "Entscheidungen",
+      "Entscheedungen"
+     ],
+     "hints": [
+      [
+       "Tidy the answer with .lower().strip(), then use if, elif and else.",
+       "Nettoie la réponse avec .lower().strip(), puis utilise if, elif et else.",
+       "Räume die Antwort mit .lower().strip() auf und nutze dann if, elif und else.",
+       "Raum d'Äntwert mat .lower().strip() op a benotz dann if, elif an else."
+      ],
+      [
+       "while choice not in [\"left\", \"right\"]:  choice = input(\"left or right? \").lower()",
+       "while choice not in [\"left\", \"right\"]:  choice = input(\"left or right? \").lower()",
+       "while choice not in [\"left\", \"right\"]:  choice = input(\"left or right? \").lower()",
+       "while choice not in [\"left\", \"right\"]:  choice = input(\"left or right? \").lower()"
+      ]
+     ],
+     "q": [
+      "What happens if the player types something you didn't expect?",
+      "Que se passe-t-il si le joueur tape quelque chose d'inattendu ?",
+      "Was passiert, wenn der Spieler etwas Unerwartetes tippt?",
+      "Wat geschitt, wann de Spiller eppes tippt, mat deem s du net gerechent hues?"
+     ],
+     "test": [
+      "Type LEFT, left, and banana: does each one do something sensible?",
+      "Tape LEFT, left et banana : chacun fait-il quelque chose de sensé ?",
+      "Tippe LEFT, left und banana: Passiert jedes Mal etwas Sinnvolles?",
+      "Tipp LEFT, left a banana: Geschitt all Kéier eppes Gescheites?"
+     ]
+    },
+    {
+     "e": "🎒",
+     "h": [
+      "Inventory",
+      "Inventaire",
+      "Inventar",
+      "Inventaire"
+     ],
+     "hints": [
+      [
+       "Make inventory = [] at the start and append things the player finds.",
+       "Crée inventory = [] au début et ajoute avec append ce que le joueur trouve.",
+       "Erstelle am Anfang inventory = [] und hänge Gefundenes mit append an.",
+       "Maach am Ufank inventory = [] a setz mat append derbäi, wat de Spiller fënnt."
+      ],
+      [
+       "if \"key\" in inventory:  print(\"The door opens!\")  else:  print(\"It is locked.\")",
+       "if \"key\" in inventory:  print(\"The door opens!\")  else:  print(\"It is locked.\")",
+       "if \"key\" in inventory:  print(\"The door opens!\")  else:  print(\"It is locked.\")",
+       "if \"key\" in inventory:  print(\"The door opens!\")  else:  print(\"It is locked.\")"
+      ]
+     ],
+     "q": [
+      "What can the player pick up, and where is it needed?",
+      "Que peut ramasser le joueur, et où en a-t-il besoin ?",
+      "Was kann der Spieler aufheben, und wo wird es gebraucht?",
+      "Wat kann de Spiller ophiewen, a wou gëtt et gebraucht?"
+     ],
+     "test": [
+      "Try the locked door with and without the key.",
+      "Essaie la porte fermée avec et sans la clé.",
+      "Probiere die verschlossene Tür mit und ohne Schlüssel.",
+      "Prouf déi gespaart Dier mat an ouni Schlëssel."
+     ]
+    },
+    {
+     "e": "❤️",
+     "h": [
+      "Game loop",
+      "Boucle de jeu",
+      "Spielschleife",
+      "Spillschleef"
+     ],
+     "hints": [
+      [
+       "Use a variable like health or gold that changes, and a while loop that checks it.",
+       "Utilise une variable comme health ou gold qui change, et une boucle while qui la vérifie.",
+       "Benutze eine Variable wie health oder gold, die sich ändert, und eine while-Schleife, die sie prüft.",
+       "Benotz eng Variabel wéi health oder gold, déi sech ännert, an eng while-Schleef, déi se préift."
+      ],
+      [
+       "To change a variable from inside a function, write global health at the top of that function.",
+       "Pour changer une variable depuis une fonction, écris global health en haut de la fonction.",
+       "Um eine Variable in einer Funktion zu ändern, schreibe oben in die Funktion global health.",
+       "Fir eng Variabel aus enger Funktioun z'änneren, schreif uewen an d'Funktioun global health."
+      ]
+     ],
+     "q": [
+      "How does the game end: by winning, by losing, or both?",
+      "Comment se termine le jeu : en gagnant, en perdant, ou les deux ?",
+      "Wie endet das Spiel: durch Gewinnen, Verlieren oder beides?",
+      "Wéi hält d'Spill op: mat Gewannen, Verléieren oder béidem?"
+     ],
+     "test": [
+      "Play until you lose all your health: does the game stop?",
+      "Joue jusqu'à perdre toute ta vie : le jeu s'arrête-t-il ?",
+      "Spiele, bis du keine Lebensenergie mehr hast: Hört das Spiel auf?",
+      "Spill, bis s du keng Liewensenergie méi hues: Hält d'Spill op?"
+     ]
+    },
+    {
+     "e": "🧪",
+     "h": [
+      "Test every path",
+      "Teste chaque chemin",
+      "Jeden Weg testen",
+      "All Wee testen"
+     ],
+     "hints": [
+      [
+       "Ask a partner to play while you watch silently and note any bugs.",
+       "Demande à un partenaire de jouer pendant que tu observes en silence et notes les bugs.",
+       "Lass einen Partner spielen, während du still zusiehst und Fehler notierst.",
+       "Looss e Partner spillen, wärend s du roueg nokucks a Feeler notéiers."
+      ],
+      [
+       "Fix one bug at a time and test again after each fix.",
+       "Corrige un bug à la fois et reteste après chaque correction.",
+       "Behebe einen Fehler nach dem anderen und teste nach jedem neu.",
+       "Verbesser ee Feeler nom aneren an test no all Verbesserung nei."
+      ]
+     ],
+     "q": [
+      "How will you make sure every path works?",
+      "Comment vas-tu t'assurer que chaque chemin marche ?",
+      "Wie stellst du sicher, dass jeder Weg funktioniert?",
+      "Wéi gees du sécher, datt all Wee funktionéiert?"
+     ],
+     "test": [
+      "Tick each arrow on your flowchart when you have played it.",
+      "Coche chaque flèche de ton organigramme quand tu l'as jouée.",
+      "Hake jeden Pfeil im Flussdiagramm ab, wenn du ihn gespielt hast.",
+      "Kräiz all Feil um Flossdiagramm un, wann s du en gespillt hues."
+     ]
+    }
+   ],
+   "title": [
+    "Adventure game plan",
+    "Plan de l'aventure",
+    "Abenteuer-Spielplan",
+    "Aventure-Spillplang"
+   ],
+   "type": "plan"
+  },
+  {
+   "code": "inventory = []\n\ndef hall():\n    print(\"You are in a great hall. Doors lead left and right.\")\n    choice = input(\"left or right? \").lower().strip()\n    if choice == \"left\":\n        kitchen()\n    elif choice == \"right\":\n        tower()\n    else:\n        print(\"You can't go that way.\")\n        hall()\n\ndef kitchen():\n    print(\"A kitchen. There is a shiny key on the table!\")\n    inventory.append(\"key\")\n    hall()\n\ndef tower():\n    if \"key\" in inventory:\n        print(\"The key fits! You climb the tower and find the treasure. You win!\")\n    else:\n        print(\"The tower door is locked.\")\n        hall()\n\nhall()\n",
+   "instr": [
+    "A tiny adventure to start from. Make it your own and grow it, one tested scene at a time.",
+    "Une toute petite aventure pour démarrer. Personnalise-la et agrandis-la, une scène testée à la fois.",
+    "Ein winziges Abenteuer zum Anfangen. Mach es zu deinem und lass es wachsen, Szene für Szene getestet.",
+    "E klengt Aventure fir unzefänken. Maach et zu dengem a looss et wuessen, Zeen fir Zeen getest."
+   ],
+   "tasks": [
+    {
+     "code": "(def\\s+\\w+\\(\\)\\s*:[\\s\\S]*){4}",
+     "l": [
+      "At least four scene functions",
+      "Au moins quatre fonctions de scène",
+      "Mindestens vier Szenenfunktionen",
+      "Mindestens véier Zeenefunktiounen"
+     ]
+    },
+    {
+     "code": "inventory\\.append\\([\\s\\S]*inventory\\.append\\(",
+     "l": [
+      "Two things to pick up",
+      "Deux objets à ramasser",
+      "Zwei Dinge zum Aufheben",
+      "Zwou Saachen zum Ophiewen"
+     ]
+    },
+    {
+     "code": "while\\s+",
+     "l": [
+      "A while loop (a game loop or checking input)",
+      "Une boucle while (boucle de jeu ou vérification)",
+      "Eine while-Schleife (Spielschleife oder Eingabeprüfung)",
+      "Eng while-Schleef (Spillschleef oder Préiwung vun der Agab)"
+     ]
+    },
+    {
+     "l": [
+      "Play to a winning ending",
+      "Joue jusqu'à une fin gagnante",
+      "Spiele bis zu einem Gewinn-Ende",
+      "Spill bis zu engem Enn, wou s du gewënns"
+     ],
+     "out": "[Yy]ou win"
+    }
+   ],
+   "title": [
+    "Adventure starter",
+    "Départ de l'aventure",
+    "Abenteuer-Start",
+    "Aventure-Start"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can decompose my adventure into scenes and write each scene as a function.",
+   "Je sais décomposer mon aventure en scènes et écrire chaque scène comme une fonction.",
+   "Ich kann mein Abenteuer in Szenen zerlegen und jede Szene als Funktion schreiben.",
+   "Ech kann mäin Aventure a Zeenen zerleeën an all Zeen als Funktioun schreiwen."
+  ],
+  [
+   "I can use a list as an inventory and a while loop as a game loop.",
+   "Je sais utiliser une liste comme inventaire et une boucle while comme boucle de jeu.",
+   "Ich kann eine Liste als Inventar und eine while-Schleife als Spielschleife benutzen.",
+   "Ech kann eng Lëscht als Inventaire an eng while-Schleef als Spillschleef benotzen."
+  ],
+  [
+   "I can test every path and fix the bugs I find.",
+   "Je sais tester chaque chemin et corriger les bugs que je trouve.",
+   "Ich kann jeden Weg testen und die gefundenen Fehler beheben.",
+   "Ech kann all Wee testen an déi Feeler verbesseren, déi ech fannen."
+  ]
+ ],
+ "goal": [
+  "To plan and build a text adventure that shows off everything I have learned: functions, loops, lists and selection.",
+  "Planifier et créer une aventure textuelle qui montre tout ce que j'ai appris : fonctions, boucles, listes et sélection.",
+  "Ein Textabenteuer planen und bauen, das alles zeigt, was ich gelernt habe: Funktionen, Schleifen, Listen und Auswahl.",
+  "En Textaventure plangen a bauen, dat alles weist, wat ech geléiert hunn: Funktiounen, Schleefen, Lëschten an Auswiel."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Plan on paper first: draw scenes as boxes and choices as arrows (a flowchart). Each scene becomes a function, like def cave(): … so the main program stays short.",
+   "Planifie d'abord sur papier : dessine les scènes en boîtes et les choix en flèches (un organigramme). Chaque scène devient une fonction, comme def cave(): … pour que le programme principal reste court.",
+   "Plane zuerst auf Papier: Szenen als Kästen, Entscheidungen als Pfeile (ein Flussdiagramm). Jede Szene wird eine Funktion, wie def cave(): …, damit das Hauptprogramm kurz bleibt.",
+   "Plang fir d'éischt op Pabeier: Zeenen als Këschten, Entscheedungen als Feiler (e Flossdiagramm). All Zeen gëtt eng Funktioun, wéi def cave(): …, fir datt den Haaptprogramm kuerz bleift."
+  ],
+  [
+   "An inventory is a list: inventory.append(\"key\") picks something up and if \"key\" in inventory: checks for it. A game loop like while health > 0: keeps the game going until the player wins or loses.",
+   "Un inventaire est une liste : inventory.append(\"key\") ramasse un objet et if \"key\" in inventory: vérifie qu'on l'a. Une boucle de jeu comme while health > 0: fait durer la partie jusqu'à la victoire ou la défaite.",
+   "Ein Inventar ist eine Liste: inventory.append(\"key\") hebt etwas auf, und if \"key\" in inventory: prüft, ob es da ist. Eine Spielschleife wie while health > 0: hält das Spiel am Laufen, bis man gewinnt oder verliert.",
+   "En Inventaire ass eng Lëscht: inventory.append(\"key\") hieft eppes op an if \"key\" in inventory: préift, ob et do ass. Eng Spillschleef wéi while health > 0: hält d'Spill um Lafen, bis ee gewënnt oder verléiert."
+  ],
+  [
+   "Build a little, test a little: add two or three lines, run the program, and only move on when it works. Professional programmers work like this so bugs are easy to find.",
+   "Construis un peu, teste un peu : ajoute deux ou trois lignes, lance le programme et continue seulement quand ça marche. Les programmeurs professionnels font comme ça pour trouver facilement les bugs.",
+   "Ein bisschen bauen, ein bisschen testen: Füge zwei oder drei Zeilen hinzu, starte das Programm und mach erst weiter, wenn es funktioniert. Profis arbeiten so, damit Fehler leicht zu finden sind.",
+   "E bësse bauen, e bësse testen: Setz zwou oder dräi Zeilen derbäi, start de Programm a maach eréischt weider, wann et funktionéiert. Profien schaffen esou, fir datt Feeler einfach ze fanne sinn."
+  ]
+ ],
+ "n": "3.1.8",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Python 2: loops, lists and functions",
+   "Évaluation de fin d'unité: Python 2 : boucles, listes et fonctions",
+   "Abschlusstest der Einheit: Python 2: Schleifen, Listen und Funktionen",
+   "Evaluatioun um Enn vun der Eenheet: Python 2: Schleefen, Lëschten a Funktiounen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-text-based-programming-with-python-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "A random password generator",
+   "Un générateur de mots de passe aléatoires",
+   "Ein Zufallspasswort-Generator",
+   "En Zoufallspasswuert-Generator"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-7-password-generator/"
+ },
+ "share": [
+  "Which part of your adventure are you proudest of, and which Python idea made it possible?",
+  "De quelle partie de ton aventure es-tu le plus fier, et quelle idée de Python l'a rendue possible ?",
+  "Auf welchen Teil deines Abenteuers bist du am stolzesten, und welche Python-Idee hat ihn möglich gemacht?",
+  "Op wéi en Deel vun dengem Aventure bass du am stäerkste stolz, a wéi eng Python-Iddi huet en méiglech gemaach?"
+ ],
+ "slug": "y6-3-1-8-the-big-adventure",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-ALG-PS-01",
+   "E5-PRO-TR-08",
+   "MS-ALG-PS-02"
+  ],
+  "d": [
+   "AP1",
+   "AP3",
+   "AP7"
+  ],
+  "i": [
+   "1.4.a",
+   "1.5.c",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "The big adventure",
+  "La grande aventure",
+  "Das große Abenteuer",
+  "Dat grousst Aventure"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "Lesson 1: plan your adventure as a flowchart and list your scenes and items. Lesson 2: build it one scene function at a time, testing each one. Lesson 3: add the inventory and game loop, then test every path with a partner.",
+   "Leçon 1 : planifie ton aventure en organigramme et liste tes scènes et objets. Leçon 2 : construis-la une fonction de scène à la fois, en testant chacune. Leçon 3 : ajoute l'inventaire et la boucle de jeu, puis teste chaque chemin avec un partenaire.",
+   "Stunde 1: Plane dein Abenteuer als Flussdiagramm und liste Szenen und Gegenstände auf. Stunde 2: Baue es Szenenfunktion für Szenenfunktion und teste jede. Stunde 3: Füge Inventar und Spielschleife hinzu und teste jeden Weg mit einem Partner.",
+   "Stonn 1: Plang däin Aventure als Flossdiagramm a maach eng Lëscht vun denge Zeenen a Saachen. Stonn 2: Bau et Zeenefunktioun fir Zeenefunktioun a test all eenzel. Stonn 3: Setz den Inventaire an d'Spillschleef derbäi an test all Wee mat engem Partner."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "P6.1 I can plan a program by decomposing the problem into parts and solving them separately.\n\nSC\nI can decompose my adventure into scenes and write each scene as a function.\nI can use a list as an inventory and a while loop as a game loop.\nI can test every path and fix the bugs I find.",
+  "kq": "What are the scenes and choices in your adventure? Where will a function, a list and a loop help? How will you test every path?",
+  "res": null,
+  "resT": "Lesson page (game plan and starter)\nIDLE\nPaper for flowcharts\nVideo: Creating a text adventure in Python",
+  "teach": "Approximate timings for each lesson (60 min; adjust to your class):\n0–10 min · Starter: typing practice; share the target for this lesson.\n10–20 min · Lesson 1: show the example adventure and the game plan; pupils draw their flowchart and list scenes and items. Lesson 2: model one scene as a function. Lesson 3: model the inventory list and a game loop.\n20–50 min · Pupils build one tested part at a time using the game plan (hints open one at a time; ask pupils to show their written idea before opening a hint).\n50–60 min · Plenary: a partner plays the adventure silently and notes bugs; pupils fix one bug at a time.\n\nThe Big Adventure from the school's Python plan, now asked to use functions, a list and a while loop as well as input and selection, so it showcases the whole unit.",
+  "ud": "Support: start from the adventure starter on the lesson page and add one scene at a time.\nChallenge: add health or gold with a game loop (while health > 0), a random event with random.choice, or a save of the inventory shown at the end.",
+  "week": "8, 9 and 10 (three lessons)"
+ },
+ "u": "python",
+ "words": [
+  "decompose",
+  "function",
+  "list",
+  "loop",
+  "selection",
+  "test"
+ ]
+}

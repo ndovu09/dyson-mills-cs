@@ -1,0 +1,247 @@
+{
+ "cans": [
+  [
+   "I can take a clear photo and hold the camera steady.",
+   "Je sais prendre une photo nette en tenant l'appareil immobile.",
+   "Ich kann ein scharfes Foto machen und die Kamera ruhig halten.",
+   "Ech kann eng schaarf Foto maachen an d'Kamera roueg halen."
+  ],
+  [
+   "I can choose portrait or landscape.",
+   "Je sais choisir entre portrait et paysage.",
+   "Ich kann zwischen Hochformat und Querformat wählen.",
+   "Ech kann tëscht Héich- a Breetformat wielen."
+  ],
+  [
+   "I can think about light and focus.",
+   "Je sais tenir compte de la lumière et de la mise au point.",
+   "Ich kann auf Licht und Schärfe achten.",
+   "Ech kann op d'Liicht an d'Schäerft oppassen."
+  ],
+  [
+   "I can edit a photo and tell if a photo has been changed.",
+   "Je sais retoucher une photo et dire si une photo a été modifiée.",
+   "Ich kann ein Foto bearbeiten und erkennen, ob ein Foto verändert wurde.",
+   "Ech kann eng Foto beaarbechten a soen, ob eng Foto geännert gouf."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Moving a sprite",
+   "Déplacer un lutin",
+   "Eine Figur bewegen",
+   "Eng Figur beweegen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-1-moving-a-sprite/"
+ },
+ "prev": {
+  "t": [
+   "Is it real?",
+   "Est-ce vrai ?",
+   "Ist das echt?",
+   "Ass dat echt?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-6-is-it-real/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "Portrait",
+     "Portrait",
+     "Hochformat",
+     "Héichformat"
+    ],
+    [
+     "Landscape",
+     "Paysage",
+     "Querformat",
+     "Breetformat"
+    ]
+   ],
+   "pic": "scene:tower",
+   "q": [
+    "Which way should you hold the tablet for a tall tower?",
+    "Comment tenir la tablette pour une haute tour ?",
+    "Wie hältst du das Tablet für einen hohen Turm?",
+    "Wéi hal s du den Tablet fir en héijen Tuerm?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "Portrait",
+     "Portrait",
+     "Hochformat",
+     "Héichformat"
+    ],
+    [
+     "Landscape",
+     "Paysage",
+     "Querformat",
+     "Breetformat"
+    ]
+   ],
+   "pic": "scene:group",
+   "q": [
+    "Which way is best for a wide group of friends?",
+    "Quelle orientation pour un large groupe d'amis ?",
+    "Welches Format passt zu einer breiten Gruppe von Freunden?",
+    "Wéi e Format passt fir e breede Grupp vu Frënn?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Hold still and tap to focus",
+     "Rester immobile et toucher pour faire la mise au point",
+     "Stillhalten und zum Scharfstellen tippen",
+     "Roueg halen an tippen, fir schaarf ze stellen"
+    ],
+    [
+     "Shake the tablet",
+     "Secouer la tablette",
+     "Das Tablet schütteln",
+     "Den Tablet rëselen"
+    ],
+    [
+     "Turn off the light",
+     "Éteindre la lumière",
+     "Das Licht ausmachen",
+     "D'Liicht ausmaachen"
+    ]
+   ],
+   "pic": "scene:blur",
+   "q": [
+    "This photo is blurry. What could help?",
+    "Cette photo est floue. Qu'est-ce qui pourrait aider ?",
+    "Dieses Foto ist unscharf. Was könnte helfen?",
+    "Dës Foto ass verschwommen. Wat kéint hëllefen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "More light or the flash",
+     "Plus de lumière ou le flash",
+     "Mehr Licht oder der Blitz",
+     "Méi Liicht oder de Blëtz"
+    ],
+    [
+     "Close the curtains",
+     "Fermer les rideaux",
+     "Die Vorhänge schließen",
+     "D'Rideaux zoumaachen"
+    ],
+    [
+     "Stand further away",
+     "Se mettre plus loin",
+     "Weiter weggehen",
+     "Méi wäit ewech goen"
+    ]
+   ],
+   "pic": "scene:dark",
+   "q": [
+    "This photo is too dark. What could help?",
+    "Cette photo est trop sombre. Qu'est-ce qui pourrait aider ?",
+    "Dieses Foto ist zu dunkel. Was könnte helfen?",
+    "Dës Foto ass ze däischter. Wat kéint hëllefen?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "Real",
+     "Réelle",
+     "Echt",
+     "Echt"
+    ],
+    [
+     "Changed",
+     "Modifiée",
+     "Verändert",
+     "Geännert"
+    ]
+   ],
+   "pic": "scene:giantcat",
+   "q": [
+    "Is this photo real or has it been changed?",
+    "Cette photo est-elle réelle ou modifiée ?",
+    "Ist dieses Foto echt oder verändert?",
+    "Ass dës Foto echt oder geännert?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Ask them first",
+     "Lui demander d'abord",
+     "Ihn zuerst fragen",
+     "Hien als éischt froen"
+    ],
+    [
+     "Nothing",
+     "Rien",
+     "Nichts",
+     "Näischt"
+    ],
+    [
+     "Hide",
+     "Se cacher",
+     "Sich verstecken",
+     "Sech verstoppen"
+    ]
+   ],
+   "pic": "🙋",
+   "q": [
+    "What should you do before taking a photo of a friend?",
+    "Que dois-tu faire avant de photographier un ami ?",
+    "Was solltest du tun, bevor du einen Freund fotografierst?",
+    "Wat solls du maachen, ier s du e Frënd fotograféiers?"
+   ]
+  }
+ ],
+ "slug": "yr2-term-2-1-digital-photography-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E1-PRO-TR-07",
+   "E1-SOC-CE-16",
+   "E1-SYS-HW-11",
+   "E1-SYS-IM-13"
+  ],
+  "d": [
+   "1-CA1",
+   "1-CA2",
+   "1-CS1",
+   "1-CS2",
+   "1-DL1",
+   "1-DL3",
+   "1-DL4",
+   "1-DL5"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.2.a",
+   "1.2.b",
+   "1.3.b",
+   "1.4.c",
+   "1.6.a",
+   "1.6.b"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.5",
+   "KS1.6"
+  ]
+ },
+ "u": "photo"
+}

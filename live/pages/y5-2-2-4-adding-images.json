@@ -1,0 +1,261 @@
+{
+ "act": [
+  {
+   "id": "e7ehPISeW_A",
+   "title": [
+    "Cropping a picture and adding it as a layer in GIMP (optional)",
+    "Recadrer une image et l'ajouter comme calque dans GIMP (facultatif)",
+    "Ein Bild zuschneiden und als Ebene in GIMP einfügen (freiwillig)",
+    "E Bild zouschneiden an als Ebene a GIMP derbäisetzen (fräiwëlleg)"
+   ],
+   "type": "video"
+  },
+  {
+   "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Volcanoes</title>\n</head>\n<body>\n  <h1>Volcanoes</h1>\n  <p>A volcano is an opening in the Earth's crust.</p>\n\n</body>\n</html>",
+   "tasks": [
+    {
+     "l": [
+      "Add an <img> with alt text",
+      "Ajoute une <img> avec texte alternatif",
+      "Füge ein <img> mit Alternativtext hinzu",
+      "Setz eng <img> mat Alternativtext derbäi"
+     ],
+     "sel": "img[alt]"
+    },
+    {
+     "l": [
+      "Make the alt text describe the picture (12+ characters)",
+      "Fais un texte alternatif qui décrit l'image (12 caractères ou plus)",
+      "Der Alternativtext soll das Bild beschreiben (mind. 12 Zeichen)",
+      "Den Alternativtext soll d'Bild beschreiwen (mind. 12 Zeechen)"
+     ],
+     "text": "alt=\"[^\"]{12,}\""
+    },
+    {
+     "l": [
+      "Add a credit, e.g. “Photo: … (CC BY)”",
+      "Ajoute une source, par ex. « Photo : … (CC BY) »",
+      "Füge eine Quelle hinzu, z. B. „Foto: … (CC BY)“",
+      "Setz eng Quell derbäi, z. B. „Foto: … (CC BY)“"
+     ],
+     "text": "(creative commons|CC BY|CC0|Image:|Photo:)"
+    }
+   ],
+   "type": "html"
+  },
+  {
+   "intro": [
+    "This really happened at a school in Germany. The final answer came from the Court of Justice of the European Union, which is here in Luxembourg.",
+    "C'est vraiment arrivé dans une école en Allemagne. La réponse finale est venue de la Cour de justice de l'Union européenne, qui se trouve ici, au Luxembourg.",
+    "Das ist wirklich an einer Schule in Deutschland passiert. Die Antwort kam vom Gerichtshof der Europäischen Union, und der ist hier in Luxemburg.",
+    "Dat ass wierklech an enger Schoul an Däitschland geschitt. D'Äntwert koum vum Geriichtshaff vun der Europäescher Unioun, an deen ass hei zu Lëtzebuerg."
+   ],
+   "steps": [
+    {
+     "l": [
+      "A pupil found a photo of the city of Córdoba on a travel website and put it in her Spanish presentation.",
+      "Une élève a trouvé une photo de la ville de Cordoue sur un site de voyage et l'a mise dans sa présentation d'espagnol.",
+      "Eine Schülerin fand auf einer Reise-Website ein Foto der Stadt Córdoba und setzte es in ihr Spanisch-Referat.",
+      "Eng Schülerin huet op enger Rees-Websäit e Foto vun der Stad Córdoba fonnt an et an hire Spuenesch-Referat gesat."
+     ]
+    },
+    {
+     "l": [
+      "She wrote the website's name under it, but not the photographer's name, and nobody asked the photographer.",
+      "Elle a écrit le nom du site en dessous, mais pas le nom du photographe, et personne n'a demandé au photographe.",
+      "Sie schrieb den Namen der Website darunter, aber nicht den Namen des Fotografen, und niemand fragte den Fotografen.",
+      "Si huet den Numm vun der Websäit drënner geschriwwen, awer net den Numm vum Fotograf, an keen huet de Fotograf gefrot."
+     ]
+    },
+    {
+     "l": [
+      "The presentation was put on the school's website, so anyone in the world could see the photo there.",
+      "La présentation a été mise sur le site de l'école : n'importe qui dans le monde pouvait y voir la photo.",
+      "Das Referat kam auf die Website der Schule, also konnte jeder auf der Welt das Foto dort sehen.",
+      "De Referat koum op d'Websäit vun der Schoul, also konnt jiddereen op der Welt d'Foto do gesinn."
+     ]
+    },
+    {
+     "l": [
+      "The photographer had only allowed the travel website to use it. He went to court. In 2018 the court in Luxembourg agreed with him: putting the photo on another website needed his permission, even though anyone could already see it online. The school had to take it down.",
+      "Le photographe n'avait autorisé que le site de voyage à l'utiliser. Il est allé au tribunal. En 2018, la Cour à Luxembourg lui a donné raison : mettre la photo sur un autre site demandait son autorisation, même si tout le monde pouvait déjà la voir en ligne. L'école a dû la retirer.",
+      "Der Fotograf hatte nur der Reise-Website erlaubt, es zu benutzen. Er ging vor Gericht. 2018 gab ihm das Gericht in Luxemburg recht: Für das Foto auf einer anderen Website brauchte man seine Erlaubnis, auch wenn es schon jeder online sehen konnte. Die Schule musste es entfernen.",
+      "De Fotograf hat just der Rees-Websäit erlaabt, et ze benotzen. Hien ass viru Geriicht gaang. 2018 huet d'Geriicht zu Lëtzebuerg him Recht ginn: Fir d'Foto op enger anerer Websäit huet ee seng Erlaabnes gebraucht, och wann et jiddereen schonn online gesi konnt. D'Schoul huet et missen erofhuelen."
+     ]
+    },
+    {
+     "l": [
+      "Talk with your class: Does \"free to see\" mean \"free to use\"? What could she have done instead?",
+      "Discutez en classe : « gratuit à regarder » veut-il dire « libre d'utilisation » ? Qu'aurait-elle pu faire à la place ?",
+      "Sprecht in der Klasse: Heißt „kostenlos anzusehen“ auch „frei zu benutzen“? Was hätte sie stattdessen tun können?",
+      "Schwätzt an der Klass: Heescht „gratis ze kucken“ och „fräi ze benotzen“? Wat hätt si amplaz kënne maachen?"
+     ]
+    },
+    {
+     "l": [
+      "Better choices: take your own photo or draw it, use a picture with a free licence (like Creative Commons) and credit the creator, or ask permission first.",
+      "De meilleurs choix : prendre ta propre photo ou dessiner, utiliser une image sous licence libre (comme Creative Commons) en citant l'auteur, ou demander l'autorisation d'abord.",
+      "Bessere Möglichkeiten: ein eigenes Foto machen oder zeichnen, ein Bild mit freier Lizenz (wie Creative Commons) benutzen und den Urheber nennen oder vorher um Erlaubnis fragen.",
+      "Besser Méiglechkeeten: en eegent Foto maachen oder molen, e Bild mat fräier Lizenz (wéi Creative Commons) benotzen an den Auteur nennen oder virdrun ëm Erlaabnes froen."
+     ]
+    }
+   ],
+   "title": [
+    "A real case: the Córdoba photo",
+    "Un vrai cas : la photo de Cordoue",
+    "Ein echter Fall: das Córdoba-Foto",
+    "E richtege Fall: d'Córdoba-Foto"
+   ],
+   "type": "guide"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add an image with <img>.",
+   "Je sais ajouter une image avec <img>.",
+   "Ich kann ein Bild mit <img> einfügen.",
+   "Ech kann e Bild mat <img> asetzen."
+  ],
+  [
+   "I can write useful alt text.",
+   "Je sais écrire un texte alternatif utile.",
+   "Ich kann einen hilfreichen Alternativtext schreiben.",
+   "Ech kann en nëtzlechen Alternativtext schreiwen."
+  ],
+  [
+   "I can choose Creative Commons images and credit them.",
+   "Je sais choisir des images Creative Commons et les citer.",
+   "Ich kann Creative-Commons-Bilder wählen und nennen.",
+   "Ech kann Creative-Commons-Biller wielen a nennen."
+  ]
+ ],
+ "goal": [
+  "To add images I am allowed to use, with alt text and credit.",
+  "Ajouter des images que j'ai le droit d'utiliser, avec texte alternatif et source.",
+  "Bilder einfügen, die ich benutzen darf, mit Alternativtext und Quelle.",
+  "Biller asetzen, déi ech benotzen däerf, mat Alternativtext a Quell."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "<img src=\"volcano.jpg\" alt=\"A volcano erupting at night\"> shows a picture. The image file must be in your website folder.",
+   "<img src=\"volcan.jpg\" alt=\"Un volcan en éruption la nuit\"> affiche une image. Le fichier image doit être dans le dossier du site.",
+   "<img src=\"vulkan.jpg\" alt=\"Ein Vulkan bricht nachts aus\"> zeigt ein Bild. Die Bilddatei muss im Website-Ordner liegen.",
+   "<img src=\"vulkan.jpg\" alt=\"E Vulkan brécht nuets aus\"> weist e Bild. De Bildfichier muss am Websäiten-Dossier sinn."
+  ],
+  [
+   "Only use images you have permission to use, like Creative Commons, and add a credit underneath.",
+   "N'utilise que des images autorisées, comme Creative Commons, et ajoute la source en dessous.",
+   "Benutze nur Bilder, die du verwenden darfst, wie Creative Commons, und schreibe die Quelle darunter.",
+   "Benotz nëmme Biller, déi s du benotzen däerfs, wéi Creative Commons, a schreif d'Quell drënner."
+  ]
+ ],
+ "n": "2.2.4",
+ "next": {
+  "t": [
+   "Adding links",
+   "Ajouter des liens",
+   "Links einfügen",
+   "Linken asetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-5-adding-links/"
+ },
+ "prev": {
+  "t": [
+   "Style sheets",
+   "Les feuilles de style",
+   "Stylesheets",
+   "Stylesheets"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-3-style-sheets/"
+ },
+ "share": [
+  "Who benefits from good alt text?",
+  "À qui sert un bon texte alternatif ?",
+  "Wem nützt ein guter Alternativtext?",
+  "Wiem notzt e gudden Alternativtext?"
+ ],
+ "slug": "y5-2-2-4-adding-images",
+ "std": {
+  "c": [
+   "E3-SOC-HU-18",
+   "E4-ALG-PS-01"
+  ],
+  "d": [
+   "CA2",
+   "DL6"
+  ],
+  "i": [
+   "1.2.c",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Adding images",
+  "Ajouter des images",
+  "Bilder einfügen",
+  "Biller asetzen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you'll need accurate typing for code!",
+    "Échauffement de frappe : il faut taper précisément pour coder !",
+    "Tipp-Aufwärmen: Für Code musst du genau tippen!",
+    "Tipp-Opwiermen: Fir Code muss du genee tippen!"
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Find images for your topic that you have permission to use (Creative Commons). Save them in your website folder.",
+   "Trouve des images autorisées (Creative Commons) pour ton sujet. Enregistre-les dans le dossier du site.",
+   "Finde Bilder zu deinem Thema, die du benutzen darfst (Creative Commons). Speichere sie im Website-Ordner.",
+   "Fann Biller zu dengem Thema, déi s du benotzen däerfs (Creative Commons). Späicher se am Websäiten-Dossier."
+  ],
+  [
+   "Add them with alt text and a credit. Research extra facts to go with them.",
+   "Ajoute-les avec un texte alternatif et une source. Cherche des informations à ajouter.",
+   "Füge sie mit Alternativtext und Quelle ein. Recherchiere passende Fakten dazu.",
+   "Setz se mat Alternativtext a Quell an. Recherchéier passend Fakten dozou."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can suggest media to include on my page\n\nSC\n\nI understand what images support the content on my site.\n\nI understand which images I am allowed to use on my website.\n\nI can support my images with relevant text.",
+  "kq": "",
+  "res": null,
+  "resT": "ICT room / Notepad / OneDrive / Chrome",
+  "teach": "Adding images\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis section and the following ones may be quite quick for some children and in this case they should be encouraged to research additional information to add alongside images to make this an interesting page to view.\n\nMake creative commons a key point of this lesson – they should only be using images they have permission to use. (This would be a good chance to talk about copyright. In 2018 a child found an image online and added it to a school PowerPoint – the school loved the PowerPoint and added it to their website – as the child didn’t check the permissions of the image and the school effectively republished it they were sued in the EU high court and were lucky to only get a 400 euro fine (https://www.bbc.com/news/technology-45113092) the maximum for illegal use of images is 2% of the companies turnover or a maximum of 20 million euros.)\n\nIf children finish adding images they can continue to add text in from their research on the web. They should be adding links and can therefore look at section 8 which discusses this.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.\n\nNEW (December 2026), teachers must discuss this with the class before pupils add images to their websites:\n• The Córdoba case (CJEU C-161/17, 7 August 2018; German Federal Court BGH I ZR 267/15, 10 January 2019). A pupil at a comprehensive school in North Rhine-Westphalia put a travel photographer's picture of Córdoba into her Spanish-club presentation. She named the travel website but not the photographer, and nobody asked permission. The presentation was then published on the school website. The Court of Justice of the EU (here in Luxembourg) ruled that posting the photo on the school website needed the photographer's permission, even though anyone could already see it online. The photographer had claimed €400 damages; the first court awarded €300; in 2019 the Federal Court upheld the order that the school must not make the photo available, but awarded no damages against the state because the pupil had uploaded it herself. Key point to make explicitly: \"free to see\" is not \"free to use\". Credit the creator, use your own images or ones with a free licence (e.g. Creative Commons), or ask permission first. Our pupils' websites stay on the school computers/OneDrive, but the same rule applies to anything shared or published. Use the \"A real case: the Córdoba photo\" guide on the lesson page.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "4"
+ },
+ "u": "html",
+ "words": [
+  "alttext",
+  "copyright",
+  "creativecommons"
+ ]
+}

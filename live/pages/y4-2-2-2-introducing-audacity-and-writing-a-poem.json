@@ -1,0 +1,281 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "✍️",
+     "l": [
+      "Write the poem",
+      "Écrire le poème",
+      "Das Gedicht schreiben",
+      "D'Gedicht schreiwen"
+     ]
+    },
+    {
+     "e": "🗣️",
+     "l": [
+      "Turn it into speech",
+      "Le transformer en voix",
+      "Es in Sprache umwandeln",
+      "Et a Sprooch ëmwandelen"
+     ]
+    },
+    {
+     "e": "🎵",
+     "l": [
+      "Find a backing track we may use",
+      "Trouver une musique que l'on peut utiliser",
+      "Hintergrundmusik finden, die wir benutzen dürfen",
+      "Hannergrondmusek fannen, déi mir benotzen däerfen"
+     ]
+    },
+    {
+     "e": "🎚️",
+     "l": [
+      "Mix the tracks in Audacity",
+      "Mixer les pistes dans Audacity",
+      "Die Spuren in Audacity mischen",
+      "D'Spueren am Audacity mixen"
+     ]
+    },
+    {
+     "e": "📤",
+     "l": [
+      "Export as MP3",
+      "Exporter en MP3",
+      "Als MP3 exportieren",
+      "Als MP3 exportéieren"
+     ]
+    }
+   ],
+   "title": [
+    "Our audio project plan",
+    "Plan de notre projet audio",
+    "Plan für unser Audioprojekt",
+    "Plang fir eisen Audioprojet"
+   ],
+   "type": "order"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🚉",
+        "l": [
+         "station",
+         "la gare",
+         "Bahnhof",
+         "Gare"
+        ]
+       },
+       {
+        "e": "🌲",
+        "l": [
+         "forest",
+         "la forêt",
+         "Wald",
+         "Bësch"
+        ]
+       },
+       {
+        "e": "🌊",
+        "l": [
+         "ocean",
+         "l'océan",
+         "Ozean",
+         "Ozean"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🚂",
+        "l": [
+         "whistles and wheels",
+         "des sifflets et des roues",
+         "Pfiffe und Räder",
+         "Päifen a Rieder"
+        ]
+       },
+       {
+        "e": "🐦",
+        "l": [
+         "birds singing",
+         "des oiseaux chanter",
+         "Vögel singen",
+         "Vigel sangen"
+        ]
+       },
+       {
+        "e": "🌬️",
+        "l": [
+         "the wind whispering",
+         "le vent murmurer",
+         "den Wind flüstern",
+         "de Wand flüsteren"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "In the {0}, I hear {1}.",
+      "Dans {0}, j'entends {1}.",
+      "Im/In der {0} höre ich {1}.",
+      "An der/am {0} héieren ech {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Poem starter",
+    "Début de poème",
+    "Gedichtanfang",
+    "Ufank vum Gedicht"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain what Audacity is for.",
+   "Je sais expliquer à quoi sert Audacity.",
+   "Ich kann erklären, wofür Audacity da ist.",
+   "Ech kann erklären, fir wat Audacity do ass."
+  ],
+  [
+   "I can write a poem inspired by a picture.",
+   "Je sais écrire un poème inspiré d'une image.",
+   "Ich kann ein Gedicht zu einem Bild schreiben.",
+   "Ech kann e Gedicht zu engem Bild schreiwen."
+  ],
+  [
+   "I can explain why we credit other people's work.",
+   "Je sais expliquer pourquoi on cite le travail des autres.",
+   "Ich kann erklären, warum wir die Arbeit anderer nennen.",
+   "Ech kann erklären, firwat mir d'Aarbecht vun aneren nennen."
+  ]
+ ],
+ "goal": [
+  "To plan an audio project and write a poem for it.",
+  "Planifier un projet audio et écrire un poème pour lui.",
+  "Ein Audioprojekt planen und ein Gedicht dafür schreiben.",
+  "En Audioprojet plangen an e Gedicht dofir schreiwen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Audacity is free software for recording and editing sound. Each sound sits on its own track, like layers for audio.",
+   "Audacity est un logiciel gratuit pour enregistrer et modifier le son. Chaque son est sur sa propre piste, comme des calques pour l'audio.",
+   "Audacity ist kostenlose Software zum Aufnehmen und Bearbeiten von Ton. Jeder Ton liegt auf einer eigenen Spur, wie Ebenen für Audio.",
+   "Audacity ass gratis Software fir Toun opzehuelen an ze beaarbechten. All Toun läit op enger eegener Spuer, wéi Ebene fir Audio."
+  ],
+  [
+   "Our project: poem + computer voice + backing music = our own MP3, like the example “The Railway Station”.",
+   "Notre projet : poème + voix d'ordinateur + musique de fond = notre propre MP3, comme l'exemple « The Railway Station ».",
+   "Unser Projekt: Gedicht + Computerstimme + Hintergrundmusik = unsere eigene MP3, wie das Beispiel „The Railway Station“.",
+   "Eise Projet: Gedicht + Computerstëmm + Hannergrondmusek = eis eegen MP3, wéi d'Beispill „The Railway Station“."
+  ]
+ ],
+ "n": "2.2.2",
+ "next": {
+  "t": [
+   "Text to speech and backing tracks",
+   "Synthèse vocale et musique de fond",
+   "Text-zu-Sprache und Hintergrundmusik",
+   "Text-zu-Sprooch an Hannergrondmusek"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-3-text-to-speech-and-backing-tracks/"
+ },
+ "prev": {
+  "t": [
+   "Designing a habitat report",
+   "Créer un documentaire sur les habitats",
+   "Einen Sachtext über Lebensräume gestalten",
+   "E Sachtext iwwer Liewensraim gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-1-designing-a-habitat-report/"
+ },
+ "share": [
+  "What sounds would make your poem come alive?",
+  "Quels sons donneraient vie à ton poème ?",
+  "Welche Geräusche würden dein Gedicht lebendig machen?",
+  "Wéi eng Geräischer géifen däi Gedicht lieweg maachen?"
+ ],
+ "slug": "y4-2-2-2-introducing-audacity-and-writing-a-poem",
+ "std": {
+  "c": [
+   "E3-SOC-HU-18",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "CA2",
+   "DL6"
+  ],
+  "i": [
+   "1.2.c",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Introducing Audacity and writing a poem",
+  "Découvrir Audacity et écrire un poème",
+  "Audacity kennenlernen und ein Gedicht schreiben",
+  "Audacity kennen léieren an e Gedicht schreiwen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Listen to the example “The Railway Station”.",
+   "Écoute l'exemple « The Railway Station ».",
+   "Hör dir das Beispiel „The Railway Station“ an.",
+   "Lauschter d'Beispill „The Railway Station“."
+  ],
+  [
+   "Write your poem about the picture, in Word or on paper.",
+   "Écris ton poème sur l'image, dans Word ou sur papier.",
+   "Schreibe dein Gedicht zum Bild in Word oder auf Papier.",
+   "Schreif däi Gedicht zum Bild am Word oder op Pabeier."
+  ],
+  [
+   "Save your work in OneDrive.",
+   "Enregistre ton travail dans OneDrive.",
+   "Speichere deine Arbeit in OneDrive.",
+   "Späicher deng Aarbecht op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "IB-AP-14 Observe intellectual property rights and give appropriate attribution when creating or remixing programs.\nIB-IC-21 Use public domain or creative commons media, and refrain from copying or using material created by others without permission.\n1.4.a. Know and use a deliberate design process for generating ideas, testing theories, creating innovative artifacts or solving authentic problems.\n1.4.b. Select and use digital tools to plan and manage a design process that considers design constraints and calculated risks.\n1.4.c. Develop, test and refine prototypes as part of a cyclical design process\n1.6.a. Choose the appropriate platforms and digital tools for meeting the desired objectives of their creation or communication.\n1.6.b. Create original works or responsibly repurpose or remix digital resources into new creations.",
+  "kq": "",
+  "res": null,
+  "resT": "ICT room / Audacity",
+  "teach": "Introducing Audacity and writing a poem.\n\nStarter:\n\nStart with the typing app (ndovu.org.uk/type) to continue to develop the childrens typing skills.\n\nMain:\n\nIntroduce the topic, explain to the children that over three weeks (roughly) we will be writing a poem, finding some music and overlaying the speech and music to make our own mp3 file. You can play the example “The Railway Station” which may help the children to understand the project.\n\nSecondly, explain that this lesson we will be writing a poem about the image shown on the second page, this can be written in their own style but a simple poem rhyming or not will work well for this. (Feel free to replace the image with one of your own choice if it better fits the topics).\n\nThis needs to be written in word and saved into the children’s OneDrive folder. This may take more than one lesson for some children, it may also be necessary to write one verse and just have it repeated multiple times (we can later use audacity to change the pitch and tone so its an interesting repetition).\n\nPlenary:\n\nAt the end of the lesson ask some children to read their full or partial poems to the class. Ask them to consider how this might sound with a musical background.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "2/3"
+ },
+ "u": "audio",
+ "words": [
+  "audio",
+  "track",
+  "copyright"
+ ]
+}

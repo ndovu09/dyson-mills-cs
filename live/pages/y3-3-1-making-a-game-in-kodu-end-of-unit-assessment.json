@@ -1,0 +1,243 @@
+{
+ "cans": [
+  [
+   "I can build a game world.",
+   "Je sais construire un monde de jeu.",
+   "Ich kann eine Spielwelt bauen.",
+   "Ech kann eng Spillwelt bauen."
+  ],
+  [
+   "I can program characters with WHEN … DO … rules.",
+   "Je sais programmer des personnages avec des règles QUAND … FAIRE ….",
+   "Ich kann Figuren mit WENN … DANN …-Regeln programmieren.",
+   "Ech kann Figure mat WANN … DANN …-Reegele programméieren."
+  ],
+  [
+   "I can use score and health variables.",
+   "Je sais utiliser des variables de score et de vie.",
+   "Ich kann Punkte- und Lebens-Variablen benutzen.",
+   "Ech kann Punkten- a Liewens-Variabele benotzen."
+  ],
+  [
+   "I can test a game and give useful feedback.",
+   "Je sais tester un jeu et donner un retour utile.",
+   "Ich kann ein Spiel testen und hilfreiche Rückmeldung geben.",
+   "Ech kann e Spill testen an nëtzlecht Feedback ginn."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Introduction to Tinkercad: a name tag",
+   "Introduction à Tinkercad : un badge",
+   "Einführung in Tinkercad: ein Namensschild",
+   "Aféierung an Tinkercad: en Nummschëld"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-1-making-a-name-tag/"
+ },
+ "prev": {
+  "t": [
+   "Completing and sharing our games",
+   "Terminer et partager nos jeux",
+   "Unsere Spiele fertigstellen und teilen",
+   "Eis Spiller fäerdeg maachen an deelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-6-completing-and-sharing/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "When something happens, the character does an action",
+     "Quand quelque chose arrive, le personnage fait une action",
+     "Wenn etwas passiert, macht die Figur eine Aktion",
+     "Wann eppes geschitt, mécht d'Figur eng Aktioun"
+    ],
+    [
+     "The game ends",
+     "Le jeu se termine",
+     "Das Spiel endet",
+     "D'Spill ass eriwwer"
+    ]
+   ],
+   "pic": "↪️",
+   "q": [
+    "In Kodu, what does a WHEN … DO … rule mean?",
+    "Dans Kodu, que veut dire une règle QUAND … FAIRE … ?",
+    "Was bedeutet in Kodu eine WENN … DANN …-Regel?",
+    "Wat bedeit am Kodu eng WANN … DANN …-Reegel?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "a variable",
+     "une variable",
+     "eine Variable",
+     "eng Variabel"
+    ],
+    [
+     "a picture",
+     "une image",
+     "ein Bild",
+     "e Bild"
+    ],
+    [
+     "a sound",
+     "un son",
+     "ein Ton",
+     "en Toun"
+    ]
+   ],
+   "pic": "🏆",
+   "q": [
+    "A score that goes up when you collect an apple is…",
+    "Un score qui augmente quand on ramasse une pomme est…",
+    "Ein Punktestand, der beim Apfelsammeln steigt, ist…",
+    "E Punktestand, deen beim Äppel sammelen eropgeet, ass…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "When health equals zero",
+     "Quand les points de vie sont à zéro",
+     "Wenn die Lebensenergie null ist",
+     "Wann d'Liewensenergie null ass"
+    ],
+    [
+     "When the camera moves",
+     "Quand la caméra bouge",
+     "Wenn sich die Kamera bewegt",
+     "Wann d'Kamera sech beweegt"
+    ]
+   ],
+   "pic": "❤️",
+   "q": [
+    "What could make the rule for “game over”?",
+    "Qu'est-ce qui pourrait déclencher la « fin de partie » ?",
+    "Was könnte die Regel für „Spiel vorbei“ sein?",
+    "Wat kéint d'Reegel fir „Spill eriwwer“ sinn?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "hardware sending input to the software",
+     "du matériel qui envoie une entrée au logiciel",
+     "Hardware, die eine Eingabe an die Software schickt",
+     "Hardware, déi en Input un d'Software schéckt"
+    ],
+    [
+     "software",
+     "du logiciel",
+     "Software",
+     "Software"
+    ]
+   ],
+   "pic": "🖱️",
+   "q": [
+    "When you click to paint hills, the mouse is…",
+    "Quand tu cliques pour peindre des collines, la souris est…",
+    "Wenn du klickst, um Hügel zu malen, ist die Maus…",
+    "Wann s du klicks, fir Hiwwele ze molen, ass d'Maus…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "breaking it into smaller problems to solve",
+     "le découper en petits problèmes à résoudre",
+     "es in kleinere Probleme aufteilen",
+     "et a méi kleng Problemer opdeelen"
+    ],
+    [
+     "letting it rot",
+     "le laisser pourrir",
+     "es verrotten lassen",
+     "et verfale loossen"
+    ]
+   ],
+   "pic": "🧩",
+   "q": [
+    "Decomposing a game means…",
+    "Décomposer un jeu veut dire…",
+    "Ein Spiel zerlegen bedeutet…",
+    "E Spill zerleeë bedeit…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "I didn't know how to win. Could you add a message at the start?",
+     "Je ne savais pas comment gagner. Tu pourrais ajouter un message au début ?",
+     "Ich wusste nicht, wie man gewinnt. Kannst du am Anfang eine Nachricht einbauen?",
+     "Ech wousst net, wéi ee gewënnt. Kanns du um Ufank e Message abauen?"
+    ],
+    [
+     "Boring.",
+     "Ennuyeux.",
+     "Langweilig.",
+     "Langweileg."
+    ]
+   ],
+   "pic": "💬",
+   "q": [
+    "Which is the most useful feedback?",
+    "Quel retour est le plus utile ?",
+    "Welche Rückmeldung ist am hilfreichsten?",
+    "Wéi e Feedback ass am nëtzlechsten?"
+   ]
+  }
+ ],
+ "slug": "y3-3-1-making-a-game-in-kodu-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-PRO-PD-04",
+   "E2-PRO-TR-07",
+   "E2-SYS-HW-11",
+   "E3-ALG-PS-01",
+   "E3-PRO-PD-05",
+   "E3-PRO-VD-06",
+   "E3-SOC-HU-18",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "AP1",
+   "AP3",
+   "AP5",
+   "AP6",
+   "AP7",
+   "CA1",
+   "CA2",
+   "CA4",
+   "CA5",
+   "CS1"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.4.a",
+   "1.4.b",
+   "1.4.c",
+   "1.5.c",
+   "1.5.d",
+   "1.7.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "u": "kodu"
+}

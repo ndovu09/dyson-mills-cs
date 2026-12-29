@@ -1,0 +1,302 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 1,
+     "o": [
+      [
+       "Real",
+       "Vraie",
+       "Echt",
+       "Echt"
+      ],
+      [
+       "Changed",
+       "Modifiée",
+       "Verändert",
+       "Verännert"
+      ]
+     ],
+     "pic": "scene:snowbeach",
+     "q": [
+      "Is this photo real or changed?",
+      "Cette photo est-elle vraie ou modifiée ?",
+      "Ist dieses Foto echt oder verändert?",
+      "Ass dës Foto echt oder verännert?"
+     ],
+     "why": [
+      "Clue: a snowman on a hot, sunny beach.",
+      "Indice : un bonhomme de neige sur une plage ensoleillée.",
+      "Hinweis: ein Schneemann an einem heißen Sonnenstrand.",
+      "Hiweis: e Schnéimann op enger waarmer Plage."
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Real",
+       "Vraie",
+       "Echt",
+       "Echt"
+      ],
+      [
+       "Changed",
+       "Modifiée",
+       "Verändert",
+       "Verännert"
+      ]
+     ],
+     "pic": "scene:real",
+     "q": [
+      "Is this photo real or changed?",
+      "Cette photo est-elle vraie ou modifiée ?",
+      "Ist dieses Foto echt oder verändert?",
+      "Ass dës Foto echt oder verännert?"
+     ],
+     "why": [
+      "Nothing strange here.",
+      "Rien de bizarre ici.",
+      "Hier ist nichts Seltsames.",
+      "Hei ass näischt Komesches."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "Real",
+       "Vraie",
+       "Echt",
+       "Echt"
+      ],
+      [
+       "Changed",
+       "Modifiée",
+       "Verändert",
+       "Verännert"
+      ]
+     ],
+     "pic": "scene:purple",
+     "q": [
+      "Is this photo real or changed?",
+      "Cette photo est-elle vraie ou modifiée ?",
+      "Ist dieses Foto echt oder verändert?",
+      "Ass dës Foto echt oder verännert?"
+     ],
+     "why": [
+      "Clue: elephants are not purple.",
+      "Indice : les éléphants ne sont pas violets.",
+      "Hinweis: Elefanten sind nicht lila.",
+      "Hiweis: Elefante sinn net mof."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "Real",
+       "Vraie",
+       "Echt",
+       "Echt"
+      ],
+      [
+       "Changed",
+       "Modifiée",
+       "Verändert",
+       "Verännert"
+      ]
+     ],
+     "pic": "scene:twosuns",
+     "q": [
+      "Is this photo real or changed?",
+      "Cette photo est-elle vraie ou modifiée ?",
+      "Ist dieses Foto echt oder verändert?",
+      "Ass dës Foto echt oder verännert?"
+     ],
+     "why": [
+      "Clue: there are two suns in the sky.",
+      "Indice : il y a deux soleils dans le ciel.",
+      "Hinweis: Am Himmel sind zwei Sonnen.",
+      "Hiweis: Um Himmel sinn zwou Sonnen."
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "Real",
+       "Vraie",
+       "Echt",
+       "Echt"
+      ],
+      [
+       "Changed",
+       "Modifiée",
+       "Verändert",
+       "Verännert"
+      ]
+     ],
+     "pic": "scene:giantcat",
+     "q": [
+      "Is this photo real or changed?",
+      "Cette photo est-elle vraie ou modifiée ?",
+      "Ist dieses Foto echt oder verändert?",
+      "Ass dës Foto echt oder verännert?"
+     ],
+     "why": [
+      "Clue: the cat is bigger than the house.",
+      "Indice : le chat est plus grand que la maison.",
+      "Hinweis: Die Katze ist größer als das Haus.",
+      "Hiweis: D'Kaz ass méi grouss wéi d'Haus."
+     ]
+    }
+   ],
+   "title": [
+    "Real or changed?",
+    "Vrai ou modifié ?",
+    "Echt oder verändert?",
+    "Echt oder verännert?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "can": [
+  [
+   "I can use my photography skills to take a good photo.",
+   "Je sais utiliser mes compétences pour prendre une bonne photo.",
+   "Ich kann meine Foto-Fähigkeiten für ein gutes Foto nutzen.",
+   "Ech kann meng Fotofäegkeete fir eng gutt Foto notzen."
+  ],
+  [
+   "I can recognise which photos have been changed.",
+   "Je sais reconnaître quelles photos ont été modifiées.",
+   "Ich kann erkennen, welche Fotos verändert wurden.",
+   "Ech kann erkennen, wéi eng Fotoe verännert goufen."
+  ],
+  [
+   "I can say which photos are real and which have been changed.",
+   "Je sais dire quelles photos sont vraies et lesquelles ont été modifiées.",
+   "Ich kann sagen, welche Fotos echt und welche verändert sind.",
+   "Ech kann soen, wéi eng Fotoen echt a wéi eng verännert sinn."
+  ]
+ ],
+ "goal": [
+  "To recognise that photos can be changed and spot clues.",
+  "Reconnaître que des photos peuvent être modifiées et repérer des indices.",
+  "Erkennen, dass Fotos verändert sein können, und Hinweise finden.",
+  "Erkennen, datt Fotoe verännert kënne sinn, an Hiweiser fannen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Remember the three steps: portrait or landscape? Framing? Lighting?",
+   "Rappelle-toi les trois étapes : portrait ou paysage ? Cadrage ? Lumière ?",
+   "Denk an die drei Schritte: Hoch- oder Querformat? Bildausschnitt? Licht?",
+   "Denk un déi dräi Schrëtt: Héich- oder Breetformat? Bildausschnëtt? Liicht?"
+  ],
+  [
+   "People sometimes change photos to make them funny, prettier, or to trick us.",
+   "On modifie parfois des photos pour faire rire, pour les embellir ou pour nous tromper.",
+   "Manchmal werden Fotos verändert, damit sie lustig oder schöner sind oder um uns zu täuschen.",
+   "Heiansdo gi Fotoe verännert, fir datt se witzeg oder méi schéi sinn, oder fir eis ze täuschen."
+  ],
+  [
+   "Look for clues: things that could not happen together, odd colours or odd sizes.",
+   "Cherche des indices : des choses impossibles ensemble, des couleurs ou des tailles bizarres.",
+   "Such nach Hinweisen: Dinge, die nicht zusammenpassen, seltsame Farben oder Größen.",
+   "Sich no Hiweiser: Saachen, déi net zesummepassen, komesch Faarwen oder Gréissten."
+  ],
+  [
+   "If you are not sure whether something online is real, ask a trusted adult.",
+   "Si tu n'es pas sûr que quelque chose en ligne soit vrai, demande à un adulte de confiance.",
+   "Wenn du nicht sicher bist, ob etwas im Internet echt ist, frag eine Vertrauensperson.",
+   "Wann s du net sécher bass, ob eppes um Internet echt ass, fro eng Vertrauenspersoun."
+  ]
+ ],
+ "n": "2.1.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Digital photography",
+   "Évaluation de fin d'unité: Photographie numérique",
+   "Abschlusstest der Einheit: Digitale Fotografie",
+   "Evaluatioun um Enn vun der Eenheet: Digital Fotografie"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-digital-photography-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Editing photos",
+   "Retoucher des photos",
+   "Fotos bearbeiten",
+   "Fotoe beaarbechten"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-5-editing-photos/"
+ },
+ "share": [
+  "Why might someone change a photo? Is it always OK?",
+  "Pourquoi quelqu'un modifierait-il une photo ? Est-ce toujours acceptable ?",
+  "Warum verändert jemand ein Foto? Ist das immer in Ordnung?",
+  "Firwat ännert een eng Foto? Ass dat ëmmer an der Rei?"
+ ],
+ "slug": "yr2-term-2-1-6-is-it-real",
+ "std": {
+  "c": [
+   "E1-SYS-IM-13"
+  ],
+  "d": [
+   "1-CA2",
+   "1-DL4"
+  ],
+  "i": [
+   "1.3.b",
+   "1.2.a"
+  ],
+  "n": [
+   "KS1.6",
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Is it real?",
+  "Est-ce vrai ?",
+  "Ist das echt?",
+  "Ass dat echt?"
+ ],
+ "task": [
+  [
+   "Take three photos that show off your skills. Check the three steps each time.",
+   "Prends trois photos qui montrent tes compétences. Vérifie les trois étapes à chaque fois.",
+   "Mach drei Fotos, die zeigen, was du kannst. Prüfe jedes Mal die drei Schritte.",
+   "Maach dräi Fotoen, déi weisen, wat s du kanns. Préif all Kéier déi dräi Schrëtt."
+  ],
+  [
+   "Choose your best photo and review it with a partner.",
+   "Choisis ta meilleure photo et regarde-la avec un camarade.",
+   "Wähle dein bestes Foto und besprich es mit einem Partner.",
+   "Wiel deng bescht Foto a schwätz mat engem Partner doriwwer."
+  ],
+  [
+   "Look at the class photos. Which have been changed? What are the clues?",
+   "Regarde les photos de la classe. Lesquelles ont été modifiées ? Quels sont les indices ?",
+   "Schau dir die Klassenfotos an. Welche wurden verändert? Was sind die Hinweise?",
+   "Kuck d'Klassefotoen. Wéi eng goufe verännert? Wat sinn d'Hiweiser?"
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To use tools to change an image. Success Criteria: I can recognise that images can be changed. I can use a tool to achieve a desired effect. I can explain my choices.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning Show the children a picture that has had a colour filter applied next to the original image. What do you notice? How are these the same? How are these different? What has happened? Using the screen project tool, show the children how to enter photos on the ipad and then open a photo. Then, explain that we can apply different effects to change the photo. Explain there are two sets of tools the ‘filters’ and ‘adjust’. Show the children briefly how to apply these and alter the image. Individual Learning Children to apply their learning so far this term, to then take an image and alter it using the filters and/ or adjust tools within iPhoto. Remind the children to think carefully about how and why they are making changes. Plenary Do a gallery walk of the images and get the children to explain how and why the images have been changed.",
+  "ud": "Support Accessing the camera app Challenge and greater depth. Consider aspects of composition: Why was the photo taken from that angle? IS there a better angle? EAL Reinforcement with key language Evidence of Learning Photos the children have taken to be uploaded to Seesaw Resources iPads",
+  "week": "Week 6 (Week 5 and 6)"
+ },
+ "u": "photo",
+ "words": [
+  "real",
+  "changed",
+  "edit"
+ ]
+}

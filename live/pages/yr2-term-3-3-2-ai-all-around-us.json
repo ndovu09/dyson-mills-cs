@@ -1,0 +1,274 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🤖",
+     "id": "y",
+     "l": [
+      "Uses AI",
+      "Utilise l'IA",
+      "Nutzt KI",
+      "Benotzt KI"
+     ]
+    },
+    {
+     "e": "⚙️",
+     "id": "n",
+     "l": [
+      "No AI",
+      "Pas d'IA",
+      "Keine KI",
+      "Keng KI"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "🗣️",
+     "l": [
+      "A voice assistant that answers questions",
+      "Un assistant vocal qui répond aux questions",
+      "Ein Sprachassistent, der Fragen beantwortet",
+      "E Sproochassistent, deen op Froen äntwert"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🌍",
+     "l": [
+      "A translation app",
+      "Une appli de traduction",
+      "Eine Übersetzungs-App",
+      "Eng Iwwersetzungs-App"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🐶",
+     "l": [
+      "A photo app that finds all the dog photos",
+      "Une appli photo qui trouve toutes les photos de chien",
+      "Eine Foto-App, die alle Hundefotos findet",
+      "Eng Foto-App, déi all d'Hondsfotoe fënnt"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🐝",
+     "l": [
+      "A Bee-Bot",
+      "Une Bee-Bot",
+      "Ein Bee-Bot",
+      "E Bee-Bot"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "💡",
+     "l": [
+      "A light switch",
+      "Un interrupteur",
+      "Ein Lichtschalter",
+      "E Luuchteschalter"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🧮",
+     "l": [
+      "A calculator",
+      "Une calculatrice",
+      "Ein Taschenrechner",
+      "E Rechner"
+     ]
+    }
+   ],
+   "title": [
+    "AI or no AI?",
+    "IA ou pas d'IA ?",
+    "KI oder keine KI?",
+    "KI oder keng KI?"
+   ],
+   "type": "sort"
+  },
+  {
+   "challenges": [
+    {
+     "goal": [
+      2,
+      2
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Program the Bee-Bot to the flower. Then press Go again. Does it do anything different?",
+      "Programme la Bee-Bot jusqu'à la fleur. Puis appuie à nouveau sur Go. Fait-elle quelque chose de différent ?",
+      "Programmiere den Bee-Bot zur Blume. Drücke dann noch einmal Go. Macht er etwas anders?",
+      "Programméier de Bee-Bot bis bei d'Blumm. Dréck dann nach eng Kéier op Go. Mécht en eppes anescht?"
+     ]
+    },
+    {
+     "goal": [
+      4,
+      0
+     ],
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Now the honey. The Bee-Bot cannot learn the way by itself: you must tell it every step.",
+      "Maintenant le miel. La Bee-Bot ne peut pas apprendre le chemin seule : tu dois lui dire chaque étape.",
+      "Jetzt zum Honig. Der Bee-Bot kann den Weg nicht allein lernen: Du musst ihm jeden Schritt sagen.",
+      "Elo bei den Hunneg. De Bee-Bot kann de Wee net eleng léieren: Du muss him all Schrëtt soen."
+     ]
+    }
+   ],
+   "h": 5,
+   "key": 7,
+   "places": [
+    {
+     "e": "🌸",
+     "x": 2,
+     "y": 2
+    },
+    {
+     "e": "🍯",
+     "x": 4,
+     "y": 0
+    }
+   ],
+   "type": "beebot",
+   "w": 5
+  }
+ ],
+ "can": [
+  [
+   "I can name three places where AI is used.",
+   "Je sais nommer trois endroits où l'on utilise l'IA.",
+   "Ich kann drei Orte nennen, an denen KI benutzt wird.",
+   "Ech kann dräi Plaze nennen, wou KI benotzt gëtt."
+  ],
+  [
+   "I can tell a machine with AI from one without.",
+   "Je sais distinguer une machine avec IA d'une machine sans IA.",
+   "Ich kann eine Maschine mit KI von einer ohne unterscheiden.",
+   "Ech kann eng Maschinn mat KI vun enger ouni ënnerscheeden."
+  ],
+  [
+   "I can explain that a Bee-Bot just follows my steps.",
+   "Je sais expliquer qu'une Bee-Bot suit juste mes étapes.",
+   "Ich kann erklären, dass ein Bee-Bot nur meine Schritte befolgt.",
+   "Ech kann erklären, datt e Bee-Bot just meng Schrëtt follegt."
+  ]
+ ],
+ "goal": [
+  "To find common uses of AI in everyday life.",
+  "Trouver des utilisations courantes de l'IA dans la vie de tous les jours.",
+  "Häufige Anwendungen von KI im Alltag finden.",
+  "Heefeg Notzunge vu KI am Alldag fannen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "AI is a kind of computer program that has learned from lots of examples. It helps a voice assistant understand you, a translation app change French into English, and a photo app find all your pictures of the dog.",
+   "L'IA est un type de programme qui a appris grâce à beaucoup d'exemples. Elle aide un assistant vocal à te comprendre, une appli de traduction à passer du français à l'anglais et une appli photo à trouver toutes tes photos du chien.",
+   "KI ist eine Art Computerprogramm, das aus vielen Beispielen gelernt hat. Sie hilft einem Sprachassistenten, dich zu verstehen, einer Übersetzungs-App, Französisch in Englisch zu verwandeln, und einer Foto-App, alle Bilder vom Hund zu finden.",
+   "KI ass eng Zort Computerprogramm, dat aus ville Beispiller geléiert huet. Si hëlleft engem Sproochassistent, dech ze verstoen, enger Iwwersetzungs-App, Franséisch an Englesch ëmzewandelen, an enger Foto-App, all deng Biller vum Hond ze fannen."
+  ],
+  [
+   "A Bee-Bot is a robot, but it has no AI. It never learns: it does exactly what you press, every time.",
+   "Une Bee-Bot est un robot, mais elle n'a pas d'IA. Elle n'apprend jamais : elle fait exactement ce que tu appuies, à chaque fois.",
+   "Ein Bee-Bot ist ein Roboter, hat aber keine KI. Er lernt nie: Er tut jedes Mal genau das, was du drückst.",
+   "E Bee-Bot ass e Roboter, mee en huet keng KI. E léiert ni: E mécht all Kéier genee dat, wat s du drécks."
+  ]
+ ],
+ "n": "3.3.2",
+ "next": {
+  "t": [
+   "Sorting by patterns",
+   "Trier selon des motifs",
+   "Nach Mustern sortieren",
+   "No Mustere sortéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-3-sorting-by-patterns/"
+ },
+ "prev": {
+  "t": [
+   "Robot or person?",
+   "Robot ou personne ?",
+   "Roboter oder Mensch?",
+   "Roboter oder Mënsch?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-1-robot-or-person/"
+ },
+ "share": [
+  "Where have you seen AI this week?",
+  "Où as-tu vu de l'IA cette semaine ?",
+  "Wo hast du diese Woche KI gesehen?",
+  "Wou hues du dës Woch KI gesinn?"
+ ],
+ "slug": "yr2-term-3-3-2-ai-all-around-us",
+ "std": {
+  "c": [
+   "E1-SOC-CE-16",
+   "E1-SOC-HU-15"
+  ],
+  "d": [
+   "1-AI2"
+  ],
+  "i": [
+   "1.3.d"
+  ],
+  "n": [
+   "KS1.5"
+  ]
+ },
+ "t": [
+  "AI all around us",
+  "L'IA tout autour de nous",
+  "KI überall um uns",
+  "KI iwwerall ronderëm eis"
+ ],
+ "task": [
+  [
+   "AI hunt: with a grown-up at home, find one thing that uses AI. Tell the class next lesson.",
+   "Chasse à l'IA : à la maison, avec un adulte, trouve une chose qui utilise l'IA. Raconte-le à la classe au prochain cours.",
+   "KI-Jagd: Finde zu Hause mit einem Erwachsenen etwas, das KI nutzt. Erzähle es der Klasse in der nächsten Stunde.",
+   "KI-Juegd: Fann doheem mat engem Erwuessenen eppes, dat KI benotzt. Verzäl et der Klass am nächste Cours."
+  ],
+  [
+   "Robot station: program a real Bee-Bot twice with the same steps. Does it ever change?",
+   "Atelier robot : programme deux fois une vraie Bee-Bot avec les mêmes étapes. Change-t-elle un jour ?",
+   "Roboterstation: Programmiere einen echten Bee-Bot zweimal mit denselben Schritten. Ändert er sich jemals?",
+   "Roboterstatioun: Programméier e richtege Bee-Bot zweemol mat de selwechte Schrëtt. Ännert en sech iergendwann?"
+  ],
+  [
+   "Record your answer in Seesaw with the microphone.",
+   "Enregistre ta réponse dans Seesaw avec le micro.",
+   "Nimm deine Antwort in Seesaw mit dem Mikrofon auf.",
+   "Nim deng Äntwert am Seesaw mam Mikro op."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026; NOT part of Louise Firth's planning. Draft KS1 1-AI2: common uses of AI in everyday life.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: show pictures of a voice assistant, translation app (link to Luxembourg's languages), photo app, robot vacuum.\n\nMain: AI or no AI sort. Bee-Bot comparison: program the same route twice on the on-screen and real Bee-Bot – it never changes or learns, so it is a robot but not AI.\n\nPlenary/homework: AI hunt at home with a grown-up, shared as a Seesaw voice note.",
+  "ud": "Picture cards for the sort; more able children explain how the translation app might have learned (from lots of examples).",
+  "week": "Lesson 2 (new, December 2026)"
+ },
+ "u": "ai",
+ "words": [
+  "ai",
+  "technology",
+  "robot"
+ ]
+}

@@ -17,8 +17,16 @@ Alternatively set `DMCS_ROOT=/home/claude/dyson-mills-cs/` (all scripts read it)
 1. Change the source file here (unit file, planning JSON, generator script), not just the live page.
 2. Build, then deploy through the WordPress REST API from a browser that James has signed in to `/cs/wp-admin/`. Only change live pages, plugins or settings when James has asked for it or approved it, and never enter passwords.
 3. Re-read the live page to confirm the change.
-4. Commit with a message that names the pages changed (post IDs) and why, then `git push origin main`.
+4. Update `live/` for the pages you changed (or refresh it), rerun `tools/compare_live.py`, then commit with a message that names the pages changed (post IDs) and why, then `git push origin main`.
 5. Maintenance rule: when lessons, planning or the curriculum map change, also check and update Resources (97630), External sites and privacy (97631) and PSHE & DEIJ (97634), and add a dated line to `docs/PROJECT-NOTES.md`.
+
+## Live snapshot and drift
+
+- `live/pages/<slug>.json` holds the lesson data (`var PAGE`) of every live lesson page, and `live/index.json` holds post IDs, titles and the date taken. It is the record of what is on the site.
+- `python3 tools/compare_live.py out docs/DRIFT.md` (after `sh tools/build-all.sh out`) writes `docs/DRIFT.md`: pages that match, pages that differ (field by field, source vs live), pages renumbered on the site, and pages only in one place.
+- **Never redeploy a whole lesson page from a build while it is listed as different in `docs/DRIFT.md`**: make targeted changes, or fix the source first so the page matches.
+- To refresh the snapshot: in James's signed-in browser, read every post with `context=edit`, take the `var PAGE=` JSON out of the `atob(...)` script, and save it as one JSON file (James saves it to Downloads, then stage it with the device tools). Replace `live/` and rerun the comparison. Never put anything except published lesson data in `live/`.
+- Edits made on the live site in December 2026 are now in the sources: `yb/i18n_titles.json` (video titles and link labels, applied by `y2/build/i18n_live.js`), `noteams.json` (typing-app and Teams wording), `teachAdd`/`actAdd` on lessons (extra teacher notes and activities), `yb/videos.js`.
 
 ## Never commit
 

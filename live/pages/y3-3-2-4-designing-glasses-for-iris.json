@@ -1,0 +1,199 @@
+{
+ "act": [
+  {
+   "items": [
+    [
+     "The glasses would fit a face",
+     "Les lunettes iraient sur un visage",
+     "Die Brille würde auf ein Gesicht passen",
+     "D'Brëll géif op e Gesiicht passen"
+    ],
+    [
+     "Both lenses are the same size (duplicate used)",
+     "Les deux verres ont la même taille (dupliquer)",
+     "Beide Gläser sind gleich groß (Duplizieren benutzt)",
+     "Béid Glieser sinn d'selwecht grouss (Duplizéieren benotzt)"
+    ],
+    [
+     "Holes were used for the lenses",
+     "Des trous ont servi pour les verres",
+     "Für die Gläser wurden Bohrungen benutzt",
+     "Fir d'Glieser goufe Lächer benotzt"
+    ],
+    [
+     "The design shows Iris's personality",
+     "Le modèle montre la personnalité d'Iris",
+     "Das Design zeigt Iris' Persönlichkeit",
+     "Den Design weist dem Iris seng Perséinlechkeet"
+    ],
+    [
+     "I gave one star and one wish",
+     "J'ai donné une étoile et un souhait",
+     "Ich habe einen Stern und einen Wunsch gegeben",
+     "Ech hunn e Stär an e Wonsch ginn"
+    ]
+   ],
+   "title": [
+    "Peer review checklist",
+    "Liste d'évaluation entre pairs",
+    "Checkliste für Rückmeldungen",
+    "Checklëscht fir Feedback"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can design for someone else's needs.",
+   "Je sais concevoir selon les besoins de quelqu'un d'autre.",
+   "Ich kann für die Bedürfnisse anderer gestalten.",
+   "Ech kann fir d'Bedierfnesser vun aneren gestalten."
+  ],
+  [
+   "I can give a peer a helpful review.",
+   "Je sais donner un avis utile à un camarade.",
+   "Ich kann einem Mitschüler eine hilfreiche Rückmeldung geben.",
+   "Ech kann engem Klassekomerod en nëtzlecht Feedback ginn."
+  ],
+  [
+   "I can explain why 3D shows more than a 2D drawing.",
+   "Je sais expliquer pourquoi la 3D montre plus qu'un dessin 2D.",
+   "Ich kann erklären, warum 3D mehr zeigt als eine 2D-Zeichnung.",
+   "Ech kann erklären, firwat 3D méi weist wéi eng 2D-Zeechnung."
+  ]
+ ],
+ "goal": [
+  "To design for a user and use peer feedback to improve.",
+  "Concevoir pour un utilisateur et utiliser les retours des camarades.",
+  "Für eine Nutzerin gestalten und Rückmeldungen von Mitschülern nutzen.",
+  "Fir eng Benotzerin gestalten a Feedback vu Klassekomerode benotzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Designers think about the user: glasses must fit Iris's face, be comfortable and show her personality.",
+   "Les designers pensent à l'utilisateur : les lunettes doivent aller au visage d'Iris, être confortables et montrer sa personnalité.",
+   "Designer denken an die Nutzer: Die Brille muss Iris passen, bequem sein und ihre Persönlichkeit zeigen.",
+   "Designer denken un de Benotzer: D'Brëll muss dem Iris passen, bequem sinn a seng Perséinlechkeet weisen."
+  ],
+  [
+   "A 3D model can be turned and seen from every side, so others understand it better than a flat drawing.",
+   "Un modèle 3D peut être tourné et vu de tous les côtés, on le comprend mieux qu'un dessin plat.",
+   "Ein 3D-Modell kann man drehen und von allen Seiten sehen, so versteht man es besser als eine flache Zeichnung.",
+   "En 3D-Modell kann een dréinen a vun alle Säite gesinn, sou versteet een et besser wéi eng flaach Zeechnung."
+  ]
+ ],
+ "n": "3.2.4",
+ "next": {
+  "t": [
+   "End-of-unit assessment: 3D design with Tinkercad",
+   "Évaluation de fin d'unité: Conception 3D avec Tinkercad",
+   "Abschlusstest der Einheit: 3D-Design mit Tinkercad",
+   "Evaluatioun um Enn vun der Eenheet: 3D-Design mat Tinkercad"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-3d-design-with-tinkercad-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Designing the Thurlstone",
+   "Concevoir le Thurlstone",
+   "Den Thurlstone gestalten",
+   "Den Thurlstone gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-3-designing-the-thurlstone/"
+ },
+ "share": [
+  "How does your 3D model show Iris's personality better than a 2D drawing could?",
+  "En quoi ton modèle 3D montre-t-il mieux la personnalité d'Iris qu'un dessin 2D ?",
+  "Wie zeigt dein 3D-Modell Iris' Persönlichkeit besser als eine 2D-Zeichnung?",
+  "Wéi weist däin 3D-Modell dem Iris seng Perséinlechkeet besser wéi eng 2D-Zeechnung?"
+ ],
+ "slug": "y3-3-2-4-designing-glasses-for-iris",
+ "std": {
+  "c": [
+   "E3-SOC-HU-18",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "CA3",
+   "CA5",
+   "CA4"
+  ],
+  "i": [
+   "1.4.c",
+   "1.6.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Designing glasses for Iris",
+  "Concevoir des lunettes pour Iris",
+  "Eine Brille für Iris gestalten",
+  "Eng Brëll fir d'Iris gestalten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up while everyone logs in.",
+    "Échauffement de frappe pendant que tout le monde se connecte.",
+    "Tipp-Aufwärmen, während sich alle anmelden.",
+    "Tipp-Opwiermen, wärend jiddereen sech umellt."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Log in to Tinkercad with your class nickname (never your full name).",
+    "Connecte-toi à Tinkercad avec ton pseudo de classe (jamais ton nom complet).",
+    "Melde dich bei Tinkercad mit deinem Klassen-Spitznamen an (nie mit deinem vollen Namen).",
+    "Mell dech bei Tinkercad mat dengem Klassen-Spëtznumm un (ni mat dengem ganzen Numm)."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Design glasses for Iris. Use duplicate so both sides match.",
+   "Conçois des lunettes pour Iris. Utilise dupliquer pour que les deux côtés soient pareils.",
+   "Gestalte eine Brille für Iris. Benutze Duplizieren, damit beide Seiten gleich sind.",
+   "Gestalt eng Brëll fir d'Iris. Benotz Duplizéieren, fir datt béid Säiten d'selwecht sinn."
+  ],
+  [
+   "Swap with a partner, use the checklist and make one change from their feedback.",
+   "Échange avec un camarade, utilise la liste et fais un changement selon son retour.",
+   "Tausche mit einem Partner, benutze die Checkliste und ändere eine Sache nach der Rückmeldung.",
+   "Tausch mat engem Partner, benotz d'Checklëscht an änner eng Saach nom Feedback."
+  ],
+  [
+   "Share a screenshot of your design with your teacher.",
+   "Partage une capture de ton modèle avec ton enseignant.",
+   "Teile einen Screenshot deines Designs mit deiner Lehrkraft.",
+   "Deel e Screenshot vun dengem Design mat dengem Enseignant."
+  ]
+ ],
+ "tn": {
+  "goal": "UKNC: Select, use and combine a variety of software... to design and create a range of programs.\n\nCSTA 1B-IC-19: Brainstorm ways to improve accessibility/usability for diverse needs (e.g., glasses).\n\nISTE 1.6.c: Use digital tools to visually communicate complex ideas to others.",
+  "kq": " CSTA 1B-IC-19: How can we design these glasses so they are \"usable\" and comfortable for a character like Iris? \n ISTE 1.6.c: How does your 3D model communicate Iris's personality better than a 2D drawing could? \n UKNC: How do we use the \"align\" tool to make sure both eyepieces of the glasses are perfectly level? \n Critical Thinking: If you had to explain your design process to the author of the book, what \"choices\" did you make to match their description?",
+  "res": null,
+  "resT": "OneNote\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in the OneNote.",
+  "teach": "Design glasses for Iris\n\nStarter:\nBegin the lesson with the typing app (ndovu.org.uk/type) so the children have a focused task whilst the rest login.\n\nMain:\n\nThis lesson basically follows the same format as the last lesson but this time the children will be working on glasses for Iris – they can continue with the work from the last lesson if it isn’t finished first as it’s the same skills and can use the videos in the OneNote to remind them of the events and descriptions in the story.\n\nHave children \"peer review\" each other’s designs to see if they would actually fit a face (usability).\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+  "ud": "Children will be shown what to do do at the start of the session – there is a video in OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+  "week": "4"
+ },
+ "u": "tinkercad",
+ "words": [
+  "design3d",
+  "feedback",
+  "evaluate",
+  "prototype"
+ ]
+}

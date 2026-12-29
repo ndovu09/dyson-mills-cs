@@ -1,0 +1,406 @@
+{
+ "act": [
+  {
+   "id": "UT35ODxvmS0",
+   "title": [
+    "The micro:bit accelerometer",
+    "L'accéléromètre du micro:bit",
+    "Der Beschleunigungssensor des micro:bit",
+    "De Beschleunegungssensor vum micro:bit"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Nothing tells it what to show for 3: add a part that shows scissors when hand = 3.",
+       "Rien ne dit quoi montrer pour 3 : ajoute une partie qui montre les ciseaux quand main = 3.",
+       "Nichts sagt, was bei 3 gezeigt wird: Füge einen Teil hinzu, der bei Hand = 3 die Schere zeigt.",
+       "Näischt seet, wat bei 3 gewise gëtt: Setz en Deel derbäi, deen d'Schéier weist, wann Hand = 3."
+      ],
+      [
+       "Change “pick random 1 to 3” to “1 to 2”.",
+       "Change « choisir au hasard de 1 à 3 » en « de 1 à 2 ».",
+       "Ändere „Zufallszahl 1 bis 3“ in „1 bis 2“.",
+       "Änner „Zoufallszuel 1 bis 3“ an „1 bis 2“."
+      ],
+      [
+       "Shake the micro:bit more gently.",
+       "Secoue le micro:bit plus doucement.",
+       "Schüttle den micro:bit sanfter.",
+       "Rësel de micro:bit méi lues."
+      ]
+     ],
+     "pic": "✂️",
+     "q": [
+      "“My game picks a random number from 1 to 3, but I only ever see rock or paper, never scissors.” What is missing?",
+      "« Mon jeu choisit un nombre au hasard de 1 à 3, mais je ne vois que pierre ou feuille, jamais ciseaux. » Que manque-t-il ?",
+      "„Mein Spiel wählt eine Zufallszahl von 1 bis 3, aber ich sehe nur Stein oder Papier, nie Schere.“ Was fehlt?",
+      "„Mäi Spill wielt eng Zoufallszuel vun 1 bis 3, mee ech gesinn nëmme Steen oder Pabeier, ni Schéier.“ Wat feelt?"
+     ]
+    }
+   ],
+   "title": [
+    "Debug challenge",
+    "Défi débogage",
+    "Fehlersuche-Challenge",
+    "Feeler-Challenge"
+   ],
+   "type": "quiz"
+  },
+  {
+   "steps": [
+    {
+     "e": "👋",
+     "l": [
+      "on shake",
+      "lorsque secoué",
+      "wenn geschüttelt",
+      "wann gerëselt"
+     ]
+    },
+    {
+     "e": "🎲",
+     "l": [
+      "set hand to pick random 1 to 3",
+      "définir main à choisir au hasard de 1 à 3",
+      "setze Hand auf Zufallszahl 1 bis 3",
+      "setz Hand op Zoufallszuel 1 bis 3"
+     ]
+    },
+    {
+     "e": "🪨",
+     "l": [
+      "if hand = 1 then show rock",
+      "si main = 1 alors montrer pierre",
+      "wenn Hand = 1 dann zeige Stein",
+      "wann Hand = 1 dann weis Steen"
+     ]
+    },
+    {
+     "e": "📄",
+     "l": [
+      "else if hand = 2 then show paper",
+      "sinon si main = 2 alors montrer feuille",
+      "sonst wenn Hand = 2 dann zeige Papier",
+      "soss wann Hand = 2 dann weis Pabeier"
+     ]
+    },
+    {
+     "e": "✂️",
+     "l": [
+      "else show scissors",
+      "sinon montrer ciseaux",
+      "sonst zeige Schere",
+      "soss weis Schéier"
+     ]
+    }
+   ],
+   "title": [
+    "Parsons puzzle: put the Rock Paper Scissors code in order",
+    "Puzzle de Parsons : remets le code Pierre-feuille-ciseaux dans l'ordre",
+    "Parsons-Puzzle: Bring den Code für Schere-Stein-Papier in die richtige Reihenfolge",
+    "Parsons-Puzzle: Bréng de Code fir Steen-Pabeier-Schéier an déi richteg Reiefolleg"
+   ],
+   "type": "order"
+  },
+  {
+   "intro": [
+    "Build the program a little at a time and test it in the simulator after each step.",
+    "Construis le programme petit à petit et teste-le dans le simulateur après chaque étape.",
+    "Baue das Programm Stück für Stück und teste es nach jedem Schritt im Simulator.",
+    "Bau de Programm Stéck fir Stéck an test en no all Schrëtt am Simulator."
+   ],
+   "steps": [
+    {
+     "l": [
+      "From Input, drag in on shake. From Variables, make a variable called hand and set hand to pick random 1 to 3.",
+      "Dans Entrées (Input), fais glisser lorsque secoué (on shake). Dans Variables, crée une variable hand et mets hand à choisir au hasard de 1 à 3.",
+      "Ziehe aus Eingabe (Input) wenn geschüttelt (on shake). Lege unter Variablen eine Variable hand an und setze hand auf Zufallszahl von 1 bis 3.",
+      "Zéi aus Input wann gerëselt (on shake). Maach ënner Variablen eng Variabel hand a setz hand op eng Zoufallszuel vun 1 bis 3."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/microbit-rps-start.webp",
+     "l": [
+      "From Logic, add if hand = 1 then. Inside it, put show leds and draw your first picture.",
+      "Dans Logique, ajoute si hand = 1 alors. À l'intérieur, mets montrer LEDs (show leds) et dessine ta première image.",
+      "Füge aus Logik wenn hand = 1 dann hinzu. Setze show leds hinein und zeichne dein erstes Bild.",
+      "Setz aus Logik wann hand = 1 dann derbäi. Setz show leds dran a molt däi éischt Bild."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/microbit-rps-full.webp",
+     "l": [
+      "Press + at the bottom of the if block to add else, and draw a second picture there. Press + again to add else if hand = 2, so all three pictures can appear.",
+      "Clique sur + en bas du bloc si pour ajouter sinon (else) et dessines-y une deuxième image. Clique encore sur + pour ajouter sinon si hand = 2, afin que les trois images puissent apparaître.",
+      "Klicke unten am wenn-Block auf +, um sonst (else) hinzuzufügen, und zeichne dort ein zweites Bild. Klicke noch einmal auf +, um sonst wenn hand = 2 hinzuzufügen, damit alle drei Bilder erscheinen können.",
+      "Klick ënnen um wann-Block op +, fir soss (else) derbäizesetzen, a molt do en zweet Bild. Klick nach eng Kéier op +, fir soss wann hand = 2 derbäizesetzen, sou datt all dräi Biller kënnen erschéngen."
+     ]
+    },
+    {
+     "l": [
+      "Shake the simulator several times. Do you see all three pictures?",
+      "Secoue le simulateur plusieurs fois. Vois-tu les trois images ?",
+      "Schüttle den Simulator mehrmals. Siehst du alle drei Bilder?",
+      "Rësel de Simulator e puer Mol. Gesäis du all dräi Biller?"
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: Rock, Paper, Scissors in MakeCode",
+    "Étape par étape : Pierre-feuille-ciseaux dans MakeCode",
+    "Schritt für Schritt: Schere, Stein, Papier in MakeCode",
+    "Schrëtt fir Schrëtt: Steen, Pabeier, Schéier am MakeCode"
+   ],
+   "type": "guide"
+  },
+  {
+   "actions": [
+    "icon",
+    "rps",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "shake"
+   ],
+   "goals": [
+    {
+     "id": "startIcon",
+     "l": [
+      "Show a “ready” icon on start",
+      "Afficher une icône « prêt » au démarrage",
+      "Beim Start ein „Bereit“-Symbol zeigen",
+      "Beim Start e „Prett“-Symbol weisen"
+     ]
+    },
+    {
+     "id": "rps",
+     "l": [
+      "On shake, show rock, paper or scissors at random",
+      "Lorsque secoué, afficher pierre, feuille ou ciseaux au hasard",
+      "Beim Schütteln zufällig Stein, Papier oder Schere zeigen",
+      "Beim Rëselen zoufälleg Steen, Pabeier oder Schéier weisen"
+     ]
+    }
+   ],
+   "type": "microbit"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Rock",
+       "Pierre",
+       "Stein",
+       "Steen"
+      ],
+      [
+       "Scissors",
+       "Ciseaux",
+       "Schere",
+       "Schéier"
+      ]
+     ],
+     "pic": "🪨✂️",
+     "q": [
+      "Rock against scissors: who wins?",
+      "Pierre contre ciseaux : qui gagne ?",
+      "Stein gegen Schere: Wer gewinnt?",
+      "Steen géint Schéier: Wie gewënnt?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Paper",
+       "Feuille",
+       "Papier",
+       "Pabeier"
+      ],
+      [
+       "Rock",
+       "Pierre",
+       "Stein",
+       "Steen"
+      ]
+     ],
+     "pic": "📄🪨",
+     "q": [
+      "Paper against rock: who wins?",
+      "Feuille contre pierre : qui gagne ?",
+      "Papier gegen Stein: Wer gewinnt?",
+      "Pabeier géint Steen: Wie gewënnt?"
+     ]
+    }
+   ],
+   "title": [
+    "Who wins?",
+    "Qui gagne ?",
+    "Wer gewinnt?",
+    "Wie gewënnt?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use the “on shake” event.",
+   "Je sais utiliser l'événement « lorsque secoué ».",
+   "Ich kann das Ereignis „wenn geschüttelt“ benutzen.",
+   "Ech kann den Event „wann gerëselt“ benotzen."
+  ],
+  [
+   "I can explain why the game needs randomness.",
+   "Je sais expliquer pourquoi le jeu a besoin du hasard.",
+   "Ich kann erklären, warum das Spiel Zufall braucht.",
+   "Ech kann erklären, firwat d'Spill Zoufall brauch."
+  ],
+  [
+   "I can test and debug my game.",
+   "Je sais tester et déboguer mon jeu.",
+   "Ich kann mein Spiel testen und Fehler finden.",
+   "Ech kann mäi Spill testen a Feeler fannen."
+  ]
+ ],
+ "goal": [
+  "To use the shake event and random choices to make a game.",
+  "Utiliser l'événement secousse et des choix aléatoires pour créer un jeu.",
+  "Mit dem Schüttel-Ereignis und Zufall ein Spiel machen.",
+  "Mam Rësel-Event an Zoufall e Spill maachen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "“On shake” is an event: the code waits until the micro:bit is shaken, then runs.",
+   "« Lorsque secoué » est un événement : le code attend qu'on secoue le micro:bit, puis s'exécute.",
+   "„Wenn geschüttelt“ ist ein Ereignis: Der Code wartet, bis der micro:bit geschüttelt wird, und läuft dann.",
+   "„Wann gerëselt“ ass en Event: De Code waart, bis de micro:bit gerëselt gëtt, a leeft dann."
+  ],
+  [
+   "If the micro:bit always chose rock, the game would be boring and unfair. Random choices make each game different.",
+   "Si le micro:bit choisissait toujours pierre, le jeu serait ennuyeux et injuste. Le hasard rend chaque partie différente.",
+   "Wenn der micro:bit immer Stein wählen würde, wäre das Spiel langweilig und unfair. Zufall macht jedes Spiel anders.",
+   "Wann de micro:bit ëmmer Steen géif wielen, wier d'Spill langweileg an onfair. Zoufall mécht all Spill anescht."
+  ]
+ ],
+ "n": "2.1.2",
+ "next": {
+  "t": [
+   "Remixing: make a dice game",
+   "Remixer : créer un jeu de dé",
+   "Remixen: ein Würfelspiel machen",
+   "Remixen: e Wierfelspill maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-3-remixing-a-dice-game/"
+ },
+ "prev": {
+  "t": [
+   "Meet the micro:bit",
+   "Découvrir le micro:bit",
+   "Den micro:bit kennenlernen",
+   "De micro:bit kennen léieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-1-meet-the-microbit/"
+ },
+ "share": [
+  "Why can't we just tell the computer to pick rock every time?",
+  "Pourquoi ne pas dire à l'ordinateur de choisir pierre à chaque fois ?",
+  "Warum sagen wir dem Computer nicht einfach, er soll immer Stein wählen?",
+  "Firwat soe mir dem Computer net einfach, en soll ëmmer Steen wielen?"
+ ],
+ "slug": "y3-2-1-2-rock-paper-scissors",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-PRO-PD-04",
+   "E2-PRO-TR-07"
+  ],
+  "d": [
+   "AP3",
+   "AP6",
+   "AP7"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Rock, Paper, Scissors",
+  "Pierre, feuille, ciseaux",
+  "Schere, Stein, Papier",
+  "Steen, Pabeier, Schéier"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom, join your teacher's session and follow this week's instructions.",
+    "Ouvre micro:bit classroom, rejoins la session de ton enseignant et suis les consignes de la semaine.",
+    "Öffne micro:bit classroom, tritt der Sitzung deiner Lehrkraft bei und folge den Anweisungen dieser Woche.",
+    "Maach micro:bit classroom op, mell dech bei der Sessioun vun dengem Enseignant un a folleg den Uweisunge vun dëser Woch."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Build Rock, Paper, Scissors, then play against a partner. Keep score on paper.",
+   "Crée Pierre-feuille-ciseaux, puis joue contre un camarade. Note les points sur papier.",
+   "Baue Schere, Stein, Papier und spiele gegen einen Partner. Notiere die Punkte auf Papier.",
+   "Bau Steen, Pabeier, Schéier a spill géint e Partner. Schreif d'Punkten op Pabeier."
+  ],
+  [
+   "Download your code to a real micro:bit and test it. Does it do what you predicted?",
+   "Télécharge ton code sur un vrai micro:bit et teste-le. Fait-il ce que tu avais prévu ?",
+   "Lade deinen Code auf einen echten micro:bit und teste ihn. Tut er, was du vorhergesagt hast?",
+   "Lued däi Code op e richtege micro:bit an test en. Mécht en dat, wat s du virausgesot hues?"
+  ]
+ ],
+ "tn": {
+  "goal": "UK National Curriculum (KS2): \"Use sequence, selection, and repetition in programs.\"\nCSTA Standards:\n1B-AP-10: Create programs that include sequences, events, loops, and conditionals. (Focus on the \"If Shake\" conditional).\n1B-AP-15: Test and debug (identify and fix errors) a program.\n🌐 ISTE Standards:\n1.5.d (Computational Thinker): Understand how automation works and use algorithmic thinking to develop a sequence of steps.",
+  "kq": "Starter: \"How does the Micro:bit know when to choose a picture? What event wakes it up?\" (Answer: The 'Shake' event).\nMain Activity: \"We are using a block that says 'Pick Random'. Why can't we just tell the computer to pick 'Rock' every time?\"\nDeepening Understanding: \"Why do we need an 'IF' block? What is the computer checking for?\" (Explanation of Selection: If the number is 1, then show Rock).\nPlenary: \"If I wanted to add a fourth option, like 'Dynamite,' what two things would I need to change in my code?\"",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room",
+  "teach": "Creating our first complex program – Rock paper Scissors \n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions in the OneNote create the ‘Rockpaper Scissors’ game.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can be opened again next session – this can also provide evidence of the work completed by the children.\n\nPlenary\n\nRecap the learning (possibly showing off a working piece of code or two). Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The OneNote notes may help some.\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+  "week": "2"
+ },
+ "u": "microbit",
+ "words": [
+  "event",
+  "random",
+  "debug"
+ ]
+}

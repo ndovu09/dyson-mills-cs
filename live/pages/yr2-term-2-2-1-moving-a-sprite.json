@@ -1,0 +1,270 @@
+{
+ "act": [
+  {
+   "instr": [
+    "Tap a blue block to move the cat one step. Can you get it to the star?",
+    "Touche un bloc bleu pour avancer le chat d'un pas. Arrives-tu à l'emmener jusqu'à l'étoile ?",
+    "Tippe auf einen blauen Block, um die Katze einen Schritt zu bewegen. Schaffst du es bis zum Stern?",
+    "Tipp op e bloe Block, fir d'Kaz ee Schrëtt ze beweegen. Kriss du se bis bei de Stär?"
+   ],
+   "noStart": 1,
+   "single": 1,
+   "sprites": [
+    {
+     "e": "🐱",
+     "x": 0,
+     "y": 2
+    }
+   ],
+   "target": [
+    6,
+    1
+   ],
+   "title": [
+    "Move the cat",
+    "Déplace le chat",
+    "Bewege die Katze",
+    "Beweeg d'Kaz"
+   ],
+   "type": "scratch"
+  },
+  {
+   "bins": [
+    {
+     "e": "🐝",
+     "id": "b",
+     "l": [
+      "Bee-Bot",
+      "Bee-Bot",
+      "Bee-Bot",
+      "Bee-Bot"
+     ]
+    },
+    {
+     "e": "🐱",
+     "id": "s",
+     "l": [
+      "ScratchJr",
+      "ScratchJr",
+      "ScratchJr",
+      "ScratchJr"
+     ]
+    },
+    {
+     "e": "🤝",
+     "id": "x",
+     "l": [
+      "Both",
+      "Les deux",
+      "Beide",
+      "Allebéid"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "b",
+     "e": "🟫",
+     "l": [
+      "moves on the floor",
+      "se déplace par terre",
+      "fährt auf dem Boden",
+      "fiert um Buedem"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "📱",
+     "l": [
+      "moves on a screen",
+      "se déplace sur un écran",
+      "bewegt sich auf einem Bildschirm",
+      "beweegt sech op engem Bildschierm"
+     ]
+    },
+    {
+     "bin": "b",
+     "e": "🔘",
+     "l": [
+      "has buttons on its back",
+      "a des boutons sur le dos",
+      "hat Tasten auf dem Rücken",
+      "huet Knäppercher um Réck"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "🧱",
+     "l": [
+      "uses blocks that you drag",
+      "utilise des blocs qu'on fait glisser",
+      "nutzt Blöcke, die man zieht",
+      "benotzt Bléck, déi een zitt"
+     ]
+    },
+    {
+     "bin": "x",
+     "e": "👉",
+     "l": [
+      "follows commands",
+      "suit des commandes",
+      "befolgt Befehle",
+      "befollegt Befeeler"
+     ]
+    },
+    {
+     "bin": "x",
+     "e": "🧩",
+     "l": [
+      "runs an algorithm",
+      "exécute un algorithme",
+      "führt einen Algorithmus aus",
+      "féiert en Algorithmus aus"
+     ]
+    }
+   ],
+   "title": [
+    "Bee-Bot or ScratchJr?",
+    "Bee-Bot ou ScratchJr ?",
+    "Bee-Bot oder ScratchJr?",
+    "Bee-Bot oder ScratchJr?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "can": [
+  [
+   "I can find the commands to move a sprite.",
+   "Je sais trouver les commandes pour déplacer un lutin.",
+   "Ich kann die Befehle finden, mit denen sich eine Figur bewegt.",
+   "Ech kann d'Befeeler fannen, mat deenen sech eng Figur beweegt."
+  ],
+  [
+   "I can use commands to move a sprite.",
+   "Je sais utiliser des commandes pour déplacer un lutin.",
+   "Ich kann eine Figur mit Befehlen bewegen.",
+   "Ech kann eng Figur mat Befeeler beweegen."
+  ],
+  [
+   "I can compare different programming tools.",
+   "Je sais comparer différents outils de programmation.",
+   "Ich kann verschiedene Programmierwerkzeuge vergleichen.",
+   "Ech kann verschidde Programméiergeschir vergläichen."
+  ]
+ ],
+ "goal": [
+  "To use a command for a given purpose.",
+  "Utiliser une commande dans un but précis.",
+  "Einen Befehl für einen bestimmten Zweck nutzen.",
+  "E Befeel fir e bestëmmten Zweck notzen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "ScratchJr is an app for programming. The cat is called a sprite.",
+   "ScratchJr est une appli pour programmer. Le chat s'appelle un lutin.",
+   "ScratchJr ist eine App zum Programmieren. Die Katze heißt Figur (Sprite).",
+   "ScratchJr ass eng App fir ze programméieren. D'Kaz heescht Figur (Sprite)."
+  ],
+  [
+   "The blue blocks are commands that move the sprite, a bit like the Bee-Bot's buttons.",
+   "Les blocs bleus sont des commandes qui déplacent le lutin, un peu comme les boutons de la Bee-Bot.",
+   "Die blauen Blöcke sind Befehle, die die Figur bewegen, ein bisschen wie die Tasten des Bee-Bots.",
+   "Déi blo Bléck si Befeeler, déi d'Figur beweegen, e bëssen wéi d'Knäppercher vum Bee-Bot."
+  ],
+  [
+   "If the iPad is shared, you may see other children's projects. Only open your own.",
+   "Si l'iPad est partagé, tu verras peut-être les projets d'autres enfants. N'ouvre que les tiens.",
+   "Wenn das iPad geteilt wird, siehst du vielleicht Projekte anderer Kinder. Öffne nur deine eigenen.",
+   "Wann den iPad gedeelt gëtt, gesäis du vläicht Projete vun anere Kanner. Maach nëmmen deng eegen op."
+  ]
+ ],
+ "n": "2.2.1",
+ "next": {
+  "t": [
+   "Start and end blocks",
+   "Blocs de départ et de fin",
+   "Start- und Endblöcke",
+   "Start- an Ennbléck"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-2-start-and-end-blocks/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Digital photography",
+   "Évaluation de fin d'unité: Photographie numérique",
+   "Abschlusstest der Einheit: Digitale Fotografie",
+   "Evaluatioun um Enn vun der Eenheet: Digital Fotografie"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-digital-photography-end-of-unit-assessment/"
+ },
+ "share": [
+  "How is ScratchJr like a Bee-Bot? How is it different?",
+  "En quoi ScratchJr ressemble-t-il à une Bee-Bot ? En quoi est-il différent ?",
+  "Was haben ScratchJr und Bee-Bot gemeinsam? Was ist anders?",
+  "Wat hunn ScratchJr a Bee-Bot gemeinsam? Wat ass anescht?"
+ ],
+ "slug": "yr2-term-2-2-1-moving-a-sprite",
+ "std": {
+  "c": [
+   "E1-PRO-PD-04",
+   "E1-PRO-RD-06"
+  ],
+  "d": [
+   "1-AP3",
+   "1-AP2"
+  ],
+  "i": [
+   "1.1.d",
+   "1.5.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS1.1",
+   "KS1.2"
+  ]
+ },
+ "t": [
+  "Moving a sprite",
+  "Déplacer un lutin",
+  "Eine Figur bewegen",
+  "Eng Figur beweegen"
+ ],
+ "task": [
+  [
+   "Open ScratchJr and start a new project.",
+   "Ouvre ScratchJr et commence un nouveau projet.",
+   "Öffne ScratchJr und beginne ein neues Projekt.",
+   "Maach ScratchJr op a fänk en neie Projet un."
+  ],
+  [
+   "Find the blue motion blocks and make the cat move right, left, up and down.",
+   "Trouve les blocs bleus de mouvement et fais bouger le chat à droite, à gauche, en haut et en bas.",
+   "Finde die blauen Bewegungsblöcke und bewege die Katze nach rechts, links, oben und unten.",
+   "Fann déi blo Beweegungsbléck a beweeg d'Kaz no riets, lénks, uewen an ënnen."
+  ],
+  [
+   "Challenge: what do the other blue blocks do?",
+   "Défi : que font les autres blocs bleus ?",
+   "Aufgabe: Was machen die anderen blauen Blöcke?",
+   "Challenge: Wat maachen déi aner blo Bléck?"
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Objective: To use a command for a given purpose Success Criteria: I can find the commands to move a sprite. I can use commands to move a sprite. I can compare different programming tools. Learning Outcomes: CSTA 1A-CS-01: “Select and operate appropriate software to perform a variety of tasks, and recognize that users have different needs and preferences for the technology they use.” 1A-AP-08: “Model daily processes by creating and following algorithms (sets of step-by-step instructions) to complete tasks.” (moving a sprite uses step-by-step commands) 1A-AP-11: “Decompose (break down) the steps needed to solve a problem into a precise sequence of instructions.” (e.g., move right → up → stop) ISTE 1.5.d Computational Thinker: “Understand how automation works and use algorithmic thinking to develop a sequence of steps to create and test automated solutions.” (running ScratchJr programs) 1.1.d Empowered Learner: “Understand fundamental concepts of how technology works, demonstrate the ability to choose and use current technologies effectively…” (using ScratchJr correctly) UK KS1 National Curriculum “understand what algorithms are; how they are implemented as programs on digital devices; and that programs execute by following precise and unambiguous instructions” “create and debug simple programs” “use logical reasoning to predict the behaviour of simple programs”",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning- PowerPoint used Show the class the first slide. Has anyone seen this logo before? Has anyone used this programme before? Explain that this is a programme called ScratchJr and it allows us to programme and move a character called a ‘Sprite’. It looks like a cat or a mouse. Point out that the programme is similar to using a beebot. Ensure the correct language of ‘command’ is used. It would be useful if the children could use the iPad alongside looking at the PowerPoint, but this is left up to teacher discretion. Work through the PowerPoint until slide 9. The PowerPoint gives very basic instructions for how to open the program and key areas. The children will need to be told to tap the green flag to run their program. Slide 9 sets the challenge. Points to Consider Some children will not have had prior experience of the app. Others, possibly those with older siblings, may have had some experience. If ScratchJr has been used on the tablet previously, it may not open on the welcome page, and will start on the home page as seen on slide 4. Make the children aware that other children’s projects may appear on this page if tablets are shared. Independent Learning Children should be given time and as much support or as little as they require to make the Sprite move right, left, up and down. Plenary Ask the question- how is ScratchJr like or unlike a beebot? (slide 10)",
+  "ud": "Support Support with using the programme and exploring how to make the sprite move. Use open questions rather than direct instructions. Greater Depth What do the other blue buttons do? How would you describe what they do? Are they useful? EAL Pre-teach vocabulary Resources iPads with ScratchJr installed Slides to scaffold the lesson.",
+  "week": "Week 1"
+ },
+ "u": "anim",
+ "words": [
+  "scratchjr",
+  "sprite",
+  "command",
+  "block"
+ ]
+}

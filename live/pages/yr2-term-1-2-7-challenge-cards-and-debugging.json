@@ -1,0 +1,301 @@
+{
+ "act": [
+  {
+   "challenges": [
+    {
+     "given": [
+      "F",
+      "L",
+      "F",
+      "F"
+     ],
+     "goal": [
+      2,
+      3
+     ],
+     "mode": "debug",
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "This program should go to the MUDAM.",
+      "Ce programme devrait aller au Mudam.",
+      "Dieses Programm soll zum MUDAM fahren.",
+      "Dëse Programm soll bei de MUDAM fueren."
+     ]
+    },
+    {
+     "given": [
+      "F",
+      "F",
+      "F",
+      "R",
+      "B"
+     ],
+     "goal": [
+      1,
+      1
+     ],
+     "mode": "debug",
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "This program should go to the Grand Ducal Palace.",
+      "Ce programme devrait aller au palais grand-ducal.",
+      "Dieses Programm soll zum Großherzoglichen Palast fahren.",
+      "Dëse Programm soll bei de Groussherzogleche Palais fueren."
+     ]
+    },
+    {
+     "given": [
+      "F",
+      "F",
+      "R",
+      "F",
+      "F",
+      "F"
+     ],
+     "goal": [
+      4,
+      2
+     ],
+     "mode": "debug",
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "This program should go to the Red Bridge. A step is missing!",
+      "Ce programme devrait aller au Pont Rouge. Il manque une étape !",
+      "Dieses Programm soll zur Roten Brücke fahren. Ein Schritt fehlt!",
+      "Dëse Programm soll bei d'Rout Bréck fueren. E Schrëtt feelt!"
+     ]
+    }
+   ],
+   "h": 5,
+   "instr": [
+    "Each program has a bug. Run it, then tap a step to change it, or add a missing step.",
+    "Chaque programme a un bug. Lance-le, puis touche une étape pour la changer ou ajoute l'étape qui manque.",
+    "Jedes Programm hat einen Fehler. Starte es, tippe dann auf einen Schritt, um ihn zu ändern, oder füge einen fehlenden Schritt hinzu.",
+    "All Programm huet e Feeler. Start et, tipp dann op e Schrëtt, fir en z'änneren, oder setz e feelende Schrëtt derbäi."
+   ],
+   "key": 1,
+   "lb": 1,
+   "places": [
+    {
+     "e": "🏰",
+     "l": [
+      "Vianden Castle",
+      "Château de Vianden",
+      "Burg Vianden",
+      "Veianer Schlass"
+     ],
+     "x": 0,
+     "y": 0
+    },
+    {
+     "e": "✨",
+     "l": [
+      "Gëlle Fra",
+      "Gëlle Fra",
+      "Gëlle Fra",
+      "Gëlle Fra"
+     ],
+     "x": 3,
+     "y": 0
+    },
+    {
+     "e": "👑",
+     "l": [
+      "Grand Ducal Palace",
+      "Palais grand-ducal",
+      "Großherzoglicher Palast",
+      "Groussherzogleche Palais"
+     ],
+     "x": 1,
+     "y": 1
+    },
+    {
+     "e": "🌉",
+     "l": [
+      "Red Bridge",
+      "Pont Rouge",
+      "Rote Brücke",
+      "Rout Bréck"
+     ],
+     "x": 4,
+     "y": 2
+    },
+    {
+     "e": "🖼️",
+     "l": [
+      "MUDAM",
+      "Mudam",
+      "MUDAM",
+      "MUDAM"
+     ],
+     "x": 2,
+     "y": 3
+    },
+    {
+     "e": "🪨",
+     "l": [
+      "Bock Casemates",
+      "Casemates du Bock",
+      "Bock-Kasematten",
+      "Bock-Kasematten"
+     ],
+     "x": 4,
+     "y": 4
+    }
+   ],
+   "title": [
+    "Debug the Bee-Bot",
+    "Débogue la Bee-Bot",
+    "Finde die Fehler",
+    "Fann d'Feeler"
+   ],
+   "type": "beebot",
+   "w": 5
+  }
+ ],
+ "can": [
+  [
+   "I can write an algorithm on a challenge card.",
+   "Je sais écrire un algorithme sur une carte défi.",
+   "Ich kann einen Algorithmus auf eine Aufgabenkarte schreiben.",
+   "Ech kann en Algorithmus op eng Challengekaart schreiwen."
+  ],
+  [
+   "I can find the mistake in an algorithm.",
+   "Je sais trouver l'erreur dans un algorithme.",
+   "Ich kann den Fehler in einem Algorithmus finden.",
+   "Ech kann de Feeler an engem Algorithmus fannen."
+  ],
+  [
+   "I can fix the mistake and test again.",
+   "Je sais corriger l'erreur et tester à nouveau.",
+   "Ich kann den Fehler beheben und noch einmal testen.",
+   "Ech kann de Feeler behiewen an nach eng Kéier testen."
+  ]
+ ],
+ "goal": [
+  "To make challenge cards for a friend and debug algorithms.",
+  "Créer des cartes défis pour un ami et déboguer des algorithmes.",
+  "Aufgabenkarten für einen Freund machen und Fehler in Algorithmen finden.",
+  "Challengekaarte fir e Frënd maachen a Feeler an Algorithmen fannen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "We plan, make and test our own Bee-Bot mat about Luxembourg.",
+   "Nous préparons, fabriquons et testons notre propre tapis Bee-Bot sur le Luxembourg.",
+   "Wir planen, bauen und testen unsere eigene Bee-Bot-Matte über Luxemburg.",
+   "Mir plangen, bauen an teste eis eege Bee-Bot-Matt iwwer Lëtzebuerg."
+  ],
+  [
+   "A bug is a mistake in an algorithm or program. Debugging means finding it and fixing it.",
+   "Un bug est une erreur dans un algorithme ou un programme. Déboguer, c'est la trouver et la corriger.",
+   "Ein Bug ist ein Fehler in einem Algorithmus oder Programm. Debuggen heißt, ihn zu finden und zu beheben.",
+   "E Bug ass e Feeler an engem Algorithmus oder Programm. Debuggen heescht, en ze fannen an ze behiewen."
+  ],
+  [
+   "Go through the steps one at a time and watch where the Bee-Bot goes wrong.",
+   "Suis les étapes une par une et observe où la Bee-Bot se trompe.",
+   "Geh die Schritte einzeln durch und schau, wo der Bee-Bot falsch fährt.",
+   "Gitt d'Schrëtt een nom aneren duerch a kuckt, wou de Bee-Bot falsch fiert."
+  ]
+ ],
+ "n": "1.2.7",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Robot algorithms",
+   "Évaluation de fin d'unité: Algorithmes et robots",
+   "Abschlusstest der Einheit: Roboter-Algorithmen",
+   "Evaluatioun um Enn vun der Eenheet: Roboter-Algorithmen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-robot-algorithms-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Obstacles and routes",
+   "Obstacles et trajets",
+   "Hindernisse und Wege",
+   "Hindernisser a Weeër"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-6-obstacles-and-routes/"
+ },
+ "share": [
+  "How did you find the bug? What tip would you give a friend?",
+  "Comment as-tu trouvé le bug ? Quel conseil donnerais-tu à un ami ?",
+  "Wie hast du den Fehler gefunden? Welchen Tipp würdest du einem Freund geben?",
+  "Wéi hues du de Feeler fonnt? Wéi en Tipp géifs du engem Frënd ginn?"
+ ],
+ "slug": "yr2-term-1-2-7-challenge-cards-and-debugging",
+ "std": {
+  "c": [
+   "E1-PRO-TR-07",
+   "E1-PRO-RD-06"
+  ],
+  "d": [
+   "1-AP3",
+   "1-CS2"
+  ],
+  "i": [
+   "1.7.c",
+   "1.4.c"
+  ],
+  "n": [
+   "KS1.2",
+   "KS1.3"
+  ]
+ },
+ "t": [
+  "Challenge cards and debugging",
+  "Cartes défis et débogage",
+  "Aufgabenkarten und Fehlersuche",
+  "Challengekaarten a Feelersich"
+ ],
+ "task": [
+  [
+   "Make challenge cards for your mat: write an algorithm on one side and where it goes on the other.",
+   "Crée des cartes défis pour ton tapis : un algorithme d'un côté, la destination de l'autre.",
+   "Mach Aufgabenkarten für deine Matte: auf die eine Seite einen Algorithmus, auf die andere das Ziel.",
+   "Maach Challengekaarte fir deng Matt: op eng Säit en Algorithmus, op déi aner d'Zil."
+  ],
+  [
+   "Make one card with a bug for a friend to fix.",
+   "Crée une carte avec un bug qu'un ami devra corriger.",
+   "Mach eine Karte mit einem Fehler, den ein Freund finden soll.",
+   "Maach eng Kaart mat engem Feeler, deen e Frënd soll fannen."
+  ],
+  [
+   "Swap mats with another group and try their challenge cards.",
+   "Échangez vos tapis avec un autre groupe et essayez leurs cartes défis.",
+   "Tauscht die Matten mit einer anderen Gruppe und probiert ihre Aufgabenkarten aus.",
+   "Tauscht d'Matte mat engem anere Grupp a probéiert hir Challengekaarten aus."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To plan a Beebot mat using a Luxembourg theme. Success Criteria: I can identify Luxembourgish movement vocabulary. I can select local monuments to include on my Beebot mat. I can plan a grid with clear destinations for the Beebot.",
+  "res": null,
+  "seesaw": null,
+  "teach": "During these sessions the teacher will be a facilitator and trouble shooter, rather than a ‘knowledge provider’. Children should be encouraged to think creatively and explore failure and modification. Explain that this week we will begin to plan and make our own mat for a Beebot. Show the children a selection of Beebot mats? What do you like? What do you dislike about these mats? Are there any mats around things you like/ dislike? If you could make a mat for a robot what would you include? If you could design a map about Luxembourg, what would you include? Have you visited Luxembourg? What monuments/places have you seen/been to before? What is very local to Luxembourg? Explain that for the next 3 sessions, the children are going to design and then create their own mats and obstacles for a robot. Then, they will get to use the new resources they have created to programme and debug. Remind children that in these sessions they will need to think creatively (there may be more than one answer), show good communication skills and collaborate with people as they will be working within a group. The groups should be allowed to work through at their own pace. Steps within project: Creating the grid reference/ mat Children will need to calculate how big one ‘input’ for a Beebot is. (Mark where robot starts, mark where it finishes- measure the difference). They can then use this to create a grid reference on a large sheet of paper. Flip chart paper could be utilised to support. (use vocabulary such as eeent, zwee, draÏ…) Create images to travel to Children to think of places in Luxembourg. What images do you need to include to make it exciting? How many images do you need? How will you make sure the beebot can travel over the images? Create obstacles. Children to think about physical obstacles that could be placed/ moved around on their mat. How could these be themed to match their mat e.g. red light, forest Trees (Mullerthal Region), Tram Tracks, Construction Zone… Creating challenge cards Can the children create challenge cards for a friend? E.g. one side a question the other an answer e.g. Where does this algorithm take you? Does this algorithm take you to X, can you correct the mistake? Vocabulary (see the pdf with the school planning): virun (forwards) zréck (backwards) riets (right) lénks (left) start/stop (same in English) eent (one) zwee (two) dräi (three) véier (four) fënnef (five)",
+  "ud": "Support/ Challenge and greater depth Mixed ability groups EAL Reinforce basic grammatical sentences and correct technical vocabulary Create dual language word mats with pictures Resources Flipchart paper to make grid on. Ruler Robots",
+  "week": "Weeks 4-7 project, lesson 4 (Week 4 Innovative Designer 21st Century Skills: Collaboration Creativity Communication)"
+ },
+ "u": "robots",
+ "words": [
+  "debug",
+  "test",
+  "algorithm",
+  "predict"
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "💚",
+     "id": "h",
+     "l": [
+      "Healthy",
+      "Saine",
+      "Gesund",
+      "Gesond"
+     ]
+    },
+    {
+     "e": "💔",
+     "id": "u",
+     "l": [
+      "Unhealthy",
+      "Malsaine",
+      "Ungesund",
+      "Ongesond"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "h",
+     "e": "👏",
+     "l": [
+      "A teacher praises your hard work",
+      "Un enseignant félicite ton travail",
+      "Eine Lehrkraft lobt deine Arbeit",
+      "En Enseignant lueft deng Aarbecht"
+     ]
+    },
+    {
+     "bin": "h",
+     "e": "🤗",
+     "l": [
+      "A friend asks how you are",
+      "Un ami te demande comment tu vas",
+      "Ein Freund fragt, wie es dir geht",
+      "E Frënd freet, wéi et dir geet"
+     ]
+    },
+    {
+     "bin": "u",
+     "e": "🎁",
+     "l": [
+      "Someone online offers gifts if you keep a secret",
+      "Quelqu'un en ligne offre des cadeaux si tu gardes un secret",
+      "Jemand online bietet Geschenke an, wenn du ein Geheimnis bewahrst",
+      "Een online bitt Kaddoen un, wann s du e Geheimnis behäls"
+     ]
+    },
+    {
+     "bin": "u",
+     "e": "📸",
+     "l": [
+      "Someone keeps asking for photos of you",
+      "Quelqu'un te demande sans arrêt des photos de toi",
+      "Jemand fragt dauernd nach Fotos von dir",
+      "Een freet dauernd no Fotoe vun dir"
+     ]
+    },
+    {
+     "bin": "u",
+     "e": "😠",
+     "l": [
+      "Someone laughs at you in a group chat",
+      "Quelqu'un se moque de toi dans un groupe de discussion",
+      "Jemand lacht dich im Gruppenchat aus",
+      "Een laacht dech am Gruppechat aus"
+     ]
+    }
+   ],
+   "title": [
+    "Healthy or unhealthy?",
+    "Saine ou malsaine ?",
+    "Gesund oder ungesund?",
+    "Gesond oder ongesond?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain what attention is.",
+   "Je sais expliquer ce qu'est l'attention.",
+   "Ich kann erklären, was Aufmerksamkeit ist.",
+   "Ech kann erklären, wat Opmierksamkeet ass."
+  ],
+  [
+   "I can sort examples of healthy and unhealthy attention.",
+   "Je sais trier des exemples d'attention saine et malsaine.",
+   "Ich kann Beispiele gesunder und ungesunder Aufmerksamkeit sortieren.",
+   "Ech kann Beispiller vu gesonder an ongesonder Opmierksamkeet sortéieren."
+  ],
+  [
+   "I can say how attention makes people feel.",
+   "Je sais dire ce que l'attention fait ressentir.",
+   "Ich kann sagen, wie sich Aufmerksamkeit anfühlt.",
+   "Ech kann soen, wéi Opmierksamkeet sech ufillt."
+  ]
+ ],
+ "goal": [
+  "To understand that some attention is healthy and some is not.",
+  "Comprendre que certaines attentions sont saines et d'autres non.",
+  "Verstehen, dass manche Aufmerksamkeit gesund ist und manche nicht.",
+  "Verstoen, datt verschidden Opmierksamkeet gesond ass an aner net."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Attention is when someone notices you, talks to you or gives you time. It is nice to be noticed!",
+   "L'attention, c'est quand quelqu'un te remarque, te parle ou te consacre du temps. C'est agréable !",
+   "Aufmerksamkeit ist, wenn jemand dich bemerkt, mit dir spricht oder dir Zeit schenkt. Das fühlt sich gut an!",
+   "Opmierksamkeet ass, wann een dech bemierkt, mat dir schwätzt oder dir Zäit schenkt. Dat ass flott!"
+  ],
+  [
+   "Healthy attention makes you feel safe and good. Unhealthy attention makes you feel worried, pressured or uncomfortable.",
+   "L'attention saine te fait te sentir en sécurité et bien. L'attention malsaine te rend inquiet, sous pression ou mal à l'aise.",
+   "Gesunde Aufmerksamkeit lässt dich sicher und gut fühlen. Ungesunde macht dir Sorgen, Druck oder ein ungutes Gefühl.",
+   "Gesond Opmierksamkeet léisst dech sécher a gutt fillen. Ongesond mécht dir Suergen, Drock oder en ongutt Gefill."
+  ]
+ ],
+ "n": "1.2.9",
+ "next": {
+  "t": [
+   "Good and bad attention",
+   "Bonne et mauvaise attention",
+   "Gute und schlechte Aufmerksamkeit",
+   "Gutt a schlecht Opmierksamkeet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-10-good-and-bad-attention/"
+ },
+ "prev": {
+  "t": [
+   "Store, test and improve",
+   "Stocker, tester et améliorer",
+   "Speichern, testen und verbessern",
+   "Späicheren, testen a verbesseren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-8-store-test-and-improve/"
+ },
+ "share": [
+  "How can you tell if attention is healthy or unhealthy?",
+  "Comment savoir si une attention est saine ou malsaine ?",
+  "Woran erkennst du, ob Aufmerksamkeit gesund oder ungesund ist?",
+  "Wéi erkenns du, ob Opmierksamkeet gesond oder ongesond ass?"
+ ],
+ "slug": "y4-1-2-9-healthy-and-unhealthy-attention",
+ "std": {
+  "c": [
+   "E3-SYS-SE-13",
+   "E3-SOC-ET-17"
+  ],
+  "d": [
+   "DL3",
+   "DL4"
+  ],
+  "i": [
+   "1.2.c",
+   "1.2.b"
+  ],
+  "n": [
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Healthy and unhealthy attention",
+  "Attention saine et malsaine",
+  "Gesunde und ungesunde Aufmerksamkeit",
+  "Gesond an ongesond Opmierksamkeet"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Discuss: when did someone give you attention that felt good?",
+   "Discutez : quand quelqu'un t'a-t-il donné une attention agréable ?",
+   "Besprecht: Wann hat dir jemand Aufmerksamkeit geschenkt, die sich gut anfühlte?",
+   "Diskutéiert: Wéini huet een dir Opmierksamkeet geschenkt, déi sech gutt ugefillt huet?"
+  ],
+  [
+   "Use the attention barometers in your OneNote e-safety section to show how each example feels.",
+   "Utilise les baromètres d'attention de ta section e-safety dans OneNote pour montrer ce que chaque exemple fait ressentir.",
+   "Zeige mit den Aufmerksamkeits-Barometern in deinem OneNote-Abschnitt E-Safety, wie sich jedes Beispiel anfühlt.",
+   "Weis mat den Opmierksamkeets-Barometeren an denger OneNote-Sektioun E-Safety, wéi sech all Beispill ufillt."
+  ],
+  [
+   "If anything online worries you: stop, block, report and tell a trusted adult.",
+   "Si quelque chose t'inquiète en ligne : arrête, bloque, signale et parles-en à un adulte de confiance.",
+   "Wenn dir online etwas Sorgen macht: aufhören, blockieren, melden und einer Vertrauensperson erzählen.",
+   "Wann dir online eppes Suerge mécht: ophalen, blockéieren, mellen an et engem Erwuessenen, deem s du vertraus, soen."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE 1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online. \nISTE 1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online.",
+  "kq": "",
+  "res": null,
+  "resT": "Log in details\nComputers\nSeesaw logins\nHeadphones",
+  "teach": "Starter:\n\nChildren login to the computers (with support) and then open the typing app (ndovu.org.uk/type), they will continue from where they think they got up to last time. Use this time to support other children logging in whilst keeping an eye on whether the children are using their fingers correctly. When they are all logged in give the class 5 minutes before bringing them together for the main task.\n\nMain activity: \n\nThe children will be learning about healthy / unhealthy attention. They will need to use the barometers in their section of the OneNote, under esafety to reflect their responses.\n\nIntroduction: Today’s activity is going to be about different types of attention. Ask can anyone explain what giving someone attention is? You might be able to think of a time when you wanted to show someone something and they didn’t have time to look, or when someone said well-done for something you have done that really well- that’s someone paying attention to us. Definition of attention: It is always nice when someone notices us, talks to us and gives us their time and attention, it can make us feel happy and loved. Sometimes it might feel like people are not listening to us or giving us the time that we want, and this can make us do things that make them pay attention. \n1. Explain that you are going to think about different types of attention. Read the definition of attention and what good/positive/healthy attention is and what examples of bad/unhealthy/negative attention are. Not everything we do for attention is good/positive/healthy (use what fits best for the group) and not all types of attention that people give us is good/positive/healthy. Good/positive/healthy things that we can do for attention are: E.g. things that you do that you might be proud of at school, or nice things you do for your family and friends. Bad/unhealthy/negative attention that people can give us could be; E.g. Saying you are really cool for doing something that makes you feel upset . \n2. Show children where the barometers are on OneNote for them to complete \n3. Explain that you are going to read out some examples of types of good attention, and bad attention. For each example a volunteer in each pair or small group has to move the dial to where on barometer/slider it should go. RED for bad attention Orange/Yellow for OK attention and Green for good attention.\n\nUse the PowerPoint and go through pages 1-12 with the children, allowing time for discussion. Use the notes to make sure we are very clear in the terminology we use with the children.\n\nHardware and Software 1:\n\nNow open the Seesaw app. You will need to assign https://app.seesaw.me/#/activities/library?premium_activity=prompt.709bef82-8979-4f62-89df-341d1b50c9e2&tab=school before the lesson giving Introduction and Practice to your class so they can watch the introductory video and complete the first assignment. \n\nPlenary:\n\nDiscuss successes and areas the children have struggled, mirror something onto the board that a child has done well with or needs help from the rest of the class to work through. (In the first lesson you may not have time for a plenary).",
+  "ud": "Teacher to assist as needed. \n\nMore able pupils to support nearby peers. Consider seating plan or ICT buddy system.",
+  "week": "1"
+ },
+ "u": "esafety",
+ "words": [
+  "attention",
+  "healthy",
+  "unhealthy"
+ ]
+}

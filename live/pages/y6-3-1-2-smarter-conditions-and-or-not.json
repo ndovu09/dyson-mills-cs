@@ -1,0 +1,309 @@
+{
+ "act": [
+  {
+   "id": "D3KJYWBt5tQ",
+   "title": [
+    "Validation in Python",
+    "La validation en Python",
+    "Validierung in Python",
+    "Validéierung am Python"
+   ],
+   "type": "video"
+  },
+  {
+   "tasks": [
+    {
+     "in": "\\band\\b",
+     "l": [
+      "Test a condition with and",
+      "Teste une condition avec and",
+      "Teste eine Bedingung mit and",
+      "Test eng Konditioun mat and"
+     ],
+     "out": "^(True|False)$"
+    },
+    {
+     "in": "\\bor\\b",
+     "l": [
+      "Test a condition with or",
+      "Teste une condition avec or",
+      "Teste eine Bedingung mit or",
+      "Test eng Konditioun mat or"
+     ],
+     "out": "^(True|False)$"
+    },
+    {
+     "in": "\\.lower\\(\\)",
+     "l": [
+      "Try \"HeLLo\".lower()",
+      "Essaie \"HeLLo\".lower()",
+      "Probiere \"HeLLo\".lower()",
+      "Prouf \"HeLLo\".lower()"
+     ]
+    },
+    {
+     "in": "isdigit\\(\\)",
+     "l": [
+      "Try \"12\".isdigit() and \"twelve\".isdigit()",
+      "Essaie \"12\".isdigit() et \"twelve\".isdigit()",
+      "Probiere \"12\".isdigit() und \"twelve\".isdigit()",
+      "Prouf \"12\".isdigit() an \"twelve\".isdigit()"
+     ]
+    }
+   ],
+   "type": "pyshell"
+  },
+  {
+   "code": "age = int(input(\"How old are you? \"))\nday = input(\"What day is it? \").lower().strip()\nif day == \"tuesday\":\n    print(\"Tuesday special: 5 euros\")\n",
+   "instr": [
+    "Children under 12 and adults 65 or over pay 6 euros; everyone else pays 10. On Tuesdays everyone pays 5. Finish the program with or, and/elif.",
+    "Les enfants de moins de 12 ans et les adultes de 65 ans ou plus paient 6 euros ; les autres 10. Le mardi, tout le monde paie 5. Termine le programme avec or, and/elif.",
+    "Kinder unter 12 und Erwachsene ab 65 zahlen 6 Euro, alle anderen 10. Dienstags zahlen alle 5. Vervollständige das Programm mit or, and/elif.",
+    "Kanner ënner 12 an Erwuessener vu 65 un bezuelen 6 Euro, all déi aner 10. Dënschdes bezuelt jidderee 5. Maach de Programm mat or, and/elif fäerdeg."
+   ],
+   "tasks": [
+    {
+     "code": "age\\s*<\\s*12\\s+or\\s+age\\s*>=\\s*65|age\\s*>=\\s*65\\s+or\\s+age\\s*<\\s*12",
+     "l": [
+      "Use or for the 6 euro tickets",
+      "Utilise or pour les billets à 6 euros",
+      "Benutze or für die 6-Euro-Karten",
+      "Benotz or fir d'Billjeeë fir 6 Euro"
+     ]
+    },
+    {
+     "code": "elif[\\s\\S]*else",
+     "l": [
+      "Use elif and else",
+      "Utilise elif et else",
+      "Benutze elif und else",
+      "Benotz elif an else"
+     ]
+    },
+    {
+     "l": [
+      "Test it with a child, an adult and a Tuesday",
+      "Teste avec un enfant, un adulte et un mardi",
+      "Teste mit einem Kind, einem Erwachsenen und einem Dienstag",
+      "Test mat engem Kand, engem Erwuessenen an engem Dënschdeg"
+     ],
+     "out": "\\b(6|10) euros"
+    }
+   ],
+   "title": [
+    "Cinema tickets",
+    "Billets de cinéma",
+    "Kinokarten",
+    "Kinosbilljeeën"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "text = input(\"How many sweets do you want? \")\nsweets = int(text)\nprint(\"Here are\", sweets, \"sweets!\")\n",
+   "instr": [
+    "Type \"twelve\": the program crashes. Add validation so it says \"Please type a number\" instead.",
+    "Tape \"twelve\" : le programme plante. Ajoute une validation pour qu'il dise \"Please type a number\" à la place.",
+    "Tippe \"twelve\": Das Programm stürzt ab. Füge eine Prüfung hinzu, damit es stattdessen \"Please type a number\" sagt.",
+    "Tipp \"twelve\": De Programm stierzt of. Setz eng Validatioun derbäi, fir datt en amplaz \"Please type a number\" seet."
+   ],
+   "tasks": [
+    {
+     "code": "isdigit\\(\\)",
+     "l": [
+      "Use .isdigit() to check",
+      "Utilise .isdigit() pour vérifier",
+      "Prüfe mit .isdigit()",
+      "Préif mat .isdigit()"
+     ]
+    },
+    {
+     "code": "if\\s+(not\\s+)?text\\.isdigit\\(\\)",
+     "l": [
+      "Put the check in an if",
+      "Mets la vérification dans un if",
+      "Setze die Prüfung in ein if",
+      "Setz d'Préiwung an en if"
+     ]
+    },
+    {
+     "l": [
+      "Type \"twelve\": no crash, just a message",
+      "Tape \"twelve\" : pas de plantage, juste un message",
+      "Tippe \"twelve\": kein Absturz, nur eine Meldung",
+      "Tipp \"twelve\": keen Ofstuerz, just e Message"
+     ],
+     "out": "Please type a number"
+    }
+   ],
+   "title": [
+    "Check the input first",
+    "Vérifie d'abord la saisie",
+    "Prüfe zuerst die Eingabe",
+    "Préif fir d'éischt d'Agab"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use and, or and not in an if.",
+   "Je sais utiliser and, or et not dans un if.",
+   "Ich kann and, or und not in einem if benutzen.",
+   "Ech kann and, or an not an engem if benotzen."
+  ],
+  [
+   "I can tidy an answer with .lower() and .strip().",
+   "Je sais nettoyer une réponse avec .lower() et .strip().",
+   "Ich kann eine Antwort mit .lower() und .strip() aufräumen.",
+   "Ech kann eng Äntwert mat .lower() an .strip() opraumen."
+  ],
+  [
+   "I can check input before using it (validation).",
+   "Je sais vérifier une saisie avant de l'utiliser (validation).",
+   "Ich kann eine Eingabe prüfen, bevor ich sie benutze (Validierung).",
+   "Ech kann eng Agab préiwen, ier ech se benotzen (Validatioun)."
+  ]
+ ],
+ "goal": [
+  "To combine conditions with and, or and not, and to check that the user's input makes sense.",
+  "Combiner des conditions avec and, or et not, et vérifier que la saisie de l'utilisateur a du sens.",
+  "Bedingungen mit and, or und not verbinden und prüfen, ob die Eingabe sinnvoll ist.",
+  "Konditioune mat and, or an not verbannen a préiwen, ob d'Agab Sënn mécht."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "and is True only if both sides are True. or is True if at least one side is True. not flips True and False. Example: if age >= 8 and height >= 120: lets you ride.",
+   "and est True seulement si les deux côtés sont True. or est True si au moins un côté est True. not inverse True et False. Exemple : if age >= 8 and height >= 120: te laisse monter.",
+   "and ist nur True, wenn beide Seiten True sind. or ist True, wenn mindestens eine Seite True ist. not dreht True und False um. Beispiel: if age >= 8 and height >= 120: lässt dich fahren.",
+   "and ass just True, wa béid Säiten True sinn. or ass True, wa mindestens eng Säit True ass. not dréint True a False ëm. Beispill: if age >= 8 and height >= 120: léisst dech fueren."
+  ],
+  [
+   "Users type in unexpected ways: \" Paris\", \"PARIS\", \"paris\". answer.lower().strip() turns all of them into \"paris\" before you compare.",
+   "Les utilisateurs tapent de façons inattendues : \" Paris\", \"PARIS\", \"paris\". answer.lower().strip() les transforme tous en \"paris\" avant la comparaison.",
+   "Nutzer tippen unerwartet: \" Paris\", \"PARIS\", \"paris\". answer.lower().strip() macht daraus vor dem Vergleich immer \"paris\".",
+   "Benotzer tippen onerwaart: \" Paris\", \"PARIS\", \"paris\". answer.lower().strip() mécht virum Vergläich aus allem \"paris\"."
+  ],
+  [
+   "Validation means checking input is sensible before using it. text.isdigit() is True only if the text is all digits, so you can check before using int().",
+   "Valider, c'est vérifier qu'une saisie est sensée avant de l'utiliser. text.isdigit() est True seulement si le texte n'a que des chiffres : on peut vérifier avant int().",
+   "Validierung heißt, eine Eingabe zu prüfen, bevor man sie benutzt. text.isdigit() ist nur True, wenn der Text nur aus Ziffern besteht, so kannst du vor int() prüfen.",
+   "Validatioun heescht, eng Agab ze préiwen, ier een se benotzt. text.isdigit() ass just True, wann den Text nëmmen aus Zifferen ass, sou kanns du virun int() préiwen."
+  ]
+ ],
+ "n": "3.1.2",
+ "next": {
+  "t": [
+   "Count-controlled loops: for and range",
+   "Boucles à compteur : for et range",
+   "Zählschleifen: for und range",
+   "Zielschleefen: for a range"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-3-for-loops-and-range/"
+ },
+ "prev": {
+  "t": [
+   "Python recap: the code detective",
+   "Rappel Python : le détective du code",
+   "Python-Wiederholung: Code-Detektiv",
+   "Python-Widderhuelung: de Code-Detektiv"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-1-python-recap-the-code-detective/"
+ },
+ "share": [
+  "Give a real-life rule that needs and, and one that needs or.",
+  "Donne une règle de la vie réelle qui demande and, et une qui demande or.",
+  "Nenne eine Regel aus dem Alltag, die and braucht, und eine, die or braucht.",
+  "Nenn eng Reegel aus dem Alldag, déi and brauch, an eng, déi or brauch."
+ ],
+ "slug": "y6-3-1-2-smarter-conditions-and-or-not",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E5-PRO-VD-06",
+   "E5-PRO-TR-08"
+  ],
+  "d": [
+   "AP5",
+   "AP2"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS2.3",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Smarter conditions: and, or, not",
+  "Conditions plus fines : and, or, not",
+  "Genauere Bedingungen: and, or, not",
+  "Méi genee Konditiounen: and, or, not"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): set age = 10, then test age > 8 and age < 12, age < 8 or age > 12 and not age == 10. Predict each answer first.",
+   "🐚 Fenêtre Shell (interactive) : mets age = 10, puis teste age > 8 and age < 12, age < 8 or age > 12 et not age == 10. Prédis chaque réponse d'abord.",
+   "🐚 Shell-Fenster (interaktiv): setze age = 10 und teste dann age > 8 and age < 12, age < 8 or age > 12 und not age == 10. Sag jede Antwort vorher voraus.",
+   "🐚 Shell-Fënster (interaktiv): setz age = 10 an test dann age > 8 and age < 12, age < 8 or age > 12 an not age == 10. Sot all Äntwert virdrun viraus."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Improve your Year 5 quiz (or a new one): accept answers in any case and with extra spaces, and validate any number answers.",
+   "Améliore ton quiz de Year 5 (ou un nouveau) : accepte les réponses en majuscules ou minuscules, avec des espaces, et valide les réponses en nombres.",
+   "Verbessere dein Quiz aus Year 5 (oder ein neues): Akzeptiere Antworten in jeder Schreibweise und mit Leerzeichen, und prüfe Zahlenantworten.",
+   "Verbesser däi Quiz vum Year 5 (oder en neien): Akzeptéier Äntwerten a grousse a klenge Buschtawen a mat Espacen, a préif Zuelenäntwerten."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "P6.3 I can adapt / write a program for a specific person or group.\n\nSC\nI can use and, or and not in an if.\nI can tidy an answer with .lower() and .strip().\nI can check input before using it (validation).",
+  "kq": "When do you need and, and when do you need or? What could a user type that would break your program?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nVideo: Validation in Python",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a human logic game: stand up if you are 10 and have a pet (and), stand up if you are 10 or have a pet (or).\n10–20 min · Teach: and, or, not; tidying answers with .lower().strip(); validation with .isdigit() before int().\n20–30 min · Shell practice: predict then test conditions with and, or and not.\n30–50 min · Cinema tickets (or + elif) and Check the input first (validation) on the lesson page; then pupils improve their Year 5 quiz so it accepts answers in any case and validates number answers.\n50–60 min · Plenary: a real-life rule that needs and, and one that needs or.",
+  "ud": "Support: a partly written cinema program with the if lines in place.\nChallenge: add a family ticket rule (two adults and two children) using and.",
+  "week": "2"
+ },
+ "u": "python",
+ "words": [
+  "selection",
+  "validation",
+  "inputw"
+ ]
+}

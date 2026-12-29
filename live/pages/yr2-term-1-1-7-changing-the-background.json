@@ -1,0 +1,185 @@
+{
+ "act": [
+  {
+   "goals": [
+    {
+     "id": "reveal",
+     "l": [
+      "Find the hidden shape",
+      "Trouve la forme cachée",
+      "Finde die versteckte Form",
+      "Fann déi verstoppte Form"
+     ]
+    },
+    {
+     "id": "shape1",
+     "l": [
+      "Add a shape of your own",
+      "Ajoute une forme à toi",
+      "Füge eine eigene Form hinzu",
+      "Setz eng eege Form derbäi"
+     ]
+    }
+   ],
+   "instr": [
+    "Something is hiding on this page! Change the background to find it.",
+    "Quelque chose se cache sur cette page ! Change l'arrière-plan pour le trouver.",
+    "Auf dieser Seite versteckt sich etwas! Ändere den Hintergrund, um es zu finden.",
+    "Op dëser Säit verstoppt sech eppes! Änner den Hannergrond, fir et ze fannen."
+   ],
+   "revealMsg": [
+    "You found the hidden star!",
+    "Tu as trouvé l'étoile cachée !",
+    "Du hast den versteckten Stern gefunden!",
+    "Du hues de verstoppte Stär fonnt!"
+   ],
+   "start": [
+    {
+     "c": "#ffffff",
+     "c0": "#ffffff",
+     "hidden": true,
+     "k": "shape",
+     "sh": "star",
+     "w": 110,
+     "x": 185,
+     "y": 90
+    }
+   ],
+   "tools": [
+    "bg",
+    "shapes"
+   ],
+   "type": "studio"
+  }
+ ],
+ "can": [
+  [
+   "I can scan a QR code to log in to Seesaw.",
+   "Je sais scanner un QR code pour me connecter à Seesaw.",
+   "Ich kann einen QR-Code scannen, um mich bei Seesaw anzumelden.",
+   "Ech kann e QR-Code scannen, fir mech bei Seesaw unzemellen."
+  ],
+  [
+   "I can find the activity to respond to.",
+   "Je sais trouver l'activité à laquelle répondre.",
+   "Ich kann die Aktivität finden, auf die ich antworten soll.",
+   "Ech kann d'Aktivitéit fannen, op déi ech äntwere soll."
+  ],
+  [
+   "I can change the colour of the background.",
+   "Je sais changer la couleur de l'arrière-plan.",
+   "Ich kann die Farbe des Hintergrunds ändern.",
+   "Ech kann d'Faarf vum Hannergrond änneren."
+  ]
+ ],
+ "goal": [
+  "To change the background colour of an activity in Seesaw.",
+  "Changer la couleur de l'arrière-plan d'une activité dans Seesaw.",
+  "Die Hintergrundfarbe einer Aktivität in Seesaw ändern.",
+  "D'Hannergrondfaarf vun enger Aktivitéit am Seesaw änneren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The background is the colour behind everything on the page.",
+   "L'arrière-plan est la couleur derrière tout ce qui est sur la page.",
+   "Der Hintergrund ist die Farbe hinter allem auf der Seite.",
+   "Den Hannergrond ass d'Faarf hannert allem op der Säit."
+  ],
+  [
+   "A good background makes our work easier to read.",
+   "Un bon arrière-plan rend notre travail plus facile à lire.",
+   "Ein guter Hintergrund macht unsere Arbeit leichter lesbar.",
+   "E gudden Hannergrond mécht eis Aarbecht méi liicht ze liesen."
+  ],
+  [
+   "If a shape is the same colour as the background, it disappears!",
+   "Si une forme a la même couleur que l'arrière-plan, elle disparaît !",
+   "Wenn eine Form dieselbe Farbe hat wie der Hintergrund, verschwindet sie!",
+   "Wann eng Form déi selwecht Faarf huet wéi den Hannergrond, verschwënnt se!"
+  ]
+ ],
+ "n": "1.1.7",
+ "next": {
+  "t": [
+   "My dinosaur project",
+   "Mon projet dinosaure",
+   "Mein Dinosaurier-Projekt",
+   "Mäin Dinosaurier-Projet"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-8-my-dinosaur-project/"
+ },
+ "prev": {
+  "t": [
+   "Adding shapes",
+   "Ajouter des formes",
+   "Formen hinzufügen",
+   "Forme derbäisetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-6-adding-shapes/"
+ },
+ "share": [
+  "Which background colours make writing hard to read?",
+  "Quelles couleurs d'arrière-plan rendent l'écriture difficile à lire ?",
+  "Bei welchen Hintergrundfarben ist Schrift schwer zu lesen?",
+  "Bei wéi enge Hannergrondfaarwen ass Schrëft schwéier ze liesen?"
+ ],
+ "slug": "yr2-term-1-1-7-changing-the-background",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11"
+  ],
+  "d": [
+   "1-CA1",
+   "1-CS3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.c"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Changing the background",
+  "Changer l'arrière-plan",
+  "Den Hintergrund ändern",
+  "Den Hannergrond änneren"
+ ],
+ "task": [
+  [
+   "Scan the class QR code and log in to Seesaw.",
+   "Scanne le QR code de la classe et connecte-toi à Seesaw.",
+   "Scanne den QR-Code der Klasse und melde dich bei Seesaw an.",
+   "Scann de QR-Code vun der Klass a mell dech bei Seesaw un."
+  ],
+  [
+   "Find today's activity.",
+   "Trouve l'activité du jour.",
+   "Finde die heutige Aktivität.",
+   "Fann d'Aktivitéit vun haut."
+  ],
+  [
+   "Change the background colour until the hidden shape appears.",
+   "Change la couleur de l'arrière-plan jusqu'à ce que la forme cachée apparaisse.",
+   "Ändere die Hintergrundfarbe, bis die versteckte Form erscheint.",
+   "Änner d'Hannergrondfaarf, bis déi verstoppte Form erschéngt."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To change the background of an activity on seesaw. Success Criteria: I can use the camera app to scan a QR code and log in. I can find the activity to respond to. I can change the colour of the background. I can use the shape tool to add a shape and change it’s colour.",
+  "res": null,
+  "seesaw": "https://app.seesaw.me/pages/shared_activity?prompt_id=prompt.fe7cb431-f27d-453e-ac68-a157a7811644&share_token=n1lsYBPDQYGFekm4uIBA0g",
+  "teach": "Main Learning: Explain to the children that today we are going to learn how to use the background tool. Explain that sometimes we might want to change the background colour of our work to help use read our work more. Using the IWB show the children where to find the the background colour option and how to change the background. Individual Activity: Children to have a seesaw that gets them to change the colour of the background, so a shape appears. NB the teacher assigning the task will need to use this link to allow the activity to work.",
+  "ud": "Support Support with previous skills learnt within this topic. Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. EAL Basic language building e.g. Colour, size and shape words Word mats to support Evidence of Learning Response to activity on Seesaw. Resources iPads SeeSaw activity assigned (PDF saved with the school planning)",
+  "week": "Week 8"
+ },
+ "u": "seesaw",
+ "words": [
+  "backgroundw",
+  "colourw",
+  "shape"
+ ]
+}

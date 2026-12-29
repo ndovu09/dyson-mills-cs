@@ -1,0 +1,275 @@
+{
+ "act": [
+  {
+   "intro": [
+    "Plan your film together, one part at a time. Write your group's idea in each box, then tick it when your storyboard sheet for that part is done.",
+    "Planifiez votre film ensemble, une partie à la fois. Écrivez l'idée du groupe dans chaque case, puis cochez-la quand la feuille de storyboard de cette partie est prête.",
+    "Plant euren Film gemeinsam, Teil für Teil. Schreibt die Idee eurer Gruppe in jedes Feld und hakt es ab, wenn das Storyboard-Blatt dafür fertig ist.",
+    "Plangt äre Film zesummen, Deel fir Deel. Schreift d'Iddi vun ärer Grupp an all Feld a kacht et of, wann d'Storyboard-Blat dofir fäerdeg ass."
+   ],
+   "parts": [
+    {
+     "e": "🎯",
+     "h": [
+      "Audience and purpose",
+      "Public et but",
+      "Publikum und Zweck",
+      "Publikum an Zweck"
+     ],
+     "hints": [
+      [
+       "Start your sentence: “Our film is for … so that they …”",
+       "Commence ta phrase : « Notre film est pour … pour qu'ils … »",
+       "Beginne so: „Unser Film ist für …, damit sie …“",
+       "Fänk sou un: „Eise Film ass fir …, fir datt se …“"
+      ]
+     ],
+     "q": [
+      "Who is the film for, and what should they know, feel or do afterwards?",
+      "Pour qui est le film, et que doivent-ils savoir, ressentir ou faire après ?",
+      "Für wen ist der Film, und was sollen die Zuschauer danach wissen, fühlen oder tun?",
+      "Fir wien ass de Film, a wat sollen d'Zuschauer duerno wëssen, spieren oder maachen?"
+     ]
+    },
+    {
+     "e": "🎬",
+     "h": [
+      "The opening shot",
+      "Le premier plan",
+      "Die erste Einstellung",
+      "Déi éischt Astellung"
+     ],
+     "hints": [
+      [
+       "A wide shot shows where we are; a title over it tells the audience what the film is about.",
+       "Un plan d'ensemble montre où nous sommes ; un titre dessus dit au public de quoi parle le film.",
+       "Eine Totale zeigt, wo wir sind; ein Titel darüber sagt, worum es geht.",
+       "Eng Totale weist, wou mir sinn; en Titel driwwer seet, ëm wat et geet."
+      ]
+     ],
+     "q": [
+      "How will you grab the audience's attention in the first five seconds?",
+      "Comment allez-vous capter l'attention du public dans les cinq premières secondes ?",
+      "Wie fesselt ihr das Publikum in den ersten fünf Sekunden?",
+      "Wéi faasst dir d'Publikum an den éischte fënnef Sekonnen?"
+     ]
+    },
+    {
+     "e": "🧩",
+     "h": [
+      "The middle: 3 to 5 shots",
+      "Le milieu : 3 à 5 plans",
+      "Die Mitte: 3 bis 5 Einstellungen",
+      "D'Mëtt: 3 bis 5 Astellungen"
+     ],
+     "hints": [
+      [
+       "Mix shots: a medium shot of a presenter, then a close-up of the detail they talk about.",
+       "Varie les plans : un plan moyen du présentateur, puis un gros plan sur le détail dont il parle.",
+       "Mischt die Einstellungen: Halbtotale vom Moderator, dann Nahaufnahme vom Detail, über das er spricht.",
+       "Mëscht d'Astellungen: Hallwtotale vum Presentateur, dann Noaufnam vum Detail, iwwer dat e schwätzt."
+      ],
+      [
+       "Keep each shot short: 5 to 15 seconds.",
+       "Garde chaque plan court : 5 à 15 secondes.",
+       "Halte jede Einstellung kurz: 5 bis 15 Sekunden.",
+       "Hal all Astellung kuerz: 5 bis 15 Sekonnen."
+      ]
+     ],
+     "q": [
+      "What are the main points, in order? Which shot type suits each one?",
+      "Quels sont les points principaux, dans l'ordre ? Quel plan convient à chacun ?",
+      "Was sind die Hauptpunkte, der Reihe nach? Welche Einstellung passt zu jedem?",
+      "Wat sinn d'Haaptpunkten, an der Reiefolleg? Wéi eng Astellung passt zu all eenzelen?"
+     ]
+    },
+    {
+     "e": "🏁",
+     "h": [
+      "The ending",
+      "La fin",
+      "Der Schluss",
+      "De Schluss"
+     ],
+     "hints": [
+      [
+       "End with a short summary or a question, then the credits.",
+       "Termine par un court résumé ou une question, puis les crédits.",
+       "Endet mit einer kurzen Zusammenfassung oder einer Frage, dann kommt der Abspann.",
+       "Hält mat enger kuerzer Zesummefaassung oder enger Fro op, dann kënnt de Generik."
+      ]
+     ],
+     "q": [
+      "How will the film end so the audience remembers the message?",
+      "Comment le film se terminera-t-il pour que le public retienne le message ?",
+      "Wie endet der Film, damit sich das Publikum die Botschaft merkt?",
+      "Wéi hält de Film op, sou datt d'Publikum sech de Message mierkt?"
+     ]
+    },
+    {
+     "e": "🙋",
+     "h": [
+      "People and consent",
+      "Personnes et consentement",
+      "Personen und Einverständnis",
+      "Persounen an Averständnis"
+     ],
+     "hints": [
+      [
+       "Your teacher checks the permission list and gives out the jobs. Shots of hands, objects or places need no actors at all.",
+       "Ton enseignant vérifie la liste d'autorisations et répartit les rôles. Les plans de mains, d'objets ou de lieux n'ont besoin d'aucun acteur.",
+       "Eure Lehrkraft prüft die Erlaubnisliste und verteilt die Aufgaben. Einstellungen von Händen, Gegenständen oder Orten brauchen gar keine Schauspieler.",
+       "Ären Enseignant kontrolléiert d'Erlaabnislëscht a verdeelt d'Aufgaben. Astellunge vun Hänn, Saachen oder Plazen brauche guer keng Schauspiller."
+      ]
+     ],
+     "q": [
+      "Who appears in each shot? Has each person said yes? Where will you film so nobody else is in the background?",
+      "Qui apparaît dans chaque plan ? Chaque personne a-t-elle dit oui ? Où filmerez-vous pour que personne d'autre ne soit à l'arrière-plan ?",
+      "Wer ist in jeder Einstellung zu sehen? Hat jede Person Ja gesagt? Wo filmt ihr, damit niemand sonst im Hintergrund ist?",
+      "Wien ass an all Astellung ze gesinn? Huet all Persoun jo gesot? Wou filmt dir, sou datt soss keen am Hannergrond ass?"
+     ]
+    }
+   ],
+   "title": [
+    "Our film plan",
+    "Le plan de notre film",
+    "Unser Filmplan",
+    "Eise Filmplang"
+   ],
+   "type": "plan"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can draw a storyboard with a beginning, middle and end.",
+   "Je sais dessiner un storyboard avec un début, un milieu et une fin.",
+   "Ich kann ein Storyboard mit Anfang, Mitte und Schluss zeichnen.",
+   "Ech kann e Storyboard mat Ufank, Mëtt a Schluss zeechnen."
+  ],
+  [
+   "I can choose a shot type and angle for each part.",
+   "Je sais choisir un type de plan et un angle pour chaque partie.",
+   "Ich kann für jeden Teil Einstellung und Winkel wählen.",
+   "Ech kann fir all Deel Astellung a Wénkel wielen."
+  ],
+  [
+   "I can share out jobs fairly in my group.",
+   "Je sais répartir les rôles équitablement dans mon groupe.",
+   "Ich kann die Aufgaben in meiner Gruppe gerecht verteilen.",
+   "Ech kann d'Aufgaben a menger Grupp gerecht verdeelen."
+  ]
+ ],
+ "goal": [
+  "To plan a short film shot by shot for a chosen audience and purpose.",
+  "Planifier un court métrage plan par plan pour un public et un but choisis.",
+  "Einen Kurzfilm Einstellung für Einstellung für ein gewähltes Publikum und einen Zweck planen.",
+  "E Kuerzfilm Astellung fir Astellung fir e gewielt Publikum an en Zweck plangen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A storyboard is a plan of the film drawn as boxes, like a comic strip. Each box is one shot, with notes for what we see, what we hear and how long it lasts.",
+   "Un storyboard est un plan du film dessiné en cases, comme une bande dessinée. Chaque case est un plan, avec des notes sur ce qu'on voit, ce qu'on entend et la durée.",
+   "Ein Storyboard ist ein Plan des Films in Kästchen, wie ein Comic. Jedes Kästchen ist eine Einstellung, mit Notizen zu Bild, Ton und Dauer.",
+   "E Storyboard ass e Plang vum Film a Këschtercher, wéi e Comic. All Këschtchen ass eng Astellung, mat Notizen zu Bild, Toun an Dauer."
+  ],
+  [
+   "A shot list turns the storyboard into a to-do list for filming: shot number, place, who is in it and a consent tick for each person.",
+   "Une liste des plans transforme le storyboard en liste de tâches pour le tournage : numéro du plan, lieu, personnes présentes et une case de consentement pour chacune.",
+   "Eine Drehliste macht aus dem Storyboard eine Aufgabenliste: Nummer der Einstellung, Ort, wer mitspielt und ein Einverständnis-Häkchen für jede Person.",
+   "Eng Dréilëscht mécht aus dem Storyboard eng Aufgabelëscht: Nummer vun der Astellung, Plaz, wien dran ass an en Averständnis-Haken fir all Persoun."
+  ],
+  [
+   "Jobs in a film crew: director (keeps the plan), camera operator, presenter or actors, and sound and consent manager. Swap jobs so everyone tries something new.",
+   "Les rôles d'une équipe de tournage : réalisateur (garde le plan), cadreur, présentateur ou acteurs, et responsable du son et du consentement. Échangez les rôles pour que chacun essaie quelque chose de nouveau.",
+   "Aufgaben im Filmteam: Regie (hat den Plan), Kamera, Moderation oder Schauspiel, und Ton und Einverständnis. Tauscht die Aufgaben, damit alle etwas Neues ausprobieren.",
+   "Aufgaben an enger Filmequipe: Regie (huet de Plang), Kamera, Presentatioun oder Schauspill, an Toun an Averständnis. Tauscht d'Aufgaben, fir datt jiddereen eppes Neies probéiert."
+  ]
+ ],
+ "n": "3.2.3",
+ "next": {
+  "t": [
+   "Filming on the iPad",
+   "Filmer avec l'iPad",
+   "Mit dem iPad filmen",
+   "Mam iPad filmen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-4-filming-on-the-ipad/"
+ },
+ "prev": {
+  "t": [
+   "Consent: asking before we film",
+   "Le consentement : demander avant de filmer",
+   "Einverständnis: fragen, bevor wir filmen",
+   "Averständnis: froen, ier mir filmen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-2-2-consent-asking-before-we-film/"
+ },
+ "share": [
+  "Which shot in your plan are you most excited to film, and why?",
+  "Quel plan de ton projet as-tu le plus envie de filmer, et pourquoi ?",
+  "Auf welche Einstellung in eurem Plan freust du dich am meisten, und warum?",
+  "Op wéi eng Astellung an ärem Plang freet s du dech am meeschten, a firwat?"
+ ],
+ "slug": "y5-3-2-3-planning-our-film-storyboard-and-shot-list",
+ "std": {
+  "c": [
+   "E5-SOC-CE-19"
+  ],
+  "d": [
+   "CA2",
+   "AP1"
+  ],
+  "i": [
+   "1.4.a",
+   "1.6.d",
+   "1.7.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Planning our film: storyboard and shot list",
+  "Planifier notre film : storyboard et liste des plans",
+  "Unseren Film planen: Storyboard und Drehliste",
+  "Eise Film plangen: Storyboard an Dréilëscht"
+ ],
+ "task": [
+  [
+   "Fill in your group's storyboard sheet: one box per shot, with the shot type, what we see, what we hear and how many seconds.",
+   "Remplis la feuille de storyboard du groupe : une case par plan, avec le type de plan, ce qu'on voit, ce qu'on entend et le nombre de secondes.",
+   "Füllt euer Storyboard-Blatt aus: ein Kästchen pro Einstellung, mit Einstellungsgröße, Bild, Ton und Sekunden.",
+   "Fëllt äert Storyboard-Blat aus: ee Këschtchen pro Astellung, mat der Astellung, dem Bild, dem Toun an de Sekonnen."
+  ],
+  [
+   "Make a shot list from your storyboard. Next to every person's name, the consent manager ticks when they have said yes.",
+   "Fais une liste des plans à partir du storyboard. À côté du nom de chaque personne, le responsable du consentement coche quand elle a dit oui.",
+   "Macht aus dem Storyboard eine Drehliste. Neben jedem Namen macht die oder der Einverständnis-Verantwortliche ein Häkchen, wenn die Person Ja gesagt hat.",
+   "Maacht aus dem Storyboard eng Dréilëscht. Nieft all Numm mécht de Responsabel fir d'Averständnis en Haken, wann d'Persoun jo gesot huet."
+  ],
+  [
+   "Show your plan to your teacher before filming.",
+   "Montre ton plan à ton enseignant avant le tournage.",
+   "Zeigt euren Plan der Lehrkraft, bevor ihr filmt.",
+   "Weist äre Plang dem Enseignant, ier dir filmt."
+  ]
+ ],
+ "tn": {
+  "goal": "I can plan a short film shot by shot for a chosen audience and purpose.\n\nSC\nI can draw a storyboard with a beginning, middle and end.\nI can choose a shot type and angle for each part.\nI can share out jobs fairly in my group.",
+  "kq": "How will you grab attention in the first five seconds? Which shot suits each point? Who appears in each shot, and have they agreed? Where will you film so nobody else is in the background?",
+  "res": null,
+  "resT": "Lesson page (film plan)\nStoryboard and shot-list sheets (paper)\nThe school's photo and video consent list (teacher only)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: show a storyboard from a real film or advert. What does each box tell the crew?\n10–20 min · Teach: storyboard boxes (picture, what we hear, seconds), the shot list, and crew jobs: director, camera operator, presenter or actors, sound and consent manager. Jobs swap during filming.\n20–50 min · Groups use the film plan on the lesson page to agree each part, then draw their storyboard on paper (6–10 boxes) and write a shot list with a consent tick next to each person.\n50–60 min · Each group shows its plan to the teacher before filming. Check the locations and that every person in a shot has agreed and is on the permission list.",
+  "ud": "Support: a storyboard template with six boxes and the shot types printed in each box.\nChallenge: add a camera angle and a sound note (music, voice, quiet) to every box.",
+  "week": "3"
+ },
+ "u": "video",
+ "words": [
+  "storyboard",
+  "shot",
+  "consent"
+ ]
+}

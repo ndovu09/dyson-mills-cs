@@ -1,0 +1,324 @@
+{
+ "cans": [
+  [
+   "I can build a tkinter window with labels and buttons that call my functions.",
+   "Je sais construire une fenêtre tkinter avec des étiquettes et des boutons qui appellent mes fonctions.",
+   "Ich kann ein tkinter-Fenster mit Beschriftungen und Knöpfen bauen, die meine Funktionen aufrufen.",
+   "Ech kann eng tkinter-Fënster mat Beschrëftungen a Knäppercher bauen, déi meng Funktiounen opruffen."
+  ],
+  [
+   "I can draw on a canvas using x and y coordinates that start at the top left.",
+   "Je sais dessiner sur un canevas avec des coordonnées x et y qui partent d'en haut à gauche.",
+   "Ich kann auf einer Zeichenfläche mit x- und y-Koordinaten zeichnen, die oben links beginnen.",
+   "Ech kann op enger Zeechefläch mat x- an y-Koordinaten zeechnen, déi uewe lénks ufänken."
+  ],
+  [
+   "I can make a program react to events such as key presses and button clicks.",
+   "Je sais faire réagir un programme à des événements comme les touches et les clics.",
+   "Ich kann ein Programm auf Ereignisse wie Tastendrücke und Klicks reagieren lassen.",
+   "Ech kann e Programm op Evenementer wéi Tastendréck a Klicks reagéiere loossen."
+  ],
+  [
+   "I can check input and handle errors with try and except.",
+   "Je sais vérifier une saisie et gérer les erreurs avec try et except.",
+   "Ich kann Eingaben prüfen und Fehler mit try und except abfangen.",
+   "Ech kann Agaben iwwerpréiwen a Feeler mat try an except ofsécheren."
+  ],
+  [
+   "I can write a class with __init__, attributes and methods, and make objects from it.",
+   "Je sais écrire une classe avec __init__, des attributs et des méthodes, et en fabriquer des objets.",
+   "Ich kann eine Klasse mit __init__, Attributen und Methoden schreiben und daraus Objekte machen.",
+   "Ech kann eng Klass mat __init__, Attributter a Methode schreiwen an Objeten dovun maachen."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "Project: Pong with Ball and Bat classes",
+   "Projet : Pong avec les classes Ball et Bat",
+   "Projekt: Pong mit den Klassen Ball und Bat",
+   "Projet: Pong mat de Klassen Ball a Bat"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-7-pong-project-with-classes/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "window.mainloop()",
+     "window.mainloop()",
+     "window.mainloop()",
+     "window.mainloop()"
+    ],
+    [
+     "window.title(\"Game\")",
+     "window.title(\"Game\")",
+     "window.title(\"Game\")",
+     "window.title(\"Game\")"
+    ],
+    [
+     "from tkinter import *",
+     "from tkinter import *",
+     "from tkinter import *",
+     "from tkinter import *"
+    ]
+   ],
+   "pic": "🪟",
+   "q": [
+    "Which line keeps a tkinter window open and waiting for clicks and key presses?",
+    "Quelle ligne garde une fenêtre tkinter ouverte, en attente de clics et de touches ?",
+    "Welche Zeile hält ein tkinter-Fenster offen und wartet auf Klicks und Tasten?",
+    "Wéi eng Zeil hält eng tkinter-Fënster op a waart op Klicks an Tasten?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "We give the button the function's name so it can call it later, when it is clicked",
+     "On donne au bouton le nom de la fonction pour qu'il l'appelle plus tard, au clic",
+     "Wir geben dem Knopf den Namen der Funktion, damit er sie später beim Klick aufruft",
+     "Mir ginn dem Knäppchen den Numm vun der Funktioun, fir datt et se méi spéit beim Klick opruffe kann"
+    ],
+    [
+     "Brackets are not allowed in tkinter",
+     "Les parenthèses sont interdites dans tkinter",
+     "Klammern sind in tkinter verboten",
+     "Klammere sinn an tkinter verbueden"
+    ],
+    [
+     "It makes the button run start straight away",
+     "Cela fait lancer start tout de suite",
+     "Dadurch läuft start sofort",
+     "Dat léisst start direkt lafen"
+    ]
+   ],
+   "pic": "🔘",
+   "q": [
+    "Button(window, text=\"Go\", command=start). Why is there no () after start?",
+    "Button(window, text=\"Go\", command=start). Pourquoi n'y a-t-il pas de () après start ?",
+    "Button(window, text=\"Go\", command=start). Warum steht nach start kein ()?",
+    "Button(window, text=\"Go\", command=start). Firwat steet no start keen ()?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Top left",
+     "En haut à gauche",
+     "Oben links",
+     "Uewe lénks"
+    ],
+    [
+     "In the middle",
+     "Au milieu",
+     "In der Mitte",
+     "An der Mëtt"
+    ],
+    [
+     "Bottom left",
+     "En bas à gauche",
+     "Unten links",
+     "Ënne lénks"
+    ]
+   ],
+   "pic": "📍",
+   "q": [
+    "On a canvas 400 wide and 300 high, where is the point (0, 0)?",
+    "Sur un canevas de 400 de large et 300 de haut, où se trouve le point (0, 0) ?",
+    "Wo liegt auf einer Zeichenfläche, 400 breit und 300 hoch, der Punkt (0, 0)?",
+    "Wou ass op enger Zeechefläch, 400 breet an 300 héich, de Punkt (0, 0)?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "get smaller",
+     "diminuer",
+     "kleiner werden",
+     "méi kleng ginn"
+    ],
+    [
+     "get bigger",
+     "augmenter",
+     "größer werden",
+     "méi grouss ginn"
+    ],
+    [
+     "stay the same",
+     "rester pareil",
+     "gleich bleiben",
+     "d'selwecht bleiwen"
+    ]
+   ],
+   "pic": "⬆️",
+   "q": [
+    "A shape is at y = 150 on a canvas. To move it UP the screen, y should…",
+    "Une forme est à y = 150 sur un canevas. Pour la faire MONTER à l'écran, y doit…",
+    "Eine Form ist bei y = 150 auf einer Zeichenfläche. Damit sie auf dem Bildschirm nach OBEN geht, muss y…",
+    "Eng Form ass bei y = 150 op enger Zeechefläch. Fir datt se um Bildschierm no UEWE geet, muss y…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "If the text is not a number, it shows a friendly message instead of crashing",
+     "Si le texte n'est pas un nombre, il affiche un message gentil au lieu de planter",
+     "Wenn der Text keine Zahl ist, zeigt es eine freundliche Meldung, statt abzustürzen",
+     "Wann den Text keng Zuel ass, weist et e frëndleche Message amplaz ofzestierzen"
+    ],
+    [
+     "It makes the program run faster",
+     "Il rend le programme plus rapide",
+     "Es macht das Programm schneller",
+     "Et mécht de Programm méi séier"
+    ],
+    [
+     "It deletes the box",
+     "Il efface la case",
+     "Es löscht das Feld",
+     "Et läscht d'Feld"
+    ]
+   ],
+   "pic": "🛟",
+   "q": [
+    "What does try and except do in this program? try: age = int(box.get()) except ValueError: show(\"Type a number\")",
+    "Que font try et except dans ce programme ? try: age = int(box.get()) except ValueError: show(\"Type a number\")",
+    "Was machen try und except in diesem Programm? try: age = int(box.get()) except ValueError: show(\"Type a number\")",
+    "Wat maachen try an except an dësem Programm? try: age = int(box.get()) except ValueError: show(\"Type a number\")"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "A class is the blueprint (factory); an object is one thing made from it",
+     "Une classe est le plan (l'usine) ; un objet est une chose fabriquée à partir d'elle",
+     "Eine Klasse ist der Bauplan (die Fabrik); ein Objekt ist ein daraus gebautes Ding",
+     "Eng Klass ass de Bauplang (d'Fabréck); en Objet ass eng Saach, déi doraus gemaach gëtt"
+    ],
+    [
+     "They are two names for the same thing",
+     "Ce sont deux noms pour la même chose",
+     "Es sind zwei Namen für dasselbe",
+     "Et sinn zwee Nimm fir déi selwecht Saach"
+    ],
+    [
+     "An object is a kind of loop",
+     "Un objet est une sorte de boucle",
+     "Ein Objekt ist eine Art Schleife",
+     "En Objet ass eng Zort Schleef"
+    ]
+   ],
+   "pic": "🏭",
+   "q": [
+    "What is the difference between a class and an object?",
+    "Quelle est la différence entre une classe et un objet ?",
+    "Was ist der Unterschied zwischen einer Klasse und einem Objekt?",
+    "Wat ass den Ënnerscheed tëscht enger Klass an engem Objet?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "An attribute: data that belongs to this object",
+     "Un attribut : une donnée qui appartient à cet objet",
+     "Ein Attribut: Daten, die zu diesem Objekt gehören",
+     "En Attribut: Donnéeën, déi zu dësem Objet gehéieren"
+    ],
+    [
+     "A method",
+     "Une méthode",
+     "Eine Methode",
+     "Eng Method"
+    ],
+    [
+     "A new window",
+     "Une nouvelle fenêtre",
+     "Ein neues Fenster",
+     "Eng nei Fënster"
+    ]
+   ],
+   "pic": "⚙️",
+   "q": [
+    "Inside a class, what does self.speed = 5 create?",
+    "Dans une classe, que crée self.speed = 5 ?",
+    "Was erzeugt self.speed = 5 in einer Klasse?",
+    "Wat mécht self.speed = 5 an enger Klass?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Each object keeps its own position and speed, and we can make more of them easily",
+     "Chaque objet garde sa propre position et sa vitesse, et on peut facilement en fabriquer d'autres",
+     "Jedes Objekt behält seine eigene Position und Geschwindigkeit, und man kann leicht mehr davon machen",
+     "All Objet hält seng eege Positioun a Vitess, an et ka ganz einfach méi dovu maachen"
+    ],
+    [
+     "Classes are the only way to draw shapes",
+     "Les classes sont le seul moyen de dessiner des formes",
+     "Klassen sind der einzige Weg, Formen zu zeichnen",
+     "Klasse sinn deen eenzege Wee, fir Formen ze zeechnen"
+    ],
+    [
+     "Python cannot move shapes without classes",
+     "Python ne peut pas déplacer de formes sans classes",
+     "Python kann ohne Klassen keine Formen bewegen",
+     "Python kann ouni Klassen keng Forme beweegen"
+    ]
+   ],
+   "pic": "🏓",
+   "q": [
+    "In Pong, why make the ball and the bat from classes?",
+    "Dans Pong, pourquoi fabriquer la balle et la raquette à partir de classes ?",
+    "Warum baut man in Pong Ball und Schläger aus Klassen?",
+    "Firwat mécht een am Pong de Ball an de Bat aus Klassen?"
+   ]
+  }
+ ],
+ "slug": "y6-3-2-python-3-windows-buttons-and-objects-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04",
+   "E5-PRO-TR-08",
+   "E5-PRO-VD-06",
+   "MS-ALG-PS-02",
+   "MS-PRO-PD-13"
+  ],
+  "d": [
+   "AP1",
+   "AP2",
+   "AP3",
+   "AP4",
+   "AP5",
+   "AP6",
+   "AP7"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.c",
+   "1.4.a",
+   "1.4.c",
+   "1.5.c",
+   "1.5.d",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS3.3"
+  ]
+ },
+ "u": "pygui"
+}

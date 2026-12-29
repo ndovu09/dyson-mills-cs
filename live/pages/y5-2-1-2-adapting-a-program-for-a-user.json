@@ -1,0 +1,281 @@
+{
+ "act": [
+  {
+   "actions": [
+    "icon",
+    "rps",
+    "txt",
+    "tone",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "shake",
+    "a",
+    "b"
+   ],
+   "goals": [
+    {
+     "id": "rps",
+     "l": [
+      "Shake shows rock, paper or scissors",
+      "Secouer affiche pierre, feuille ou ciseaux",
+      "Schütteln zeigt Stein, Papier oder Schere",
+      "Rëselen weist Steen, Pabeier oder Schéier"
+     ]
+    },
+    {
+     "id": "startText",
+     "l": [
+      "Show instructions for your user on start",
+      "Afficher des consignes au démarrage",
+      "Beim Start eine Anleitung zeigen",
+      "Beim Start eng Uleedung weisen"
+     ]
+    },
+    {
+     "id": "sound",
+     "l": [
+      "Add a sound for users who can't see the screen well",
+      "Ajouter un son pour ceux qui voient mal l'écran",
+      "Einen Ton für Nutzer hinzufügen, die schlecht sehen",
+      "En Toun fir Benotzer derbäisetzen, déi schlecht gesinn"
+     ]
+    }
+   ],
+   "type": "microbit"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🧒",
+        "l": [
+         "a Year 1 child",
+         "un enfant de Year 1",
+         "ein Kind aus Year 1",
+         "e Kand aus dem Year 1"
+        ]
+       },
+       {
+        "e": "👓",
+        "l": [
+         "someone with poor eyesight",
+         "quelqu'un qui voit mal",
+         "jemanden, der schlecht sieht",
+         "een, deen schlecht gesäit"
+        ]
+       },
+       {
+        "e": "🏆",
+        "l": [
+         "a friend who loves challenges",
+         "un ami qui aime les défis",
+         "einen Freund, der Herausforderungen liebt",
+         "e Frënd, deen Erausfuerderunge gär huet"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🐢",
+        "l": [
+         "make it slower",
+         "le ralentir",
+         "es langsamer machen",
+         "et méi lues maachen"
+        ]
+       },
+       {
+        "e": "🔊",
+        "l": [
+         "add sounds",
+         "ajouter des sons",
+         "Töne hinzufügen",
+         "Téin derbäisetzen"
+        ]
+       },
+       {
+        "e": "⚡",
+        "l": [
+         "make it faster and harder",
+         "le rendre plus rapide et plus dur",
+         "es schneller und schwerer machen",
+         "et méi séier a méi schwéier maachen"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My program is for {0}, so I will {1}.",
+      "Mon programme est pour {0}, alors je vais {1}.",
+      "Mein Programm ist für {0}, also werde ich {1}.",
+      "Mäi Programm ass fir {0}, also wäert ech {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Who is it for?",
+    "Pour qui ?",
+    "Für wen?",
+    "Fir wien?"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can build Rock, Paper, Scissors or Crashy Bird.",
+   "Je sais créer Pierre-feuille-ciseaux ou Crashy Bird.",
+   "Ich kann Schere, Stein, Papier oder Crashy Bird bauen.",
+   "Ech kann Steen, Pabeier, Schéier oder Crashy Bird bauen."
+  ],
+  [
+   "I can change it to suit a user.",
+   "Je sais le modifier pour un utilisateur.",
+   "Ich kann es für einen Nutzer anpassen.",
+   "Ech kann et fir e Benotzer upassen."
+  ],
+  [
+   "I can explain my changes.",
+   "Je sais expliquer mes modifications.",
+   "Ich kann meine Änderungen erklären.",
+   "Ech kann meng Ännerungen erklären."
+  ]
+ ],
+ "goal": [
+  "To adapt or write a program for a specific person or group.",
+  "Adapter ou écrire un programme pour une personne ou un groupe précis.",
+  "Ein Programm für eine bestimmte Person oder Gruppe anpassen oder schreiben.",
+  "E Programm fir eng bestëmmt Persoun oder e Grupp upassen oder schreiwen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Good programmers think about the user: a younger child, someone who can't see small pictures, or a friend who loves a challenge.",
+   "Les bons programmeurs pensent à l'utilisateur : un plus jeune, quelqu'un qui voit mal les petites images, ou un ami qui aime les défis.",
+   "Gute Programmierer denken an den Nutzer: ein jüngeres Kind, jemand, der kleine Bilder schlecht sieht, oder ein Freund, der Herausforderungen liebt.",
+   "Gutt Programméierer denken un de Benotzer: e méi jonkt Kand, een, deen kleng Biller schlecht gesäit, oder e Frënd, deen Erausfuerderunge gär huet."
+  ]
+ ],
+ "n": "2.1.2",
+ "next": {
+  "t": [
+   "A step counter or a music program",
+   "Un podomètre ou un programme musical",
+   "Ein Schrittzähler oder ein Musikprogramm",
+   "E Schrëttzieler oder e Musekprogramm"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-1-3-step-counter-or-music/"
+ },
+ "prev": {
+  "t": [
+   "micro:bit hardware",
+   "Le matériel du micro:bit",
+   "Die micro:bit-Hardware",
+   "D'micro:bit-Hardware"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-1-1-microbit-hardware/"
+ },
+ "share": [
+  "How did you change your program for your user, and why?",
+  "Comment as-tu adapté ton programme pour ton utilisateur, et pourquoi ?",
+  "Wie hast du dein Programm für deinen Nutzer geändert und warum?",
+  "Wéi hues du däi Programm fir däi Benotzer geännert a firwat?"
+ ],
+ "slug": "y5-2-1-2-adapting-a-program-for-a-user",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E4-ALG-PS-01"
+  ],
+  "d": [
+   "AP3",
+   "AP6",
+   "CA5"
+  ],
+  "i": [
+   "1.4.a",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Adapting a program for a user",
+  "Adapter un programme à un utilisateur",
+  "Ein Programm für einen Nutzer anpassen",
+  "E Programm fir e Benotzer upassen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom and join your teacher's session.",
+    "Ouvre micro:bit classroom et rejoins la session de ton enseignant.",
+    "Öffne micro:bit classroom und tritt der Sitzung deiner Lehrkraft bei.",
+    "Maach micro:bit classroom op a mell dech bei der Sessioun vun dengem Enseignant un."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Build Rock, Paper, Scissors or Crashy Bird with your teacher's instructions.",
+   "Crée Pierre-feuille-ciseaux ou Crashy Bird avec les consignes de ton enseignant.",
+   "Baue mit der Anleitung deiner Lehrkraft Schere, Stein, Papier oder Crashy Bird.",
+   "Bau mat der Uleedung vun dengem Enseignant Steen, Pabeier, Schéier oder Crashy Bird."
+  ],
+  [
+   "Choose a user and change your program for them.",
+   "Choisis un utilisateur et adapte ton programme pour lui.",
+   "Wähle einen Nutzer und passe dein Programm an.",
+   "Wiel e Benotzer a pass däi Programm un."
+  ],
+  [
+   "Download to a real micro:bit and test. Does it work for your user?",
+   "Télécharge sur un vrai micro:bit et teste. Est-ce que ça marche pour ton utilisateur ?",
+   "Lade auf einen echten micro:bit und teste. Funktioniert es für deinen Nutzer?",
+   "Lued op e richtege micro:bit an test. Funktionéiert et fir däi Benotzer?"
+  ]
+ ],
+ "tn": {
+  "goal": "LG: \nI can adapt / write a program for a specific person or group\n\nSC\nI will produce a simple working program\n\nI will adapt the program to solve a problem or improve the design",
+  "kq": "",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room",
+  "teach": "Creating our first complex program – Rockpaper Scissors or Crashy Bird (Teacher to decide)\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions in the OneNote choose as a teacher or class whether to do ‘Rockpaper Scissors’ or ‘Crashy bird’ – children have access to both in micro:bit classroom so you may choose to let them pick themselves.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can be opened again next session – this can also provide evidence of the work completed by the children.\n\nPlenary\n\nRecap the learning (possibly showing off a working piece of code or two). Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The OneNote notes may help some.\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+  "week": "2"
+ },
+ "u": "microbit",
+ "words": [
+  "random",
+  "event",
+  "remix"
+ ]
+}

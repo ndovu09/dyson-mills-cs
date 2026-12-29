@@ -1,0 +1,187 @@
+{
+ "act": [
+  {
+   "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Space</title>\n</head>\n<body>\n  <h1>Space</h1>\n  <p>Mars is called the Red Planet.</p>\n  <h2>Find out more</h2>\n\n</body>\n</html>",
+   "tasks": [
+    {
+     "l": [
+      "Add at least two links starting with https://",
+      "Ajoute au moins deux liens commençant par https://",
+      "Füge mindestens zwei Links mit https:// hinzu",
+      "Setz mindestens zwee Linke mat https:// derbäi"
+     ],
+     "min": 2,
+     "sel": "a[href^='http']"
+    },
+    {
+     "l": [
+      "Quote a source with <blockquote> or <q>",
+      "Cite une source avec <blockquote> ou <q>",
+      "Zitiere eine Quelle mit <blockquote> oder <q>",
+      "Zitéier eng Quell mat <blockquote> oder <q>"
+     ],
+     "sel": "blockquote, q"
+    },
+    {
+     "l": [
+      "Use link text that says where it goes",
+      "Utilise un texte de lien qui dit où il mène",
+      "Benutze Linktext, der das Ziel nennt",
+      "Benotz e Linktext, deen d'Zil nennt"
+     ],
+     "text": "<a [^>]*>(?!\\s*(click here|here|link)\\s*<)[^<]{6,}</a>"
+    }
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can write a link with <a href>.",
+   "Je sais écrire un lien avec <a href>.",
+   "Ich kann einen Link mit <a href> schreiben.",
+   "Ech kann e Link mat <a href> schreiwen."
+  ],
+  [
+   "I can quote a source and link to it.",
+   "Je sais citer une source et la relier.",
+   "Ich kann eine Quelle zitieren und verlinken.",
+   "Ech kann eng Quell zitéieren a verlinken."
+  ],
+  [
+   "I can make link text that says where it goes.",
+   "Je sais écrire un texte de lien qui dit où il mène.",
+   "Ich kann Linktext schreiben, der sagt, wohin er führt.",
+   "Ech kann e Linktext schreiwen, deen seet, wouhin e féiert."
+  ]
+ ],
+ "goal": [
+  "To use links to reach more content and reference my sources.",
+  "Utiliser des liens vers plus de contenu et citer mes sources.",
+  "Links nutzen, um auf mehr Inhalt zu verweisen und Quellen anzugeben.",
+  "Linken benotzen, fir op méi Inhalt ze verweisen an d'Quellen unzeginn."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "<a href=\"https://www.nhm.ac.uk/\">Natural History Museum</a>: the href is where the link goes; the text between the tags is what you click.",
+   "<a href=\"https://www.nhm.ac.uk/\">Musée d'histoire naturelle</a> : href indique la destination ; le texte entre les balises est ce que l'on clique.",
+   "<a href=\"https://www.nhm.ac.uk/\">Naturkundemuseum</a>: href ist das Ziel; der Text zwischen den Tags ist das, was man anklickt.",
+   "<a href=\"https://www.nhm.ac.uk/\">Naturkundemusée</a>: href ass d'Zil; den Text tëscht den Tags ass dat, wat ee klickt."
+  ],
+  [
+   "Good link text says where it goes (“NASA's page about Mars”), not just “click here”.",
+   "Un bon texte de lien dit où il mène (« La page de la NASA sur Mars »), pas seulement « clique ici ».",
+   "Guter Linktext sagt, wohin er führt („NASA-Seite über den Mars“), nicht nur „hier klicken“.",
+   "E gudde Linktext seet, wouhin e féiert („NASA-Säit iwwer de Mars“), net just „hei klicken“."
+  ]
+ ],
+ "n": "2.2.5",
+ "next": {
+  "t": [
+   "Testing and presenting our sites",
+   "Tester et présenter nos sites",
+   "Unsere Websites testen und präsentieren",
+   "Eis Websäiten testen a presentéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-6-testing-and-presenting-our-sites/"
+ },
+ "prev": {
+  "t": [
+   "Adding images",
+   "Ajouter des images",
+   "Bilder einfügen",
+   "Biller asetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-4-adding-images/"
+ },
+ "share": [
+  "Why do websites link to their sources?",
+  "Pourquoi les sites web font-ils des liens vers leurs sources ?",
+  "Warum verlinken Websites ihre Quellen?",
+  "Firwat verlinke Websäiten hir Quellen?"
+ ],
+ "slug": "y5-2-2-5-adding-links",
+ "std": {
+  "c": [
+   "E3-SYS-NT-14",
+   "E4-ALG-PS-01"
+  ],
+  "d": [
+   "CA2",
+   "DL2"
+  ],
+  "i": [
+   "1.3.a",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.5"
+  ]
+ },
+ "t": [
+  "Adding links",
+  "Ajouter des liens",
+  "Links einfügen",
+  "Linken asetzen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you'll need accurate typing for code!",
+    "Échauffement de frappe : il faut taper précisément pour coder !",
+    "Tipp-Aufwärmen: Für Code musst du genau tippen!",
+    "Tipp-Opwiermen: Fir Code muss du genee tippen!"
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Add links to other pages and to the sites where you found information.",
+   "Ajoute des liens vers d'autres pages et vers les sites où tu as trouvé des informations.",
+   "Füge Links zu anderen Seiten und zu den Seiten hinzu, wo du Informationen gefunden hast.",
+   "Setz Linken op aner Säiten an op d'Säiten derbäi, wou s du Informatioune fonnt hues."
+  ],
+  [
+   "Find a quote that supports your page and reference it.",
+   "Trouve une citation qui appuie ta page et cite sa source.",
+   "Finde ein Zitat für deine Seite und gib die Quelle an.",
+   "Fann en Zitat fir deng Säit a gëff d'Quell un."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can add content to my own web page\n\nSC \n\nI can use links to add routes to additional content.\n\nI can use links to reference content I have found on other sites.\n\nI can test my links to check all elements of my site work appropriately.",
+  "kq": "",
+  "res": null,
+  "resT": "ICT room / Notepad / OneDrive / Chrome",
+  "teach": "Adding links\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis is the last section of taught content. In this section we show how to add links and make references to other sites so show when we have made use of outside content on our webpage.\n\nThis isn’t complicated but a good deal of time should be given for the children to find and add quotes from sites which support their school research – links need to be included as shown in the OneNote example.\n\nThis webpage will be completed next lesson and shown to other classmates so if the children have a working page they should check if it is attractive and interesting – if all links work and see what can be done to improve on the site.\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "5"
+ },
+ "u": "html",
+ "words": [
+  "hyperlink",
+  "url",
+  "reference"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "act": [
+  {
+   "bubble": 1,
+   "goals": [
+    {
+     "id": "shape3",
+     "l": [
+      "Add three shapes",
+      "Ajoute trois formes",
+      "Füge drei Formen hinzu",
+      "Setz dräi Formen derbäi"
+     ]
+    },
+    {
+     "id": "shapeColour",
+     "l": [
+      "Change the colour of a shape",
+      "Change la couleur d'une forme",
+      "Ändere die Farbe einer Form",
+      "Änner d'Faarf vun enger Form"
+     ]
+    },
+    {
+     "id": "shapeBig",
+     "l": [
+      "Make a shape bigger",
+      "Agrandis une forme",
+      "Mach eine Form größer",
+      "Maach eng Form méi grouss"
+     ]
+    }
+   ],
+   "instr": [
+    "Add shapes, drag them around, then change their colour and size.",
+    "Ajoute des formes, déplace-les, puis change leur couleur et leur taille.",
+    "Füge Formen hinzu, verschiebe sie und ändere Farbe und Größe.",
+    "Setz Formen derbäi, réckel se an änner hir Faarf a Gréisst."
+   ],
+   "tools": [
+    "shapes"
+   ],
+   "type": "studio"
+  }
+ ],
+ "can": [
+  [
+   "I can scan a QR code to log in to Seesaw.",
+   "Je sais scanner un QR code pour me connecter à Seesaw.",
+   "Ich kann einen QR-Code scannen, um mich bei Seesaw anzumelden.",
+   "Ech kann e QR-Code scannen, fir mech bei Seesaw unzemellen."
+  ],
+  [
+   "I can find the activity to respond to.",
+   "Je sais trouver l'activité à laquelle répondre.",
+   "Ich kann die Aktivität finden, auf die ich antworten soll.",
+   "Ech kann d'Aktivitéit fannen, op déi ech äntwere soll."
+  ],
+  [
+   "I can use the shape tool to add a shape and change its colour.",
+   "Je sais utiliser l'outil formes pour ajouter une forme et changer sa couleur.",
+   "Ich kann mit dem Formen-Werkzeug eine Form hinzufügen und ihre Farbe ändern.",
+   "Ech kann mam Formen-Geschir eng Form derbäisetzen an hir Faarf änneren."
+  ]
+ ],
+ "goal": [
+  "To add shapes and change their colour and size.",
+  "Ajouter des formes et changer leur couleur et leur taille.",
+  "Formen hinzufügen und ihre Farbe und Größe ändern.",
+  "Forme derbäisetzen an hir Faarf a Gréisst änneren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Shapes can label our work, answer questions or make speech bubbles.",
+   "Les formes servent à légender notre travail, à répondre à des questions ou à faire des bulles.",
+   "Mit Formen können wir unsere Arbeit beschriften, Fragen beantworten oder Sprechblasen machen.",
+   "Mat Forme kënne mir eis Aarbecht beschrëften, Froen beäntweren oder Sproochblose maachen."
+  ],
+  [
+   "Drag the dots at the corners to make a shape bigger or smaller.",
+   "Fais glisser les points des coins pour agrandir ou rapetisser une forme.",
+   "Zieh an den Punkten in den Ecken, um eine Form größer oder kleiner zu machen.",
+   "Zéi un de Punkten an den Ecker, fir eng Form méi grouss oder méi kleng ze maachen."
+  ],
+  [
+   "Tap a shape, then choose a colour to change it.",
+   "Touche une forme, puis choisis une couleur.",
+   "Tippe auf eine Form und wähle dann eine Farbe.",
+   "Tipp op eng Form a wiel dann eng Faarf."
+  ]
+ ],
+ "n": "1.1.6",
+ "next": {
+  "t": [
+   "Changing the background",
+   "Changer l'arrière-plan",
+   "Den Hintergrund ändern",
+   "Den Hannergrond änneren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-7-changing-the-background/"
+ },
+ "prev": {
+  "t": [
+   "Adding text",
+   "Ajouter du texte",
+   "Text hinzufügen",
+   "Text derbäisetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-5-adding-text/"
+ },
+ "share": [
+  "When could a speech bubble help your work?",
+  "Quand une bulle pourrait-elle aider ton travail ?",
+  "Wann könnte eine Sprechblase deiner Arbeit helfen?",
+  "Wéini kéint eng Sproochblos denger Aarbecht hëllefen?"
+ ],
+ "slug": "yr2-term-1-1-6-adding-shapes",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11"
+  ],
+  "d": [
+   "1-CA1",
+   "1-DL3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.c"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Adding shapes",
+  "Ajouter des formes",
+  "Formen hinzufügen",
+  "Forme derbäisetzen"
+ ],
+ "task": [
+  [
+   "Scan the class QR code and log in to Seesaw.",
+   "Scanne le QR code de la classe et connecte-toi à Seesaw.",
+   "Scanne den QR-Code der Klasse und melde dich bei Seesaw an.",
+   "Scann de QR-Code vun der Klass a mell dech bei Seesaw un."
+  ],
+  [
+   "Find today's activity.",
+   "Trouve l'activité du jour.",
+   "Finde die heutige Aktivität.",
+   "Fann d'Aktivitéit vun haut."
+  ],
+  [
+   "Put the shapes in the right places on each page of the activity.",
+   "Place les formes aux bons endroits sur chaque page de l'activité.",
+   "Setze die Formen auf jeder Seite der Aktivität an die richtige Stelle.",
+   "Setz d'Formen op all Säit vun der Aktivitéit op déi richteg Plaz."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To add shapes and change their colour Success Criteria: I can use the camera app to scan a QR code and log in. I can find the activity to respond to. I can use the shape tool to add a shape and change it’s colour.",
+  "res": null,
+  "seesaw": "https://app.seesaw.me/pages/shared_activity?prompt_id=prompt.745f3225-0f3b-4414-b1ef-ce9a724ae69b&share_token=KOnSqxqwSwuxu07o_Ejjxw",
+  "teach": "Main Learning: Explain to the children that today we are going to learn how to use the shape tool. Sometimes we might need to use the shape tool to answer question or add speech bubbles. Using the IWB show the children where to find the shapes function and how to add and then alter the size and colour of the selected shape. Size is altered by clicking and then dragging the corner dots. The colour is altered by selecting shape and then using the colour slider on the right-hand side. Individual Activity: Children to open seesaw, sign in and then select the activity then complete the different challenges which require them to place different shapes in different parts, these are over multiple pages on the activity for ease.",
+  "ud": "Support Support with previous skills learnt within this topic. Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. Use of capital letter on the keyboard. EAL Basic language building e.g. Colour, size and shape words Word mats to support Evidence of Learning Response to activity on Seesaw. Resources iPads Seesaw activity assigned (PDF saved with the school planning)",
+  "week": "Week 7"
+ },
+ "u": "seesaw",
+ "words": [
+  "shape",
+  "colourw",
+  "size"
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "act": [
+  {
+   "id": "E-l5SyBaqIo",
+   "title": [
+    "Adding scores to our Kodu adventure",
+    "Ajouter des points à notre aventure Kodu",
+    "Unserem Kodu-Abenteuer Punkte hinzufügen",
+    "Eisem Kodu-Abenteuer Punkten derbäisetzen"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "11",
+       "11",
+       "11",
+       "11"
+      ],
+      [
+       "3",
+       "3",
+       "3",
+       "3"
+      ],
+      [
+       "15",
+       "15",
+       "15",
+       "15"
+      ]
+     ],
+     "pic": "🍎🍎🍏",
+     "q": [
+      "Red apple = 5 points, green apple = 1 point. You collect 2 red and 1 green. Score?",
+      "Pomme rouge = 5 points, verte = 1 point. Tu ramasses 2 rouges et 1 verte. Score ?",
+      "Roter Apfel = 5 Punkte, grüner = 1 Punkt. Du sammelst 2 rote und 1 grünen. Punkte?",
+      "Rouden Apel = 5 Punkten, gréngen = 1 Punkt. Du sammels 2 rout an 1 gréngen. Punkten?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Because its value changes during the game",
+       "Parce que sa valeur change pendant le jeu",
+       "Weil sich sein Wert im Spiel ändert",
+       "Well säi Wäert sech am Spill ännert"
+      ],
+      [
+       "Because it is green",
+       "Parce qu'il est vert",
+       "Weil er grün ist",
+       "Well en gréng ass"
+      ]
+     ],
+     "pic": "📦",
+     "q": [
+      "Why is the score called a variable?",
+      "Pourquoi le score est-il une variable ?",
+      "Warum heißt der Punktestand Variable?",
+      "Firwat heescht de Punktestand Variabel?"
+     ]
+    }
+   ],
+   "title": [
+    "Follow the score",
+    "Suis le score",
+    "Verfolge den Punktestand",
+    "Verfolleg de Punktestand"
+   ],
+   "type": "quiz"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🍎",
+        "l": [
+         "bump red apple",
+         "touche pomme rouge",
+         "roten Apfel berühren",
+         "rouden Apel beréieren"
+        ]
+       },
+       {
+        "e": "⭐",
+        "l": [
+         "bump star",
+         "touche étoile",
+         "Stern berühren",
+         "Stär beréieren"
+        ]
+       },
+       {
+        "e": "🪙",
+        "l": [
+         "bump coin",
+         "touche pièce",
+         "Münze berühren",
+         "Mënz beréieren"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "➕",
+        "l": [
+         "score 5 points",
+         "+5 points",
+         "5 Punkte",
+         "5 Punkten"
+        ]
+       },
+       {
+        "e": "➕",
+        "l": [
+         "score 1 point",
+         "+1 point",
+         "1 Punkt",
+         "1 Punkt"
+        ]
+       },
+       {
+        "e": "🎉",
+        "l": [
+         "score 10 and say “Bonus!”",
+         "+10 et dire « Bonus ! »",
+         "10 Punkte und „Bonus!“ sagen",
+         "10 Punkten a „Bonus!“ soen"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "WHEN {0} DO {1}",
+      "QUAND {0} FAIRE {1}",
+      "WENN {0} DANN {1}",
+      "WANN {0} DANN {1}"
+     ]
+    }
+   ],
+   "title": [
+    "Write a scoring rule",
+    "Écris une règle de score",
+    "Schreibe eine Punkteregel",
+    "Schreif eng Punktereegel"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain that a score is a variable.",
+   "Je sais expliquer qu'un score est une variable.",
+   "Ich kann erklären, dass ein Punktestand eine Variable ist.",
+   "Ech kann erklären, datt e Punktestand eng Variabel ass."
+  ],
+  [
+   "I can add points when something happens.",
+   "Je sais ajouter des points quand quelque chose arrive.",
+   "Ich kann Punkte geben, wenn etwas passiert.",
+   "Ech kann Punkte ginn, wann eppes geschitt."
+  ],
+  [
+   "I can give different points for different objects.",
+   "Je sais donner des points différents selon les objets.",
+   "Ich kann für verschiedene Objekte verschiedene Punkte geben.",
+   "Ech kann fir verschidden Objete verschidde Punkte ginn."
+  ]
+ ],
+ "goal": [
+  "To use a score variable and conditions in my game.",
+  "Utiliser une variable de score et des conditions dans mon jeu.",
+  "Eine Punkte-Variable und Bedingungen in meinem Spiel benutzen.",
+  "Eng Punkte-Variabel a Bedingungen a mengem Spill benotzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A variable is a value that changes. Your score starts at 0 and goes up as you play.",
+   "Une variable est une valeur qui change. Ton score commence à 0 et augmente pendant le jeu.",
+   "Eine Variable ist ein Wert, der sich ändert. Dein Punktestand beginnt bei 0 und steigt beim Spielen.",
+   "Eng Variabel ass e Wäert, deen sech ännert. Däi Punktestand fänkt bei 0 un a geet beim Spillen erop."
+  ],
+  [
+   "Conditions decide when to score: WHEN bump red apple DO score 5 points; WHEN bump green apple DO score 1 point.",
+   "Les conditions décident quand marquer : QUAND touche pomme rouge FAIRE +5 points ; QUAND touche pomme verte FAIRE +1 point.",
+   "Bedingungen entscheiden, wann es Punkte gibt: WENN roter Apfel berührt DANN 5 Punkte; WENN grüner Apfel DANN 1 Punkt.",
+   "Bedingungen entscheeden, wéini et Punkte gëtt: WANN rouden Apel beréiert DANN 5 Punkten; WANN gréngen Apel DANN 1 Punkt."
+  ]
+ ],
+ "n": "3.1.4",
+ "next": {
+  "t": [
+   "Health, winning and losing",
+   "Points de vie, gagner et perdre",
+   "Lebensenergie, Gewinnen und Verlieren",
+   "Liewensenergie, Gewannen a Verléieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-5-health-and-game-over/"
+ },
+ "prev": {
+  "t": [
+   "Adding challenges and changing the camera view",
+   "Ajouter des défis et changer la vue de la caméra",
+   "Herausforderungen und Kameraansicht",
+   "Erausfuerderungen a Kamera-Usiicht"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-1-3-challenges-and-camera-view/"
+ },
+ "share": [
+  "What is the computer word for a value that changes, like a score?",
+  "Quel est le mot informatique pour une valeur qui change, comme un score ?",
+  "Wie nennt man in der Informatik einen Wert, der sich ändert, wie einen Punktestand?",
+  "Wéi nennt een an der Informatik e Wäert, deen sech ännert, wéi e Punktestand?"
+ ],
+ "slug": "y3-3-1-4-scores-and-variables",
+ "std": {
+  "c": [
+   "E3-PRO-VD-06",
+   "E3-ALG-PS-01"
+  ],
+  "d": [
+   "AP5",
+   "AP6"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2"
+  ]
+ },
+ "t": [
+  "Scores and variables",
+  "Scores et variables",
+  "Punkte und Variablen",
+  "Punkten a Variabelen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accuracy first, then speed.",
+    "Échauffement de frappe : précision d'abord, puis vitesse.",
+    "Tipp-Aufwärmen: zuerst genau, dann schnell.",
+    "Tipp-Opwiermen: fir d'éischt genee, dann séier."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Add a score to your game using the video your teacher shows you.",
+   "Ajoute un score à ton jeu avec la vidéo que ton enseignant te montre.",
+   "Füge deinem Spiel mit dem Video, das deine Lehrkraft zeigt, einen Punktestand hinzu.",
+   "Setz mam Video, dat däin Enseignant weist, e Punktestand bei däi Spill."
+  ],
+  [
+   "Challenge: give more points for harder objects, or only for objects of one colour.",
+   "Défi : donne plus de points pour les objets difficiles, ou seulement pour une couleur.",
+   "Aufgabe: Gib mehr Punkte für schwierigere Objekte oder nur für eine Farbe.",
+   "Challenge: Gëff méi Punkte fir méi schwéier Objeten oder nëmme fir eng Faarf."
+  ],
+  [
+   "Save your world with a clear name.",
+   "Enregistre ton monde avec un nom clair.",
+   "Speichere deine Welt mit einem klaren Namen.",
+   "Späicher deng Welt mat engem däitlechen Numm."
+  ]
+ ],
+ "tn": {
+  "goal": "UK Nat. Curr.\"Work with variables and various forms of input and output.\"\n\nCSTA (L1B)1B-AP-09: Create programs that use variables to store and modify data.\n\nISTE1.5.c (Computational Thinker): Break problems into component parts... to understand complex systems.",
+  "kq": "Focus: Variables & Conditionals\nTerminology: \"We are tracking points. What is the computer word for a value that changes, like a score?\" (Answer: Variable) (Aligns with CSTA 1B-AP-09: Variables ).\nLogic (Conditionals): \"Complete this sentence: IF my character touches the apple, THEN the score should...\" (Aligns with UK Nat. Curr. logic goals).\nDifferentiation: \"If you wanted the game to be harder, how could you change the variable (score) rules?\" (e.g., losing points for hitting rocks) .",
+  "res": null,
+  "resT": "ICT room / Kodu",
+  "teach": "Scoring and lives\n\nStarter\n\nStart with the typing app (ndovu.org.uk/type) continuing to work on the children’s accuracy and speed in typing.\n\nMain\n\nIn this section we make the game more playable by adding scores (variables). The video shows a simple approach to this, but the children can take it further, adding a larger or smaller number of points for different objects – they can even allow points to be awarded only if the object is of a certain colour.\n\nTerminology: Replace \"Scoring\" with \"Variables\" in your teaching input. Explain that a score is just a number (data) that the computer remembers and changes.\n\nEncourage the children to share their practice with each other and learn from one another – they can use any remaining time to add objects, characters and extra sections to the settings to further enhance the game play.\n\nPlenary\n\nEnsure all work is saved, if a child has achieved something interesting allow them to demonstrate it to the class – otherwise use the screen sharing software to show the variations in the worlds they have made.",
+  "ud": "HA:\n\nFor higher achievers (HA), ask them to create a \"Countdown Timer\" (a variable that decreases) instead of just a score that increases.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "4"
+ },
+ "u": "kodu",
+ "words": [
+  "variable",
+  "score",
+  "whendo"
+ ]
+}

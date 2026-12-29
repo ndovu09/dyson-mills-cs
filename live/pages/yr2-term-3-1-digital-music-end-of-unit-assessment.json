@@ -1,0 +1,263 @@
+{
+ "cans": [
+  [
+   "I can say how music makes me feel.",
+   "Je sais dire ce que la musique me fait ressentir.",
+   "Ich kann sagen, wie Musik mich fühlen lässt.",
+   "Ech kann soen, wéi Musek mech fillt."
+  ],
+  [
+   "I can make a rhythm and a repeating pattern.",
+   "Je sais créer un rythme et un motif qui se répète.",
+   "Ich kann einen Rhythmus und ein sich wiederholendes Muster machen.",
+   "Ech kann e Rhythmus an e Muster, dat sech widderhëlt, maachen."
+  ],
+  [
+   "I can use high and low notes and change the tempo.",
+   "Je sais utiliser des notes aiguës et graves et changer le tempo.",
+   "Ich kann hohe und tiefe Töne nutzen und das Tempo ändern.",
+   "Ech kann héich an déif Téin benotzen an den Tempo änneren."
+  ],
+  [
+   "I can compose digital music for a picture.",
+   "Je sais composer une musique numérique pour une image.",
+   "Ich kann digitale Musik zu einem Bild komponieren.",
+   "Ech kann digital Musek fir e Bild komponéieren."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Our favourite fruit",
+   "Notre fruit préféré",
+   "Unser Lieblingsobst",
+   "Eist Léiwlingsuebst"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-1-our-favourite-fruit/"
+ },
+ "prev": {
+  "t": [
+   "Firework music",
+   "Musique de feu d'artifice",
+   "Feuerwerksmusik",
+   "Freedefeiermusek"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-6-firework-music/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A pattern of long and short sounds",
+     "Un motif de sons longs et courts",
+     "Ein Muster aus langen und kurzen Klängen",
+     "E Muster aus laangen a kuerzen Téin"
+    ],
+    [
+     "A very loud noise",
+     "Un bruit très fort",
+     "Ein sehr lautes Geräusch",
+     "E ganz haart Geräisch"
+    ],
+    [
+     "A kind of tablet",
+     "Une sorte de tablette",
+     "Eine Art Tablet",
+     "Eng Zort Tablet"
+    ]
+   ],
+   "pic": "🥁",
+   "q": [
+    "What is a rhythm?",
+    "Qu'est-ce qu'un rythme ?",
+    "Was ist ein Rhythmus?",
+    "Wat ass e Rhythmus?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "How high or low a note is",
+     "Si une note est aiguë ou grave",
+     "Wie hoch oder tief ein Ton ist",
+     "Wéi héich oder déif en Toun ass"
+    ],
+    [
+     "How long the song is",
+     "La durée de la chanson",
+     "Wie lang das Lied ist",
+     "Wéi laang d'Lidd ass"
+    ],
+    [
+     "The name of the app",
+     "Le nom de l'appli",
+     "Der Name der App",
+     "Den Numm vun der App"
+    ]
+   ],
+   "pic": "🎵",
+   "q": [
+    "What is pitch?",
+    "Qu'est-ce que la hauteur d'un son ?",
+    "Was ist die Tonhöhe?",
+    "Wat ass d'Tounhéicht?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "a fast tempo",
+     "d'un tempo rapide",
+     "ein schnelles Tempo",
+     "e séieren Tempo"
+    ],
+    [
+     "a slow tempo",
+     "d'un tempo lent",
+     "ein langsames Tempo",
+     "e luesen Tempo"
+    ],
+    [
+     "no notes",
+     "d'aucune note",
+     "keine Töne",
+     "keng Téin"
+    ]
+   ],
+   "pic": "🐇",
+   "q": [
+    "Fast music for a rabbit needs…",
+    "Une musique rapide pour un lapin a besoin…",
+    "Schnelle Musik für ein Kaninchen braucht…",
+    "Séier Musek fir e Kanéngchen brauch…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Low notes",
+     "Des notes graves",
+     "Tiefe Töne",
+     "Déif Téin"
+    ],
+    [
+     "High notes",
+     "Des notes aiguës",
+     "Hohe Töne",
+     "Héich Téin"
+    ]
+   ],
+   "pic": "🐘",
+   "q": [
+    "Which notes sound most like a big elephant?",
+    "Quelles notes ressemblent le plus à un gros éléphant ?",
+    "Welche Töne klingen am meisten wie ein großer Elefant?",
+    "Wéi eng Téin kléngen am meeschte wéi e groussen Elefant?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "something that repeats",
+     "quelque chose qui se répète",
+     "etwas, das sich wiederholt",
+     "eppes, dat sech widderhëlt"
+    ],
+    [
+     "one single note",
+     "une seule note",
+     "ein einziger Ton",
+     "een eenzegen Toun"
+    ],
+    [
+     "silence",
+     "le silence",
+     "Stille",
+     "Rou"
+    ]
+   ],
+   "pic": "🔁",
+   "q": [
+    "In music, a pattern is…",
+    "En musique, un motif est…",
+    "In der Musik ist ein Muster…",
+    "An der Musek ass e Muster…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "use high notes going up, then a loud crash",
+     "utiliser des notes qui montent, puis un grand boum",
+     "hohe, aufsteigende Töne und dann einen lauten Knall nutzen",
+     "héich Téin, déi eropginn, an dann e grousse Knall benotzen"
+    ],
+    [
+     "play nothing",
+     "ne rien jouer",
+     "nichts spielen",
+     "näischt spillen"
+    ],
+    [
+     "only use one quiet note",
+     "n'utiliser qu'une note douce",
+     "nur einen leisen Ton nutzen",
+     "nëmmen ee lueden Toun benotzen"
+    ]
+   ],
+   "pic": "🎆",
+   "q": [
+    "To make firework music, you could…",
+    "Pour une musique de feu d'artifice, tu pourrais…",
+    "Für Feuerwerksmusik könntest du…",
+    "Fir Freedefeier-Musek kéints du…"
+   ]
+  }
+ ],
+ "slug": "yr2-term-3-1-digital-music-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E1-ALG-PS-01",
+   "E1-PRO-PD-04",
+   "E1-PRO-RD-06",
+   "E1-PRO-TR-07",
+   "E1-SOC-CE-16",
+   "E1-SOC-HU-15"
+  ],
+  "d": [
+   "1-AP1",
+   "1-AP3",
+   "1-AP4",
+   "1-CA1",
+   "1-CS2",
+   "1-CS3"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.3.d",
+   "1.4.b",
+   "1.4.c",
+   "1.5.b",
+   "1.5.c",
+   "1.5.d",
+   "1.6.a",
+   "1.6.b",
+   "1.6.c",
+   "1.6.d"
+  ],
+  "n": [
+   "KS1.1",
+   "KS1.3",
+   "KS1.4",
+   "KS1.5"
+  ]
+ },
+ "u": "music"
+}

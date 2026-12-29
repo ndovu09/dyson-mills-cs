@@ -1,0 +1,274 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "👍",
+     "id": "y",
+     "l": [
+      "Good, safe question",
+      "Bonne question, sans risque",
+      "Gute, sichere Frage",
+      "Gutt, sécher Fro"
+     ]
+    },
+    {
+     "e": "🔒",
+     "id": "n",
+     "l": [
+      "Asks for personal data",
+      "Demande des données personnelles",
+      "Fragt nach persönlichen Daten",
+      "Freet no perséinlechen Donnéeën"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "🎨",
+     "l": [
+      "What is your favourite colour?",
+      "Quelle est ta couleur préférée ?",
+      "Was ist deine Lieblingsfarbe?",
+      "Wat ass deng Léiwlingsfaarf?"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "🍂",
+     "l": [
+      "Which season do you like best?",
+      "Quelle saison préfères-tu ?",
+      "Welche Jahreszeit magst du am liebsten?",
+      "Wéi eng Joreszäit hues du am léifsten?"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "⚽",
+     "l": [
+      "Which sport do you like best?",
+      "Quel sport préfères-tu ?",
+      "Welchen Sport magst du am liebsten?",
+      "Wéi e Sport hues du am léifsten?"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🏠",
+     "l": [
+      "Where do you live?",
+      "Où habites-tu ?",
+      "Wo wohnst du?",
+      "Wou wunns du?"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🔑",
+     "l": [
+      "What is your password?",
+      "Quel est ton mot de passe ?",
+      "Was ist dein Passwort?",
+      "Wat ass däi Passwuert?"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "📞",
+     "l": [
+      "What is your phone number?",
+      "Quel est ton numéro de téléphone ?",
+      "Wie ist deine Telefonnummer?",
+      "Wat ass deng Telefonsnummer?"
+     ]
+    }
+   ],
+   "title": [
+    "Is it a good question?",
+    "Est-ce une bonne question ?",
+    "Ist das eine gute Frage?",
+    "Ass dat eng gutt Fro?"
+   ],
+   "type": "sort"
+  },
+  {
+   "cats": [
+    {
+     "l": "car"
+    },
+    {
+     "l": "bus"
+    },
+    {
+     "l": "bike"
+    },
+    {
+     "l": "walk"
+    },
+    {
+     "l": "tram"
+    }
+   ],
+   "ptitle": [
+    "How we travel to school",
+    "Comment nous venons à l'école",
+    "Wie wir zur Schule kommen",
+    "Wéi mir an d'Schoul kommen"
+   ],
+   "scale": 1,
+   "type": "tally"
+  }
+ ],
+ "can": [
+  [
+   "I can decide on a question to investigate.",
+   "Je sais choisir une question à étudier.",
+   "Ich kann eine Frage zum Untersuchen auswählen.",
+   "Ech kann eng Fro auswielen, déi ech ënnersichen."
+  ],
+  [
+   "I can collect data fairly and accurately.",
+   "Je sais récolter des données de façon juste et précise.",
+   "Ich kann Daten fair und genau sammeln.",
+   "Ech kann Donnéeë fair a genee sammelen."
+  ],
+  [
+   "I can create a pictogram on our data website.",
+   "Je sais créer un pictogramme sur notre site de données.",
+   "Ich kann ein Piktogramm auf unserer Daten-Website erstellen.",
+   "Ech kann e Piktogramm op eiser Donnéeën-Websäit erstellen."
+  ]
+ ],
+ "goal": [
+  "To ask a question, collect data and present it in a pictogram.",
+  "Poser une question, récolter des données et les présenter dans un pictogramme.",
+  "Eine Frage stellen, Daten sammeln und sie in einem Piktogramm zeigen.",
+  "Eng Fro stellen, Donnéeë sammelen an se an engem Piktogramm weisen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Today you are a data collector and a data presenter!",
+   "Aujourd'hui, tu récoltes et tu présentes des données !",
+   "Heute sammelst und präsentierst du Daten!",
+   "Haut sammels a presentéiers du Donnéeën!"
+  ],
+  [
+   "Choose your own question, but it must be about data that is not personal.",
+   "Choisis ta propre question, mais elle doit porter sur des données non personnelles.",
+   "Wähle deine eigene Frage, aber es müssen Daten sein, die nicht persönlich sind.",
+   "Wiel deng eege Fro, mee et musse Donnéeë sinn, déi net perséinlech sinn."
+  ],
+  [
+   "Challenge: make 1 picture stand for 2 votes. Why might that be useful?",
+   "Défi : fais qu'une image représente 2 votes. Pourquoi est-ce utile ?",
+   "Aufgabe: Lass 1 Bild für 2 Stimmen stehen. Warum kann das nützlich sein?",
+   "Challenge: Looss 1 Bild fir 2 Stëmme stoen. Firwat kann dat nëtzlech sinn?"
+  ]
+ ],
+ "n": "3.2.5",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Pictograms",
+   "Évaluation de fin d'unité: Pictogrammes",
+   "Abschlusstest der Einheit: Piktogramme",
+   "Evaluatioun um Enn vun der Eenheet: Piktogrammer"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-pictograms-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Making our pictogram",
+   "Créer notre pictogramme",
+   "Unser Piktogramm erstellen",
+   "Eist Piktogramm erstellen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-4-making-our-pictogram/"
+ },
+ "share": [
+  "What did your data tell you? Were you surprised?",
+  "Que t'ont appris tes données ? As-tu été surpris ?",
+  "Was haben dir deine Daten gezeigt? Warst du überrascht?",
+  "Wat hunn deng Donnéeën dir gewisen? Wars du iwwerrascht?"
+ ],
+ "slug": "yr2-term-3-2-5-my-own-data-question",
+ "std": {
+  "c": [
+   "E1-DAT-DI-09",
+   "E2-DAT-DI-09",
+   "E1-DAT-DC-08"
+  ],
+  "d": [
+   "1-CA1",
+   "1-DL1"
+  ],
+  "i": [
+   "1.5.a",
+   "1.5.b"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.6"
+  ]
+ },
+ "t": [
+  "My own data question",
+  "Ma propre question de données",
+  "Meine eigene Datenfrage",
+  "Meng eege Donnéeëfro"
+ ],
+ "task": [
+  [
+   "With a partner, write your question, for example “What is the favourite pet in 2X?”",
+   "Avec un camarade, écris ta question, par exemple « Quel est l'animal préféré en 2X ? »",
+   "Schreibt zu zweit eure Frage auf, zum Beispiel „Was ist das Lieblingshaustier in 2X?“",
+   "Schreift zu zwee är Fro op, z. B. „Wat ass d'Léiwlingshausdéier an der 2X?“"
+  ],
+  [
+   "Collect the data with a tally chart. Make sure you ask everyone once.",
+   "Récolte les données avec un tableau de comptage. Interroge chacun une fois.",
+   "Sammelt die Daten mit einer Strichliste. Fragt jeden genau einmal.",
+   "Sammelt d'Donnéeë mat enger Strécherlëscht. Freet jiddereen genee eemol."
+  ],
+  {
+   "l": [
+    "Open our data website, choose Pictogram and make your pictogram. Give it a title.",
+    "Ouvre notre site de données, choisis Pictogramme et crée ton pictogramme. Donne-lui un titre.",
+    "Öffne unsere Daten-Website, wähle Piktogramm und erstelle dein Piktogramm. Gib ihm einen Titel.",
+    "Maach eis Donnéeën-Websäit op, wiel Piktogramm a maach däi Piktogramm. Gëff him en Titel."
+   ],
+   "link": [
+    "Dyson-Mills Data",
+    "Dyson-Mills Data (données)",
+    "Dyson-Mills Data (Daten)",
+    "Dyson-Mills Data (Donnéeën)"
+   ],
+   "url": "https://ndovu.org.uk/data/"
+  },
+  [
+   "Take a screenshot of your pictogram and upload it to Seesaw.",
+   "Fais une capture d'écran de ton pictogramme et mets-la sur Seesaw.",
+   "Mach einen Screenshot deines Piktogramms und lade ihn in Seesaw hoch.",
+   "Maach e Screenshot vun dengem Piktogramm a lued en op Seesaw erop."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal To generate a question, collect data, and present it using a pictogram. Success Criteria: I can decide on a question to investigate. I can collect data fairly and accurately. I can create a pictogram using 2Simple (J2Data).",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter Write these words on the board and briefly discuss their meanings: Data: Information we collect (e.g., favourite colour, number of pets). Attribute: A characteristic or feature we use to sort or group data (e.g., colour, size, type). Pictogram: A chart that uses pictures or symbols to show data visually. Main Learning This lesson differs to last week- as the children are free to answer a question of their choice, rather than from a limited selection. Explain that today, we are going to become data collectors and data presenters. You will decide on a question you want to answer, collect the data from your classmates, and then present that data in a pictogram using https://ndovu.org.uk/data/ Make sure the children understand that they have the freedom to choose their own question, but it must be about generic data and not personal information. Give some examples to spark ideas: What is our favourite colour? Which sport do we like best? What is our favourite animal? Which season do we prefer? Explain that these are just examples and they can choose something similar, as long as it is safe and appropriate. Paired Learning Activity: The children should develop a question they want to answer e.g. what is the favourite pet in 2X?. They can then collect the data and present this using https://ndovu.org.uk/data/",
+  "ud": "Support Accessing website on iPads Navigating programme Greater Depth Change the scale of their pictogram (e.g., 1 icon = 2 votes) and explain why scaling is useful. EAL Provide a word bank: tally chart, data, pictogram, attribute, category, title. Evidence of Learning Screenshot of completed pictogram uploaded to Seesaw. Resources iPads or laptops with access to J2Data (2Simple). QR code or link to J2Data for quick access.",
+  "week": "Week 5 (Week 5 and 6 Knowledge Content)"
+ },
+ "u": "picto",
+ "words": [
+  "question",
+  "data",
+  "attribute",
+  "pictogramw",
+  "title"
+ ]
+}

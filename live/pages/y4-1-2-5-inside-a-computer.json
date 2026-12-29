@@ -1,0 +1,419 @@
+{
+ "act": [
+  {
+   "pairs": [
+    [
+     {
+      "e": "🧠",
+      "l": [
+       "Processor (CPU)",
+       "Processeur (CPU)",
+       "Prozessor (CPU)",
+       "Prozessor (CPU)"
+      ]
+     },
+     [
+      "follows the instructions",
+      "suit les instructions",
+      "befolgt die Anweisungen",
+      "follegt d'Instruktiounen"
+     ]
+    ],
+    [
+     {
+      "e": "⚡",
+      "l": [
+       "Memory (RAM)",
+       "Mémoire vive (RAM)",
+       "Arbeitsspeicher (RAM)",
+       "Aarbechtsspäicher (RAM)"
+      ]
+     },
+     [
+      "holds what is open right now",
+      "garde ce qui est ouvert en ce moment",
+      "hält, was gerade geöffnet ist",
+      "hält dat, wat elo op ass"
+     ]
+    ],
+    [
+     {
+      "e": "💾",
+      "l": [
+       "Storage (SSD)",
+       "Stockage (SSD)",
+       "Speicher (SSD)",
+       "Späicher (SSD)"
+      ]
+     },
+     [
+      "keeps files when the power is off",
+      "garde les fichiers quand le courant est coupé",
+      "behält Dateien, wenn der Strom aus ist",
+      "hält Fichieren, wann de Stroum aus ass"
+     ]
+    ],
+    [
+     {
+      "e": "🟩",
+      "l": [
+       "Motherboard",
+       "Carte mère",
+       "Hauptplatine",
+       "Haaptplack"
+      ]
+     },
+     [
+      "connects all the parts together",
+      "relie toutes les pièces entre elles",
+      "verbindet alle Teile miteinander",
+      "verbënnt all d'Deeler mateneen"
+     ]
+    ],
+    [
+     {
+      "e": "🌀",
+      "l": [
+       "Fan",
+       "Ventilateur",
+       "Lüfter",
+       "Ventilator"
+      ]
+     },
+     [
+      "stops the processor overheating",
+      "empêche le processeur de surchauffer",
+      "verhindert, dass der Prozessor überhitzt",
+      "verhënnert, datt de Prozessor ze waarm gëtt"
+     ]
+    ]
+   ],
+   "title": [
+    "Match each part to its job",
+    "Relie chaque pièce à son rôle",
+    "Ordne jedes Teil seiner Aufgabe zu",
+    "Verbann all Deel mat senger Aufgab"
+   ],
+   "type": "match"
+  },
+  {
+   "bins": [
+    {
+     "e": "⌨️",
+     "id": "i",
+     "l": [
+      "Input",
+      "Entrée",
+      "Eingabe",
+      "Input"
+     ]
+    },
+    {
+     "e": "🧠",
+     "id": "p",
+     "l": [
+      "Process",
+      "Traitement",
+      "Verarbeitung",
+      "Veraarbechtung"
+     ]
+    },
+    {
+     "e": "💾",
+     "id": "s",
+     "l": [
+      "Storage",
+      "Stockage",
+      "Speicher",
+      "Späicher"
+     ]
+    },
+    {
+     "e": "🔊",
+     "id": "o",
+     "l": [
+      "Output",
+      "Sortie",
+      "Ausgabe",
+      "Output"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "i",
+     "e": "🖱️",
+     "l": [
+      "Mouse",
+      "Souris",
+      "Maus",
+      "Maus"
+     ]
+    },
+    {
+     "bin": "i",
+     "e": "🎤",
+     "l": [
+      "Microphone",
+      "Microphone",
+      "Mikrofon",
+      "Mikro"
+     ]
+    },
+    {
+     "bin": "p",
+     "e": "🧠",
+     "l": [
+      "Processor",
+      "Processeur",
+      "Prozessor",
+      "Prozessor"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "💾",
+     "l": [
+      "SSD",
+      "SSD",
+      "SSD",
+      "SSD"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "🔌",
+     "l": [
+      "USB stick",
+      "Clé USB",
+      "USB-Stick",
+      "USB-Stick"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🖨️",
+     "l": [
+      "Printer",
+      "Imprimante",
+      "Drucker",
+      "Drécker"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🎧",
+     "l": [
+      "Headphones",
+      "Casque",
+      "Kopfhörer",
+      "Kopfhörer"
+     ]
+    }
+   ],
+   "title": [
+    "Input, process, storage or output?",
+    "Entrée, traitement, stockage ou sortie ?",
+    "Eingabe, Verarbeitung, Speicher oder Ausgabe?",
+    "Input, Veraarbechtung, Späicher oder Output?"
+   ],
+   "type": "sort"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "In memory (RAM)",
+       "Dans la mémoire vive (RAM)",
+       "Im Arbeitsspeicher (RAM)",
+       "Am Aarbechtsspäicher (RAM)"
+      ],
+      [
+       "In storage",
+       "Dans le stockage",
+       "Im Speicher",
+       "Am Späicher"
+      ]
+     ],
+     "pic": "🔌",
+     "q": [
+      "The power goes off before you save your story. Where was it, so that it got lost?",
+      "Le courant se coupe avant que tu enregistres ton histoire. Où était-elle, pour être perdue ?",
+      "Der Strom fällt aus, bevor du deine Geschichte speicherst. Wo war sie, sodass sie verloren ging?",
+      "De Stroum fält aus, ier s du deng Geschicht späichers. Wou war se, sou datt se verluer gaangen ass?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "In storage",
+       "Dans le stockage",
+       "Im Speicher",
+       "Am Späicher"
+      ],
+      [
+       "In memory (RAM)",
+       "Dans la mémoire vive (RAM)",
+       "Im Arbeitsspeicher (RAM)",
+       "Am Aarbechtsspäicher (RAM)"
+      ]
+     ],
+     "pic": "📸",
+     "q": [
+      "Where do your photos stay for next year?",
+      "Où tes photos restent-elles jusqu'à l'année prochaine ?",
+      "Wo bleiben deine Fotos bis nächstes Jahr?",
+      "Wou bleiwen deng Fotoen bis d'nächst Joer?"
+     ]
+    }
+   ],
+   "title": [
+    "Memory or storage?",
+    "Mémoire vive ou stockage ?",
+    "Arbeitsspeicher oder Speicher?",
+    "Aarbechtsspäicher oder Späicher?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can name the processor, memory and storage.",
+   "Je sais nommer le processeur, la mémoire vive et le stockage.",
+   "Ich kann Prozessor, Arbeitsspeicher und Speicher nennen.",
+   "Ech kann de Prozessor, den Aarbechtsspäicher an de Späicher nennen."
+  ],
+  [
+   "I can explain the difference between memory and storage.",
+   "Je sais expliquer la différence entre mémoire vive et stockage.",
+   "Ich kann den Unterschied zwischen Arbeitsspeicher und Speicher erklären.",
+   "Ech kann den Ënnerscheed tëscht Aarbechtsspäicher a Späicher erklären."
+  ],
+  [
+   "I can connect each part to input, process, storage or output.",
+   "Je sais relier chaque pièce à entrée, traitement, stockage ou sortie.",
+   "Ich kann jedes Teil Eingabe, Verarbeitung, Speicher oder Ausgabe zuordnen.",
+   "Ech kann all Deel engem Input, enger Veraarbechtung, dem Späicher oder engem Output zouuerdnen."
+  ]
+ ],
+ "goal": [
+  "To identify the main hardware parts inside a computer and explain what each one does.",
+  "Identifier les principales pièces matérielles d'un ordinateur et expliquer le rôle de chacune.",
+  "Die wichtigsten Hardwareteile in einem Computer erkennen und erklären, was jedes tut.",
+  "Déi wichtegst Hardware-Deeler an engem Computer erkennen an erklären, wat all eenzelt mécht."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The processor (CPU) is the “brain”: it follows instructions very fast. Memory (RAM) holds what you are working on right now and is wiped when the power goes off. Storage (an SSD or hard drive) keeps files for later.",
+   "Le processeur (CPU) est le « cerveau » : il suit des instructions très vite. La mémoire vive (RAM) garde ce sur quoi tu travailles en ce moment et s'efface quand on coupe le courant. Le stockage (un SSD ou un disque dur) garde les fichiers pour plus tard.",
+   "Der Prozessor (CPU) ist das „Gehirn“: Er befolgt Anweisungen sehr schnell. Der Arbeitsspeicher (RAM) hält, woran du gerade arbeitest, und wird ohne Strom gelöscht. Der Speicher (SSD oder Festplatte) bewahrt Dateien für später auf.",
+   "De Prozessor (CPU) ass d'„Gehir“: E follegt Instruktioune ganz séier. Den Aarbechtsspäicher (RAM) hält dat, wou s du elo drun schaffs, a gëtt ouni Stroum geläscht. De Späicher (SSD oder Festplack) hält Fichiere fir spéider."
+  ],
+  [
+   "All the parts plug into the motherboard, which lets them pass data to each other. A fan keeps the processor cool.",
+   "Toutes les pièces se branchent sur la carte mère, qui leur permet d'échanger des données. Un ventilateur refroidit le processeur.",
+   "Alle Teile stecken auf der Hauptplatine (Motherboard), über die sie Daten austauschen. Ein Lüfter kühlt den Prozessor.",
+   "All d'Deeler stieche op der Haaptplack (Motherboard), iwwer déi se Donnéeën austauschen. E Ventilator killt de Prozessor."
+  ]
+ ],
+ "n": "1.2.5",
+ "next": {
+  "t": [
+   "Software and operating systems",
+   "Logiciels et systèmes d'exploitation",
+   "Software und Betriebssysteme",
+   "Software a Betribssystemer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-6-software-and-operating-systems/"
+ },
+ "prev": {
+  "t": [
+   "Storage: keeping data for later",
+   "Stockage : garder des données pour plus tard",
+   "Speicher: Daten für später aufbewahren",
+   "Späicher: Donnéeë fir spéider halen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-1-2-4-storage/"
+ },
+ "share": [
+  "Why do you think computers need both memory and storage?",
+  "Pourquoi les ordinateurs ont-ils besoin à la fois de mémoire vive et de stockage, à ton avis ?",
+  "Warum brauchen Computer wohl Arbeitsspeicher und Speicher?",
+  "Firwat brauche Computeren däiner Meenung no souwuel Aarbechtsspäicher wéi Späicher?"
+ ],
+ "slug": "y4-1-2-5-inside-a-computer",
+ "std": {
+  "c": [
+   "E2-SYS-HW-11",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "CS1",
+   "CS2"
+  ],
+  "i": [
+   "1.1.d"
+  ],
+  "n": [
+   "KS2.6",
+   "KS3.5"
+  ]
+ },
+ "t": [
+  "Inside a computer",
+  "À l'intérieur d'un ordinateur",
+  "In einem Computer",
+  "An engem Computer"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: carry on from your last level.",
+    "Échauffement de frappe : continue depuis ton dernier niveau.",
+    "Tipp-Aufwärmen: Mach bei deinem letzten Level weiter.",
+    "Tipp-Opwiermen: Maach beim leschte Level weider."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Look at the pictures (or a real old computer your teacher opens) and label the parts on the sheet in your e-safety folder.",
+   "Observe les images (ou un vieil ordinateur ouvert par ton enseignant) et nomme les pièces sur la fiche de ton dossier e-safety.",
+   "Sieh dir die Bilder an (oder einen alten Computer, den die Lehrkraft öffnet) und beschrifte die Teile auf dem Blatt im E-Safety-Ordner.",
+   "Kuck d'Biller (oder en ale Computer, deen d'Léierpersoun opmécht) a beschrëft d'Deeler op dem Blat am E-Safety-Dossier."
+  ],
+  [
+   "For each part, write whether it is input, process, storage or output.",
+   "Pour chaque pièce, écris si c'est une entrée, un traitement, un stockage ou une sortie.",
+   "Schreibe zu jedem Teil, ob es Eingabe, Verarbeitung, Speicher oder Ausgabe ist.",
+   "Schreif bei all Deel, ob et Input, Veraarbechtung, Späicher oder Output ass."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nInside a computer: processor, memory (RAM), storage, motherboard, fan.",
+  "kq": "What is inside a computer? What is the difference between memory and storage?",
+  "res": null,
+  "resT": "Lesson page\nPictures of computer parts or an old computer (unplugged)\nLabelling sheet",
+  "teach": "Starter: typing warm-up (5 minutes).\n\nMain: show pictures of the inside of a laptop or desktop (or open an old school computer safely, unplugged). Name each part and link it to input, process, storage or output. Pupils do the matching and sorting activities on the lesson page, then label the parts sheet.\n\nPlenary: memory or storage quiz; why does unsaved work disappear in a power cut?",
+  "ud": "Picture cards for pupils who need support; more able pupils research what makes one processor faster than another.",
+  "week": "8 (new lesson, December 2026)"
+ },
+ "u": "esafety",
+ "words": [
+  "hardware",
+  "processor",
+  "memory",
+  "storage"
+ ]
+}

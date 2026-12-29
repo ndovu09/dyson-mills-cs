@@ -1,0 +1,240 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "a cylinder and a cone",
+       "un cylindre et un cône",
+       "einem Zylinder und einem Kegel",
+       "engem Zylinner an engem Kegel"
+      ],
+      [
+       "a torus only",
+       "un tore seulement",
+       "nur einem Ring",
+       "nëmmen engem Rank"
+      ]
+     ],
+     "pic": "🏰",
+     "q": [
+      "A castle tower could be made from…",
+      "Une tour de château pourrait être faite de…",
+      "Ein Burgturm könnte bestehen aus…",
+      "E Buerg-Tuerm kéint bestoen aus…"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "several rounded shapes grouped together",
+       "plusieurs formes arrondies groupées",
+       "mehrere runde Formen, gruppiert",
+       "e puer ronn Formen, gruppéiert"
+      ],
+      [
+       "one tiny box",
+       "une petite boîte",
+       "ein winziger Quader",
+       "e klenge Quader"
+      ]
+     ],
+     "pic": "🗿",
+     "q": [
+      "A rocky island could start as…",
+      "Une île rocheuse pourrait commencer par…",
+      "Eine felsige Insel könnte beginnen als…",
+      "Eng fiels Insel kéint ufänken als…"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "A first version we test and improve",
+       "Une première version qu'on teste et améliore",
+       "Eine erste Version, die wir testen und verbessern",
+       "Eng éischt Versioun, déi mir testen a verbesseren"
+      ],
+      [
+       "The final, perfect model",
+       "Le modèle final parfait",
+       "Das fertige, perfekte Modell",
+       "Dat fäerdegt, perfekt Modell"
+      ]
+     ],
+     "pic": "🛠️",
+     "q": [
+      "What is a prototype?",
+      "Qu'est-ce qu'un prototype ?",
+      "Was ist ein Prototyp?",
+      "Wat ass e Prototyp?"
+     ]
+    }
+   ],
+   "title": [
+    "Decompose it",
+    "Décompose-le",
+    "Zerlege es",
+    "Zerleeë et"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can break a model into 3 simple shapes.",
+   "Je sais décomposer un modèle en 3 formes simples.",
+   "Ich kann ein Modell in 3 einfache Formen zerlegen.",
+   "Ech kann e Modell an 3 einfach Forme zerleeën."
+  ],
+  [
+   "I can use align and duplicate.",
+   "Je sais utiliser aligner et dupliquer.",
+   "Ich kann Ausrichten und Duplizieren benutzen.",
+   "Ech kann Ausriichten an Duplizéiere benotzen."
+  ],
+  [
+   "I can improve my first version.",
+   "Je sais améliorer ma première version.",
+   "Ich kann meine erste Version verbessern.",
+   "Ech kann meng éischt Versioun verbesseren."
+  ]
+ ],
+ "goal": [
+  "To decompose a complex object into simple shapes and refine my prototype.",
+  "Décomposer un objet complexe en formes simples et améliorer mon prototype.",
+  "Ein komplexes Objekt in einfache Formen zerlegen und meinen Prototyp verbessern.",
+  "E komplexen Objet an einfach Forme zerleeën a mäi Prototyp verbesseren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Decompose: a big, complicated object is easier to build as a few simple shapes put together.",
+   "Décomposer : un objet compliqué est plus facile à construire avec quelques formes simples assemblées.",
+   "Zerlegen: Ein großes, kompliziertes Objekt baut man leichter aus ein paar einfachen Formen.",
+   "Zerleeën: E grousse, komplizéierten Objet baut ee méi liicht aus e puer einfache Formen."
+  ],
+  [
+   "Your first version is a prototype. Look at it, compare it with the description and refine it.",
+   "Ta première version est un prototype. Observe-la, compare-la avec la description et améliore-la.",
+   "Deine erste Version ist ein Prototyp. Sieh sie dir an, vergleiche sie mit der Beschreibung und verbessere sie.",
+   "Deng éischt Versioun ass e Prototyp. Kuck se, vergläich se mat der Beschreiwung a verbesser se."
+  ]
+ ],
+ "n": "3.2.3",
+ "next": {
+  "t": [
+   "Designing glasses for Iris",
+   "Concevoir des lunettes pour Iris",
+   "Eine Brille für Iris gestalten",
+   "Eng Brëll fir d'Iris gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-4-designing-glasses-for-iris/"
+ },
+ "prev": {
+  "t": [
+   "Designing an explorer mobile",
+   "Concevoir un véhicule d'explorateur",
+   "Ein Entdeckerfahrzeug entwerfen",
+   "En Entdeckerauto entwerfen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-2-designing-an-explorer-mobile/"
+ },
+ "share": [
+  "Looking at your first version, what is one thing you refined?",
+  "En regardant ta première version, qu'as-tu amélioré ?",
+  "Was hast du an deiner ersten Version verbessert?",
+  "Wat hues du un denger éischter Versioun verbessert?"
+ ],
+ "slug": "y3-3-2-3-designing-the-thurlstone",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "AP1",
+   "CA3"
+  ],
+  "i": [
+   "1.5.c",
+   "1.4.c"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.3"
+  ]
+ },
+ "t": [
+  "Designing the Thurlstone",
+  "Concevoir le Thurlstone",
+  "Den Thurlstone gestalten",
+  "Den Thurlstone gestalten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up while everyone logs in.",
+    "Échauffement de frappe pendant que tout le monde se connecte.",
+    "Tipp-Aufwärmen, während sich alle anmelden.",
+    "Tipp-Opwiermen, wärend jiddereen sech umellt."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Log in to Tinkercad with your class nickname (never your full name).",
+    "Connecte-toi à Tinkercad avec ton pseudo de classe (jamais ton nom complet).",
+    "Melde dich bei Tinkercad mit deinem Klassen-Spitznamen an (nie mit deinem vollen Namen).",
+    "Mell dech bei Tinkercad mat dengem Klassen-Spëtznumm un (ni mat dengem ganzen Numm)."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Sketch the Thurlstone and label 3 simple shapes you will use.",
+   "Esquisse le Thurlstone et nomme 3 formes simples que tu utiliseras.",
+   "Skizziere den Thurlstone und beschrifte 3 einfache Formen, die du benutzt.",
+   "Skizzéier den Thurlstone a beschrëft 3 einfach Formen, déi s du benotz."
+  ],
+  [
+   "Build your prototype, compare it with the book, then make one improvement.",
+   "Construis ton prototype, compare-le avec le livre, puis fais une amélioration.",
+   "Baue deinen Prototyp, vergleiche ihn mit dem Buch und verbessere eine Sache.",
+   "Bau däi Prototyp, vergläich e mam Buch a verbesser eng Saach."
+  ],
+  [
+   "Share a screenshot of your design with your teacher.",
+   "Partage une capture de ton modèle avec ton enseignant.",
+   "Teile einen Screenshot deines Designs mit deiner Lehrkraft.",
+   "Deel e Screenshot vun dengem Design mat dengem Enseignant."
+  ]
+ ],
+ "tn": {
+  "goal": "UKNC: Solve problems by decomposing them into smaller parts.\n\nCSTA 1B-AP-11: Decompose (break down) problems into smaller, manageable sub-problems.\n\nISTE 1.4.c: Develop, test and refine prototypes as part of a cyclical design process.",
+  "kq": " CSTA 1B-AP-11: Can you \"decompose\" the Thurlstone into 3 smaller, simpler shapes before you begin? \n ISTE 1.4.c: Looking at your first version (prototype), what is one thing you could \"refine\" to make it look more like the description in the book? \n UKNC: If we wanted to 3D print this, why must all the shapes be \"interconnected\" rather than just placed near each other? \n Critical Thinking: What happens to the \"hole\" shape when you group it with a solid shape?",
+  "res": null,
+  "resT": "OneNote\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in the OneNote.",
+  "teach": "Design the Thurlstone\n\nStarter:\nBegin the lesson with the typing app (ndovu.org.uk/type) so the children have a focused task whilst the rest login.\n\nMain:\n\nThis lesson basically follows the same format as the last lesson but this time the children will be working on designing a Thurlstone – they can continue with the work from the last lesson if it isn’t finished first as it’s the same skills and can use the videos in the OneNote to remind them of the events and descriptions in the story.\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+  "ud": "Children will be shown what to do do at the start of the session – there is a video in OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+  "week": "3"
+ },
+ "u": "tinkercad",
+ "words": [
+  "decompose",
+  "prototype",
+  "group"
+ ]
+}

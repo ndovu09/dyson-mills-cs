@@ -1,0 +1,336 @@
+{
+ "act": [
+  {
+   "hot": [
+    [
+     "W",
+     [
+      "the Workplane tool: click a surface to build on it",
+      "l'outil Workplane : clique sur une surface pour construire dessus",
+      "das Workplane-Werkzeug: Klicke auf eine Fläche, um darauf zu bauen",
+      "den Workplane-Tool: Klick op eng Fläch, fir drop ze bauen"
+     ]
+    ],
+    [
+     "Shift + right-click",
+     [
+      "moves the camera in a straight line instead of spinning it",
+      "déplace la caméra en ligne droite au lieu de la faire tourner",
+      "bewegt die Kamera gerade, statt sie zu drehen",
+      "beweegt d'Kamera riicht, amplaz se ze dréinen"
+     ]
+    ],
+    [
+     "A",
+     [
+      "hold A and click a shape to zoom in on it",
+      "garde A et clique sur une forme pour zoomer dessus",
+      "halte A und klicke auf eine Form, um hineinzuzoomen",
+      "hal A a klick op eng Form, fir eranzezoomen"
+     ]
+    ]
+   ],
+   "intro": [
+    "Enter Hugo Cabret! Today we learn Hugo's job: keeping the station clocks running. A temporary orange workplane lets you drop the numbers 12, 3, 6 and 9 right on top of the clock face.",
+    "Voici Hugo Cabret ! Aujourd'hui, on apprend le métier de Hugo : faire marcher les horloges de la gare. Un plan de travail orange temporaire permet de poser les nombres 12, 3, 6 et 9 directement sur le cadran.",
+    "Hier kommt Hugo Cabret! Heute lernen wir Hugos Aufgabe: die Bahnhofsuhren am Laufen halten. Eine vorübergehende orange Arbeitsebene lässt dich die Zahlen 12, 3, 6 und 9 direkt auf das Zifferblatt setzen.",
+    "Hei kënnt den Hugo Cabret! Haut léiere mir dem Hugo seng Aarbecht: d'Aueren vun der Gare um Lafen halen. Eng temporär orange Aarbechtsebene léisst dech d'Zuelen 12, 3, 6 an 9 direkt op d'Zifferblat setzen."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-38-1024x559.png",
+     "l": [
+      "Your blueprint: this is what you are making today.",
+      "Ton plan : voici ce que tu fabriques aujourd'hui.",
+      "Dein Bauplan: Das baust du heute.",
+      "Däi Bauplang: Dat baus du haut."
+     ]
+    },
+    {
+     "img": null,
+     "l": [
+      "The clock face: drag a cylinder onto the floor. Squash it flat like a pancake (about 3 mm high) and make it nice and wide.",
+      "Le cadran : fais glisser un cylindre au sol. Aplatis-le comme une crêpe (environ 3 mm de haut) et rends-le bien large.",
+      "Das Zifferblatt: Ziehe einen Zylinder auf den Boden. Drücke ihn flach wie einen Pfannkuchen (etwa 3 mm hoch) und mache ihn schön breit.",
+      "D'Zifferblat: Zéi en Zylinder op de Buedem. Dréck en flaach wéi eng Pankech (ongeféier 3 mm héich) a maach e schéi breet."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-39-1024x669.png",
+     "l": [
+      "Press W and click exactly on the flat top of your clock face. The floor turns orange.",
+      "Appuie sur W et clique exactement sur le dessus plat du cadran. Le sol devient orange.",
+      "Drücke W und klicke genau auf die flache Oberseite deines Zifferblatts. Der Boden wird orange.",
+      "Dréck op W a klick genee op déi flaach Uewersäit vun dengem Zifferblat. De Buedem gëtt orange."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-40.png",
+     "l": [
+      "Drag the numbers 12, 3, 6 and 9 from the shapes library. They sit right on top of the clock. Check they are all the same size.",
+      "Fais glisser les nombres 12, 3, 6 et 9 depuis la bibliothèque. Ils se posent sur le cadran. Vérifie qu'ils ont tous la même taille.",
+      "Ziehe die Zahlen 12, 3, 6 und 9 aus der Formenbibliothek. Sie liegen direkt auf der Uhr. Prüfe, dass alle gleich groß sind.",
+      "Zéi d'Zuelen 12, 3, 6 an 9 aus der Formebibliothéik. Si leien direkt op der Auer. Kontrolléier, datt se all gläich grouss sinn."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-41.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-43.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-44.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-45.png",
+     "l": [
+      "Line them up with Align: click the first object, hold Shift and click the second, click Align, then click the dot showing where to line them up.",
+      "Aligne-les avec Align : clique sur le premier objet, garde Maj et clique sur le deuxième, clique sur Align, puis sur le point qui montre où les aligner.",
+      "Richte sie mit Align aus: Klicke das erste Objekt an, halte Umschalt und klicke das zweite, klicke auf Align und dann auf den Punkt, an dem sie ausgerichtet werden sollen.",
+      "Riicht se mat Align aus: Klick dat éischt Objet un, hal Shift a klick dat zweet, klick op Align an dann op de Punkt, wou se sollen ausgeriicht ginn."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-46.png",
+     "l": [
+      "Add marks for the other hours using the box tool.",
+      "Ajoute les repères des autres heures avec l'outil boîte.",
+      "Füge mit dem Box-Werkzeug Striche für die anderen Stunden hinzu.",
+      "Setz mam Box-Tool Strécher fir déi aner Stonnen derbäi."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-47.png",
+     "l": [
+      "Group all the pieces together.",
+      "Groupe toutes les pièces ensemble.",
+      "Gruppiere alle Teile zusammen.",
+      "Gruppéier all d'Deeler zesummen."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-48.png",
+     "l": [
+      "Add your name as a small hole pressed gently into the clock face, so it does not get in the way of the mechanism. You can add a pressed-in decoration at the top, but not in the middle.",
+      "Ajoute ton prénom comme un petit trou enfoncé dans le cadran, pour ne pas gêner le mécanisme. Tu peux ajouter une décoration enfoncée en haut, mais pas au milieu.",
+      "Füge deinen Namen als kleines Loch hinzu, leicht ins Zifferblatt gedrückt, damit er den Mechanismus nicht stört. Oben darfst du eine eingedrückte Verzierung hinzufügen, aber nicht in der Mitte.",
+      "Setz däin Numm als klengt Lach derbäi, liicht an d'Zifferblat gedréckt, fir datt en de Mechanismus net stéiert. Uewen däerfs du eng agedréckten Dekoratioun derbäisetzen, mee net an der Mëtt."
+     ]
+    },
+    {
+     "img": null,
+     "l": [
+      "Reset: press W again and click in the empty blue space to turn the floor blue.",
+      "Remise à zéro : appuie encore sur W et clique dans l'espace bleu vide pour que le sol redevienne bleu.",
+      "Zurücksetzen: Drücke wieder W und klicke in den leeren blauen Bereich, damit der Boden blau wird.",
+      "Zrécksetzen: Dréck nach eng Kéier op W a klick an den eidele bloe Beräich, fir datt de Buedem blo gëtt."
+     ]
+    },
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-49-1024x690.png|https://ndovu.org.uk/cs/wp-content/uploads/2026/06/image-50-1024x797.png",
+     "l": [
+      "We will not print yet, because there is more to add. This is what it would look like, and a version with partial holes.",
+      "On n'imprime pas encore, car il reste des choses à ajouter. Voici à quoi il ressemblerait, et une version avec des trous partiels.",
+      "Wir drucken noch nicht, weil noch mehr dazukommt. So würde es aussehen, und eine Version mit halben Löchern.",
+      "Mir drécken nach net, well nach méi derbäikënnt. Esou géif et ausgesinn, an eng Versioun mat hallwe Lächer."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: Hugo's clock face",
+    "Étape par étape : le cadran de Hugo",
+    "Schritt für Schritt: Hugos Zifferblatt",
+    "Schrëtt fir Schrëtt: dem Hugo säin Zifferblat"
+   ],
+   "type": "guide"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "They float above or sink into the face",
+       "Ils flottent au-dessus ou s'enfoncent dans le cadran",
+       "Sie schweben darüber oder sinken ein",
+       "Si schwiewen driwwer oder sinken an"
+      ],
+      [
+       "Nothing",
+       "Rien",
+       "Nichts",
+       "Näischt"
+      ]
+     ],
+     "pic": "🕰️",
+     "q": [
+      "You drag numbers up with the z arrow instead of using the workplane. What might go wrong?",
+      "Tu montes les chiffres avec la flèche z au lieu d'utiliser le plan de travail. Que peut-il se passer ?",
+      "Du ziehst die Zahlen mit dem z-Pfeil nach oben, statt die Arbeitsebene zu benutzen. Was kann schiefgehen?",
+      "Du zitts d'Zuelen mam z-Feil erop amplaz d'Aarbechtsebene ze benotzen. Wat ka schif goen?"
+     ]
+    }
+   ],
+   "title": [
+    "Workplane or not?",
+    "Plan de travail ou pas ?",
+    "Arbeitsebene oder nicht?",
+    "Aarbechtsebene oder net?"
+   ],
+   "type": "quiz"
+  },
+  {
+   "instr": [
+    "A clock face has 12 hour marks evenly spaced. Use duplicate and repeat: what angle do you need?",
+    "Un cadran a 12 repères bien répartis. Avec dupliquer et répéter, quel angle faut-il ?",
+    "Ein Zifferblatt hat 12 gleichmäßig verteilte Markierungen. Welchen Winkel brauchst du beim Duplizieren und Wiederholen?",
+    "En Zifferblat huet 12 gläichméisseg verdeelt Markéierungen. Wéi e Wénkel brauchs du beim Duplizéieren a Widderhuelen?"
+   ],
+   "target": 12,
+   "title": [
+    "Place 12 hour marks",
+    "Placer 12 repères d'heures",
+    "12 Stundenmarkierungen setzen",
+    "12 Stonnemarkéierunge setzen"
+   ],
+   "type": "gear"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can place a temporary workplane on a shape.",
+   "Je sais placer un plan de travail temporaire sur une forme.",
+   "Ich kann eine temporäre Arbeitsebene auf eine Form legen.",
+   "Ech kann eng temporär Aarbechtsebene op eng Form leeën."
+  ],
+  [
+   "I can add numbers to a clock face.",
+   "Je sais ajouter des chiffres sur un cadran.",
+   "Ich kann einem Zifferblatt Zahlen hinzufügen.",
+   "Ech kann engem Zifferblat Zuelen derbäisetzen."
+  ],
+  [
+   "I can explain why the workplane is more accurate.",
+   "Je sais expliquer pourquoi le plan de travail est plus précis.",
+   "Ich kann erklären, warum die Arbeitsebene genauer ist.",
+   "Ech kann erklären, firwat d'Aarbechtsebene méi genee ass."
+  ]
+ ],
+ "goal": [
+  "To use the workplane tool to build on top of other shapes.",
+  "Utiliser l'outil plan de travail pour construire sur d'autres formes.",
+  "Mit dem Arbeitsebene-Werkzeug auf anderen Formen bauen.",
+  "Mam Aarbechtsebene-Tool op aneren Forme bauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The workplane tool drops a new “floor” onto the top of any shape, so new shapes sit exactly on its surface.",
+   "L'outil plan de travail pose un nouveau « sol » sur le dessus d'une forme : les nouvelles formes se posent exactement dessus.",
+   "Das Arbeitsebene-Werkzeug legt einen neuen „Boden“ auf eine Form, sodass neue Formen genau auf ihrer Oberfläche sitzen.",
+   "D'Aarbechtsebene-Tool leet en neie „Buedem“ op eng Form, sou datt nei Formen genee op hirer Uewerfläch sëtzen."
+  ],
+  [
+   "This is part 1 of our final project: the clock face for Hugo's station.",
+   "C'est la partie 1 de notre projet final : le cadran de la gare d'Hugo.",
+   "Das ist Teil 1 unseres Abschlussprojekts: das Zifferblatt für Hugos Bahnhof.",
+   "Dat ass Deel 1 vun eisem Ofschlossprojet: den Zifferblat fir dem Hugo seng Gare."
+  ]
+ ],
+ "n": "3.1.3",
+ "next": {
+  "t": [
+   "The magic of mechanisms: gears",
+   "La magie des mécanismes : les engrenages",
+   "Die Magie der Mechanik: Zahnräder",
+   "D'Magie vun der Mechanik: Zahnrieder"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-4-magic-of-mechanisms-gears/"
+ },
+ "prev": {
+  "t": [
+   "Station architecture: holes and grouping",
+   "Architecture de la gare : trous et groupement",
+   "Bahnhofsarchitektur: Bohrungen und Gruppieren",
+   "Gare-Architektur: Lächer a Gruppéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-2-station-architecture-holes-and-grouping/"
+ },
+ "share": [
+  "Why do we need the workplane tool to put numbers on the clock face?",
+  "Pourquoi a-t-on besoin du plan de travail pour mettre les chiffres sur le cadran ?",
+  "Warum brauchen wir die Arbeitsebene, um Zahlen auf das Zifferblatt zu setzen?",
+  "Firwat brauche mir d'Aarbechtsebene, fir Zuelen op den Zifferblat ze setzen?"
+ ],
+ "slug": "y4-3-1-3-clock-face-with-the-workplane",
+ "std": {
+  "c": [
+   "E3-SOC-CE-19",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "CA2",
+   "CA3"
+  ],
+  "i": [
+   "1.4.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Enter Hugo: a clock face with the workplane",
+  "Voici Hugo : un cadran avec le plan de travail",
+  "Auftritt Hugo: ein Zifferblatt mit der Arbeitsebene",
+  "Den Hugo kënnt: en Zifferblat mat der Aarbechtsebene"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Design your clock face: a cylinder, a workplane on top, then hour marks or numbers.",
+   "Crée ton cadran : un cylindre, un plan de travail dessus, puis les repères ou chiffres.",
+   "Gestalte dein Zifferblatt: ein Zylinder, eine Arbeitsebene darauf, dann Markierungen oder Zahlen.",
+   "Gestalt däin Zifferblat: en Zylinner, eng Aarbechtsebene drop, dann Markéierungen oder Zuelen."
+  ],
+  [
+   "Name your design clearly (for example “2B-Sam-ClockFace”) so you can find it again.",
+   "Nomme ton modèle clairement (par exemple « 2B-Sam-Cadran ») pour le retrouver.",
+   "Benenne dein Design eindeutig (zum Beispiel „2B-Sam-Zifferblatt“), damit du es wiederfindest.",
+   "Gëff dengem Design en däitlechen Numm (z. B. „2B-Sam-Zifferblat“), fir datt s du en erëmfënns."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.4.b (Innovative Designer) - Planning and managing the first component of their automaton prototype.\n\nUK NC: Computing (Design and Create) - Using the Workplane tool to design specific 3D content.",
+  "kq": "Stretch Question 1: Why do we need the Workplane tool to put numbers on the clock face? What problems would we run into if we just dragged the numbers up into the air using the Z-axis arrow?\n\nStretch Question 2: If your clock numbers stick up too high from the base, what mechanical problems might that cause if real clock hands were trying to spin over them?",
+  "res": null,
+  "resT": "Media: A physical copy of The Invention of Hugo Cabret book, or the movie trailer cued up and ready to play on the projector.\nDigital Prep: The \"Support\" group template file (with a basic cylinder ready for the Workplane).",
+  "teach": "Week 3: Enter Hugo Cabret\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): The Workplane Tool. Introduce The Invention of Hugo Cabret and his job keeping the station clocks running. The teacher demonstrates dropping a temporary Workplane on top of a cylinder. Task (Final Project Part 1): Students design their own custom Clock Face by creating a flat cylinder and using the text/number shapes on the new workplane to design the dial.\n\nPlenary (10 mins): Spotlight on the Workplane. The teacher showcases a student who flawlessly used the Workplane tool to ensure their numbers are sitting perfectly flush on the surface of their clock face, rather than floating above or sinking too deep.",
+  "ud": "Support: Placing 12 numbers evenly is time-consuming and can cause frustration. Have students needing support focus on dropping the Workplane and only placing the 12, 3, 6, and 9 on their clock face.\n\nStretch: Ask students ready for a challenge to design custom 3D clock hands pointing to a specific time. They must group the hands and use the Align tool to perfectly center them on the dial.",
+  "week": "3"
+ },
+ "u": "hugo",
+ "words": [
+  "workplane",
+  "axis",
+  "design3d"
+ ]
+}

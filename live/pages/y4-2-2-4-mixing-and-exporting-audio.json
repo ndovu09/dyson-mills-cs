@@ -1,0 +1,249 @@
+{
+ "act": [
+  {
+   "id": "OVqsINESCFk",
+   "title": [
+    "Using Audacity to crop and edit multiple tracks together",
+    "Couper et monter plusieurs pistes ensemble avec Audacity",
+    "Mit Audacity mehrere Spuren schneiden und bearbeiten",
+    "Mat Audacity e puer Spueren schneiden a beaarbechten"
+   ],
+   "type": "video"
+  },
+  {
+   "steps": [
+    {
+     "e": "📥",
+     "l": [
+      "Import the voice file and the music file",
+      "Importer le fichier voix et le fichier musique",
+      "Sprach- und Musikdatei importieren",
+      "De Stëmm- an de Musekfichier importéieren"
+     ]
+    },
+    {
+     "e": "↔️",
+     "l": [
+      "Slide the voice so it starts after a short intro",
+      "Décaler la voix pour qu'elle commence après une courte intro",
+      "Die Stimme verschieben, damit sie nach einem kurzen Intro beginnt",
+      "D'Stëmm réckelen, fir datt se no engem kuerzen Intro ufänkt"
+     ]
+    },
+    {
+     "e": "🔉",
+     "l": [
+      "Lower the music volume",
+      "Baisser le volume de la musique",
+      "Die Musik leiser machen",
+      "D'Musek méi lues maachen"
+     ]
+    },
+    {
+     "e": "✂️",
+     "l": [
+      "Trim the music to end after the poem, with a fade-out",
+      "Couper la musique après le poème, avec un fondu",
+      "Die Musik nach dem Gedicht kürzen und ausblenden",
+      "D'Musek nom Gedicht kierzen an ausblenden"
+     ]
+    },
+    {
+     "e": "📤",
+     "l": [
+      "Export as MP3",
+      "Exporter en MP3",
+      "Als MP3 exportieren",
+      "Als MP3 exportéieren"
+     ]
+    }
+   ],
+   "title": [
+    "Mix your audio",
+    "Mixe ton audio",
+    "Mische dein Audio",
+    "Mix däin Audio"
+   ],
+   "type": "order"
+  },
+  {
+   "items": [
+    [
+     "The poem is easy to hear",
+     "Le poème s'entend bien",
+     "Das Gedicht ist gut zu hören",
+     "D'Gedicht ass gutt ze héieren"
+    ],
+    [
+     "The music fades out at the end",
+     "La musique s'estompe à la fin",
+     "Die Musik wird am Ende ausgeblendet",
+     "D'Musek gëtt um Enn ausgeblent"
+    ],
+    [
+     "There are no long silences",
+     "Il n'y a pas de longs silences",
+     "Es gibt keine langen Pausen",
+     "Et gëtt keng laang Pausen"
+    ],
+    [
+     "I wrote the music credit",
+     "J'ai écrit la source de la musique",
+     "Ich habe die Quellenangabe geschrieben",
+     "Ech hunn d'Quellenugab geschriwwen"
+    ]
+   ],
+   "title": [
+    "Before you export",
+    "Avant d'exporter",
+    "Vor dem Exportieren",
+    "Virum Exportéieren"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can import two tracks into Audacity.",
+   "Je sais importer deux pistes dans Audacity.",
+   "Ich kann zwei Spuren in Audacity importieren.",
+   "Ech kann zwou Spueren an Audacity importéieren."
+  ],
+  [
+   "I can trim, split and change the volume.",
+   "Je sais couper, diviser et changer le volume.",
+   "Ich kann kürzen, teilen und die Lautstärke ändern.",
+   "Ech kann kierzen, deelen an de Volume änneren."
+  ],
+  [
+   "I can export my finished file as MP3.",
+   "Je sais exporter mon fichier fini en MP3.",
+   "Ich kann meine fertige Datei als MP3 exportieren.",
+   "Ech kann mäi fäerdege Fichier als MP3 exportéieren."
+  ]
+ ],
+ "goal": [
+  "To combine, edit and export audio tracks in Audacity.",
+  "Combiner, modifier et exporter des pistes audio dans Audacity.",
+  "Audiospuren in Audacity kombinieren, bearbeiten und exportieren.",
+  "Audiospueren am Audacity kombinéieren, beaarbechten an exportéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Fade the music in at the start and out at the end, and keep it quieter than the voice so the poem is clear.",
+   "Fais monter la musique au début et baisser à la fin, et garde-la plus douce que la voix pour qu'on entende le poème.",
+   "Blende die Musik am Anfang ein und am Ende aus und halte sie leiser als die Stimme, damit man das Gedicht gut hört.",
+   "Blend d'Musek um Ufank an an um Enn aus an hal se méi lues wéi d'Stëmm, fir datt een d'Gedicht gutt héiert."
+  ],
+  [
+   "Don't be afraid to start again: re-importing your two files only takes a minute.",
+   "N'aie pas peur de recommencer : réimporter tes deux fichiers ne prend qu'une minute.",
+   "Hab keine Angst, neu anzufangen: Die zwei Dateien neu zu importieren dauert nur eine Minute.",
+   "Hief keng Angscht, nei unzefänken: Déi zwee Fichieren nei z'importéieren dauert just eng Minutt."
+  ]
+ ],
+ "n": "2.2.4",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Page layout and audio editing",
+   "Évaluation de fin d'unité: Mise en page et montage audio",
+   "Abschlusstest der Einheit: Seitenlayout und Audiobearbeitung",
+   "Evaluatioun um Enn vun der Eenheet: Säitelayout an Audio-Beaarbechtung"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-layout-and-audio-editing-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Text to speech and backing tracks",
+   "Synthèse vocale et musique de fond",
+   "Text-zu-Sprache und Hintergrundmusik",
+   "Text-zu-Sprooch an Hannergrondmusek"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-3-text-to-speech-and-backing-tracks/"
+ },
+ "share": [
+  "What did you change to make your poem easier to hear?",
+  "Qu'as-tu changé pour qu'on entende mieux ton poème ?",
+  "Was hast du geändert, damit man dein Gedicht besser hört?",
+  "Wat hues du geännert, fir datt een däi Gedicht besser héiert?"
+ ],
+ "slug": "y4-2-2-4-mixing-and-exporting-audio",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "CA2",
+   "CA3",
+   "CA4"
+  ],
+  "i": [
+   "1.6.b",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Mixing and exporting audio",
+  "Mixer et exporter de l'audio",
+  "Audio mischen und exportieren",
+  "Audio mixen an exportéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Watch the start of your teacher's video, then import your two files into Audacity.",
+   "Regarde le début de la vidéo de ton enseignant, puis importe tes deux fichiers dans Audacity.",
+   "Sieh dir den Anfang des Videos deiner Lehrkraft an und importiere dann deine zwei Dateien in Audacity.",
+   "Kuck den Ufank vum Video vun dengem Enseignant an importéier dann deng zwee Fichieren an Audacity."
+  ],
+  [
+   "Mix, check with the checklist, then export your MP3 and share it with your teacher in OneDrive.",
+   "Mixe, vérifie avec la liste, puis exporte ton MP3 et partage-le avec ton enseignant dans OneDrive.",
+   "Mische, prüfe mit der Checkliste, exportiere dann deine MP3 und teile sie mit deiner Lehrkraft in OneDrive.",
+   "Mix, préif mat der Checklëscht, exportéier dann deng MP3 an deel se mat dengem Enseignant an OneDrive."
+  ],
+  [
+   "Listen to a partner's file and give a star and a wish.",
+   "Écoute le fichier d'un camarade et donne une étoile et un souhait.",
+   "Hör dir die Datei eines Partners an und gib einen Stern und einen Wunsch.",
+   "Lauschter de Fichier vun engem Partner a gëff e Stär an e Wonsch."
+  ]
+ ],
+ "tn": {
+  "goal": "IB-AP-14 Observe intellectual property rights and give appropriate attribution when creating or remixing programs.\nIB-IC-21 Use public domain or creative commons media, and refrain from copying or using material created by others without permission.\n1.4.a. Know and use a deliberate design process for generating ideas, testing theories, creating innovative artifacts or solving authentic problems.\n1.4.b. Select and use digital tools to plan and manage a design process that considers design constraints and calculated risks.\n1.4.c. Develop, test and refine prototypes as part of a cyclical design process\n1.6.a. Choose the appropriate platforms and digital tools for meeting the desired objectives of their creation or communication.\n1.6.b. Create original works or responsibly repurpose or remix digital resources into new creations.",
+  "kq": "",
+  "res": null,
+  "resT": "ICT room / Audacity",
+  "teach": "Combining and editing multiple tracks using Audacity.\n\nStarter:\n\nStart with the typing app (ndovu.org.uk/type) to enhance their typing skills.\nRecap the work from the last two lessons.\n\nMain:\n\nExplain that this session the children will be combining, editing and exporting their content using Audacity.\n\nUse the start of the video to support the process of splitting tracks, editing sound effects and adjusting volume for the best results. Children should experiment and not be afraid of having to start again – reimporting the two main files doesn’t take long.\n\nWhen the children are finished they need to export the finished file as an mp3 – this is shown at the end of the video. If they are working through this step by step they will get to this logically, if the teacher has explained this then the same clip can be found at the right point in the ‘Saving as an mp3’ section of the OneNote.\n\nWhen the children are finished, they need to save this somewhere you can access it – this could be the student drive, their OneDrive or their section of OneNote as shown below:\n\nPlenary\n\nRecap learning and successes or any impressive overcoming of challenges. Perhaps this could also be a good time to listen to some of the mp3 files.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "5"
+ },
+ "u": "audio",
+ "words": [
+  "track",
+  "audio",
+  "export",
+  "evaluate"
+ ]
+}

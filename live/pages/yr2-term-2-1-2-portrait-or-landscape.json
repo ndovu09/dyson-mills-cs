@@ -1,0 +1,351 @@
+{
+ "act": [
+  {
+   "instr": [
+    "Look through both viewfinders and choose the one that fits best.",
+    "Regarde dans les deux viseurs et choisis celui qui convient le mieux.",
+    "Schau durch beide Sucher und wähle den, der am besten passt.",
+    "Kuck duerch béid Sucher a wiel deen, dee bescht passt."
+   ],
+   "items": [
+    {
+     "best": "portrait",
+     "q": [
+      "How should you hold the tablet to photograph this?",
+      "Comment tenir la tablette pour photographier ceci ?",
+      "Wie solltest du das Tablet halten, um das zu fotografieren?",
+      "Wéi solls du den Tablet halen, fir dat ze fotograféieren?"
+     ],
+     "scene": "person",
+     "vb": {
+      "landscape": "100 110 280 162",
+      "portrait": "180 95 120 160"
+     },
+     "why": [
+      "People are taller than they are wide, so portrait usually looks best.",
+      "Une personne est plus haute que large : le portrait convient souvent mieux.",
+      "Menschen sind höher als breit, deshalb passt meist das Hochformat.",
+      "Mënsche si méi héich wéi breet, dofir passt meeschtens d'Héichformat."
+     ]
+    },
+    {
+     "best": "landscape",
+     "q": [
+      "How should you hold the tablet to photograph this?",
+      "Comment tenir la tablette pour photographier ceci ?",
+      "Wie solltest du das Tablet halten, um das zu fotografieren?",
+      "Wéi solls du den Tablet halen, fir dat ze fotograféieren?"
+     ],
+     "scene": "park",
+     "vb": {
+      "landscape": "20 40 450 260",
+      "portrait": "180 60 150 200"
+     },
+     "why": [
+      "A wide view, like a park, fits best sideways in landscape.",
+      "Un grand paysage, comme un parc, tient mieux en paysage.",
+      "Eine weite Aussicht wie ein Park passt am besten ins Querformat.",
+      "Eng breet Vue wéi e Park passt am beschten an d'Breetformat."
+     ]
+    },
+    {
+     "best": "portrait",
+     "q": [
+      "How should you hold the tablet to photograph this?",
+      "Comment tenir la tablette pour photographier ceci ?",
+      "Wie solltest du das Tablet halten, um das zu fotografieren?",
+      "Wéi solls du den Tablet halen, fir dat ze fotograféieren?"
+     ],
+     "scene": "tower",
+     "vb": {
+      "landscape": "40 60 380 220",
+      "portrait": "160 0 165 220"
+     },
+     "why": [
+      "A tall tower fits best upright in portrait.",
+      "Une grande tour tient mieux à la verticale, en portrait.",
+      "Ein hoher Turm passt am besten ins Hochformat.",
+      "En héijen Tuerm passt am beschten an d'Héichformat."
+     ]
+    },
+    {
+     "best": "landscape",
+     "q": [
+      "How should you hold the tablet to photograph this?",
+      "Comment tenir la tablette pour photographier ceci ?",
+      "Wie solltest du das Tablet halten, um das zu fotografieren?",
+      "Wéi solls du den Tablet halen, fir dat ze fotograféieren?"
+     ],
+     "scene": "group",
+     "vb": {
+      "landscape": "60 120 340 196",
+      "portrait": "140 100 150 200"
+     },
+     "why": [
+      "A group standing side by side fits best in landscape.",
+      "Un groupe côte à côte tient mieux en paysage.",
+      "Eine Gruppe nebeneinander passt am besten ins Querformat.",
+      "E Grupp niewenteneen passt am beschten an d'Breetformat."
+     ]
+    }
+   ],
+   "mode": "orient",
+   "title": [
+    "Portrait or landscape?",
+    "Portrait ou paysage ?",
+    "Hoch- oder Querformat?",
+    "Héich- oder Breetformat?"
+   ],
+   "type": "photo"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "l": [
+         "portrait",
+         "portrait",
+         "Hochformat",
+         "Héichformat"
+        ]
+       },
+       {
+        "l": [
+         "landscape",
+         "paysage",
+         "Querformat",
+         "Breetformat"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "you can see the whole person",
+         "on voit toute la personne",
+         "man die ganze Person sieht",
+         "een déi ganz Persoun gesäit"
+        ]
+       },
+       {
+        "l": [
+         "there is less empty space",
+         "il y a moins d'espace vide",
+         "es weniger leeren Platz gibt",
+         "et manner eidel Plaz gëtt"
+        ]
+       },
+       {
+        "l": [
+         "you can see more of the place",
+         "on voit davantage le lieu",
+         "man mehr vom Ort sieht",
+         "een méi vun der Plaz gesäit"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My photo of a person looks best in {0} because {1}.",
+      "Ma photo d'une personne est mieux en {0} parce que {1}.",
+      "Mein Foto von einer Person sieht im {0} am besten aus, weil {1}.",
+      "Meng Foto vun enger Persoun gesäit am {0} am beschten aus, well {1}."
+     ]
+    },
+    {
+     "slots": [
+      [
+       {
+        "l": [
+         "landscape",
+         "paysage",
+         "Querformat",
+         "Breetformat"
+        ]
+       },
+       {
+        "l": [
+         "portrait",
+         "portrait",
+         "Hochformat",
+         "Héichformat"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "it is wide",
+         "c'est large",
+         "er breit ist",
+         "se breet ass"
+        ]
+       },
+       {
+        "l": [
+         "it is tall",
+         "c'est haut",
+         "er hoch ist",
+         "se héich ass"
+        ]
+       },
+       {
+        "l": [
+         "you can see more of it",
+         "on en voit plus",
+         "man mehr davon sieht",
+         "een méi dovu gesäit"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "My photo of a place looks best in {0} because {1}.",
+      "Ma photo d'un lieu est mieux en {0} parce que {1}.",
+      "Mein Foto von einem Ort sieht im {0} am besten aus, weil {1}.",
+      "Meng Foto vun enger Plaz gesäit am {0} am beschten aus, well {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Review my photos",
+    "Je regarde mes photos",
+    "Meine Fotos ansehen",
+    "Meng Fotoen ukucken"
+   ],
+   "type": "build"
+  }
+ ],
+ "can": [
+  [
+   "I can explain how to take a good photograph.",
+   "Je sais expliquer comment prendre une bonne photo.",
+   "Ich kann erklären, wie man ein gutes Foto macht.",
+   "Ech kann erklären, wéi een eng gutt Foto mécht."
+  ],
+  [
+   "I can take photos in portrait and landscape.",
+   "Je sais prendre des photos en portrait et en paysage.",
+   "Ich kann Fotos im Hoch- und im Querformat machen.",
+   "Ech kann Fotoen am Héich- an am Breetformat maachen."
+  ],
+  [
+   "I can explain why a photo looks better in portrait or landscape.",
+   "Je sais expliquer pourquoi une photo est mieux en portrait ou en paysage.",
+   "Ich kann erklären, warum ein Foto im Hoch- oder Querformat besser aussieht.",
+   "Ech kann erklären, firwat eng Foto am Héich- oder Breetformat besser ausgesäit."
+  ]
+ ],
+ "goal": [
+  "To make choices when taking a photograph.",
+  "Faire des choix en prenant une photo.",
+  "Beim Fotografieren Entscheidungen treffen.",
+  "Beim Fotograféieren Entscheedungen huelen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Hold the device firmly with both hands and point the lens at the subject.",
+   "Tiens l'appareil fermement à deux mains et vise le sujet avec l'objectif.",
+   "Halte das Gerät mit beiden Händen fest und richte die Linse auf das Motiv.",
+   "Hal den Apparat mat zwou Hänn fest a riicht d'Lëns op d'Motiv."
+  ],
+  [
+   "Upright is portrait. Sideways is landscape.",
+   "À la verticale, c'est le portrait. À l'horizontale, c'est le paysage.",
+   "Aufrecht ist Hochformat. Seitlich ist Querformat.",
+   "Riicht ass Héichformat. Op der Säit ass Breetformat."
+  ],
+  [
+   "People and tall things usually look best in portrait. Places and wide views usually look best in landscape.",
+   "Les personnes et les objets hauts sont souvent mieux en portrait ; les lieux et les grands paysages, en paysage.",
+   "Menschen und hohe Dinge sehen meist im Hochformat am besten aus, Orte und weite Aussichten im Querformat.",
+   "Mënschen an héich Saache gesinn am Héichformat meeschtens am beschten aus, Plazen a breet Vuen am Breetformat."
+  ]
+ ],
+ "n": "2.1.2",
+ "next": {
+  "t": [
+   "What makes a good photograph?",
+   "Qu'est-ce qu'une bonne photo ?",
+   "Was macht ein gutes Foto aus?",
+   "Wat mécht eng gutt Foto aus?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-3-what-makes-a-good-photograph/"
+ },
+ "prev": {
+  "t": [
+   "Taking photographs",
+   "Prendre des photos",
+   "Fotos machen",
+   "Fotoe maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-1-taking-photographs/"
+ },
+ "share": [
+  "Can you think of a person or place that would look better the other way round?",
+  "Connais-tu une personne ou un lieu qui serait mieux dans l'autre sens ?",
+  "Fällt dir eine Person oder ein Ort ein, der andersherum besser aussehen würde?",
+  "Fält dir eng Persoun oder eng Plaz an, déi anersch ronderëm besser ausgesäit?"
+ ],
+ "slug": "yr2-term-2-1-2-portrait-or-landscape",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11"
+  ],
+  "d": [
+   "1-CA1",
+   "1-DL3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.1.d"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Portrait or landscape?",
+  "Portrait ou paysage ?",
+  "Hoch- oder Querformat?",
+  "Héich- oder Breetformat?"
+ ],
+ "task": [
+  [
+   "Take a photo of a person in portrait and in landscape. Ask first!",
+   "Prends une personne en photo en portrait et en paysage. Demande d'abord !",
+   "Fotografiere eine Person im Hoch- und im Querformat. Zuerst fragen!",
+   "Fotograféier eng Persoun am Héich- an am Breetformat. Fir d'éischt froen!"
+  ],
+  [
+   "Take a photo of a place in portrait and in landscape.",
+   "Prends un lieu en photo en portrait et en paysage.",
+   "Fotografiere einen Ort im Hoch- und im Querformat.",
+   "Fotograféier eng Plaz am Héich- an am Breetformat."
+  ],
+  [
+   "Choose which of each pair looks best and upload them to Seesaw.",
+   "Choisis la meilleure photo de chaque paire et mets-les sur Seesaw.",
+   "Wähle aus jedem Paar das bessere Foto und lade es in Seesaw hoch.",
+   "Wiel aus all Puer déi besser Foto a lued se op Seesaw erop."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To make choices when taking a photograph. Success Criteria: I can explain the process of taking a good photograph. I can take photos in both landscape and portrait format. I can explain why a photo looks better in portrait or landscape format. Learning Outcomes: CSTA 1A-CS-01: Select and operate appropriate software to perform tasks (switching orientation) 1A-DA-05: Store, retrieve and manipulate digital images (collecting photos in formats) ISTE 1.6.a–d Creative Communicator: Choose tools, create original works, present content to an audience (gallery walk, orientation choices) 1.1.d Empowered Learner: Understand how technology works—orientation as a feature of digital photography UK KS1 NC Alignment Use technology purposefully to create digital content Understand what makes a good photograph → early logical reasoning (predicting outcomes)",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning Show the children the PowerPoint that talks through the difference between Portrait and landscapes. If you have a device available, this is a good opportunity to demonstrate taking a photograph in both formats. Display the images in slide 4 to reinforce the terminology (portrait and landscape) and ask learners to consider the main difference between the two images. Explain that the first image (left) is a photograph that has been taken in portrait format with the device held upright, whereas the second image (right) is a photograph taken in landscape format with the device held sideways. Which one looks better why? Is one orientation better than another why? Reinforce the importance of asking someone’s permission before taking picture. Paired Learning Slide 5 explain the task to the children (take a photo or a person in both portrait and landscape, and a place in both portrait and landscape). Plenary Photo gallery- children to display their best photo and explain why they think this is the best photo. There are sentence stems on slide 6, to help scaffold the children’s ideas. Agree that photos taken of a person usually look better in portrait format, whereas photos of places usually look better in landscape format. There are exceptions to this, such as the photo of a tower or groups of people, which often look better in landscape.",
+  "ud": "Support Accessing the camera app Challenge and greater depth. Consider aspects of composition: Why was the photo taken from that angle? IS there a better angle? EAL Reinforcement with key language Evidence of Learning Photos the children have taken to be uploaded to Seesaw Resources iPads",
+  "week": "Week 2"
+ },
+ "u": "photo",
+ "words": [
+  "portraitw",
+  "landscapew",
+  "subject"
+ ]
+}

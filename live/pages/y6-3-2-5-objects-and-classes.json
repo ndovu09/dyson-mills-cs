@@ -1,0 +1,405 @@
+{
+ "act": [
+  {
+   "pairs": [
+    [
+     {
+      "e": "🏭",
+      "l": [
+       "class",
+       "classe",
+       "Klasse",
+       "Klass"
+      ]
+     },
+     [
+      "the blueprint or factory",
+      "le plan ou l'usine",
+      "der Bauplan oder die Fabrik",
+      "de Bauplang oder d'Fabréck"
+     ]
+    ],
+    [
+     {
+      "e": "🐶",
+      "l": [
+       "object",
+       "objet",
+       "Objekt",
+       "Objet"
+      ]
+     },
+     [
+      "one thing made by the class, like rex",
+      "une chose fabriquée par la classe, comme rex",
+      "ein Ding, das die Klasse macht, wie rex",
+      "eng Saach, déi d'Klass mécht, wéi rex"
+     ]
+    ],
+    [
+     {
+      "e": "🏷️",
+      "l": [
+       "attribute",
+       "attribut",
+       "Attribut",
+       "Attribut"
+      ]
+     },
+     [
+      "data the object keeps, like self.hunger",
+      "une donnée que garde l'objet, comme self.hunger",
+      "Daten, die das Objekt speichert, wie self.hunger",
+      "Donnéeën, déi den Objet hält, wéi self.hunger"
+     ]
+    ],
+    [
+     {
+      "e": "⚙️",
+      "l": [
+       "method",
+       "méthode",
+       "Methode",
+       "Method"
+      ]
+     },
+     [
+      "a function inside the class, like feed(self)",
+      "une fonction dans la classe, comme feed(self)",
+      "eine Funktion in der Klasse, wie feed(self)",
+      "eng Funktioun an der Klass, wéi feed(self)"
+     ]
+    ],
+    [
+     {
+      "e": "🚀",
+      "l": [
+       "__init__",
+       "__init__",
+       "__init__",
+       "__init__"
+      ]
+     },
+     [
+      "runs automatically when an object is made",
+      "s'exécute automatiquement quand un objet est fabriqué",
+      "läuft automatisch, wenn ein Objekt gemacht wird",
+      "leeft automatesch, wann en Objet gemaach gëtt"
+     ]
+    ],
+    [
+     {
+      "e": "👉",
+      "l": [
+       "self",
+       "self",
+       "self",
+       "self"
+      ]
+     },
+     [
+      "means \"this object\"",
+      "veut dire « cet objet »",
+      "bedeutet „dieses Objekt“",
+      "heescht „dësen Objet“"
+     ]
+    ]
+   ],
+   "title": [
+    "OOP words",
+    "Les mots de la POO",
+    "OOP-Wörter",
+    "OOP-Wierder"
+   ],
+   "type": "match"
+  },
+  {
+   "code": "class Pet:\n    def __init__(self, name, animal):\n        self.name = name\n        self.animal = animal\n        self.hunger = 5\n\n    def feed(self):\n        self.hunger = self.hunger - 2\n        print(self.name, \"munches happily.\")\n\n    def status(self):\n        print(self.name, \"the\", self.animal, \"- hunger:\", self.hunger)\n\nrex = Pet(\"Rex\", \"dog\")\nrex.feed()\nrex.status()\n",
+   "instr": [
+    "Run it. Then make a second pet object, add a play(self) method that makes hunger go up by 1 and prints a message, and call play on one of your pets. Check that the two pets keep their own hunger.",
+    "Lance-le. Puis fabrique un deuxième objet animal, ajoute une méthode play(self) qui augmente hunger de 1 et affiche un message, et appelle play sur l'un de tes animaux. Vérifie que les deux animaux gardent chacun leur faim.",
+    "Starte es. Mach dann ein zweites Haustier-Objekt, füge eine Methode play(self) hinzu, die hunger um 1 erhöht und eine Nachricht ausgibt, und rufe play bei einem deiner Haustiere auf. Prüfe, dass jedes Haustier seinen eigenen Hunger behält.",
+    "Start et. Maach dann en zweeten Déieren-Objet, setz eng Method play(self) derbäi, déi hunger ëm 1 erhéicht an e Message weist, a ruff play bei engem vun denge Déieren op. Préif, datt all Déier säin eegenen Honger behält."
+   ],
+   "tasks": [
+    {
+     "code": "=\\s*Pet\\([^\\n]*\\)[\\s\\S]*=\\s*Pet\\(",
+     "l": [
+      "Make a second pet object",
+      "Fabrique un deuxième objet animal",
+      "Mach ein zweites Haustier-Objekt",
+      "Maach en zweeten Déieren-Objet"
+     ]
+    },
+    {
+     "code": "def\\s+play\\(\\s*self\\s*\\)\\s*:[\\s\\S]*self\\.hunger\\s*(\\+=|=\\s*self\\.hunger\\s*\\+)",
+     "l": [
+      "Add a play(self) method that changes hunger",
+      "Ajoute une méthode play(self) qui change hunger",
+      "Füge eine Methode play(self) hinzu, die hunger ändert",
+      "Setz eng Method play(self) derbäi, déi hunger ännert"
+     ]
+    },
+    {
+     "code": "^\\w+\\.play\\(\\s*\\)",
+     "l": [
+      "Call play() on a pet",
+      "Appelle play() sur un animal",
+      "Rufe play() bei einem Haustier auf",
+      "Ruff play() bei engem Déier op"
+     ]
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Il fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Pet factory",
+    "L'usine à animaux",
+    "Haustier-Fabrik",
+    "Déierefabréck"
+   ],
+   "type": "python"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "5",
+       "5",
+       "5",
+       "5"
+      ],
+      [
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "3",
+       "3",
+       "3",
+       "3"
+      ]
+     ],
+     "pic": "🐱",
+     "q": [
+      "a = Pet(\"Tom\", \"cat\"), b = Pet(\"Kit\", \"cat\"), then a.feed() twice. What is b.hunger?",
+      "a = Pet(\"Tom\", \"cat\"), b = Pet(\"Kit\", \"cat\"), puis a.feed() deux fois. Combien vaut b.hunger ?",
+      "a = Pet(\"Tom\", \"cat\"), b = Pet(\"Kit\", \"cat\"), dann zweimal a.feed(). Wie groß ist b.hunger?",
+      "a = Pet(\"Tom\", \"cat\"), b = Pet(\"Kit\", \"cat\"), dann zweemol a.feed(). Wéi vill ass b.hunger?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "The animal is missing: it should be Pet(\"Rex\", \"dog\")",
+       "Il manque l'animal : il faut Pet(\"Rex\", \"dog\")",
+       "Das Tier fehlt: Es muss Pet(\"Rex\", \"dog\") heißen",
+       "D'Déier feelt: et muss Pet(\"Rex\", \"dog\") sinn"
+      ],
+      [
+       "Pet needs a lower-case p",
+       "Pet doit avoir un p minuscule",
+       "Pet braucht ein kleines p",
+       "Pet brauch e klengt p"
+      ],
+      [
+       "You must type self",
+       "Il faut taper self",
+       "Du musst self eintippen",
+       "Du muss self tippen"
+      ]
+     ],
+     "pic": "🐞",
+     "q": [
+      "Python says: TypeError: Pet.__init__() takes 3 positional arguments but 2 were given. What is wrong with rex = Pet(\"Rex\")?",
+      "Python dit : TypeError: Pet.__init__() takes 3 positional arguments but 2 were given. Qu'est-ce qui ne va pas avec rex = Pet(\"Rex\") ?",
+      "Python meldet: TypeError: Pet.__init__() takes 3 positional arguments but 2 were given. Was ist an rex = Pet(\"Rex\") falsch?",
+      "Python seet: TypeError: Pet.__init__() takes 3 positional arguments but 2 were given. Wat ass falsch u rex = Pet(\"Rex\")?"
+     ]
+    }
+   ],
+   "title": [
+    "Predict the output",
+    "Prédis ce qui s'affiche",
+    "Sag die Ausgabe voraus",
+    "Sief viraus, wat erauskënnt"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain the difference between a class (the factory) and an object (one thing it makes).",
+   "Je sais expliquer la différence entre une classe (l'usine) et un objet (une chose qu'elle fabrique).",
+   "Ich kann den Unterschied zwischen einer Klasse (der Fabrik) und einem Objekt (einem Ding, das sie macht) erklären.",
+   "Ech kann den Ënnerscheed tëscht enger Klass (der Fabréck) an engem Objet (enger Saach, déi se mécht) erklären."
+  ],
+  [
+   "I can use __init__ and self to give each object its own attributes.",
+   "Je sais utiliser __init__ et self pour donner à chaque objet ses propres attributs.",
+   "Ich kann __init__ und self benutzen, um jedem Objekt eigene Attribute zu geben.",
+   "Ech kann __init__ a self benotzen, fir all Objet seng eegen Attributter ze ginn."
+  ],
+  [
+   "I can write a method and call it with the dot: rex.feed().",
+   "Je sais écrire une méthode et l'appeler avec le point : rex.feed().",
+   "Ich kann eine Methode schreiben und mit dem Punkt aufrufen: rex.feed().",
+   "Ech kann eng Method schreiwen a mam Punkt opruffen: rex.feed()."
+  ]
+ ],
+ "goal": [
+  "To write a class with __init__, attributes and methods, and to make several objects from it.",
+  "Écrire une classe avec __init__, des attributs et des méthodes, et en fabriquer plusieurs objets.",
+  "Eine Klasse mit __init__, Attributen und Methoden schreiben und mehrere Objekte daraus machen.",
+  "Eng Klass mat __init__, Attributter a Methode schreiwen a méi Objeten dovun maachen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "You have been using objects all unit! Button(...) makes a button object, and window.title(\"Hi\") asks the window object to do something. Now we make our own. A class is like a factory or a blueprint; each object it makes is separate. In object-oriented programming (OOP), big programs are built out of objects.",
+   "Tu utilises des objets depuis le début de l'unité ! Button(...) fabrique un objet bouton, et window.title(\"Hi\") demande à l'objet fenêtre de faire quelque chose. Maintenant, nous créons les nôtres. Une classe est comme une usine ou un plan ; chaque objet qu'elle fabrique est séparé. En programmation orientée objet (POO), les grands programmes sont construits à partir d'objets.",
+   "Du benutzt schon die ganze Einheit Objekte! Button(...) macht ein Knopf-Objekt, und window.title(\"Hi\") bittet das Fenster-Objekt, etwas zu tun. Jetzt machen wir eigene. Eine Klasse ist wie eine Fabrik oder ein Bauplan; jedes Objekt, das sie macht, ist eigenständig. In der objektorientierten Programmierung (OOP) bestehen große Programme aus Objekten.",
+   "Du benotz schonn déi ganz Eenheet Objeten! Button(...) mécht en Knäppchen-Objet, a window.title(\"Hi\") freet den Fënster-Objet, eppes ze maachen. Elo maache mir eis eegen. Eng Klass ass wéi eng Fabréck oder e Bauplang; all Objet, deen se mécht, ass eegestänneg. An der objektorientéierter Programméierung (OOP) gi grouss Programmer aus Objete gebaut."
+  ],
+  [
+   "class Pet: starts the factory (class names start with a capital letter). def __init__(self, name): runs automatically each time an object is made: rex = Pet(\"Rex\"). self means \"this object\", so self.name = name stores the name inside this pet. Data stored like this are called attributes.",
+   "class Pet: commence l'usine (les noms de classe commencent par une majuscule). def __init__(self, name): s'exécute automatiquement chaque fois qu'un objet est fabriqué : rex = Pet(\"Rex\"). self veut dire « cet objet », donc self.name = name range le nom dans cet animal. Les données rangées ainsi s'appellent des attributs.",
+   "class Pet: beginnt die Fabrik (Klassennamen beginnen mit einem Großbuchstaben). def __init__(self, name): läuft automatisch jedes Mal, wenn ein Objekt gemacht wird: rex = Pet(\"Rex\"). self bedeutet „dieses Objekt“, also speichert self.name = name den Namen in diesem Haustier. So gespeicherte Daten heißen Attribute.",
+   "class Pet: fänkt d'Fabréck un (Klassennimm fänke mat engem grousse Buschtaf un). def __init__(self, name): leeft automatesch all Kéier, wann en Objet gemaach gëtt: rex = Pet(\"Rex\"). self heescht „dësen Objet“, also späichert self.name = name den Numm an dësem Déier. Esou gespäichert Donnéeë ginn Attributter genannt."
+  ],
+  [
+   "Functions inside a class are called methods. They always have self first, so they can use and change the object's own attributes: def feed(self): self.hunger = self.hunger - 2. Call a method with a dot: rex.feed(). Two pets made from the same class have their own hunger, so feeding Rex does not feed Bella.",
+   "Les fonctions dans une classe s'appellent des méthodes. Elles ont toujours self en premier, pour pouvoir utiliser et changer les attributs de l'objet : def feed(self): self.hunger = self.hunger - 2. On appelle une méthode avec un point : rex.feed(). Deux animaux fabriqués par la même classe ont chacun leur propre faim : nourrir Rex ne nourrit pas Bella.",
+   "Funktionen in einer Klasse heißen Methoden. Sie haben immer zuerst self, damit sie die Attribute des Objekts benutzen und ändern können: def feed(self): self.hunger = self.hunger - 2. Eine Methode rufst du mit einem Punkt auf: rex.feed(). Zwei Haustiere aus derselben Klasse haben jedes ihren eigenen Hunger, also wird Bella nicht satt, wenn Rex frisst.",
+   "Funktiounen an enger Klass heeschen Methoden. Si hunn ëmmer als éischt self, fir datt se d'Attributter vum Objet benotzen an änneren kënnen: def feed(self): self.hunger = self.hunger - 2. Eng Method rifft een mat engem Punkt op: rex.feed(). Zwee Déiere vun der selwechter Klass hunn all hiren eegenen Honger, also gëtt d'Bella net sat, wann de Rex frësst."
+  ]
+ ],
+ "n": "3.2.5",
+ "next": {
+  "t": [
+   "Objects on the move: bouncing balls",
+   "Des objets en mouvement : balles rebondissantes",
+   "Objekte in Bewegung: springende Bälle",
+   "Objeten a Beweegung: sprangend Bäll"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-6-objects-on-the-move-bouncing-balls/"
+ },
+ "prev": {
+  "t": [
+   "Entry boxes and a calculator",
+   "Cases de saisie et une calculatrice",
+   "Eingabefelder und ein Taschenrechner",
+   "Agabefelder an e Rechner"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-4-entry-boxes-and-a-calculator/"
+ },
+ "share": [
+  "Explain to a partner, without using the word \"thing\": what is the difference between Pet and rex?",
+  "Explique à un partenaire, sans utiliser le mot « chose » : quelle est la différence entre Pet et rex ?",
+  "Erkläre einem Partner, ohne das Wort „Ding“ zu benutzen: Was ist der Unterschied zwischen Pet und rex?",
+  "Erklär engem Partner, ouni d'Wuert „Saach“ ze benotzen: wat ass den Ënnerscheed tëscht Pet a rex?"
+ ],
+ "slug": "y6-3-2-5-objects-and-classes",
+ "std": {
+  "c": [
+   "E5-PRO-VD-06",
+   "E5-PRO-PD-04",
+   "MS-ALG-PS-02"
+  ],
+  "d": [
+   "AP1",
+   "AP3"
+  ],
+  "i": [
+   "1.5.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Objects and classes",
+  "Objets et classes",
+  "Objekte und Klassen",
+  "Objeten a Klassen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "In IDLE, make class_planner.py with a class of your own: a Footballer, a Spaceship, a Superhero… Plan it first: what attributes does each object need, and what methods (actions)? Then write it with __init__ and at least two methods, make three objects and test every method. More challenge: give a method a parameter (for example def train(self, minutes):) or keep your objects in a list and use a for loop to call a method on each one.",
+   "Dans IDLE, crée class_planner.py avec ta propre classe : un footballeur, un vaisseau spatial, un super-héros… Planifie d'abord : de quels attributs chaque objet a-t-il besoin, et de quelles méthodes (actions) ? Puis écris-la avec __init__ et au moins deux méthodes, fabrique trois objets et teste chaque méthode. Plus difficile : donne un paramètre à une méthode (par exemple def train(self, minutes):) ou range tes objets dans une liste et utilise une boucle for pour appeler une méthode sur chacun.",
+   "Erstelle in IDLE class_planner.py mit einer eigenen Klasse: ein Fußballer, ein Raumschiff, ein Superheld … Plane zuerst: Welche Attribute braucht jedes Objekt, und welche Methoden (Aktionen)? Schreibe sie dann mit __init__ und mindestens zwei Methoden, mach drei Objekte und teste jede Methode. Mehr Herausforderung: Gib einer Methode einen Parameter (zum Beispiel def train(self, minutes):) oder speichere deine Objekte in einer Liste und rufe mit einer for-Schleife bei jedem eine Methode auf.",
+   "Maach an IDLE class_planner.py mat enger eegener Klass: e Fussballspiller, e Raumschëff, e Superheld … Plang fir d'éischt: wéi eng Attributter brauch all Objet, a wéi eng Methoden (Aktiounen)? Schreif se dann mat __init__ an op d'mannst zwou Methoden, maach dräi Objeten an test all Method. Méi Erausfuerderung: Gëff enger Method e Parameter (zum Beispill def train(self, minutes):) oder späicher deng Objeten an enger Lëscht a ruff mat enger for-Schleef bei all eenzelen eng Method op."
+  ],
+  [
+   "Build a little, test a little: type a few lines, press F5, and only carry on when it works.",
+   "Construis un peu, teste un peu : tape quelques lignes, appuie sur F5 et continue seulement quand ça marche.",
+   "Ein bisschen bauen, ein bisschen testen: Tippe ein paar Zeilen, drücke F5 und mach erst weiter, wenn es funktioniert.",
+   "E bësse bauen, e bësse testen: Tipp e puer Zeilen, dréck op F5 a maach eréischt weider, wann et funktionéiert."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can write a class with __init__, attributes and methods, and make several objects from it.\n\nSC\nI can explain the difference between a class (the factory) and an object (one thing it makes).\nI can use __init__ and self to give each object its own attributes.\nI can write a method and call it with the dot: rex.feed().",
+  "kq": "What is the difference between a class and an object? What does self mean? What is an attribute, and what is a method? Where have we already used objects this unit?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nClass planning frame (the school's Yr 6 Term 3 Python OneNote has a class planning sheet)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a \"cookie cutter and cookies\" or \"factory and toys\" discussion: one design, many separate things.\n10–22 min · Teach: class, __init__, self, attributes and methods with the Pet class. Point out that Button(...) and window.title() were objects and methods all along.\n22–35 min · OOP words matching, the Pet factory practice editor (second pet, play method) and the predict-the-output quiz.\n35–55 min · Pupils plan their own class on paper (name, attributes, methods), then write it in IDLE with three objects and test every method.\n55–60 min · Plenary: pupils explain class versus object to a partner without using the word \"thing\".",
+  "ud": "Support: a class planning frame (class name / attributes / methods) and the Pet class as a model to adapt.\nChallenge: methods with parameters, objects kept in a list and updated with a for loop, or a __str__ method in IDLE.",
+  "week": "5"
+ },
+ "u": "pygui",
+ "words": [
+  "classw",
+  "objectw",
+  "objattr",
+  "method"
+ ]
+}

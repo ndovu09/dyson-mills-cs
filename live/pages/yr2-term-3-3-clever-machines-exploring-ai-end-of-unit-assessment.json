@@ -1,0 +1,228 @@
+{
+ "cans": [
+  [
+   "I know computers can copy people but do not think or feel.",
+   "Je sais que les ordinateurs peuvent imiter les gens mais ne pensent pas et ne ressentent rien.",
+   "Ich weiß, dass Computer Menschen nachahmen, aber nicht denken oder fühlen.",
+   "Ech weess, datt Computeren d'Leit nomaache kënnen, mee net denken oder fillen."
+  ],
+  [
+   "I can name uses of AI in everyday life.",
+   "Je sais nommer des utilisations de l'IA dans la vie de tous les jours.",
+   "Ich kann Anwendungen von KI im Alltag nennen.",
+   "Ech kann Notzunge vu KI am Alldag nennen."
+  ],
+  [
+   "I can explain how training data helps AI sort pictures, and why it can still be wrong.",
+   "Je sais expliquer comment les données d'entraînement aident l'IA à trier des images, et pourquoi elle peut quand même se tromper.",
+   "Ich kann erklären, wie Trainingsdaten der KI beim Sortieren helfen und warum sie sich trotzdem irren kann.",
+   "Ech kann erklären, wéi Trainingsdonnéeë der KI beim Sortéiere hëllefen, a firwat se sech trotzdeem ka iren."
+  ],
+  [
+   "I can say when to use technology and when not to.",
+   "Je sais dire quand utiliser la technologie et quand ne pas le faire.",
+   "Ich kann sagen, wann man Technik nutzt und wann nicht.",
+   "Ech ka soen, wéini een Technik benotzt a wéini net."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "AI can be wrong, and when to switch off",
+   "L'IA peut se tromper, et quand éteindre",
+   "KI kann sich irren, und wann man ausschaltet",
+   "KI ka sech iren, a wéini een ausschalt"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-6-ai-can-be-wrong/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "No, it can only be made to say it",
+     "Non, on peut seulement lui faire dire",
+     "Nein, man kann es ihn nur sagen lassen",
+     "Neen, e ka just gemaach ginn, et ze soen"
+    ],
+    [
+     "Yes",
+     "Oui",
+     "Ja",
+     "Jo"
+    ]
+   ],
+   "pic": "🤖",
+   "q": [
+    "Can a robot feel happy?",
+    "Un robot peut-il être content ?",
+    "Kann ein Roboter froh sein?",
+    "Kann e Roboter frou sinn?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "A translation app",
+     "Une appli de traduction",
+     "Eine Übersetzungs-App",
+     "Eng Iwwersetzungs-App"
+    ],
+    [
+     "A Bee-Bot",
+     "Une Bee-Bot",
+     "Ein Bee-Bot",
+     "E Bee-Bot"
+    ],
+    [
+     "A light switch",
+     "Un interrupteur",
+     "Ein Lichtschalter",
+     "E Luuchteschalter"
+    ]
+   ],
+   "pic": "🌍",
+   "q": [
+    "Which of these uses AI?",
+    "Lequel utilise l'IA ?",
+    "Was davon nutzt KI?",
+    "Wat dovun benotzt KI?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Wings or no wings",
+     "Ailes ou pas d'ailes",
+     "Flügel oder keine Flügel",
+     "Flilleken oder keng Flilleken"
+    ],
+    [
+     "Big or small",
+     "Grand ou petit",
+     "Groß oder klein",
+     "Grouss oder kleng"
+    ]
+   ],
+   "pic": "🦋🐦 | 🐕🐟",
+   "q": [
+    "What pattern sorts these two groups?",
+    "Quel motif trie ces deux groupes ?",
+    "Welches Muster trennt diese zwei Gruppen?",
+    "Wéi e Muster deelt dës zwou Gruppen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Lots of red, green and yellow apples from different sides",
+     "Beaucoup de pommes rouges, vertes et jaunes vues de différents côtés",
+     "Viele rote, grüne und gelbe Äpfel von verschiedenen Seiten",
+     "Vill rout, gréng a giel Äppel vu verschiddene Säiten"
+    ],
+    [
+     "One photo of one red apple",
+     "Une photo d'une seule pomme rouge",
+     "Ein Foto von einem roten Apfel",
+     "Eng Foto vun engem routen Apel"
+    ]
+   ],
+   "pic": "🍎",
+   "q": [
+    "Which training data is best for teaching a computer to spot apples?",
+    "Quelles données d'entraînement sont les meilleures pour apprendre à reconnaître des pommes ?",
+    "Welche Trainingsdaten sind am besten, um Äpfel zu erkennen?",
+    "Wéi eng Trainingsdonnéeë si am beschte fir Äppel z'erkennen?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "It might get it wrong",
+     "Il risque de se tromper",
+     "Er könnte sich irren",
+     "E kéint sech iren"
+    ],
+    [
+     "It will definitely be right",
+     "Il aura forcément raison",
+     "Er hat sicher recht",
+     "E wäert sécher Recht hunn"
+    ]
+   ],
+   "pic": "🐕",
+   "q": [
+    "A robot only saw small dogs. It meets a huge dog. What will probably happen?",
+    "Un robot n'a vu que des petits chiens. Il voit un très grand chien. Que va-t-il sans doute se passer ?",
+    "Ein Roboter hat nur kleine Hunde gesehen. Er trifft einen riesigen Hund. Was passiert wahrscheinlich?",
+    "E Roboter huet nëmme kleng Hënn gesinn. E begéint e risegen Hond. Wat geschitt wahrscheinlech?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Eating dinner with your family",
+     "Dîner en famille",
+     "Mit der Familie zu Abend essen",
+     "Mat der Famill z'Owes iessen"
+    ],
+    [
+     "A video call to Grandma far away",
+     "Un appel vidéo à Mamie au loin",
+     "Ein Videoanruf mit Oma weit weg",
+     "E Videoappell mat der Bomi wäit ewech"
+    ]
+   ],
+   "pic": "🍝",
+   "q": [
+    "Which is a better time WITHOUT technology?",
+    "Quel moment est mieux SANS technologie ?",
+    "Wann ist es OHNE Technik besser?",
+    "Wéini ass et OUNI Technik besser?"
+   ]
+  }
+ ],
+ "slug": "yr2-term-3-3-clever-machines-exploring-ai-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E1-ALG-IM-03",
+   "E1-DAT-DC-08",
+   "E1-SOC-CE-16",
+   "E1-SOC-HU-15",
+   "E1-SYS-IM-13",
+   "E2-ALG-ML-02",
+   "EK-ALG-ML-02"
+  ],
+  "d": [
+   "1-AI1",
+   "1-AI2",
+   "1-AI3",
+   "1-AI4",
+   "1-AI5",
+   "1-AI6",
+   "1-DL2"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.2.c",
+   "1.3.b",
+   "1.3.d",
+   "1.5.b"
+  ],
+  "n": [
+   "KS1.3",
+   "KS1.4",
+   "KS1.5",
+   "KS1.6"
+  ]
+ },
+ "u": "ai"
+}

@@ -1,0 +1,186 @@
+{
+ "act": [
+  {
+   "end": 1,
+   "goal": {
+    "oneBlock": 1
+   },
+   "goals": [
+    {
+     "id": "target",
+     "l": [
+      "Reach the star",
+      "Atteindre l'étoile",
+      "Den Stern erreichen",
+      "De Stär areechen"
+     ]
+    },
+    {
+     "id": "oneBlock",
+     "l": [
+      "Use just one move block",
+      "N'utiliser qu'un seul bloc de mouvement",
+      "Nur einen Bewegungsblock benutzen",
+      "Nëmmen ee Beweegungsblock benotzen"
+     ]
+    }
+   ],
+   "instr": [
+    "Get the cat to the star using just one move block. Tap the block in your program to change its number.",
+    "Emmène le chat jusqu'à l'étoile avec un seul bloc de mouvement. Touche le bloc dans ton programme pour changer son nombre.",
+    "Bring die Katze mit nur einem Bewegungsblock zum Stern. Tippe auf den Block in deinem Programm, um seine Zahl zu ändern.",
+    "Bréng d'Kaz mat engem eenzege Beweegungsblock bei de Stär. Tipp op de Block an dengem Programm, fir seng Zuel z'änneren."
+   ],
+   "sprites": [
+    {
+     "e": "🐱",
+     "x": 0,
+     "y": 2
+    }
+   ],
+   "target": [
+    6,
+    2
+   ],
+   "title": [
+    "One block, a bigger number",
+    "Un bloc, un plus grand nombre",
+    "Ein Block, eine größere Zahl",
+    "Ee Block, eng méi grouss Zuel"
+   ],
+   "type": "scratch",
+   "values": 1
+  }
+ ],
+ "can": [
+  [
+   "I can find blocks that have numbers.",
+   "Je sais trouver les blocs qui ont des nombres.",
+   "Ich kann Blöcke mit Zahlen finden.",
+   "Ech kann Bléck mat Zuele fannen."
+  ],
+  [
+   "I can change the value.",
+   "Je sais changer la valeur.",
+   "Ich kann den Wert ändern.",
+   "Ech kann de Wäert änneren."
+  ],
+  [
+   "I can say what happens when I change a value.",
+   "Je sais dire ce qui se passe quand je change une valeur.",
+   "Ich kann sagen, was passiert, wenn ich einen Wert ändere.",
+   "Ech kann soen, wat geschitt, wann ech e Wäert änneren."
+  ]
+ ],
+ "goal": [
+  "To change the value of a block.",
+  "Changer la valeur d'un bloc.",
+  "Den Wert eines Blocks ändern.",
+  "De Wäert vun engem Block änneren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Some blocks have a number underneath. The number is the block's value.",
+   "Certains blocs ont un nombre en dessous. Ce nombre est la valeur du bloc.",
+   "Manche Blöcke haben unten eine Zahl. Die Zahl ist der Wert des Blocks.",
+   "Verschidde Bléck hunn ënnen eng Zuel. D'Zuel ass de Wäert vum Block."
+  ],
+  [
+   "Instead of five “move right” blocks, use one block with the number 5.",
+   "Au lieu de cinq blocs « à droite », utilise un seul bloc avec le nombre 5.",
+   "Statt fünf Blöcken „nach rechts“ nimm einen Block mit der Zahl 5.",
+   "Amplaz fënnef Bléck „no riets“ huel ee Block mat der Zuel 5."
+  ],
+  [
+   "Predict first: if the number gets bigger, will the sprite go further?",
+   "Prédis d'abord : si le nombre augmente, le lutin ira-t-il plus loin ?",
+   "Sag zuerst voraus: Wenn die Zahl größer wird, läuft die Figur dann weiter?",
+   "So als éischt viraus: Wann d'Zuel méi grouss gëtt, leeft d'Figur dann méi wäit?"
+  ]
+ ],
+ "n": "2.2.4",
+ "next": {
+  "t": [
+   "Designing a space race",
+   "Concevoir une course spatiale",
+   "Ein Weltraumrennen entwerfen",
+   "E Weltraumrennen entwerfen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-5-designing-a-space-race/"
+ },
+ "prev": {
+  "t": [
+   "Adding a background",
+   "Ajouter un arrière-plan",
+   "Einen Hintergrund hinzufügen",
+   "En Hannergrond derbäisetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-2-3-adding-a-background/"
+ },
+ "share": [
+  "Why is one block with the number 5 better than five blocks?",
+  "Pourquoi un bloc avec le nombre 5 est-il mieux que cinq blocs ?",
+  "Warum ist ein Block mit der Zahl 5 besser als fünf Blöcke?",
+  "Firwat ass ee Block mat der Zuel 5 besser wéi fënnef Bléck?"
+ ],
+ "slug": "yr2-term-2-2-4-changing-values",
+ "std": {
+  "c": [
+   "E1-PRO-VD-05",
+   "E1-PRO-TR-07"
+  ],
+  "d": [
+   "1-AP4",
+   "1-AP3"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS1.3",
+   "KS1.2"
+  ]
+ },
+ "t": [
+  "Changing values",
+  "Changer les valeurs",
+  "Werte ändern",
+  "Wäerter änneren"
+ ],
+ "task": [
+  [
+   "Find a block with a number underneath.",
+   "Trouve un bloc avec un nombre en dessous.",
+   "Finde einen Block mit einer Zahl darunter.",
+   "Fann e Block mat enger Zuel drënner."
+  ],
+  [
+   "With a partner, make a program with a start block, a block with a changed number and an end block.",
+   "Avec un camarade, crée un programme avec un bloc de départ, un bloc au nombre modifié et un bloc de fin.",
+   "Mach mit einem Partner ein Programm mit Startblock, einem Block mit geänderter Zahl und Endblock.",
+   "Maach mat engem Partner e Programm mat Startblock, engem Block mat geännerter Zuel an Ennblock."
+  ],
+  [
+   "Try 3, 5 and 10. Which works best? Why?",
+   "Essaie 3, 5 et 10. Lequel marche le mieux ? Pourquoi ?",
+   "Probiere 3, 5 und 10. Was klappt am besten? Warum?",
+   "Prouf 3, 5 an 10. Wat klappt am beschten? Firwat?"
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Objective: To change the value of a block. Success Criteria: I can find blocks that have numbers. I can change the value. I can say what happens when I change a value. Learning Outcomes: CSTA Level 1A 1A-AP-09: “Model the way programs store and manipulate data by using numbers or other symbols to represent information.” (block values) 1A-AP-15: “Using correct terminology, describe steps taken and choices made during the iterative process of program development.” (explaining changed values) 1A-AP-14: “Debug (identify and fix) errors in an algorithm or program…” (correcting wrong value numbers) ISTE Student Standards 1.5.b Computational Thinker: “Collect data or identify relevant data sets, use digital tools to analyze them, and represent data in various ways to facilitate problem-solving and decision-making.” (numerical values = data) 1.5.d Computational Thinker: “Use algorithmic thinking to develop a sequence of steps to create and test automated solutions.” (testing changed values) UK KS1 National Curriculum “create and debug simple programs” “use logical reasoning to predict the behaviour of simple programs”",
+  "res": null,
+  "seesaw": null,
+  "teach": "It would be useful if the children could use the iPad alongside looking at the PowerPoint, but this is left up to teacher discretion. Main Learning-work alongside the PowerPoint. Work through the PowerPoint with the children. Tell the children that instead of using all these blocks, they can use just one block and change the number underneath. Explain that because there are no two blocks that are the same next to each other, they cannot make the program shorter in this way. Note: It is possible to make this program shorter using repeat blocks in ScratchJr but this skill is not taught in key stage 1. Independent Learning Children, in pairs, to make a simple algorithm that includes a block where the number has changed, a start and end block. The children can also then change the background. Plenary Gallery walk to share the different programmes that have been created.",
+  "ud": "Support One block focus with guided exploration Adults model changing only one number in a block at a time. Children copy the action alongside the teacher rather than designing independently. Use simple prompts: “What happens if we make the number bigger?” Greater Depth Children test different numbers (e.g. 3, 5, 10) and compare outcomes. Ask: Which worked best and why? EAL Actions before language Children physically act out movement (small steps vs big steps) before using blocks. This helps them understand what changing a value means. Resources iPads with ScratchJr installed PowerPoint",
+  "week": "Week 4"
+ },
+ "u": "anim",
+ "words": [
+  "value",
+  "block",
+  "predict"
+ ]
+}

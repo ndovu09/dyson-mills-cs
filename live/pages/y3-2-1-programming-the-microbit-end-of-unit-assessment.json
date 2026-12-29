@@ -1,0 +1,248 @@
+{
+ "cans": [
+  [
+   "I can name the micro:bit's inputs and outputs.",
+   "Je sais nommer les entrées et sorties du micro:bit.",
+   "Ich kann die Eingaben und Ausgaben des micro:bit nennen.",
+   "Ech kann d'Inputen an d'Outpute vum micro:bit nennen."
+  ],
+  [
+   "I can use button and shake events.",
+   "Je sais utiliser les événements bouton et secousse.",
+   "Ich kann Knopf- und Schüttel-Ereignisse benutzen.",
+   "Ech kann Knäppchen- a Rësel-Eventer benotzen."
+  ],
+  [
+   "I can use random numbers and variables.",
+   "Je sais utiliser des nombres aléatoires et des variables.",
+   "Ich kann Zufallszahlen und Variablen benutzen.",
+   "Ech kann Zoufallszuelen a Variabele benotzen."
+  ],
+  [
+   "I can modify a program to make my own game.",
+   "Je sais modifier un programme pour créer mon propre jeu.",
+   "Ich kann ein Programm verändern, um mein eigenes Spiel zu machen.",
+   "Ech kann e Programm änneren, fir mäin eegent Spill ze maachen."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Planning the quiz and the title page",
+   "Planifier le quiz et la page de titre",
+   "Das Quiz planen und die Titelseite",
+   "De Quiz plangen an d'Titelsäit"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-2-1-planning-the-quiz-and-title-page/"
+ },
+ "prev": {
+  "t": [
+   "Hot Potato: a timer variable",
+   "Patate chaude : une variable minuteur",
+   "Heiße Kartoffel: eine Timer-Variable",
+   "Waarm Gromper: eng Timer-Variabel"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-5-hot-potato/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "an input",
+     "une entrée",
+     "eine Eingabe",
+     "en Input"
+    ],
+    [
+     "an output",
+     "une sortie",
+     "eine Ausgabe",
+     "en Output"
+    ]
+   ],
+   "pic": "🔘",
+   "q": [
+    "Pressing button A is…",
+    "Appuyer sur le bouton A est…",
+    "Knopf A zu drücken ist…",
+    "Op de Knäppchen A drécken ass…"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "an input",
+     "une entrée",
+     "eine Eingabe",
+     "en Input"
+    ],
+    [
+     "an output",
+     "une sortie",
+     "eine Ausgabe",
+     "en Output"
+    ]
+   ],
+   "pic": "💡",
+   "q": [
+    "The LEDs lighting up are…",
+    "Les LED qui s'allument sont…",
+    "Die leuchtenden LEDs sind…",
+    "D'LEDen, déi liichten, sinn…"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So the result is not the same every time",
+     "Pour que le résultat ne soit pas toujours le même",
+     "Damit das Ergebnis nicht jedes Mal gleich ist",
+     "Fir datt d'Resultat net all Kéier d'selwecht ass"
+    ],
+    [
+     "To make it faster",
+     "Pour aller plus vite",
+     "Damit es schneller ist",
+     "Fir datt et méi séier ass"
+    ]
+   ],
+   "pic": "🎲",
+   "q": [
+    "Why do we use “pick random” in Rock, Paper, Scissors?",
+    "Pourquoi utiliser « au hasard » dans Pierre-feuille-ciseaux ?",
+    "Warum benutzen wir „Zufallszahl“ bei Schere, Stein, Papier?",
+    "Firwat benotze mir „Zoufall“ bei Steen, Pabeier, Schéier?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "on shake",
+     "lorsque secoué",
+     "wenn geschüttelt",
+     "wann gerëselt"
+    ],
+    [
+     "on start",
+     "au démarrage",
+     "beim Start",
+     "beim Start"
+    ],
+    [
+     "on button B",
+     "bouton B",
+     "Knopf B",
+     "Knäppchen B"
+    ]
+   ],
+   "pic": "🫨",
+   "q": [
+    "Which event starts the dice when you move the micro:bit?",
+    "Quel événement lance le dé quand on bouge le micro:bit ?",
+    "Welches Ereignis startet den Würfel, wenn man den micro:bit bewegt?",
+    "Wéi een Event start de Wierfel, wann ee de micro:bit beweegt?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "It decreases by 1",
+     "Elle diminue de 1",
+     "Sie wird um 1 kleiner",
+     "Si gëtt ëm 1 méi kleng"
+    ],
+    [
+     "It doubles",
+     "Elle double",
+     "Sie verdoppelt sich",
+     "Si verduebelt sech"
+    ],
+    [
+     "It stays the same",
+     "Elle reste la même",
+     "Sie bleibt gleich",
+     "Si bleift d'selwecht"
+    ]
+   ],
+   "pic": "⏳",
+   "q": [
+    "In Hot Potato the timer goes 5, 4, 3… What happens to the variable each second?",
+    "Dans Patate chaude, le minuteur fait 5, 4, 3… Que devient la variable chaque seconde ?",
+    "Bei Heiße Kartoffel zählt der Timer 5, 4, 3… Was passiert jede Sekunde mit der Variablen?",
+    "Bei Waarm Gromper zielt den Timer 5, 4, 3… Wat geschitt all Sekonn mat der Variabel?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "x 0, y 0",
+     "x 0, y 0",
+     "x 0, y 0",
+     "x 0, y 0"
+    ],
+    [
+     "x 4, y 4",
+     "x 4, y 4",
+     "x 4, y 4",
+     "x 4, y 4"
+    ],
+    [
+     "x 2, y 2",
+     "x 2, y 2",
+     "x 2, y 2",
+     "x 2, y 2"
+    ]
+   ],
+   "pic": "📍",
+   "q": [
+    "On the 5×5 LED grid, the top-left LED is at…",
+    "Sur la grille de 5×5 LED, la LED en haut à gauche est à…",
+    "Im 5×5-LED-Raster ist die LED oben links bei…",
+    "Am 5×5-LED-Gitter ass d'LED uewe lénks bei…"
+   ]
+  }
+ ],
+ "slug": "y3-2-1-programming-the-microbit-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-PRO-PD-04",
+   "E2-PRO-RD-06",
+   "E2-PRO-TR-07",
+   "E2-SYS-HW-11",
+   "E3-ALG-PS-01",
+   "E3-PRO-VD-06"
+  ],
+  "d": [
+   "AP1",
+   "AP2",
+   "AP3",
+   "AP6",
+   "AP7",
+   "CS1",
+   "CS2",
+   "CS3"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.4.c",
+   "1.5.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "u": "microbit"
+}

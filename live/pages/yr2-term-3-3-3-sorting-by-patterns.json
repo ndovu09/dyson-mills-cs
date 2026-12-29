@@ -1,0 +1,375 @@
+{
+ "act": [
+  {
+   "cats": [
+    {
+     "e": "🪽",
+     "id": "w",
+     "l": [
+      "wings",
+      "ailes",
+      "Flügel",
+      "Flilleken"
+     ]
+    },
+    {
+     "e": "🚫",
+     "id": "n",
+     "l": [
+      "no wings",
+      "pas d'ailes",
+      "keine Flügel",
+      "keng Flilleken"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "id": "two",
+     "l": [
+      "At least 2 examples in each group",
+      "Au moins 2 exemples dans chaque groupe",
+      "Mindestens 2 Beispiele in jeder Gruppe",
+      "Mindestens 2 Beispiller an all Grupp"
+     ]
+    },
+    {
+     "id": "test",
+     "l": [
+      "Test the robot",
+      "Teste le robot",
+      "Teste den Roboter",
+      "Test de Roboter"
+     ]
+    },
+    {
+     "id": "all",
+     "l": [
+      "The robot gets every new animal right",
+      "Le robot trouve tous les nouveaux animaux",
+      "Der Roboter erkennt jedes neue Tier richtig",
+      "De Roboter erkennt all neit Déier richteg"
+     ]
+    }
+   ],
+   "instr": [
+    "Give the robot some examples of each group, then test it with animals it has never seen.",
+    "Donne au robot quelques exemples de chaque groupe, puis teste-le avec des animaux qu'il n'a jamais vus.",
+    "Gib dem Roboter einige Beispiele für jede Gruppe und teste ihn dann mit Tieren, die er noch nie gesehen hat.",
+    "Gëff dem Roboter e puer Beispiller vun all Grupp an test en dann mat Déieren, déi en nach ni gesinn huet."
+   ],
+   "pool": [
+    {
+     "cat": "w",
+     "e": "🐦",
+     "f": {
+      "legs": "2",
+      "wings": "y"
+     },
+     "id": "bird",
+     "l": [
+      "bird",
+      "oiseau",
+      "Vogel",
+      "Vugel"
+     ]
+    },
+    {
+     "cat": "w",
+     "e": "🐝",
+     "f": {
+      "legs": "6",
+      "wings": "y"
+     },
+     "id": "bee",
+     "l": [
+      "bee",
+      "abeille",
+      "Biene",
+      "Bei"
+     ]
+    },
+    {
+     "cat": "w",
+     "e": "🦋",
+     "f": {
+      "legs": "6",
+      "wings": "y"
+     },
+     "id": "bfly",
+     "l": [
+      "butterfly",
+      "papillon",
+      "Schmetterling",
+      "Päiperlek"
+     ]
+    },
+    {
+     "cat": "n",
+     "e": "🐕",
+     "f": {
+      "legs": "4",
+      "wings": "n"
+     },
+     "id": "dog",
+     "l": [
+      "dog",
+      "chien",
+      "Hund",
+      "Hond"
+     ]
+    },
+    {
+     "cat": "n",
+     "e": "🐟",
+     "f": {
+      "legs": "0",
+      "wings": "n"
+     },
+     "id": "fish",
+     "l": [
+      "fish",
+      "poisson",
+      "Fisch",
+      "Fësch"
+     ]
+    },
+    {
+     "cat": "n",
+     "e": "🐈",
+     "f": {
+      "legs": "4",
+      "wings": "n"
+     },
+     "id": "cat",
+     "l": [
+      "cat",
+      "chat",
+      "Katze",
+      "Kaz"
+     ]
+    }
+   ],
+   "test": [
+    {
+     "cat": "w",
+     "e": "🦉",
+     "f": {
+      "legs": "2",
+      "wings": "y"
+     },
+     "id": "owl",
+     "l": [
+      "owl",
+      "hibou",
+      "Eule",
+      "Eil"
+     ]
+    },
+    {
+     "cat": "w",
+     "e": "🐞",
+     "f": {
+      "legs": "6",
+      "wings": "y"
+     },
+     "id": "lady",
+     "l": [
+      "ladybird",
+      "coccinelle",
+      "Marienkäfer",
+      "Härgottsmuck"
+     ]
+    },
+    {
+     "cat": "n",
+     "e": "🐄",
+     "f": {
+      "legs": "4",
+      "wings": "n"
+     },
+     "id": "cow",
+     "l": [
+      "cow",
+      "vache",
+      "Kuh",
+      "Kou"
+     ]
+    },
+    {
+     "cat": "n",
+     "e": "🐍",
+     "f": {
+      "legs": "0",
+      "wings": "n"
+     },
+     "id": "snake",
+     "l": [
+      "snake",
+      "serpent",
+      "Schlange",
+      "Schlaang"
+     ]
+    }
+   ],
+   "title": [
+    "Teach the robot: wings or no wings?",
+    "Entraîne le robot : des ailes ou pas ?",
+    "Bring dem Roboter bei: Flügel oder keine Flügel?",
+    "Léier dem Roboter: Flilleken oder keng Flilleken?"
+   ],
+   "type": "classify",
+   "w": {
+    "legs": 1,
+    "wings": 3
+   }
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Red and yellow",
+       "Rouge et jaune",
+       "Rot und gelb",
+       "Rout a giel"
+      ],
+      [
+       "Big and small",
+       "Grand et petit",
+       "Groß und klein",
+       "Grouss a kleng"
+      ]
+     ],
+     "pic": "🍎🍓🍒 | 🍌🍋",
+     "q": [
+      "A computer put these into two groups. What pattern did it use?",
+      "Un ordinateur les a mis en deux groupes. Quel motif a-t-il utilisé ?",
+      "Ein Computer hat sie in zwei Gruppen geteilt. Welches Muster hat er benutzt?",
+      "E Computer huet se an zwou Gruppen opgedeelt. Wéi e Muster huet e benotzt?"
+     ]
+    }
+   ],
+   "title": [
+    "Spot the pattern",
+    "Trouve le motif",
+    "Finde das Muster",
+    "Fann d'Muster"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "can": [
+  [
+   "I can find a pattern that sorts pictures into groups.",
+   "Je sais trouver un motif qui trie des images en groupes.",
+   "Ich kann ein Muster finden, das Bilder in Gruppen sortiert.",
+   "Ech kann e Muster fannen, dat Biller a Gruppe sortéiert."
+  ],
+  [
+   "I can sort new pictures using that pattern.",
+   "Je sais trier de nouvelles images avec ce motif.",
+   "Ich kann neue Bilder mit diesem Muster sortieren.",
+   "Ech kann nei Biller mat deem Muster sortéieren."
+  ],
+  [
+   "I can explain that AI sorts in a similar way.",
+   "Je sais expliquer que l'IA trie de façon semblable.",
+   "Ich kann erklären, dass KI ähnlich sortiert.",
+   "Ech kann erklären, datt KI op eng ähnlech Manéier sortéiert."
+  ]
+ ],
+ "goal": [
+  "To understand that AI uses patterns in data to sort things into groups.",
+  "Comprendre que l'IA utilise des motifs dans les données pour trier des choses en groupes.",
+  "Verstehen, dass KI Muster in Daten nutzt, um Dinge in Gruppen zu sortieren.",
+  "Verstoen, datt KI Mustere an Donnéeë benotzt, fir Saachen a Gruppen ze sortéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "In our pictogram unit we sorted by attribute. AI does something similar: it looks at lots of examples, finds a pattern (like “has wings”) and uses it to put new things into groups.",
+   "Dans l'unité sur les pictogrammes, nous avons trié selon un critère. L'IA fait quelque chose de semblable : elle regarde beaucoup d'exemples, trouve un motif (comme « a des ailes ») et l'utilise pour mettre de nouvelles choses dans des groupes.",
+   "In der Piktogramm-Einheit haben wir nach Merkmalen sortiert. KI macht etwas Ähnliches: Sie schaut viele Beispiele an, findet ein Muster (wie „hat Flügel“) und sortiert damit neue Dinge in Gruppen.",
+   "An der Piktogramm-Eenheet hu mir no Merkmoler sortéiert. KI mécht eppes Ähnleches: Si kuckt vill Beispiller, fënnt e Muster (wéi „huet Flilleken“) a sortéiert domat nei Saachen a Gruppen."
+  ]
+ ],
+ "n": "3.3.3",
+ "next": {
+  "t": [
+   "Training a computer",
+   "Entraîner un ordinateur",
+   "Einen Computer trainieren",
+   "E Computer trainéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-4-training-a-computer/"
+ },
+ "prev": {
+  "t": [
+   "AI all around us",
+   "L'IA tout autour de nous",
+   "KI überall um uns",
+   "KI iwwerall ronderëm eis"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-2-ai-all-around-us/"
+ },
+ "share": [
+  "Was it easy to guess the other group's pattern? What helped?",
+  "Était-ce facile de deviner le motif de l'autre groupe ? Qu'est-ce qui a aidé ?",
+  "War es leicht, das Muster der anderen Gruppe zu erraten? Was hat geholfen?",
+  "War et einfach, d'Muster vun der anerer Grupp ze roden? Wat huet gehollef?"
+ ],
+ "slug": "yr2-term-3-3-3-sorting-by-patterns",
+ "std": {
+  "c": [
+   "EK-ALG-ML-02",
+   "E1-DAT-DC-08"
+  ],
+  "d": [
+   "1-AI3"
+  ],
+  "i": [
+   "1.5.b"
+  ],
+  "n": [
+   "KS1.3",
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Sorting by patterns",
+  "Trier selon des motifs",
+  "Nach Mustern sortieren",
+  "No Mustere sortéieren"
+ ],
+ "task": [
+  [
+   "Teach the machine (class game): one group secretly chooses a pattern and sorts picture cards into two hoops. The others are the “machine”: they look at the examples, guess the pattern, then sort new cards.",
+   "Entraîne la machine (jeu en classe) : un groupe choisit en secret un motif et trie des cartes images dans deux cerceaux. Les autres sont la « machine » : ils observent les exemples, devinent le motif, puis trient de nouvelles cartes.",
+   "Trainiere die Maschine (Klassenspiel): Eine Gruppe wählt heimlich ein Muster und sortiert Bildkarten in zwei Reifen. Die anderen sind die „Maschine“: Sie schauen die Beispiele an, erraten das Muster und sortieren neue Karten.",
+   "Trainéier d'Maschinn (Klassespill): Eng Grupp wielt geheim e Muster a sortéiert Billerkaarten an zwee Reifen. Déi aner sinn d'„Maschinn“: Si kucken d'Beispiller, roden d'Muster a sortéieren nei Kaarten."
+  ],
+  [
+   "Swap roles and try a harder pattern (for example, “lives in water”).",
+   "Échangez les rôles et essayez un motif plus difficile (par exemple « vit dans l'eau »).",
+   "Tauscht die Rollen und probiert ein schwierigeres Muster (zum Beispiel „lebt im Wasser“).",
+   "Tauscht d'Rollen a probéiert e méi schwéiert Muster (zum Beispill „lieft am Waasser“)."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026; NOT part of Louise Firth's planning. Draft KS1 1-AI3: AI uses patterns in data to sort data into categories.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: recap sorting by attribute from the pictograms unit.\n\nMain: 'Teach the machine' unplugged game (wings / no wings, then a secret pattern): one group sorts example cards into two hoops; the 'machine' group infers the pattern and sorts new cards. Then the on-screen 'teach the robot' activity.\n\nPlenary: what helped you guess the pattern? Adapted from the 'Teach the machine' card activity and micro:bit 'Exploring patterns in data' unplugged lesson.",
+  "ud": "Two visually distinct categories for younger learners; more able children invent a two-attribute pattern.",
+  "week": "Lesson 3 (new, December 2026)"
+ },
+ "u": "ai",
+ "words": [
+  "pattern",
+  "data",
+  "ai"
+ ]
+}

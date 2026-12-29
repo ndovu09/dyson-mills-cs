@@ -1,0 +1,260 @@
+{
+ "cans": [
+  [
+   "I can collect data in a tally chart.",
+   "Je sais récolter des données dans un tableau de comptage.",
+   "Ich kann Daten in einer Strichliste sammeln.",
+   "Ech kann Donnéeën an enger Strécherlëscht sammelen."
+  ],
+  [
+   "I can sort objects by an attribute.",
+   "Je sais trier des objets selon un critère.",
+   "Ich kann Gegenstände nach einem Merkmal sortieren.",
+   "Ech kann Objeten no engem Merkmol sortéieren."
+  ],
+  [
+   "I can make a pictogram and answer questions about it.",
+   "Je sais créer un pictogramme et répondre à des questions dessus.",
+   "Ich kann ein Piktogramm erstellen und Fragen dazu beantworten.",
+   "Ech kann e Piktogramm erstellen a Froen doriwwer beäntweren."
+  ],
+  [
+   "I can keep personal data private.",
+   "Je sais garder les données personnelles privées.",
+   "Ich kann persönliche Daten privat halten.",
+   "Ech kann perséinlech Donnéeë privat halen."
+  ]
+ ],
+ "kind": "assess",
+ "next": {
+  "t": [
+   "Robot or person?",
+   "Robot ou personne ?",
+   "Roboter oder Mensch?",
+   "Roboter oder Mënsch?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-1-robot-or-person/"
+ },
+ "prev": {
+  "t": [
+   "My own data question",
+   "Ma propre question de données",
+   "Meine eigene Datenfrage",
+   "Meng eege Donnéeëfro"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-5-my-own-data-question/"
+ },
+ "qs": [
+  {
+   "a": 1,
+   "o": [
+    [
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    [
+     "5",
+     "5",
+     "5",
+     "5"
+    ],
+    [
+     "6",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   "pic": "✋",
+   "q": [
+    "How many does this tally show: four lines and one line across them?",
+    "Combien ce comptage montre-t-il : quatre traits et un trait qui les barre ?",
+    "Wie viele zeigt diese Strichliste: vier Striche und einer quer darüber?",
+    "Wéi vill weist dës Strécherlëscht: véier Strécher an een iwwer si?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Pictures",
+     "Des images",
+     "Bilder",
+     "Biller"
+    ],
+    [
+     "Sounds",
+     "Des sons",
+     "Töne",
+     "Téin"
+    ],
+    [
+     "Videos",
+     "Des vidéos",
+     "Videos",
+     "Videoen"
+    ]
+   ],
+   "pic": "📊",
+   "q": [
+    "What does a pictogram use to show data?",
+    "Qu'utilise un pictogramme pour montrer des données ?",
+    "Womit zeigt ein Piktogramm Daten?",
+    "Mat wat weist e Piktogramm Donnéeën?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Apple",
+     "Pomme",
+     "Apfel",
+     "Apel"
+    ],
+    [
+     "Banana",
+     "Banane",
+     "Banane",
+     "Banann"
+    ],
+    [
+     "Pear",
+     "Poire",
+     "Birne",
+     "Bir"
+    ]
+   ],
+   "pic": "🍎",
+   "q": [
+    "Apple 6, banana 3, pear 2. Which fruit is most popular?",
+    "Pomme 6, banane 3, poire 2. Quel fruit est le plus populaire ?",
+    "Apfel 6, Banane 3, Birne 2. Welches Obst ist am beliebtesten?",
+    "Apel 6, Banann 3, Bir 2. Wéi en Uebst ass am beléiftsten?"
+   ]
+  },
+  {
+   "a": 2,
+   "o": [
+    [
+     "Apple",
+     "Pomme",
+     "Apfel",
+     "Apel"
+    ],
+    [
+     "Banana",
+     "Banane",
+     "Banane",
+     "Banann"
+    ],
+    [
+     "Pear",
+     "Poire",
+     "Birne",
+     "Bir"
+    ]
+   ],
+   "pic": "🍐",
+   "q": [
+    "Apple 6, banana 3, pear 2. Which fruit is least popular?",
+    "Pomme 6, banane 3, poire 2. Quel fruit est le moins populaire ?",
+    "Apfel 6, Banane 3, Birne 2. Welches Obst ist am wenigsten beliebt?",
+    "Apel 6, Banann 3, Bir 2. Wéi en Uebst ass am mannste beléift?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "My favourite colour",
+     "Ma couleur préférée",
+     "Meine Lieblingsfarbe",
+     "Meng Léiwlingsfaarf"
+    ],
+    [
+     "My home address",
+     "Mon adresse",
+     "Meine Adresse",
+     "Meng Adress"
+    ],
+    [
+     "My favourite fruit",
+     "Mon fruit préféré",
+     "Mein Lieblingsobst",
+     "Mäin Léiwlingsuebst"
+    ]
+   ],
+   "pic": "🔒",
+   "q": [
+    "Which is personal data?",
+    "Laquelle est une donnée personnelle ?",
+    "Was sind persönliche Daten?",
+    "Wat sinn perséinlech Donnéeën?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "So we know what the data is about",
+     "Pour savoir de quoi parlent les données",
+     "Damit wir wissen, worum es bei den Daten geht",
+     "Fir ze wëssen, ëm wat et bei den Donnéeë geet"
+    ],
+    [
+     "To make it longer",
+     "Pour le rendre plus long",
+     "Damit es länger wird",
+     "Fir et méi laang ze maachen"
+    ],
+    [
+     "It doesn't",
+     "Il n'en a pas besoin",
+     "Braucht es nicht",
+     "Brauch et net"
+    ]
+   ],
+   "pic": "🏷️",
+   "q": [
+    "Why does a pictogram need a title?",
+    "Pourquoi un pictogramme a-t-il besoin d'un titre ?",
+    "Warum braucht ein Piktogramm einen Titel?",
+    "Firwat brauch e Piktogramm en Titel?"
+   ]
+  }
+ ],
+ "slug": "yr2-term-3-2-pictograms-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E1-DAT-DC-08",
+   "E1-DAT-DI-09",
+   "E1-DAT-IM-10",
+   "E1-SYS-SE-12",
+   "E2-DAT-DI-09",
+   "EK-ALG-ML-02"
+  ],
+  "d": [
+   "1-CA1",
+   "1-CA2",
+   "1-DL1",
+   "1-DL5"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.2.d",
+   "1.5.a",
+   "1.5.b",
+   "1.5.c",
+   "1.6.c"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.6"
+  ]
+ },
+ "u": "picto"
+}

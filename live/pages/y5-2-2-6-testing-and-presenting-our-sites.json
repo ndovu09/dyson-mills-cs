@@ -1,0 +1,228 @@
+{
+ "act": [
+  {
+   "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Rainforests</title>\n</head>\n<body>\n  <h1>Rainforests\n  <p>Rainforests are home to half of all animal and plant species.</p>\n  <img src=\"toucan.jpg\">\n  <p>Find out more at <a href=\"https://www.wwf.org.uk>WWF</a>.</p>\n</body>\n</html>",
+   "instr": [
+    "This page has three bugs. Fix them so all the goals are ticked.",
+    "Cette page a trois bugs. Corrige-les pour cocher tous les objectifs.",
+    "Diese Seite hat drei Fehler. Behebe sie, bis alle Ziele abgehakt sind.",
+    "Dës Säit huet dräi Feeler. Verbesser se, bis all d'Ziler ofgehaakt sinn."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "Close the heading with </h1>",
+      "Ferme le titre avec </h1>",
+      "Schließe die Überschrift mit </h1>",
+      "Maach d'Iwwerschrëft mat </h1> zou"
+     ],
+     "text": "<h1>[^<]*</h1>"
+    },
+    {
+     "l": [
+      "Give the image alt text",
+      "Ajoute un texte alternatif à l'image",
+      "Gib dem Bild einen Alternativtext",
+      "Gëff dem Bild en Alternativtext"
+     ],
+     "sel": "img[alt]"
+    },
+    {
+     "l": [
+      "Fix the missing quote mark in the link",
+      "Corrige le guillemet manquant du lien",
+      "Ergänze das fehlende Anführungszeichen im Link",
+      "Setz déi feelend Gänseféisser am Link"
+     ],
+     "text": "href=\"https://www\\.wwf\\.org\\.uk/?\">"
+    }
+   ],
+   "title": [
+    "Debug this page",
+    "Débogue cette page",
+    "Finde die Fehler in dieser Seite",
+    "Fann d'Feeler op dëser Säit"
+   ],
+   "type": "html"
+  },
+  {
+   "items": [
+    [
+     "Every tag that opens also closes",
+     "Chaque balise ouverte est fermée",
+     "Jedes geöffnete Tag wird geschlossen",
+     "All opgemaachten Tag gëtt zougemaach"
+    ],
+    [
+     "All links work",
+     "Tous les liens fonctionnent",
+     "Alle Links funktionieren",
+     "All Linke funktionéieren"
+    ],
+    [
+     "Every image has alt text and a credit",
+     "Chaque image a un texte alternatif et une source",
+     "Jedes Bild hat Alternativtext und Quelle",
+     "All Bild huet Alternativtext a Quell"
+    ],
+    [
+     "The style sheet is linked",
+     "La feuille de style est reliée",
+     "Das Stylesheet ist verknüpft",
+     "De Stylesheet ass verlinkt"
+    ],
+    [
+     "It is readable on a phone",
+     "C'est lisible sur un téléphone",
+     "Es ist auf dem Handy lesbar",
+     "Et ass um Handy liesbar"
+    ]
+   ],
+   "title": [
+    "Website checklist",
+    "Liste pour le site",
+    "Website-Checkliste",
+    "Websäiten-Checklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can find and fix errors in HTML.",
+   "Je sais trouver et corriger des erreurs HTML.",
+   "Ich kann Fehler im HTML finden und beheben.",
+   "Ech kann Feeler am HTML fannen a verbesseren."
+  ],
+  [
+   "I can check all my links work.",
+   "Je sais vérifier que tous mes liens fonctionnent.",
+   "Ich kann prüfen, ob alle Links funktionieren.",
+   "Ech kann préiwen, ob all meng Linke funktionéieren."
+  ],
+  [
+   "I can check my site at phone, tablet and computer sizes in the browser's device view.",
+   "Je sais vérifier mon site aux formats téléphone, tablette et ordinateur dans la vue appareil du navigateur.",
+   "Ich kann meine Website in der Geräteansicht des Browsers in Handy-, Tablet- und Computergröße prüfen.",
+   "Ech kann meng Websäit an der Apparatusiicht vum Browser an Handy-, Tablet- a Computergréisst préiwen."
+  ]
+ ],
+ "goal": [
+  "To check my site for errors and see how it looks at different screen sizes.",
+  "Vérifier les erreurs de mon site et voir son rendu à différentes tailles d'écran.",
+  "Meine Website auf Fehler prüfen und in verschiedenen Bildschirmgrößen ansehen.",
+  "Meng Websäit op Feeler préiwen an a verschiddene Bildschiermgréissten ukucken."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Common HTML bugs: a missing closing tag, a missing quote mark in href or src, or a file name spelt differently from the real file.",
+   "Bugs HTML fréquents : balise fermante oubliée, guillemet manquant dans href ou src, ou nom de fichier mal écrit.",
+   "Häufige HTML-Fehler: fehlendes schließendes Tag, fehlendes Anführungszeichen in href oder src oder falsch geschriebener Dateiname.",
+   "Heefeg HTML-Feeler: feelenden zoumaachenden Tag, feelend Gänseféisser an href oder src oder e falsch geschriwwenen Fichiernumm."
+  ]
+ ],
+ "n": "2.2.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Building a website with HTML and CSS",
+   "Évaluation de fin d'unité: Créer un site web en HTML et CSS",
+   "Abschlusstest der Einheit: Eine Website mit HTML und CSS bauen",
+   "Evaluatioun um Enn vun der Eenheet: Eng Websäit mat HTML a CSS bauen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-building-a-website-with-html-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Adding links",
+   "Ajouter des liens",
+   "Links einfügen",
+   "Linken asetzen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-2-2-5-adding-links/"
+ },
+ "share": [
+  "Does your site inform people about something useful? How do you know?",
+  "Ton site informe-t-il sur quelque chose d'utile ? Comment le sais-tu ?",
+  "Informiert deine Website über etwas Nützliches? Woher weißt du das?",
+  "Informéiert deng Websäit iwwer eppes Nëtzleches? Wéi weess du dat?"
+ ],
+ "slug": "y5-2-2-6-testing-and-presenting-our-sites",
+ "std": {
+  "c": [
+   "E5-PRO-TR-08",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "AP7",
+   "CA3",
+   "CA5"
+  ],
+  "i": [
+   "1.4.c",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Testing and presenting our sites",
+  "Tester et présenter nos sites",
+  "Unsere Websites testen und präsentieren",
+  "Eis Websäiten testen a presentéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: you'll need accurate typing for code!",
+    "Échauffement de frappe : il faut taper précisément pour coder !",
+    "Tipp-Aufwärmen: Für Code musst du genau tippen!",
+    "Tipp-Opwiermen: Fir Code muss du genee tippen!"
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Spend half the lesson checking and upgrading your site with the checklist.",
+   "Passe la moitié du cours à vérifier et améliorer ton site avec la liste.",
+   "Verbringe die halbe Stunde damit, deine Website mit der Checkliste zu prüfen und zu verbessern.",
+   "Verbréng déi hallef Stonn domat, deng Websäit mat der Checklëscht ze préiwen an ze verbesseren."
+  ],
+  [
+   "In Chrome press F12, then the phone and tablet icon, to see your site at phone and tablet size. What changes?",
+   "Dans Chrome, appuie sur F12 puis sur l'icône téléphone et tablette pour voir ton site au format téléphone et tablette. Qu'est-ce qui change ?",
+   "Drücke in Chrome F12 und dann das Handy-und-Tablet-Symbol, um deine Website in Handy- und Tabletgröße zu sehen. Was ändert sich?",
+   "Dréck am Chrome op F12 an dann op d'Handy-an-Tablet-Symbol, fir deng Websäit an Handy- an Tabletgréisst ze gesinn. Wat ännert sech?"
+  ],
+  [
+   "Present your site to a partner and give each other a star and a wish.",
+   "Présente ton site à un camarade et échangez une étoile et un souhait.",
+   "Präsentiere deine Website einem Partner und gebt euch einen Stern und einen Wunsch.",
+   "Presentéier deng Websäit engem Partner a gitt iech e Stär an e Wonsch."
+  ]
+ ],
+ "tn": {
+  "goal": "I can preview what my web page looks like\nI can evaluate what my web page looks like on different devices and suggest/make edits\n\nSC \n\nI can check my content for errors.\n\nI can check my links work and go to the correct locations.\n\nI can check my design and make improvements.\n\nI recognise and comment positively on others content.",
+  "kq": "Suggested (not in the original plan): How do you find errors in HTML? How can you check every link works? How does the site look at phone size in the browser's device view?",
+  "res": null,
+  "resT": "ICT room / Notepad / OneDrive / Chrome",
+  "teach": "Completing our site and checking for errors.\nStart:\nChildren to log in as independently as possible. All children to then use the typing web app (ndovu.org.uk/type) until all children are logged in. Then give them a couple of minutes of typing together before moving onto the main activity.\n\nMain:\nThis is essentially a wrap up and present lesson. Children should be given roughly half the lesson to complete, check and upgrade their websites. Do all the links work – is all the formatting correct, does their site inform about something useful?\n\nThe second half of the lesson the children should open their website in the browser and allow other children to rotate around and see their work. What positive feedback can they give to each other. If the teacher wants screen shots of the finished websites and code page can be uploaded using windows, shift and s and put into the childrens HTML space which is under their name (see screenshot below).\n\nPlenary:\nRecap the learning so far. What have the children struggled with – any big successes? Show children's work on the main screen and mirror across children's computers.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "6"
+ },
+ "u": "html",
+ "words": [
+  "debug",
+  "test",
+  "evaluate"
+ ]
+}

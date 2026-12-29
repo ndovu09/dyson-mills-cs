@@ -1,0 +1,271 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 1,
+     "o": [
+      [
+       "hole",
+       "hole",
+       "hole",
+       "hole"
+      ],
+      [
+       "hello",
+       "hello",
+       "hello",
+       "hello"
+      ],
+      [
+       "yellow",
+       "yellow",
+       "yellow",
+       "yellow"
+      ]
+     ],
+     "pic": "🔤 loelh",
+     "q": [
+      "Which word do these letters make in the right order?",
+      "Quel mot forment ces lettres dans le bon ordre ?",
+      "Welches Wort ergeben diese Buchstaben in der richtigen Reihenfolge?",
+      "Wéi e Wuert ergi dës Buschtawen an der richteger Reiefolleg?"
+     ]
+    }
+   ],
+   "title": [
+    "Order can be important",
+    "L'ordre peut être important",
+    "Die Reihenfolge kann wichtig sein",
+    "D'Reiefolleg ka wichteg sinn"
+   ],
+   "type": "quiz"
+  },
+  {
+   "challenges": [
+    {
+     "cards": [
+      "F",
+      "F",
+      "F",
+      "R"
+     ],
+     "goal": [
+      1,
+      2
+     ],
+     "mode": "cards",
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Use all four cards, each once, to reach the star.",
+      "Utilise les quatre cartes, chacune une fois, pour atteindre l'étoile.",
+      "Benutze alle vier Karten je einmal, um den Stern zu erreichen.",
+      "Benotz all véier Kaarten eemol, fir bei de Stär ze kommen."
+     ]
+    },
+    {
+     "cards": [
+      "F",
+      "F",
+      "F",
+      "R"
+     ],
+     "goal": [
+      2,
+      3
+     ],
+     "mode": "cards",
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Same four cards, a new star! Change the order.",
+      "Les mêmes cartes, une nouvelle étoile ! Change l'ordre.",
+      "Dieselben Karten, ein neuer Stern! Ändere die Reihenfolge.",
+      "Déi selwecht Kaarten, en neie Stär! Änner d'Reiefolleg."
+     ]
+    },
+    {
+     "cards": [
+      "F",
+      "F",
+      "F",
+      "R"
+     ],
+     "goal": [
+      3,
+      4
+     ],
+     "mode": "cards",
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "And again with the same cards!",
+      "Et encore avec les mêmes cartes !",
+      "Und noch einmal mit denselben Karten!",
+      "An nach eng Kéier mat deene selwechte Kaarten!"
+     ]
+    },
+    {
+     "mode": "predict",
+     "start": [
+      0,
+      4,
+      0
+     ],
+     "text": [
+      "Build any program. Tap the square where you think the Bee-Bot will stop, then press GO.",
+      "Crée un programme. Touche la case où tu penses que la Bee-Bot s'arrêtera, puis appuie sur GO.",
+      "Baue ein Programm. Tippe auf das Feld, wo der Bee-Bot deiner Meinung nach anhält, und drück dann GO.",
+      "Bau e Programm. Tipp op d'Feld, wou s du mengs, datt de Bee-Bot stoppt, an dréck dann op GO."
+     ]
+    }
+   ],
+   "h": 5,
+   "key": 1,
+   "type": "beebot",
+   "w": 5
+  }
+ ],
+ "can": [
+  [
+   "I can show that the same commands in a different order give a different result.",
+   "Je sais montrer que les mêmes commandes dans un autre ordre donnent un autre résultat.",
+   "Ich kann zeigen, dass dieselben Befehle in anderer Reihenfolge ein anderes Ergebnis haben.",
+   "Ech kann weisen, datt déi selwecht Befeeler an enger anerer Reiefolleg en anert Resultat hunn."
+  ],
+  [
+   "I can program an algorithm on a floor robot.",
+   "Je sais programmer un algorithme sur un robot de sol.",
+   "Ich kann einen Algorithmus auf einem Bodenroboter programmieren.",
+   "Ech kann en Algorithmus op engem Buedemroboter programméieren."
+  ],
+  [
+   "I can predict where the robot will stop.",
+   "Je sais prédire où le robot s'arrêtera.",
+   "Ich kann vorhersagen, wo der Roboter anhält.",
+   "Ech kann virausgesinn, wou de Roboter stoppt."
+  ]
+ ],
+ "goal": [
+  "To explain what happens when we change the order of instructions.",
+  "Expliquer ce qui se passe quand on change l'ordre des instructions.",
+  "Erklären, was passiert, wenn wir die Reihenfolge der Anweisungen ändern.",
+  "Erklären, wat geschitt, wa mir d'Reiefolleg vun den Instruktiounen änneren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "“loelh” has the right letters for “hello”, but in the wrong order, so it means nothing.",
+   "« loelh » a les bonnes lettres de « hello », mais dans le mauvais ordre, donc ça ne veut rien dire.",
+   "„loelh“ hat die richtigen Buchstaben von „hello“, aber in der falschen Reihenfolge, deshalb bedeutet es nichts.",
+   "„loelh“ huet déi richteg Buschtawe vun „hello“, mee an der falscher Reiefolleg, dofir heescht et näischt."
+  ],
+  [
+   "The order of instructions matters for robots too.",
+   "L'ordre des instructions compte aussi pour les robots.",
+   "Auch bei Robotern zählt die Reihenfolge der Anweisungen.",
+   "Och bei Roboteren zielt d'Reiefolleg vun den Instruktiounen."
+  ],
+  [
+   "When we press the Bee-Bot's buttons, we turn our algorithm into a program. Press ✖ to clear its memory first.",
+   "Quand on appuie sur les boutons de la Bee-Bot, on transforme notre algorithme en programme. Appuie d'abord sur ✖ pour effacer sa mémoire.",
+   "Wenn wir die Tasten des Bee-Bots drücken, wird unser Algorithmus zu einem Programm. Drück zuerst ✖, um seinen Speicher zu löschen.",
+   "Wa mir op d'Knäppercher vum Bee-Bot drécken, gëtt eisen Algorithmus e Programm. Dréck als éischt op ✖, fir säi Späicher ze läschen."
+  ]
+ ],
+ "n": "1.2.3",
+ "next": {
+  "t": [
+   "Planning a Luxembourg Bee-Bot mat",
+   "Préparer un tapis Bee-Bot du Luxembourg",
+   "Eine Luxemburg-Matte für den Bee-Bot planen",
+   "Eng Lëtzebuerg-Matt fir de Bee-Bot plangen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-4-planning-a-luxembourg-bee-bot-mat/"
+ },
+ "prev": {
+  "t": [
+   "Human robots",
+   "Robots humains",
+   "Menschliche Roboter",
+   "Mënschlech Roboteren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-2-human-robots/"
+ },
+ "share": [
+  "Rob the Robot made two algorithms with the same instructions, but they went to different places. Why?",
+  "Rob le robot a fait deux algorithmes avec les mêmes instructions, mais ils sont allés à des endroits différents. Pourquoi ?",
+  "Rob der Roboter hat zwei Algorithmen mit denselben Anweisungen gemacht, aber sie führten an verschiedene Orte. Warum?",
+  "De Roboter Rob huet zwee Algorithme mat deene selwechten Instruktioune gemaach, mee si sinn op verschidde Plaze gaangen. Firwat?"
+ ],
+ "slug": "yr2-term-1-2-3-order-matters",
+ "std": {
+  "c": [
+   "E1-ALG-IM-03",
+   "E1-PRO-PD-04"
+  ],
+  "d": [
+   "1-AP2",
+   "1-CS2"
+  ],
+  "i": [
+   "1.5.d"
+  ],
+  "n": [
+   "KS1.1",
+   "KS1.3"
+  ]
+ },
+ "t": [
+  "Order matters",
+  "L'ordre compte",
+  "Die Reihenfolge zählt",
+  "D'Reiefolleg zielt"
+ ],
+ "task": [
+  [
+   "Use the four arrow cards to write at least four different algorithms on your whiteboard.",
+   "Utilise les quatre cartes flèches pour écrire au moins quatre algorithmes différents sur ton ardoise.",
+   "Schreib mit den vier Pfeilkarten mindestens vier verschiedene Algorithmen auf dein Whiteboard.",
+   "Schreif mat de véier Feilkaarten op d'mannst véier verschidden Algorithmen op däin Whiteboard."
+  ],
+  [
+   "Predict where each one will go and mark it on the mat.",
+   "Prédis où chacun mènera et marque-le sur le tapis.",
+   "Sag vorher, wohin jeder führt, und markiere es auf der Matte.",
+   "So viraus, wou all eenzelen hiféiert, a markéier et op der Matt."
+  ],
+  [
+   "Program the Bee-Bot to test each one. One person presses, one person ticks off the steps.",
+   "Programme la Bee-Bot pour tester chacun. L'un appuie, l'autre coche les étapes.",
+   "Programmiere den Bee-Bot, um jeden zu testen. Einer drückt, der andere hakt die Schritte ab.",
+   "Programméier de Bee-Bot, fir all eenzelen ze testen. Een dréckt, deen aneren hakt d'Schrëtt of."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To explain what happens when we change the order of instructions. Success Criteria: I can show the difference in outcomes between two sequences that consist of the same commands. I can use an algorithm to program a sequence on a floor robot. I can use the same instructions to create different algorithms.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Teachers should check that the robots they are using are working before the lesson begins, to allow enough time for them to charge or have the batteries replaced. Main Learning Ask the children to think back to last lesson, what did we learn about instructions? Show children slide number 1 (it says hello but is jumbled up). Ask the children what it says. Explain why it matters that the letters are in order. Guide children to the idea that the letters arranged in a different order would not have any meaning. Explain that when we give instructions to robots, the order of instructions is important. Remind children that these sets of instructions can be thought of as algorithms; an algorithm is a precise set of ordered instructions, which can be turned into code on a computer (the floor robot has a computer inside it). Show the children the 4 direction arrows. Explain what these arrows mean “forwards”, “forwards”, “left turn”, and “right turn”). Tell the children they should only use these for arrows to make at least four different algorithms. They can only use each arrow once in an algorithm. They can record their algorithms on a whiteboard. Different algorithms (floor robots) Ask children to use the floor robots to try each of their algorithms, one algorithm at a time. Explain that as children press the buttons on the robot, they are creating a program. The program is how the algorithm is run as code on the robot. Before they try each program, ask children to predict where they think the robot will get to, and to make a mark on the floor/ mat they are using. Children may need support to systematically enter their programs. Suggest to children that they tick, cross off, or cover each instruction as they enter it on the robot. Suggest that one learner presses the buttons while another learner keeps track of the instructions as they are entered. Note: You may need to remind children to press X on the floor robot to clear its memory before they try each program. Plenary Show Rob the Robot’s problem. Rob has made two algorithms and programmed his robot. They contain the same instructions but have produced different outcomes. Why?",
+  "ud": "Support Teacher/TA support to use seesaw and forming correct verbal sentences. Challenge and greater depth Use of more complicated algorithms to check understanding EAL Reinforce basic grammatical sentences Resources PowerPoint- Hello jumbled up. Direction arrows",
+  "week": "Week 3 (Week 3 Computational Thinker)"
+ },
+ "u": "robots",
+ "words": [
+  "order",
+  "algorithm",
+  "programw",
+  "predict"
+ ]
+}

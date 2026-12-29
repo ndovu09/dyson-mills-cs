@@ -1,0 +1,239 @@
+{
+ "act": [
+  {
+   "animals": [
+    {
+     "e": "🐘",
+     "hint": [
+      "Slow and heavy: big, low notes.",
+      "Lent et lourd : de grosses notes graves.",
+      "Langsam und schwer: große, tiefe Töne.",
+      "Lues a schwéier: grouss, déif Téin."
+     ],
+     "l": [
+      "Elephant",
+      "Éléphant",
+      "Elefant",
+      "Elefant"
+     ],
+     "tempo": 60
+    },
+    {
+     "e": "🐇",
+     "hint": [
+      "Quick hops: fast, short notes.",
+      "Des petits bonds rapides : des notes courtes et vives.",
+      "Schnelle Hopser: kurze, schnelle Töne.",
+      "Séier Spréng: kuerz, séier Téin."
+     ],
+     "l": [
+      "Rabbit",
+      "Lapin",
+      "Hase",
+      "Kanéngchen"
+     ],
+     "tempo": 170
+    },
+    {
+     "e": "🐍",
+     "hint": [
+      "Smooth and sliding: notes that go up and down step by step.",
+      "Fluide et glissant : des notes qui montent et descendent pas à pas.",
+      "Weich und gleitend: Töne, die Schritt für Schritt auf- und absteigen.",
+      "Weich a glidderend: Téin, déi Schrëtt fir Schrëtt erop an erof ginn."
+     ],
+     "l": [
+      "Snake",
+      "Serpent",
+      "Schlange",
+      "Schlaang"
+     ],
+     "tempo": 90
+    },
+    {
+     "e": "🐒",
+     "hint": [
+      "Jumpy and playful: high and low notes mixed up.",
+      "Sautillant et joueur : des notes aiguës et graves mélangées.",
+      "Sprunghaft und verspielt: hohe und tiefe Töne gemischt.",
+      "Sprangeg a verspillt: héich an déif Téin gemëscht."
+     ],
+     "l": [
+      "Monkey",
+      "Singe",
+      "Affe",
+      "Af"
+     ],
+     "tempo": 140
+    }
+   ],
+   "goals": [
+    {
+     "id": "rhythm",
+     "l": [
+      "Add a rhythm for your animal",
+      "Ajoute un rythme pour ton animal",
+      "Füge einen Rhythmus für dein Tier hinzu",
+      "Setz e Rhythmus fir däin Déier derbäi"
+     ]
+    },
+    {
+     "id": "notes",
+     "l": [
+      "Add a sequence of notes",
+      "Ajoute une suite de notes",
+      "Füge eine Tonfolge hinzu",
+      "Setz eng Rei vun Téin derbäi"
+     ]
+    }
+   ],
+   "pitches": 5,
+   "rhythm": 1,
+   "steps": 16,
+   "tempo": 110,
+   "type": "song"
+  }
+ ],
+ "can": [
+  [
+   "I can create a rhythm for an animal I have chosen.",
+   "Je sais créer un rythme pour l'animal que j'ai choisi.",
+   "Ich kann einen Rhythmus für ein Tier meiner Wahl erfinden.",
+   "Ech kann e Rhythmus fir en Déier vu menger Wiel erfannen."
+  ],
+  [
+   "I can make my animal's rhythm on a computer.",
+   "Je sais créer le rythme de mon animal sur un ordinateur.",
+   "Ich kann den Rhythmus meines Tieres am Computer machen.",
+   "Ech kann de Rhythmus vu mengem Déier um Computer maachen."
+  ],
+  [
+   "I can add a sequence of notes to my rhythm.",
+   "Je sais ajouter une suite de notes à mon rythme.",
+   "Ich kann meinem Rhythmus eine Tonfolge hinzufügen.",
+   "Ech kann mengem Rhythmus eng Rei vun Téin derbäisetzen."
+  ]
+ ],
+ "goal": [
+  "To create music for a purpose: an animal.",
+  "Créer une musique avec un but : un animal.",
+  "Musik für einen Zweck erschaffen: ein Tier.",
+  "Musek fir en Zweck maachen: en Déier."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Think about how your animal moves. An elephant plods slowly; a rabbit hops quickly.",
+   "Pense à la façon dont ton animal bouge. Un éléphant marche lourdement ; un lapin sautille vite.",
+   "Denk daran, wie sich dein Tier bewegt. Ein Elefant stapft langsam, ein Hase hoppelt schnell.",
+   "Denk drun, wéi däin Déier sech beweegt. En Elefant stapt lues, e Kanéngchen hëpst séier."
+  ],
+  [
+   "Tap out its rhythm on the table first, then make it on the computer.",
+   "Tape d'abord son rythme sur la table, puis crée-le sur l'ordinateur.",
+   "Klopf seinen Rhythmus zuerst auf den Tisch und mach ihn dann am Computer.",
+   "Klappt säi Rhythmus als éischt op den Dësch a maach en dann um Computer."
+  ],
+  [
+   "Breaking the job into steps helps: animal → movement → rhythm → notes.",
+   "Découper le travail en étapes aide : animal → mouvement → rythme → notes.",
+   "Es hilft, die Aufgabe in Schritte zu zerlegen: Tier → Bewegung → Rhythmus → Töne.",
+   "Et hëlleft, d'Aufgab a Schrëtt ze zerleeën: Déier → Beweegung → Rhythmus → Téin."
+  ]
+ ],
+ "n": "3.1.5",
+ "next": {
+  "t": [
+   "Firework music",
+   "Musique de feu d'artifice",
+   "Feuerwerksmusik",
+   "Freedefeiermusek"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-6-firework-music/"
+ },
+ "prev": {
+  "t": [
+   "Notes and tempo",
+   "Notes et tempo",
+   "Töne und Tempo",
+   "Téin an Tempo"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-4-notes-and-tempo/"
+ },
+ "share": [
+  "Play your music to a friend. Can they guess your animal? What clues helped?",
+  "Fais écouter ta musique à un ami. Devine-t-il ton animal ? Quels indices l'ont aidé ?",
+  "Spiel einem Freund deine Musik vor. Errät er dein Tier? Welche Hinweise haben geholfen?",
+  "Spill engem Frënd deng Musek vir. Rifft hien däin Déier? Wéi eng Hiweiser hunn gehollef?"
+ ],
+ "slug": "yr2-term-3-1-5-animal-music",
+ "std": {
+  "c": [
+   "E1-ALG-PS-01",
+   "E1-PRO-PD-04"
+  ],
+  "d": [
+   "1-AP1",
+   "1-AP3"
+  ],
+  "i": [
+   "1.4.b",
+   "1.6.c"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.3"
+  ]
+ },
+ "t": [
+  "Animal music",
+  "Musique d'animal",
+  "Tiermusik",
+  "Déieremusek"
+ ],
+ "task": [
+  [
+   "Choose an animal and tap out its rhythm. Share it with a partner: can they guess the animal?",
+   "Choisis un animal et tape son rythme. Fais-le écouter à un camarade : devine-t-il l'animal ?",
+   "Wähle ein Tier und klopf seinen Rhythmus. Kann ein Partner das Tier erraten?",
+   "Wiel en Déier a klapp säi Rhythmus. Kann e Partner d'Déier eroden?"
+  ],
+  {
+   "l": [
+    "Make the rhythm in the song grid, then choose a tempo that fits.",
+    "Crée le rythme dans la grille de chanson, puis choisis un tempo adapté.",
+    "Mach den Rhythmus im Lieder-Raster und wähle ein passendes Tempo.",
+    "Maach de Rhythmus am Liddergitter a wiel e passenden Tempo."
+   ],
+   "link": [
+    "Music maker: Song grid",
+    "Créateur de musique : Grille de chanson",
+    "Musikmacher: Lieder-Raster",
+    "Museksmaacher: Liddergitter"
+   ],
+   "url": "https://ndovu.org.uk/cs/music-maker/#song"
+  },
+  [
+   "Add a pattern of notes for your animal and choose an instrument.",
+   "Ajoute un motif de notes pour ton animal et choisis un instrument.",
+   "Füge ein Tonmuster für dein Tier hinzu und wähle ein Instrument.",
+   "Setz e Muster aus Téin fir däin Déier derbäi a wiel en Instrument."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To create music for a purpose Success Criteria: I can create a rhythm which represents an animal I’ve chosen I can create my animal’s rhythm on a computer I can add a sequence of notes to my rhythm Learning Outcomes: CSTA 1A-AP-08: Model daily processes by creating and following algorithms (sets of step-by-step instructions) to complete tasks. 1A-AP-11: Decompose (break down) the steps needed to solve a problem into a precise sequence of instructions.”(animal → movement → rhythm → digital pattern) 1A-DA-07: Identify and describe patterns in data visualizations, such as charts or graphs, to make predictions. (repeating musical patterns) ISTE 1.6.c Creative Communicator: Use digital tools to visually communicate complex ideas to others. (sound representing animal movement) 1.4.b Innovative Designer: Select and use digital tools to plan and manage a design process… (Music maker: Song grid) 1.1.a Empowered Learner: Connect their learning needs, strengths and interests to their goals… (choosing an animal) KS1 National Curriculum Use technology purposefully to create, organise, store, manipulate and retrieve digital content” Use logical reasoning to predict the behaviour of simple programs",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: Show children slide 3. Ask them to think about the elephant walking. Ask a learner to volunteer to walk like an elephant (slow, plodding). Explain and demonstrate to children that you could tap or clap a rhythm like an elephant walking. Ask children to suggest other animals which they could mimic walking or moving and tap or clap out rhythms for those. Explain that in this lesson, children will be choosing their own animal rhythm to create their own piece of music on. Main Learning: In this activity, children will create a rhythm, based on an animal of their choice. Show children slides 4 and 5. Discuss the characteristics of each animal and ask the children to associate sounds with each animal. Tell children to think about how their chosen animal moves. Ask children to try and imagine the rhythm of that movement. Children should then try (quietly) tapping out their imagined rhythm on a table or the floor. Allow time for children to share their rhythm with a partner. If possible, pair children who have not been sitting next to each other, so that they don’t know which animal their partner has chosen. Individual Activity: Display slide 4. Show children how to open the Song grid tab in the Music maker (scan the QR code on the lesson page). Display slide 5. Tell children that they are going to try and recreate their tapped rhythm in the song grid. Explain that they are going to create their rhythm first before adding any other sounds to it. Show children that the rhythm is made in the drum rows at the bottom of the song grid Demonstrate how to create a rhythm, and how to change the instrument and tempo. Discuss what rhythms may be appropriate for each animal, emphasising that rhythm should be a simple, repeating pattern. (e.g. every other dot) Now, tell children to create their own song by adding a series of notes to their rhythm to form a piece of music. Children should use no more than three notes, in a repeating pattern. Plenary: After children have had time to create their rhythm. Tell children to share their rhythm with a partner. Children should discuss the questions on the slide: What is the tempo of the rhythm (slow or fast)? Is the rhythm a repeating pattern? Does the rhythm sound like the chosen animal?",
+  "ud": "Support Provide sentence starters such as: My animal moves… My rhythm is… My music is slow/fast. Greater Depth Invite them to create a rhythm that includes variation, such as: two fast beats, one pause alternating long and short beats EAL Give a visual vocabulary sheet with: rhythm 🔁 slow 🐢 fast 🐇 repeat ↩️ notes 🎵 tempo ⏱️ Resources PowerPoint iPads QR Code Prompt (if wanted)",
+  "week": "Week 5"
+ },
+ "u": "music",
+ "words": [
+  "rhythm",
+  "tempow",
+  "notew",
+  "compose"
+ ]
+}

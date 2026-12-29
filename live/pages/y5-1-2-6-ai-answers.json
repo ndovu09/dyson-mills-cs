@@ -1,0 +1,339 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🔎",
+     "id": "s",
+     "l": [
+      "Search engine",
+      "Moteur de recherche",
+      "Suchmaschine",
+      "Sichmaschinn"
+     ]
+    },
+    {
+     "e": "💬",
+     "id": "c",
+     "l": [
+      "AI chatbot",
+      "Agent conversationnel",
+      "KI-Chatbot",
+      "KI-Chatbot"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "s",
+     "e": "🔗",
+     "l": [
+      "Shows a list of links to web pages",
+      "Affiche une liste de liens vers des pages web",
+      "Zeigt eine Liste mit Links zu Webseiten",
+      "Weist eng Lëscht mat Linken op Websäiten"
+     ]
+    },
+    {
+     "bin": "c",
+     "e": "✍️",
+     "l": [
+      "Writes a new answer in full sentences",
+      "Écrit une nouvelle réponse en phrases complètes",
+      "Schreibt eine neue Antwort in ganzen Sätzen",
+      "Schreift eng nei Äntwert a ganze Sätz"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "🏷️",
+     "l": [
+      "You can see which website the facts come from",
+      "On voit de quel site viennent les faits",
+      "Man sieht, von welcher Website die Fakten stammen",
+      "Ee gesäit, vu wéi enger Websäit d'Fakte kommen"
+     ]
+    },
+    {
+     "bin": "c",
+     "e": "🎭",
+     "l": [
+      "Can invent a fact that sounds real",
+      "Peut inventer un fait qui a l'air vrai",
+      "Kann eine Tatsache erfinden, die echt klingt",
+      "Kann eng Tatsaach erfannen, déi richteg kléngt"
+     ]
+    }
+   ],
+   "title": [
+    "Search engine or AI chatbot?",
+    "Moteur de recherche ou agent conversationnel ?",
+    "Suchmaschine oder KI-Chatbot?",
+    "Sichmaschinn oder KI-Chatbot?"
+   ],
+   "type": "sort"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Check a trusted source: it was 1989; 1969 was ARPANET",
+       "Vérifier une source fiable : c'était 1989 ; 1969, c'est ARPANET",
+       "Eine vertrauenswürdige Quelle prüfen: Es war 1989; 1969 war ARPANET",
+       "Eng vertrauenswierdeg Quell kontrolléieren: Et war 1989; 1969 war ARPANET"
+      ],
+      [
+       "Copy it: the AI sounded sure",
+       "Le recopier : l'IA avait l'air sûre",
+       "Abschreiben: Die KI klang sicher",
+       "Ofschreiwen: D'KI huet sécher geklongen"
+      ]
+     ],
+     "pic": "🤖",
+     "q": [
+      "A chatbot says: “Tim Berners-Lee invented the World Wide Web in 1969.” What should you do?",
+      "Un agent conversationnel dit : « Tim Berners-Lee a inventé le World Wide Web en 1969. » Que fais-tu ?",
+      "Ein Chatbot sagt: „Tim Berners-Lee hat 1969 das World Wide Web erfunden.“ Was tust du?",
+      "E Chatbot seet: „Den Tim Berners-Lee huet 1969 de World Wide Web erfonnt.“ Wat méchs du?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "No, it predicts likely words from patterns",
+       "Non, il prédit des mots probables à partir de motifs",
+       "Nein, er sagt wahrscheinliche Wörter aus Mustern voraus",
+       "Neen, e seet wahrscheinlech Wierder aus Mustere viraus"
+      ],
+      [
+       "Yes, it thinks like a person",
+       "Oui, il pense comme une personne",
+       "Ja, er denkt wie ein Mensch",
+       "Jo, e denkt wéi e Mënsch"
+      ]
+     ],
+     "pic": "🧠",
+     "q": [
+      "Does a chatbot understand what it writes?",
+      "Un agent conversationnel comprend-il ce qu'il écrit ?",
+      "Versteht ein Chatbot, was er schreibt?",
+      "Versteet e Chatbot, wat e schreift?"
+     ]
+    }
+   ],
+   "title": [
+    "Spot the made-up fact",
+    "Repère le fait inventé",
+    "Finde die erfundene Tatsache",
+    "Fann déi erfonnte Tatsaach"
+   ],
+   "type": "quiz"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🔎",
+        "l": [
+         "search for the same fact",
+         "cherche le même fait",
+         "suche ich dieselbe Tatsache",
+         "sichen ech déi selwecht Tatsaach"
+        ]
+       },
+       {
+        "e": "📚",
+        "l": [
+         "look in a book or encyclopedia",
+         "regarde dans un livre ou une encyclopédie",
+         "schaue ich in ein Buch oder Lexikon",
+         "kucken ech an e Buch oder e Lexikon"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "🏛️",
+        "l": [
+         "compare two trusted websites",
+         "compare deux sites fiables",
+         "vergleiche zwei vertrauenswürdige Websites",
+         "vergläichen zwou vertrauenswierdeg Websäiten"
+        ]
+       },
+       {
+        "e": "🧑‍🏫",
+        "l": [
+         "ask my teacher",
+         "demande à mon enseignant",
+         "frage meine Lehrkraft",
+         "froen ech meng Léierpersoun"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "To check an AI answer, I {0} and {1}.",
+      "Pour vérifier une réponse d'IA, je {0} et je {1}.",
+      "Um eine KI-Antwort zu prüfen, {0} und {1}.",
+      "Fir eng KI-Äntwert ze kontrolléieren, {0} an {1}."
+     ]
+    }
+   ],
+   "title": [
+    "How I check an AI answer",
+    "Comment je vérifie une réponse d'IA",
+    "Wie ich eine KI-Antwort prüfe",
+    "Wéi ech eng KI-Äntwert kontrolléieren"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can explain the difference between a search engine and an AI chatbot.",
+   "Je sais expliquer la différence entre un moteur de recherche et un agent conversationnel.",
+   "Ich kann den Unterschied zwischen Suchmaschine und KI-Chatbot erklären.",
+   "Ech kann den Ënnerscheed tëscht enger Sichmaschinn an engem KI-Chatbot erklären."
+  ],
+  [
+   "I know an AI can sound sure and still be wrong.",
+   "Je sais qu'une IA peut avoir l'air sûre et se tromper quand même.",
+   "Ich weiß, dass eine KI sicher klingen und trotzdem falsch sein kann.",
+   "Ech weess, datt eng KI sécher kléngen a sech trotzdeem iren kann."
+  ],
+  [
+   "I can check an answer with trusted sources.",
+   "Je sais vérifier une réponse avec des sources fiables.",
+   "Ich kann eine Antwort mit vertrauenswürdigen Quellen prüfen.",
+   "Ech kann eng Äntwert mat vertrauenswierdege Quelle kontrolléieren."
+  ]
+ ],
+ "goal": [
+  "To compare search engines with AI chatbots, and check whether an AI answer is true.",
+  "Comparer les moteurs de recherche et les agents conversationnels (IA), et vérifier si une réponse d'IA est vraie.",
+  "Suchmaschinen mit KI-Chatbots vergleichen und prüfen, ob eine KI-Antwort stimmt.",
+  "Sichmaschinne mat KI-Chatbots vergläichen a kontrolléieren, ob eng KI-Äntwert stëmmt."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A search engine finds web pages and shows you where the information comes from. An AI chatbot writes an answer itself by predicting likely words, using patterns from huge amounts of text it was trained on.",
+   "Un moteur de recherche trouve des pages web et montre d'où vient l'information. Un agent conversationnel écrit lui-même une réponse en prédisant les mots les plus probables, grâce aux motifs appris dans d'énormes quantités de textes.",
+   "Eine Suchmaschine findet Webseiten und zeigt, woher die Information kommt. Ein KI-Chatbot schreibt selbst eine Antwort, indem er wahrscheinliche Wörter vorhersagt, anhand von Mustern aus riesigen Textmengen, mit denen er trainiert wurde.",
+   "Eng Sichmaschinn fënnt Websäiten a weist, wou d'Informatioun hierkënnt. E KI-Chatbot schreift selwer eng Äntwert, andeems e wahrscheinlech Wierder virausseet, mat Mustere vu risege Mengen un Text, mat deenen e trainéiert gouf."
+  ],
+  [
+   "Chatbots do not think or understand like people. When their training data is missing or wrong, they can make up facts and still sound very sure. Many chatbots are only for people aged 13 or over, so in school we use AI only with a teacher.",
+   "Les agents conversationnels ne pensent pas et ne comprennent pas comme les humains. Quand leurs données d'entraînement manquent ou sont fausses, ils peuvent inventer des faits tout en ayant l'air très sûrs. Beaucoup sont réservés aux 13 ans et plus : à l'école, on utilise l'IA seulement avec un enseignant.",
+   "Chatbots denken und verstehen nicht wie Menschen. Wenn ihre Trainingsdaten fehlen oder falsch sind, können sie Fakten erfinden und trotzdem sehr sicher klingen. Viele Chatbots sind erst ab 13 Jahren erlaubt, deshalb nutzen wir KI in der Schule nur mit einer Lehrkraft.",
+   "Chatbots denken a verstinn net wéi Mënschen. Wann hir Trainingsdonnéeë feelen oder falsch sinn, kënne se Fakten erfannen an trotzdeem ganz sécher kléngen. Vill Chatbots sinn eréischt ab 13 Joer erlaabt, dofir benotze mir KI an der Schoul nëmme mat enger Léierpersoun."
+  ]
+ ],
+ "n": "1.2.6",
+ "next": {
+  "t": [
+   "A timeline of the internet",
+   "Une frise chronologique d'Internet",
+   "Eine Zeitleiste des Internets",
+   "Eng Zäitlinn vum Internet"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-7-timeline-of-the-internet/"
+ },
+ "prev": {
+  "t": [
+   "How search engines work",
+   "Comment fonctionnent les moteurs de recherche",
+   "Wie Suchmaschinen funktionieren",
+   "Wéi Sichmaschinne funktionéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-5-search-engines/"
+ },
+ "share": [
+  "When would you choose a search engine instead of an AI chatbot?",
+  "Quand choisirais-tu un moteur de recherche plutôt qu'un agent conversationnel ?",
+  "Wann würdest du eher eine Suchmaschine als einen KI-Chatbot wählen?",
+  "Wéini géifs du léiwer eng Sichmaschinn wéi e KI-Chatbot wielen?"
+ ],
+ "slug": "y5-1-2-6-ai-answers",
+ "std": {
+  "c": [
+   "E4-SOC-HU-18",
+   "E4-ALG-ML-02"
+  ],
+  "d": [
+   "AI1",
+   "AI2",
+   "AI6"
+  ],
+  "i": [
+   "1.3.b"
+  ],
+  "n": [
+   "KS2.5"
+  ]
+ },
+ "t": [
+  "AI answers: can we trust them?",
+  "Réponses de l'IA : peut-on leur faire confiance ?",
+  "KI-Antworten: Können wir ihnen trauen?",
+  "KI-Äntwerten: Kënne mir hinne vertrauen?"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "With your teacher on the board, ask a school-approved AI tool one question about the internet's history, then check its answer with a search engine and a second source.",
+   "Avec ton enseignant au tableau, pose une question sur l'histoire d'Internet à un outil d'IA autorisé par l'école, puis vérifie la réponse avec un moteur de recherche et une deuxième source.",
+   "Stellt mit der Lehrkraft an der Tafel einem von der Schule erlaubten KI-Werkzeug eine Frage zur Geschichte des Internets und prüft die Antwort mit einer Suchmaschine und einer zweiten Quelle.",
+   "Stellt mat der Léierpersoun um Tableau engem vun der Schoul erlaabte KI-Tool eng Fro iwwer d'Geschicht vum Internet a kontrolléiert d'Äntwert mat enger Sichmaschinn an enger zweeter Quell."
+  ],
+  [
+   "Open your internet PowerPoint from OneDrive.",
+   "Ouvre ton PowerPoint sur Internet depuis OneDrive.",
+   "Öffne deine Internet-PowerPoint aus OneDrive.",
+   "Maach däi PowerPoint iwwer den Internet aus OneDrive op."
+  ],
+  [
+   "Add a slide “Search engines and AI chatbots” with one tip for checking AI answers.",
+   "Ajoute une diapositive « Moteurs de recherche et IA » avec un conseil pour vérifier les réponses d'IA.",
+   "Füge eine Folie „Suchmaschinen und KI-Chatbots“ mit einem Tipp zum Prüfen von KI-Antworten hinzu.",
+   "Setz eng Folie „Sichmaschinnen a KI-Chatbots“ mat engem Tipp derbäi, wéi ee KI-Äntwerte kontrolléiert."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nSearch engines and AI chatbots; checking AI answers (draft AI1, AI2, AI6).",
+  "kq": "How is an AI chatbot different from a search engine? Why can an AI answer be wrong?",
+  "res": null,
+  "resT": "Lesson page\nSchool-approved AI tool (teacher account)\nPupils' PowerPoints",
+  "teach": "Starter: typing warm-up.\n\nMain: sort search engine and chatbot features. Explain that chatbots predict likely words from patterns and can invent facts. Teacher-led on the board only (most chatbots are 13+): ask a school-approved AI tool a question about internet history and check it with two sources. Pupils complete the checking sentence and add a slide.\n\nPlenary: when would you choose each tool?",
+  "ud": "Prepared AI-style answers on cards for pupils who need them; more able pupils find a made-up detail in a longer AI answer.",
+  "week": "+ (new lesson, December 2026)"
+ },
+ "u": "internet",
+ "words": [
+  "chatbot",
+  "ai",
+  "searchengine"
+ ]
+}

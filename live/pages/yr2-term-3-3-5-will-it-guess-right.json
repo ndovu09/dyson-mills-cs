@@ -1,0 +1,410 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Robot B",
+       "Le robot B",
+       "Roboter B",
+       "De Roboter B"
+      ],
+      [
+       "Robot A",
+       "Le robot A",
+       "Roboter A",
+       "De Roboter A"
+      ]
+     ],
+     "pic": "🐈",
+     "q": [
+      "Robot A saw 2 cat pictures. Robot B saw 50 different cat pictures. Which will be better at spotting cats?",
+      "Le robot A a vu 2 images de chats. Le robot B a vu 50 images de chats différentes. Lequel reconnaîtra mieux les chats ?",
+      "Roboter A hat 2 Katzenbilder gesehen. Roboter B hat 50 verschiedene Katzenbilder gesehen. Welcher erkennt Katzen besser?",
+      "De Roboter A huet 2 Kazebiller gesinn. De Roboter B huet 50 verschidde Kazebiller gesinn. Wéi een erkennt Kazen besser?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Probably not: it has never seen one",
+       "Sans doute pas : il n'en a jamais vu",
+       "Wahrscheinlich nicht: Er hat nie einen gesehen",
+       "Wahrscheinlech net: En huet ni ee gesinn"
+      ],
+      [
+       "Yes, always",
+       "Oui, toujours",
+       "Ja, immer",
+       "Jo, ëmmer"
+      ]
+     ],
+     "pic": "🐕",
+     "q": [
+      "A robot only ever saw white dogs. Will it spot a black dog?",
+      "Un robot n'a vu que des chiens blancs. Reconnaîtra-t-il un chien noir ?",
+      "Ein Roboter hat nur weiße Hunde gesehen. Erkennt er einen schwarzen Hund?",
+      "E Roboter huet nëmme wäiss Hënn gesinn. Erkennt en e schwaarzen Hond?"
+     ]
+    }
+   ],
+   "title": [
+    "Predict first!",
+    "Prédis d'abord !",
+    "Erst vorhersagen!",
+    "Fir d'éischt viraussoen!"
+   ],
+   "type": "quiz"
+  },
+  {
+   "cats": [
+    {
+     "e": "🐶",
+     "id": "d",
+     "l": [
+      "dog",
+      "chien",
+      "Hund",
+      "Hond"
+     ]
+    },
+    {
+     "e": "🐱",
+     "id": "c",
+     "l": [
+      "cat",
+      "chat",
+      "Katze",
+      "Kaz"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "id": "wrong",
+     "l": [
+      "See the robot make a mistake",
+      "Voir le robot se tromper",
+      "Sehen, wie der Roboter einen Fehler macht",
+      "Gesinn, wéi de Roboter e Feeler mécht"
+     ]
+    },
+    {
+     "id": "all",
+     "l": [
+      "Fix the training data so it gets them all right",
+      "Corriger les données pour qu'il trouve tout",
+      "Die Trainingsdaten so verbessern, dass er alles richtig hat",
+      "D'Trainingsdonnéeë verbesseren, bis e alles richteg huet"
+     ]
+    }
+   ],
+   "instr": [
+    "First teach the robot with just ONE dog and ONE cat and test it. Then add more, different examples until it gets them all right.",
+    "D'abord, entraîne le robot avec UN seul chien et UN seul chat et teste-le. Puis ajoute d'autres exemples différents jusqu'à ce qu'il trouve tout.",
+    "Trainiere den Roboter zuerst mit nur EINEM Hund und EINER Katze und teste ihn. Füge dann mehr verschiedene Beispiele hinzu, bis er alles richtig hat.",
+    "Trainéier de Roboter fir d'éischt mat nëmmen ENGEM Hond an ENGER Kaz an test en. Setz dann méi verschidde Beispiller derbäi, bis e alles richteg huet."
+   ],
+   "pool": [
+    {
+     "cat": "d",
+     "e": "🐕",
+     "f": {
+      "col": "brown",
+      "ears": "floppy",
+      "size": "big"
+     },
+     "id": "d1",
+     "l": [
+      "big brown dog, floppy ears",
+      "grand chien marron, oreilles tombantes",
+      "großer brauner Hund, Schlappohren",
+      "grousse brongen Hond, Schlappoueren"
+     ]
+    },
+    {
+     "cat": "d",
+     "e": "🐩",
+     "f": {
+      "col": "white",
+      "ears": "floppy",
+      "size": "small"
+     },
+     "id": "d2",
+     "l": [
+      "small white dog, floppy ears",
+      "petit chien blanc, oreilles tombantes",
+      "kleiner weißer Hund, Schlappohren",
+      "klengen wäissen Hond, Schlappoueren"
+     ]
+    },
+    {
+     "cat": "d",
+     "e": "🐺",
+     "f": {
+      "col": "grey",
+      "ears": "pointy",
+      "size": "big"
+     },
+     "id": "d3",
+     "l": [
+      "grey dog, pointy ears",
+      "chien gris, oreilles pointues",
+      "grauer Hund, spitze Ohren",
+      "growen Hond, spatz Oueren"
+     ]
+    },
+    {
+     "cat": "c",
+     "e": "🐈",
+     "f": {
+      "col": "orange",
+      "ears": "pointy",
+      "size": "small"
+     },
+     "id": "c1",
+     "l": [
+      "orange cat, pointy ears",
+      "chat orange, oreilles pointues",
+      "orange Katze, spitze Ohren",
+      "orange Kaz, spatz Oueren"
+     ]
+    },
+    {
+     "cat": "c",
+     "e": "🐈‍⬛",
+     "f": {
+      "col": "black",
+      "ears": "pointy",
+      "size": "small"
+     },
+     "id": "c2",
+     "l": [
+      "black cat, pointy ears",
+      "chat noir, oreilles pointues",
+      "schwarze Katze, spitze Ohren",
+      "schwaarz Kaz, spatz Oueren"
+     ]
+    },
+    {
+     "cat": "c",
+     "e": "😺",
+     "f": {
+      "col": "grey",
+      "ears": "floppy",
+      "size": "small"
+     },
+     "id": "c3",
+     "l": [
+      "grey cat, folded ears",
+      "chat gris, oreilles pliées",
+      "graue Katze, Faltohren",
+      "gro Kaz, gefalt Oueren"
+     ]
+    }
+   ],
+   "test": [
+    {
+     "cat": "d",
+     "e": "🦮",
+     "f": {
+      "col": "brown",
+      "ears": "floppy",
+      "size": "big"
+     },
+     "id": "t1",
+     "l": [
+      "new: big brown dog",
+      "nouveau : grand chien marron",
+      "neu: großer brauner Hund",
+      "nei: grousse brongen Hond"
+     ]
+    },
+    {
+     "cat": "d",
+     "e": "🐕‍🦺",
+     "f": {
+      "col": "grey",
+      "ears": "pointy",
+      "size": "big"
+     },
+     "id": "t2",
+     "l": [
+      "new: grey dog, pointy ears",
+      "nouveau : chien gris, oreilles pointues",
+      "neu: grauer Hund, spitze Ohren",
+      "nei: growen Hond, spatz Oueren"
+     ]
+    },
+    {
+     "cat": "c",
+     "e": "🐈",
+     "f": {
+      "col": "black",
+      "ears": "pointy",
+      "size": "small"
+     },
+     "id": "t3",
+     "l": [
+      "new: black cat",
+      "nouveau : chat noir",
+      "neu: schwarze Katze",
+      "nei: schwaarz Kaz"
+     ]
+    },
+    {
+     "cat": "c",
+     "e": "😸",
+     "f": {
+      "col": "grey",
+      "ears": "floppy",
+      "size": "small"
+     },
+     "id": "t4",
+     "l": [
+      "new: grey cat, folded ears",
+      "nouveau : chat gris, oreilles pliées",
+      "neu: graue Katze, Faltohren",
+      "nei: gro Kaz, gefalt Oueren"
+     ]
+    }
+   ],
+   "title": [
+    "Make it go wrong, then fix it",
+    "Fais-le se tromper, puis corrige",
+    "Lass ihn Fehler machen und repariere es dann",
+    "Looss e Feeler maachen a fléck et dann"
+   ],
+   "type": "classify",
+   "w": {
+    "col": 1,
+    "ears": 2,
+    "size": 1
+   }
+  }
+ ],
+ "can": [
+  [
+   "I can predict if a robot will guess right before testing.",
+   "Je sais prédire si un robot devinera juste avant de tester.",
+   "Ich kann vorhersagen, ob ein Roboter richtig rät, bevor ich teste.",
+   "Ech ka viraussoen, ob e Roboter richteg rifft, ier ech testen."
+  ],
+  [
+   "I can explain why too few examples cause mistakes.",
+   "Je sais expliquer pourquoi trop peu d'exemples causent des erreurs.",
+   "Ich kann erklären, warum zu wenige Beispiele Fehler verursachen.",
+   "Ech kann erklären, firwat ze wéineg Beispiller Feeler maachen."
+  ],
+  [
+   "I can improve the training data.",
+   "Je sais améliorer les données d'entraînement.",
+   "Ich kann die Trainingsdaten verbessern.",
+   "Ech kann d'Trainingsdonnéeë verbesseren."
+  ]
+ ],
+ "goal": [
+  "To predict how reliable a picture sorter will be by looking at its training data.",
+  "Prédire si un trieur d'images sera fiable en regardant ses données d'entraînement.",
+  "Vorhersagen, wie zuverlässig ein Bildsortierer ist, indem man seine Trainingsdaten anschaut.",
+  "Viraussoen, wéi zouverlässeg e Billersortéierer ass, andeems ee seng Trainingsdonnéeë kuckt."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "We can predict how well an AI will work by looking at its training data. Only a few examples, or only one kind, means more mistakes. Lots of different examples means fewer mistakes, but it is never perfect.",
+   "On peut prédire si une IA marchera bien en regardant ses données d'entraînement. Peu d'exemples, ou d'une seule sorte, et elle se trompe plus. Beaucoup d'exemples différents, et elle se trompe moins, mais elle n'est jamais parfaite.",
+   "Wir können vorhersagen, wie gut eine KI funktioniert, wenn wir ihre Trainingsdaten anschauen. Wenige Beispiele oder nur eine Sorte bedeuten mehr Fehler. Viele verschiedene Beispiele bedeuten weniger Fehler, aber perfekt ist sie nie.",
+   "Mir kënne viraussoen, wéi gutt eng KI funktionéiert, wa mir hir Trainingsdonnéeë kucken. Wéineg Beispiller oder nëmmen eng Zort bedeite méi Feeler. Vill verschidde Beispiller bedeite manner Feeler, mee perfekt ass se ni."
+  ]
+ ],
+ "n": "3.3.5",
+ "next": {
+  "t": [
+   "AI can be wrong, and when to switch off",
+   "L'IA peut se tromper, et quand éteindre",
+   "KI kann sich irren, und wann man ausschaltet",
+   "KI ka sech iren, a wéini een ausschalt"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-6-ai-can-be-wrong/"
+ },
+ "prev": {
+  "t": [
+   "Training a computer",
+   "Entraîner un ordinateur",
+   "Einen Computer trainieren",
+   "E Computer trainéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-4-training-a-computer/"
+ },
+ "share": [
+  "Your prediction: right or wrong? What would you add to the training data?",
+  "Ta prédiction : juste ou fausse ? Qu'ajouterais-tu aux données d'entraînement ?",
+  "Deine Vorhersage: richtig oder falsch? Was würdest du zu den Trainingsdaten hinzufügen?",
+  "Deng Viraussoen: richteg oder falsch? Wat géifs du bei d'Trainingsdonnéeë setzen?"
+ ],
+ "slug": "yr2-term-3-3-5-will-it-guess-right",
+ "std": {
+  "c": [
+   "E2-ALG-ML-02",
+   "E1-ALG-IM-03"
+  ],
+  "d": [
+   "1-AI5"
+  ],
+  "i": [
+   "1.5.b",
+   "1.3.b"
+  ],
+  "n": [
+   "KS1.3"
+  ]
+ },
+ "t": [
+  "Will it guess right?",
+  "Va-t-il deviner juste ?",
+  "Rät er richtig?",
+  "Rifft en richteg?"
+ ],
+ "task": [
+  {
+   "l": [
+    "Teacher on the board: open Teachable Machine (Image project).",
+    "L'enseignant au tableau : ouvre Teachable Machine (projet Image).",
+    "Lehrkraft an der Tafel: Teachable Machine öffnen (Bildprojekt).",
+    "D'Léierpersoun um Tableau: Teachable Machine opmaachen (Bildprojet)."
+   ],
+   "link": "Teachable Machine",
+   "url": "https://teachablemachine.withgoogle.com/"
+  },
+  [
+   "Test our class robot from last lesson with tricky fruit (half a banana, a green apple, a pear). Thumbs up or down: will it guess right? Then test and count.",
+   "Teste le robot de la classe du dernier cours avec des fruits difficiles (une demi-banane, une pomme verte, une poire). Pouce en haut ou en bas : va-t-il deviner juste ? Puis teste et compte.",
+   "Testet unseren Klassenroboter aus der letzten Stunde mit kniffligem Obst (halbe Banane, grüner Apfel, Birne). Daumen hoch oder runter: Rät er richtig? Dann testen und zählen.",
+   "Test de Klasseroboter vum leschte Cours mat schwéierem Uebst (eng hallef Banann, e gréngen Apel, eng Bir). Daum erop oder erof: Rifft en richteg? Dann testen an zielen."
+  ],
+  [
+   "Record your answer in Seesaw with the microphone.",
+   "Enregistre ta réponse dans Seesaw avec le micro.",
+   "Nimm deine Antwort in Seesaw mit dem Mikrofon auf.",
+   "Nim deng Äntwert am Seesaw mam Mikro op."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026; NOT part of Louise Firth's planning. Draft KS1 1-AI5: predictions about the reliability of a simple image classifier based on its training data.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: predict-first quiz (2 cat pictures vs 50).\n\nMain: reload or retrain the class Teachable Machine model; children predict with thumbs up/down before testing tricky items (half a banana, green apple, a pear). On-screen dog/cat activity: train with one example each, see mistakes, then improve the data.\n\nPlenary: was your prediction right? What would you add?",
+  "ud": "Sentence stems for predictions; more able children explain why the pear confused it.",
+  "week": "Lesson 5 (new, December 2026)"
+ },
+ "u": "ai",
+ "words": [
+  "predict",
+  "training_data"
+ ]
+}

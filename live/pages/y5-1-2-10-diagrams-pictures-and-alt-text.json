@@ -1,0 +1,388 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "✍️",
+     "l": [
+      "Type the steps of sending a message as bullet points",
+      "Tape les étapes d'envoi d'un message sous forme de puces",
+      "Tippe die Schritte beim Senden einer Nachricht als Aufzählung",
+      "Tipp d'Schrëtt fir e Message ze schécken als Punkten"
+     ]
+    },
+    {
+     "e": "🖱️",
+     "l": [
+      "Select the bullet points",
+      "Sélectionne les puces",
+      "Markiere die Aufzählung",
+      "Markéier d'Punkten"
+     ]
+    },
+    {
+     "e": "🔷",
+     "l": [
+      "Choose Convert to SmartArt and pick a process diagram",
+      "Choisis Convertir en SmartArt et un schéma de processus",
+      "Wähle In SmartArt konvertieren und ein Prozessdiagramm",
+      "Wiel An SmartArt ëmwandelen an e Prozessdiagramm"
+     ]
+    },
+    {
+     "e": "🎨",
+     "l": [
+      "Change the colours so they match your theme",
+      "Change les couleurs pour qu'elles aillent avec ton thème",
+      "Passe die Farben an dein Design an",
+      "Pass d'Faarwen un däin Design un"
+     ]
+    },
+    {
+     "e": "👀",
+     "l": [
+      "Check it reads clearly from the back of the room",
+      "Vérifie qu'on le lit bien du fond de la salle",
+      "Prüfe, ob man es von hinten im Raum lesen kann",
+      "Kontrolléier, ob een et vun hannen am Sall liese kann"
+     ]
+    }
+   ],
+   "title": [
+    "Turn a list into a diagram",
+    "Transforme une liste en schéma",
+    "Mach aus einer Liste ein Diagramm",
+    "Maach aus enger Lëscht en Diagramm"
+   ],
+   "type": "order"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Satellite dish sending internet signals into space",
+       "Antenne parabolique qui envoie des signaux Internet dans l'espace",
+       "Satellitenschüssel, die Internetsignale ins All sendet",
+       "Satellitteschossel, déi Internetsignaler an de Weltall schéckt"
+      ],
+      [
+       "picture1.jpg",
+       "image1.jpg",
+       "Bild1.jpg",
+       "Bild1.jpg"
+      ],
+      [
+       "A picture",
+       "Une image",
+       "Ein Bild",
+       "E Bild"
+      ]
+     ],
+     "pic": "🛰️",
+     "q": [
+      "A picture shows a satellite dish pointing at the sky. Which alt text is best?",
+      "Une image montre une antenne parabolique tournée vers le ciel. Quel texte de remplacement est le meilleur ?",
+      "Ein Bild zeigt eine Satellitenschüssel, die zum Himmel zeigt. Welcher Alternativtext ist am besten?",
+      "E Bild weist eng Satellitteschossel, déi an den Himmel weist. Wéi en Alternativtext ass am beschten?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Use a stock or Creative Commons picture instead, and credit it",
+       "Utiliser plutôt une image de stock ou Creative Commons, et citer sa source",
+       "Stattdessen ein Stock- oder Creative-Commons-Bild nehmen und die Quelle angeben",
+       "Amplaz e Stock- oder Creative-Commons-Bild huelen an d'Quell uginn"
+      ],
+      [
+       "Copy it; everything online is free",
+       "La copier : tout est gratuit en ligne",
+       "Kopieren; alles im Internet ist kostenlos",
+       "Kopéieren; alles am Internet ass gratis"
+      ]
+     ],
+     "pic": "©️",
+     "q": [
+      "You found a great picture on a random website. What should you do?",
+      "Tu as trouvé une super image sur un site au hasard. Que fais-tu ?",
+      "Du hast ein tolles Bild auf irgendeiner Website gefunden. Was tust du?",
+      "Du hues e super Bild op iergendenger Websäit fonnt. Wat méchs du?"
+     ]
+    }
+   ],
+   "title": [
+    "Good alt text",
+    "Un bon texte de remplacement",
+    "Guter Alternativtext",
+    "Gudden Alternativtext"
+   ],
+   "type": "quiz"
+  },
+  {
+   "intro": [
+    "Alt text describes a picture for someone who cannot see it. When a picture shows people, describe them fairly.",
+    "Le texte alternatif décrit une image pour quelqu'un qui ne peut pas la voir. Quand une image montre des personnes, décris-les de façon juste.",
+    "Alternativtext beschreibt ein Bild für jemanden, der es nicht sehen kann. Wenn ein Bild Menschen zeigt, beschreibe sie fair.",
+    "Alternativtext beschreift e Bild fir een, deen et net gesi kann. Wann e Bild Leit weist, beschreif se fair."
+   ],
+   "steps": [
+    {
+     "l": [
+      "Say what the person is doing and why it matters for your slide: \"An engineer testing a network cable\".",
+      "Dis ce que fait la personne et pourquoi c'est important pour ta diapositive : « Une ingénieure teste un câble réseau ».",
+      "Sag, was die Person tut und warum das für deine Folie wichtig ist: „Eine Ingenieurin testet ein Netzwerkkabel“.",
+      "So, wat d'Persoun mécht a firwat dat fir deng Folie wichteg ass: „Eng Ingenieurin test e Netzwierkkabel“."
+     ]
+    },
+    {
+     "l": [
+      "Only mention looks, age, skin colour, disability or clothes if they matter to the point of your slide.",
+      "Ne mentionne l'apparence, l'âge, la couleur de peau, un handicap ou les vêtements que s'ils comptent pour le message de ta diapositive.",
+      "Erwähne Aussehen, Alter, Hautfarbe, Behinderung oder Kleidung nur, wenn sie für die Aussage deiner Folie wichtig sind.",
+      "Ernimm Ausgesinn, Alter, Hautfaarf, Behënnerung oder Kleeder just, wa se fir d'Aussoe vun denger Folie wichteg sinn."
+     ]
+    },
+    {
+     "l": [
+      "Use kind, neutral words. Never guess things you cannot see, like someone's religion or where they come from.",
+      "Utilise des mots gentils et neutres. Ne devine jamais ce que tu ne peux pas voir, comme la religion de quelqu'un ou d'où il vient.",
+      "Benutze freundliche, neutrale Wörter. Rate nie Dinge, die du nicht sehen kannst, wie die Religion von jemandem oder woher jemand kommt.",
+      "Benotz frëndlech, neutral Wierder. Rued ni Saachen, déi s du net gesi kanns, wéi d'Relioun vun engem oder wou een hierkënnt."
+     ]
+    },
+    {
+     "l": [
+      "Look at all your pictures together: who is shown, and who is missing? Could you choose a picture that shows someone different?",
+      "Regarde toutes tes images ensemble : qui est montré, et qui manque ? Pourrais-tu choisir une image qui montre quelqu'un de différent ?",
+      "Schau dir alle deine Bilder zusammen an: Wer wird gezeigt, und wer fehlt? Könntest du ein Bild wählen, das jemand anderen zeigt?",
+      "Kuck all deng Biller zesummen: Wien gëtt gewisen, a wie feelt? Kéints du e Bild wielen, dat een aneren weist?"
+     ]
+    }
+   ],
+   "title": [
+    "Describing people respectfully",
+    "Décrire les personnes avec respect",
+    "Menschen respektvoll beschreiben",
+    "Leit respektvoll beschreiwen"
+   ],
+   "type": "guide"
+  },
+  {
+   "intro": [
+    "This really happened at a school in Germany. The final answer came from the Court of Justice of the European Union, which is here in Luxembourg.",
+    "C'est vraiment arrivé dans une école en Allemagne. La réponse finale est venue de la Cour de justice de l'Union européenne, qui se trouve ici, au Luxembourg.",
+    "Das ist wirklich an einer Schule in Deutschland passiert. Die Antwort kam vom Gerichtshof der Europäischen Union, und der ist hier in Luxemburg.",
+    "Dat ass wierklech an enger Schoul an Däitschland geschitt. D'Äntwert koum vum Geriichtshaff vun der Europäescher Unioun, an deen ass hei zu Lëtzebuerg."
+   ],
+   "steps": [
+    {
+     "l": [
+      "A pupil found a photo of the city of Córdoba on a travel website and put it in her Spanish presentation.",
+      "Une élève a trouvé une photo de la ville de Cordoue sur un site de voyage et l'a mise dans sa présentation d'espagnol.",
+      "Eine Schülerin fand auf einer Reise-Website ein Foto der Stadt Córdoba und setzte es in ihr Spanisch-Referat.",
+      "Eng Schülerin huet op enger Rees-Websäit e Foto vun der Stad Córdoba fonnt an et an hire Spuenesch-Referat gesat."
+     ]
+    },
+    {
+     "l": [
+      "She wrote the website's name under it, but not the photographer's name, and nobody asked the photographer.",
+      "Elle a écrit le nom du site en dessous, mais pas le nom du photographe, et personne n'a demandé au photographe.",
+      "Sie schrieb den Namen der Website darunter, aber nicht den Namen des Fotografen, und niemand fragte den Fotografen.",
+      "Si huet den Numm vun der Websäit drënner geschriwwen, awer net den Numm vum Fotograf, an keen huet de Fotograf gefrot."
+     ]
+    },
+    {
+     "l": [
+      "The presentation was put on the school's website, so anyone in the world could see the photo there.",
+      "La présentation a été mise sur le site de l'école : n'importe qui dans le monde pouvait y voir la photo.",
+      "Das Referat kam auf die Website der Schule, also konnte jeder auf der Welt das Foto dort sehen.",
+      "De Referat koum op d'Websäit vun der Schoul, also konnt jiddereen op der Welt d'Foto do gesinn."
+     ]
+    },
+    {
+     "l": [
+      "The photographer had only allowed the travel website to use it. He went to court. In 2018 the court in Luxembourg agreed with him: putting the photo on another website needed his permission, even though anyone could already see it online. The school had to take it down.",
+      "Le photographe n'avait autorisé que le site de voyage à l'utiliser. Il est allé au tribunal. En 2018, la Cour à Luxembourg lui a donné raison : mettre la photo sur un autre site demandait son autorisation, même si tout le monde pouvait déjà la voir en ligne. L'école a dû la retirer.",
+      "Der Fotograf hatte nur der Reise-Website erlaubt, es zu benutzen. Er ging vor Gericht. 2018 gab ihm das Gericht in Luxemburg recht: Für das Foto auf einer anderen Website brauchte man seine Erlaubnis, auch wenn es schon jeder online sehen konnte. Die Schule musste es entfernen.",
+      "De Fotograf hat just der Rees-Websäit erlaabt, et ze benotzen. Hien ass viru Geriicht gaang. 2018 huet d'Geriicht zu Lëtzebuerg him Recht ginn: Fir d'Foto op enger anerer Websäit huet ee seng Erlaabnes gebraucht, och wann et jiddereen schonn online gesi konnt. D'Schoul huet et missen erofhuelen."
+     ]
+    },
+    {
+     "l": [
+      "Talk with your class: Does \"free to see\" mean \"free to use\"? What could she have done instead?",
+      "Discutez en classe : « gratuit à regarder » veut-il dire « libre d'utilisation » ? Qu'aurait-elle pu faire à la place ?",
+      "Sprecht in der Klasse: Heißt „kostenlos anzusehen“ auch „frei zu benutzen“? Was hätte sie stattdessen tun können?",
+      "Schwätzt an der Klass: Heescht „gratis ze kucken“ och „fräi ze benotzen“? Wat hätt si amplaz kënne maachen?"
+     ]
+    },
+    {
+     "l": [
+      "Better choices: take your own photo or draw it, use a picture with a free licence (like Creative Commons) and credit the creator, or ask permission first.",
+      "De meilleurs choix : prendre ta propre photo ou dessiner, utiliser une image sous licence libre (comme Creative Commons) en citant l'auteur, ou demander l'autorisation d'abord.",
+      "Bessere Möglichkeiten: ein eigenes Foto machen oder zeichnen, ein Bild mit freier Lizenz (wie Creative Commons) benutzen und den Urheber nennen oder vorher um Erlaubnis fragen.",
+      "Besser Méiglechkeeten: en eegent Foto maachen oder molen, e Bild mat fräier Lizenz (wéi Creative Commons) benotzen an den Auteur nennen oder virdrun ëm Erlaabnes froen."
+     ]
+    }
+   ],
+   "title": [
+    "A real case: the Córdoba photo",
+    "Un vrai cas : la photo de Cordoue",
+    "Ein echter Fall: das Córdoba-Foto",
+    "E richtege Fall: d'Córdoba-Foto"
+   ],
+   "type": "guide"
+  }
+ ],
+ "added": 1,
+ "can": [
+  [
+   "I can turn a list into a SmartArt diagram.",
+   "Je sais transformer une liste en schéma SmartArt.",
+   "Ich kann eine Liste in ein SmartArt-Diagramm umwandeln.",
+   "Ech kann eng Lëscht an e SmartArt-Diagramm ëmwandelen."
+  ],
+  [
+   "I can find pictures I am allowed to use and credit them.",
+   "Je sais trouver des images que j'ai le droit d'utiliser et citer leur source.",
+   "Ich kann Bilder finden, die ich benutzen darf, und die Quelle angeben.",
+   "Ech kann Biller fannen, déi ech benotzen däerf, an d'Quell uginn."
+  ],
+  [
+   "I can write useful alt text.",
+   "Je sais écrire un texte de remplacement utile.",
+   "Ich kann einen hilfreichen Alternativtext schreiben.",
+   "Ech kann en nëtzlechen Alternativtext schreiwen."
+  ]
+ ],
+ "goal": [
+  "To explain an idea with a SmartArt diagram, and use pictures responsibly with credits and alt text.",
+  "Expliquer une idée avec un schéma SmartArt, et utiliser des images de façon responsable avec leur source et un texte de remplacement.",
+  "Eine Idee mit einem SmartArt-Diagramm erklären und Bilder verantwortungsvoll mit Quelle und Alternativtext nutzen.",
+  "Eng Iddi mat engem SmartArt-Diagramm erklären a Biller verantwortungsvoll mat Quell an Alternativtext benotzen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A diagram can explain a process faster than words: Insert > SmartArt, or select your bullet points and choose Convert to SmartArt.",
+   "Un schéma peut expliquer un processus plus vite que des mots : Insertion > SmartArt, ou sélectionne tes puces et choisis Convertir en SmartArt.",
+   "Ein Diagramm erklärt einen Ablauf schneller als Worte: Einfügen > SmartArt, oder markiere deine Aufzählung und wähle In SmartArt konvertieren.",
+   "En Diagramm erkläert e Prozess méi séier wéi Wierder: Asetzen > SmartArt, oder markéier deng Punkten a wiel An SmartArt ëmwandelen."
+  ],
+  [
+   "Pictures belong to someone. Use Insert > Pictures > Stock Images or Creative Commons pictures, and write where each one came from. Alt text (right-click > View Alt Text) describes the picture for people who cannot see it.",
+   "Les images appartiennent à quelqu'un. Utilise Insertion > Images > Images de stock ou des images Creative Commons, et note d'où vient chacune. Le texte de remplacement (clic droit > Afficher le texte de remplacement) décrit l'image pour les personnes qui ne peuvent pas la voir.",
+   "Bilder gehören jemandem. Nutze Einfügen > Bilder > Stockbilder oder Creative-Commons-Bilder und notiere, woher jedes kommt. Der Alternativtext (Rechtsklick > Alternativtext anzeigen) beschreibt das Bild für Menschen, die es nicht sehen können.",
+   "Biller gehéieren engem. Benotz Asetzen > Biller > Stockbiller oder Creative-Commons-Biller a schreif op, wou all Bild hierkënnt. Den Alternativtext (Rietsklick > Alternativtext weisen) beschreift d'Bild fir Leit, déi et net gesi kënnen."
+  ]
+ ],
+ "n": "1.2.10",
+ "next": {
+  "t": [
+   "Animating a packet's journey",
+   "Animer le trajet d'un paquet",
+   "Den Weg eines Pakets animieren",
+   "De Wee vun engem Pak animéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-11-animating-a-packets-journey/"
+ },
+ "prev": {
+  "t": [
+   "Designing slides for your audience",
+   "Concevoir des diapositives pour son public",
+   "Folien für das Publikum gestalten",
+   "Folie fir de Publikum gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-1-2-9-designing-slides-for-your-audience/"
+ },
+ "share": [
+  "Read your alt text aloud with your eyes closed. Does it give the idea of the picture?",
+  "Lis ton texte de remplacement à voix haute les yeux fermés. Donne-t-il l'idée de l'image ?",
+  "Lies deinen Alternativtext mit geschlossenen Augen vor. Vermittelt er das Bild?",
+  "Lies däin Alternativtext mat zouenen Aen vir. Gëtt en d'Iddi vum Bild erëm?"
+ ],
+ "slug": "y5-1-2-10-diagrams-pictures-and-alt-text",
+ "std": {
+  "c": [
+   "MS-PRO-PD-14",
+   "E3-ALG-IM-03"
+  ],
+  "d": [
+   "CA2",
+   "DL3"
+  ],
+  "i": [
+   "1.6.c",
+   "1.3.c"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.7"
+  ]
+ },
+ "t": [
+  "Diagrams, pictures and alt text",
+  "Schémas, images et texte de remplacement",
+  "Diagramme, Bilder und Alternativtext",
+  "Diagrammer, Biller an Alternativtext"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your internet PowerPoint from OneDrive.",
+   "Ouvre ton PowerPoint sur Internet depuis OneDrive.",
+   "Öffne deine Internet-PowerPoint aus OneDrive.",
+   "Maach däi PowerPoint iwwer den Internet aus OneDrive op."
+  ],
+  [
+   "Turn one list in your presentation into a SmartArt diagram (for example, how a packet travels).",
+   "Transforme une liste de ta présentation en schéma SmartArt (par exemple, le trajet d'un paquet).",
+   "Verwandle eine Liste deiner Präsentation in ein SmartArt-Diagramm (zum Beispiel den Weg eines Pakets).",
+   "Wandel eng Lëscht an denger Presentatioun an e SmartArt-Diagramm ëm (zum Beispill de Wee vun engem Pak)."
+  ],
+  [
+   "Replace any picture you cannot credit. Add alt text to every picture and a sources slide at the end.",
+   "Remplace toute image dont tu ne peux pas citer la source. Ajoute un texte de remplacement à chaque image et une diapositive de sources à la fin.",
+   "Ersetze jedes Bild ohne Quelle. Füge jedem Bild Alternativtext und am Ende eine Quellenfolie hinzu.",
+   "Ersetz all Bild ouni Quell. Setz bei all Bild en Alternativtext an um Enn eng Folie mat de Quellen."
+  ],
+  [
+   "Save your PowerPoint in OneDrive.",
+   "Enregistre ton PowerPoint dans OneDrive.",
+   "Speichere dein PowerPoint in OneDrive.",
+   "Späicher däi PowerPoint op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); not part of the original plan.\nSmartArt diagrams, picture copyright, credits and alt text.",
+  "kq": "How can a diagram explain a process? Which pictures am I allowed to use? Why does alt text matter?",
+  "res": null,
+  "resT": "Lesson page\nPowerPoint (Microsoft 365)",
+  "teach": "Starter: typing warm-up.\n\nMain: model Convert to SmartArt with the steps of sending a message. Discuss copyright and show Stock Images and Creative Commons search. Model alt text. Pupils convert one list, replace uncredited pictures, add alt text and a sources slide.\n\nPlenary: read alt text aloud with eyes closed.\n\nNEW (December 2026), teachers must discuss these with the class:\n• The Córdoba case (CJEU C-161/17, 7 August 2018; German Federal Court BGH I ZR 267/15, 10 January 2019). A pupil at a comprehensive school in North Rhine-Westphalia put a travel photographer's picture of Córdoba into her Spanish-club presentation. She named the travel website but not the photographer, and nobody asked permission. The presentation was then published on the school website. The Court of Justice of the EU (here in Luxembourg) ruled that posting the photo on the school website needed the photographer's permission, even though anyone could already see it online. The photographer had claimed €400 damages; the first court awarded €300; in 2019 the Federal Court upheld the order that the school must not make the photo available, but awarded no damages against the state because the pupil had uploaded it herself. Key point to make explicitly: \"free to see\" is not \"free to use\". Credit the creator, use your own images or ones with a free licence (e.g. Creative Commons), or ask permission first. Use the new \"A real case: the Córdoba photo\" guide on the lesson page.\n• Describing people respectfully in alt text (new guide): describe what matters to the slide, avoid guessing things you cannot see, and check who is shown and who is missing across all your pictures.",
+  "ud": "Pre-chosen stock pictures for pupils who need them; more able pupils run the Accessibility Checker (Review > Check Accessibility).",
+  "week": "9 (new lesson, December 2026)"
+ },
+ "u": "internet",
+ "words": [
+  "copyright",
+  "alttext",
+  "network"
+ ]
+}

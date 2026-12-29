@@ -1,0 +1,322 @@
+{
+ "act": [
+  {
+   "id": "mquiEHwhrt8",
+   "title": [
+    "Using random to create colour choices in Python turtle",
+    "Choisir des couleurs au hasard avec random dans Python turtle",
+    "Mit random zufällige Farben in Python turtle wählen",
+    "Mat random zoufälleg Faarwen am Python turtle wielen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "tIASSQPXjGM",
+   "title": [
+    "Selection: if and elif statements in Python IDLE",
+    "La sélection : les instructions if et elif dans Python IDLE",
+    "Auswahl: if- und elif-Anweisungen in Python IDLE",
+    "Auswiel: if- an elif-Uweisungen am Python IDLE"
+   ],
+   "type": "video"
+  },
+  {
+   "code": "import turtle\n\ndef square():\n    for i in range(4):\n        turtle.forward(100)\n        turtle.right(90)\n\ndef triangle():\n    for i in range(3):\n        turtle.forward(100)\n        turtle.right(120)\n\nshape = input(\"What shape do you want? \")\n\nif shape == \"triangle\":\n    triangle()\nelif shape == \"square\":\n    square()\n",
+   "instr": [
+    "Run it and ask for a square. Then define a hexagon subroutine, add it to the menu, and add an else that tells the user which shapes they can choose.",
+    "Lance-le et demande un carré. Puis définis un sous-programme hexagon, ajoute-le au menu et ajoute un else qui dit à l'utilisateur quelles formes il peut choisir.",
+    "Starte es und wünsch dir ein Quadrat. Definiere dann ein Unterprogramm hexagon, füge es dem Menü hinzu und ergänze ein else, das dem Nutzer sagt, welche Formen es gibt.",
+    "Start et a fro no engem Quadrat. Definéier dann en Ënnerprogramm hexagon, setz et an de Menü a setz en else derbäi, dat dem Benotzer seet, wéi eng Formen et gëtt."
+   ],
+   "tasks": [
+    {
+     "code": "def\\s+hexagon\\s*\\(",
+     "l": [
+      "Define hexagon()",
+      "Définis hexagon()",
+      "Definiere hexagon()",
+      "Definéier hexagon()"
+     ]
+    },
+    {
+     "code": "^else\\s*:",
+     "l": [
+      "Add an else for shapes it does not know",
+      "Ajoute un else pour les formes inconnues",
+      "Ergänze ein else für unbekannte Formen",
+      "Setz en else derbäi fir onbekannt Formen"
+     ]
+    },
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "A shape menu",
+    "Un menu de formes",
+    "Ein Formen-Menü",
+    "E Formen-Menü"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "import random\nimport turtle\n\ndef getcolour():\n    colnum = random.randint(1, 3)\n    if colnum == 1:\n        colour = \"red\"\n    elif colnum == 2:\n        colour = \"blue\"\n    else:\n        colour = \"green\"\n    return colour\n\nturtle.pensize(3)\nfor i in range(4):\n    turtle.pencolor(getcolour())\n    turtle.forward(80)\n    turtle.right(90)\n",
+   "instr": [
+    "Run it a few times. Then let getcolour() choose from five colours, and fill the square with a random colour using turtle.fillcolor( ), turtle.begin_fill() and turtle.end_fill().",
+    "Lance-le plusieurs fois. Puis fais choisir getcolour() parmi cinq couleurs et remplis le carré d'une couleur au hasard avec turtle.fillcolor( ), turtle.begin_fill() et turtle.end_fill().",
+    "Starte es ein paar Mal. Lass getcolour() dann aus fünf Farben wählen und füll das Quadrat mit turtle.fillcolor( ), turtle.begin_fill() und turtle.end_fill() mit einer Zufallsfarbe.",
+    "Start et e puer Mol. Looss getcolour() dann aus fënnef Faarwe wielen a fëll de Quadrat mat turtle.fillcolor( ), turtle.begin_fill() an turtle.end_fill() mat enger Zoufallsfaarf."
+   ],
+   "tasks": [
+    {
+     "code": "randint\\s*\\(\\s*1\\s*,\\s*5\\s*\\)",
+     "l": [
+      "Choose from five colours",
+      "Choisis parmi cinq couleurs",
+      "Wähle aus fünf Farben",
+      "Wiel aus fënnef Faarwen"
+     ]
+    },
+    {
+     "code": "begin_fill[\\s\\S]*end_fill",
+     "l": [
+      "Fill the square",
+      "Remplis le carré",
+      "Füll das Quadrat",
+      "Fëll de Quadrat"
+     ]
+    },
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Random colours",
+    "Couleurs au hasard",
+    "Zufallsfarben",
+    "Zoufallsfaarwen"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "import random\n\nquestion = input(\"Ask the Magic 8 Ball a yes or no question: \")\nanswer = random.randint(1, 3)\nif answer == 1:\n    print(\"It is certain.\")\nelif answer == 2:\n    print(\"Ask again later.\")\nelse:\n    print(\"Very doubtful.\")\n",
+   "instr": [
+    "A random number and if, elif and else can answer questions too. Run it, then give it at least five answers. In Year 6 we make it much shorter with a list.",
+    "Un nombre au hasard avec if, elif et else peut aussi répondre à des questions. Lance-le, puis donne-lui au moins cinq réponses. En Year 6, nous la raccourcirons beaucoup avec une liste.",
+    "Eine Zufallszahl mit if, elif und else kann auch Fragen beantworten. Starte es und gib ihm mindestens fünf Antworten. In Year 6 machen wir es mit einer Liste viel kürzer.",
+    "Eng Zoufallszuel mat if, elif an else kann och Froe beäntweren. Start et a gëff him mindestens fënnef Äntwerten. Am Year 6 maache mir et mat enger Lëscht vill méi kuerz."
+   ],
+   "tasks": [
+    {
+     "code": "randint\\s*\\(\\s*1\\s*,\\s*([5-9]|\\d\\d)\\s*\\)",
+     "l": [
+      "Give it at least five answers",
+      "Donne-lui au moins cinq réponses",
+      "Gib ihm mindestens fünf Antworten",
+      "Gëff him mindestens fënnef Äntwerten"
+     ]
+    },
+    {
+     "l": [
+      "It runs to the end with no errors",
+      "Il va jusqu'au bout sans erreur",
+      "Es läuft ohne Fehler bis zum Ende",
+      "Et leeft ouni Feeler bis zum Enn"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "The same idea: a Magic 8 Ball",
+    "La même idée : une Magic 8 Ball",
+    "Dieselbe Idee: eine Magic 8 Ball",
+    "Déiselwecht Iddi: eng Magic 8 Ball"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can define a subroutine with def and call it by its name.",
+   "Je sais définir un sous-programme avec def et l'appeler par son nom.",
+   "Ich kann mit def ein Unterprogramm definieren und es mit seinem Namen aufrufen.",
+   "Ech kann mat def en Ënnerprogramm definéieren an et mat sengem Numm opruffen."
+  ],
+  [
+   "I can use if, elif and else to draw the shape the user asks for.",
+   "Je sais utiliser if, elif et else pour dessiner la forme demandée par l'utilisateur.",
+   "Ich kann mit if, elif und else die Form zeichnen, die der Nutzer will.",
+   "Ech kann mat if, elif an else d'Form zeechnen, déi de Benotzer wëll."
+  ],
+  [
+   "I can use random.randint and return to make a function that picks a colour.",
+   "Je sais utiliser random.randint et return pour créer une fonction qui choisit une couleur.",
+   "Ich kann mit random.randint und return eine Funktion bauen, die eine Farbe auswählt.",
+   "Ech kann mat random.randint a return eng Funktioun bauen, déi eng Faarf auswielt."
+  ]
+ ],
+ "goal": [
+  "To define my own subroutines, let the user choose a shape with if, elif and else, and use random to pick colours.",
+  "Définir mes propres sous-programmes, laisser l'utilisateur choisir une forme avec if, elif et else, et utiliser random pour choisir des couleurs.",
+  "Eigene Unterprogramme definieren, den Nutzer mit if, elif und else eine Form wählen lassen und mit random Farben auswählen.",
+  "Eege Ënnerprogrammer definéieren, de Benotzer mat if, elif an else eng Form wiele loossen a mat random Faarwen eraussichen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Big programs are easier when they are broken into named parts called subroutines. def square(): starts one, and the indented lines are what it does. Nothing happens until you call it: square().",
+   "Les gros programmes sont plus simples quand on les découpe en parties nommées, les sous-programmes. def square(): en commence un, et les lignes en retrait disent ce qu'il fait. Rien ne se passe tant que tu ne l'appelles pas : square().",
+   "Große Programme sind einfacher, wenn man sie in benannte Teile, Unterprogramme, zerlegt. def square(): beginnt eins, und die eingerückten Zeilen sagen, was es tut. Es passiert nichts, bis du es aufrufst: square().",
+   "Grouss Programmer si méi einfach, wa se an Deeler mat engem Numm, Ënnerprogrammer, zerluecht ginn. def square(): fänkt eent un, an déi agerréckt Zeile soen, wat et mécht. Et geschitt näischt, bis du et opruffs: square()."
+  ],
+  [
+   "shape = input(\"What shape do you want? \") stores the answer. Use if shape == \"triangle\": for the first shape, elif for the others, and else for anything the program does not know. Remember: == compares, = stores.",
+   "shape = input(\"What shape do you want? \") range la réponse. Utilise if shape == \"triangle\": pour la première forme, elif pour les autres et else pour tout ce que le programme ne connaît pas. Rappel : == compare, = range.",
+   "shape = input(\"What shape do you want? \") speichert die Antwort. Nimm if shape == \"triangle\": für die erste Form, elif für die anderen und else für alles, was das Programm nicht kennt. Merke: == vergleicht, = speichert.",
+   "shape = input(\"What shape do you want? \") späichert d'Äntwert. Huel if shape == \"triangle\": fir déi éischt Form, elif fir déi aner an else fir alles, wat de Programm net kennt. Denk drun: == vergläicht, = späichert."
+  ],
+  [
+   "import random lets the computer choose: random.randint(1, 3) gives 1, 2 or 3. A function can give back an answer: getcolour() picks a number, turns it into a colour with if, elif and else, and ends with return colour. The same idea makes a Magic 8 Ball!",
+   "import random laisse l'ordinateur choisir : random.randint(1, 3) donne 1, 2 ou 3. Une fonction peut renvoyer une réponse : getcolour() choisit un nombre, le change en couleur avec if, elif et else, et finit par return colour. La même idée donne une Magic 8 Ball !",
+   "import random lässt den Computer wählen: random.randint(1, 3) ergibt 1, 2 oder 3. Eine Funktion kann eine Antwort zurückgeben: getcolour() wählt eine Zahl, macht daraus mit if, elif und else eine Farbe und endet mit return colour. Mit derselben Idee baut man eine Magic 8 Ball!",
+   "import random léisst de Computer wielen: random.randint(1, 3) gëtt 1, 2 oder 3. Eng Funktioun kann eng Äntwert zréckginn: getcolour() wielt eng Zuel, mécht domat iwwer if, elif an else eng Faarf an hält op mat return colour. Mat derselwechter Iddi baut een eng Magic 8 Ball!"
+  ]
+ ],
+ "n": "3.1.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Introduction to Python",
+   "Évaluation de fin d'unité: Introduction à Python",
+   "Abschlusstest der Einheit: Einführung in Python",
+   "Evaluatioun um Enn vun der Eenheet: Aféierung an de Python"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-introduction-to-python-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Turtle patterns: nested loops, variables and input",
+   "Motifs de tortue : boucles imbriquées, variables et input",
+   "Turtle-Muster: verschachtelte Schleifen, Variablen und input",
+   "Turtle-Musteren: verschachtelt Schleefen, Variabelen an input"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-5-turtle-patterns-nested-loops-and-input/"
+ },
+ "share": [
+  "Why are subroutines with good names useful in a big program?",
+  "Pourquoi des sous-programmes bien nommés sont-ils utiles dans un gros programme ?",
+  "Warum sind gut benannte Unterprogramme in einem großen Programm nützlich?",
+  "Firwat sinn Ënnerprogrammer mat gudden Nimm an engem grousse Programm nëtzlech?"
+ ],
+ "slug": "y5-3-1-6-subroutines-choices-and-random-colours",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-ALG-PS-01",
+   "E5-PRO-TR-08"
+  ],
+  "d": [
+   "AP1",
+   "AP5",
+   "AP7"
+  ],
+  "i": [
+   "1.4.a",
+   "1.5.c",
+   "1.1.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Subroutines, choices and random colours",
+  "Sous-programmes, choix et couleurs au hasard",
+  "Unterprogramme, Entscheidungen und Zufallsfarben",
+  "Ënnerprogrammer, Choixen a Zoufallsfaarwen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Build a shape menu with at least five shapes (you can invent stars and patterns). Give each subroutine a one-word name.",
+   "Construis un menu d'au moins cinq formes (tu peux inventer des étoiles et des motifs). Donne à chaque sous-programme un nom d'un seul mot.",
+   "Baue ein Formen-Menü mit mindestens fünf Formen (du kannst Sterne und Muster erfinden). Gib jedem Unterprogramm einen Namen aus einem Wort.",
+   "Bau e Formen-Menü mat mindestens fënnef Formen (du kanns Stären a Musteren erfannen). Gëff all Ënnerprogramm en Numm aus engem Wuert."
+  ],
+  [
+   "Make a subroutine nextshape that lifts the pen, moves forward 30 and puts the pen down. Use a loop to draw 10 squares in a row, then 10 rows to make a 10 × 10 grid. turtle.speed(0) makes it fast.",
+   "Crée un sous-programme nextshape qui lève le crayon, avance de 30 et repose le crayon. Utilise une boucle pour dessiner 10 carrés en ligne, puis 10 lignes pour faire une grille de 10 × 10. turtle.speed(0) accélère le dessin.",
+   "Schreibe ein Unterprogramm nextshape, das den Stift hebt, 30 vorwärts geht und den Stift absetzt. Zeichne mit einer Schleife 10 Quadrate in einer Reihe und dann 10 Reihen für ein 10 × 10-Gitter. turtle.speed(0) macht es schnell.",
+   "Maach en Ënnerprogramm nextshape, dat de Bläistëft hieft, 30 no vir geet an de Bläistëft erëm erofsetzt. Zeechen mat enger Schleef 10 Quadrater an enger Rei an dann 10 Reien fir e Gitter vun 10 × 10. turtle.speed(0) mécht et séier."
+  ],
+  [
+   "Add getcolour() so every square gets a random pen and fill colour. Screenshot your best design for your Word document.",
+   "Ajoute getcolour() pour que chaque carré ait une couleur de crayon et de remplissage au hasard. Fais une capture de ton plus beau dessin pour ton document Word.",
+   "Füge getcolour() hinzu, damit jedes Quadrat eine zufällige Stift- und Füllfarbe bekommt. Mach einen Screenshot deines besten Designs für dein Word-Dokument.",
+   "Setz getcolour() derbäi, fir datt all Quadrat eng zoufälleg Bläistëft- a Fëllfaarf kritt. Maach e Screenshot vun dengem beschten Design fir däin Word-Dokument."
+  ],
+  [
+   "More challenge: write a text quiz with input, if and else and a score, then let a partner test it.",
+   "Plus difficile : écris un quiz en texte avec input, if et else et un score, puis fais-le tester par un camarade.",
+   "Mehr Herausforderung: Schreibe ein Text-Quiz mit input, if und else und Punktestand und lass es von einem Partner testen.",
+   "Méi Challenge: Schreif en Text-Quiz mat input, if an else an engem Punktestand a looss en vun engem Partner testen."
+  ]
+ ],
+ "tn": {
+  "goal": "I can define my own subroutines, let the user choose a shape with if, elif and else, and use random to pick colours.\n\nSC\nI can define a subroutine with def and call it by its name.\nI can use if, elif and else to draw the shape the user asks for.\nI can use random.randint and return to make a function that picks a colour.",
+  "kq": "Why do programmers break big programs into subroutines? What happens if the user asks for a shape the program does not know?",
+  "res": null,
+  "resT": "Lesson page (editor and turtle window)\nIDLE\nVideos: Using random to create colour choices in Python turtle; Selection: if and elif statements in Python IDLE",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; act out a subroutine: 'square' means walk a square, then call it twice.\n10–20 min · Teach: def square(): and calling it; a shape menu with input, if, elif and else (video: Selection: if and elif statements in Python IDLE).\n20–30 min · Teach: import random, random.randint and a getcolour() function that returns a colour; fill with begin_fill and end_fill (video: Using random to create colour choices in Python turtle). Show that the same pattern makes a Magic 8 Ball.\n30–50 min · Pupils build a shape menu with five shapes, then nextshape and a 10 × 10 grid of squares with random colours.\n50–60 min · Plenary: gallery walk of designs; which subroutine names made the code easiest to read?\n\nIf you use a second lesson: finish the 10 × 10 grid, add random fill colours, and offer the text quiz (input, if/else and a score) as a challenge.",
+  "ud": "Support: start from the shape menu on the lesson page and add one shape at a time.\nChallenge: make the grid with random sizes or random numbers of sides; write a text quiz with a score.",
+  "week": "6 (one or two lessons) (one or two lessons)"
+ },
+ "u": "python",
+ "words": [
+  "decompose",
+  "selection",
+  "random",
+  "turtle"
+ ]
+}

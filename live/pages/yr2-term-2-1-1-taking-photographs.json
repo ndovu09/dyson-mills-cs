@@ -1,0 +1,297 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "📸",
+     "id": "y",
+     "l": [
+      "Can take photos",
+      "Prend des photos",
+      "Kann Fotos machen",
+      "Kann Fotoe maachen"
+     ]
+    },
+    {
+     "e": "🚫",
+     "id": "n",
+     "l": [
+      "Cannot take photos",
+      "Ne prend pas de photos",
+      "Kann keine Fotos machen",
+      "Kann keng Fotoe maachen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "y",
+     "e": "📲",
+     "l": [
+      "tablet",
+      "tablette",
+      "Tablet",
+      "Tablet"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "📱",
+     "l": [
+      "mobile phone",
+      "téléphone portable",
+      "Handy",
+      "Handy"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "📷",
+     "l": [
+      "digital camera",
+      "appareil photo numérique",
+      "Digitalkamera",
+      "Digitalkamera"
+     ]
+    },
+    {
+     "bin": "y",
+     "e": "💻",
+     "l": [
+      "laptop",
+      "ordinateur portable",
+      "Laptop",
+      "Laptop"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🖥️",
+     "l": [
+      "desktop computer with no webcam",
+      "ordinateur de bureau sans webcam",
+      "Desktop-Computer ohne Webcam",
+      "Desktop-Computer ouni Webcam"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "🖨️",
+     "l": [
+      "printer",
+      "imprimante",
+      "Drucker",
+      "Drécker"
+     ]
+    },
+    {
+     "bin": "n",
+     "e": "💾",
+     "l": [
+      "USB stick",
+      "clé USB",
+      "USB-Stick",
+      "USB-Stick"
+     ]
+    }
+   ],
+   "title": [
+    "Can it take photos?",
+    "Peut-il prendre des photos ?",
+    "Kann es Fotos machen?",
+    "Kann et Fotoe maachen?"
+   ],
+   "type": "sort"
+  },
+  {
+   "instr": [
+    "Tick each photo when you have taken it.",
+    "Coche chaque photo quand tu l'as prise.",
+    "Hake jedes Foto ab, wenn du es gemacht hast.",
+    "Hak all Foto of, wann s du se gemaach hues."
+   ],
+   "items": [
+    [
+     "🏫 a building",
+     "🏫 un bâtiment",
+     "🏫 ein Gebäude",
+     "🏫 e Gebai"
+    ],
+    [
+     "🧒 a person (ask first!)",
+     "🧒 une personne (demande d'abord !)",
+     "🧒 eine Person (zuerst fragen!)",
+     "🧒 eng Persoun (fir d'éischt froen!)"
+    ],
+    [
+     "🔍 a close-up of an object",
+     "🔍 un objet en gros plan",
+     "🔍 eine Nahaufnahme von einem Gegenstand",
+     "🔍 eng Nopnam vun engem Objet"
+    ],
+    [
+     "🤸 an action shot",
+     "🤸 une photo d'action",
+     "🤸 ein Actionfoto",
+     "🤸 eng Actiounsfoto"
+    ],
+    [
+     "🤳 a selfie",
+     "🤳 un selfie",
+     "🤳 ein Selfie",
+     "🤳 e Selfie"
+    ],
+    [
+     "🌄 something in the distance",
+     "🌄 quelque chose au loin",
+     "🌄 etwas in der Ferne",
+     "🌄 eppes an der Wäit"
+    ]
+   ],
+   "title": [
+    "Photography bingo",
+    "Bingo photo",
+    "Foto-Bingo",
+    "Foto-Bingo"
+   ],
+   "type": "check"
+  }
+ ],
+ "can": [
+  [
+   "I can name devices that can take photographs.",
+   "Je sais nommer des appareils qui prennent des photos.",
+   "Ich kann Geräte nennen, die Fotos machen können.",
+   "Ech kann Apparater nennen, déi Fotoe maache kënnen."
+  ],
+  [
+   "I can talk about how to take a photograph.",
+   "Je sais expliquer comment prendre une photo.",
+   "Ich kann erklären, wie man ein Foto macht.",
+   "Ech kann erklären, wéi een eng Foto mécht."
+  ],
+  [
+   "I can explain what I did to take a digital photo.",
+   "Je sais expliquer ce que j'ai fait pour prendre une photo numérique.",
+   "Ich kann erklären, was ich gemacht habe, um ein digitales Foto zu machen.",
+   "Ech kann erklären, wat ech gemaach hunn, fir eng digital Foto ze maachen."
+  ]
+ ],
+ "goal": [
+  "To use a digital device to take a photograph.",
+  "Utiliser un appareil numérique pour prendre une photo.",
+  "Mit einem digitalen Gerät ein Foto machen.",
+  "Mat engem digitalen Apparat eng Foto maachen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A photograph is captured with a camera. Tablets, phones and laptops have a camera inside.",
+   "Une photo est prise avec un appareil photo. Les tablettes, les téléphones et les ordinateurs portables en ont un à l'intérieur.",
+   "Ein Foto wird mit einer Kamera aufgenommen. Tablets, Handys und Laptops haben eine Kamera eingebaut.",
+   "Eng Foto gëtt mat enger Kamera gemaach. Tabletten, Handyen a Laptoppen hunn eng Kamera dran."
+  ],
+  [
+   "Most desktop computers need a webcam plugged in before they can take photos.",
+   "La plupart des ordinateurs de bureau ont besoin d'une webcam branchée pour prendre des photos.",
+   "Die meisten Desktop-Computer brauchen eine angeschlossene Webcam, um Fotos zu machen.",
+   "Déi meeschte Desktop-Computeren brauchen eng ugeschloss Webcam, fir Fotoen ze maachen."
+  ],
+  [
+   "Always ask before taking a photo of someone, and check who is in the background. Everyone can say no.",
+   "Demande toujours avant de photographier quelqu'un et vérifie qui est à l'arrière-plan. Chacun peut dire non.",
+   "Frag immer, bevor du jemanden fotografierst, und schau, wer im Hintergrund ist. Jeder darf Nein sagen.",
+   "Fro ëmmer, ier s du een fotograféiers, a kuck, wien am Hannergrond ass. Jidderee kann nee soen."
+  ]
+ ],
+ "n": "2.1.1",
+ "next": {
+  "t": [
+   "Portrait or landscape?",
+   "Portrait ou paysage ?",
+   "Hoch- oder Querformat?",
+   "Héich- oder Breetformat?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-2-portrait-or-landscape/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Robot algorithms",
+   "Évaluation de fin d'unité: Algorithmes et robots",
+   "Abschlusstest der Einheit: Roboter-Algorithmen",
+   "Evaluatioun um Enn vun der Eenheet: Roboter-Algorithmen"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-2-robot-algorithms-end-of-unit-assessment/"
+ },
+ "share": [
+  "Taking a photo and taking a good photo are not the same. What makes a photo good?",
+  "Prendre une photo et prendre une bonne photo, ce n'est pas pareil. Qu'est-ce qui fait une bonne photo ?",
+  "Ein Foto machen und ein gutes Foto machen ist nicht dasselbe. Was macht ein Foto gut?",
+  "Eng Foto maachen an eng gutt Foto maachen ass net datselwecht. Wat mécht eng Foto gutt?"
+ ],
+ "slug": "yr2-term-2-1-1-taking-photographs",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11",
+   "E1-SOC-CE-16",
+   "E1-SYS-IM-13"
+  ],
+  "d": [
+   "1-CS1",
+   "1-DL5",
+   "1-DL1"
+  ],
+  "i": [
+   "1.1.d",
+   "1.2.b",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS1.5",
+   "KS1.6"
+  ]
+ },
+ "t": [
+  "Taking photographs",
+  "Prendre des photos",
+  "Fotos machen",
+  "Fotoe maachen"
+ ],
+ "task": [
+  [
+   "Sort the devices: which can take photos and which cannot?",
+   "Trie les appareils : lesquels prennent des photos et lesquels non ?",
+   "Sortiere die Geräte: Welche können Fotos machen, welche nicht?",
+   "Sortéier d'Apparater: Wéi eng kënne Fotoe maachen a wéi eng net?"
+  ],
+  [
+   "With a partner, take the photos on the bingo sheet.",
+   "Avec un camarade, prends les photos de la grille de bingo.",
+   "Mach mit einem Partner die Fotos vom Bingo-Blatt.",
+   "Maach mat engem Partner d'Fotoe vum Bingo-Blat."
+  ],
+  [
+   "Choose your best photo and upload it to Seesaw.",
+   "Choisis ta meilleure photo et mets-la sur Seesaw.",
+   "Wähle dein bestes Foto und lade es in Seesaw hoch.",
+   "Wiel deng bescht Foto a lued se op Seesaw erop."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To use a digital device to take a photograph. Success Criteria: I can recognise what devices can be used to take. photographs I can talk about how to take a photograph. I can explain what I did to capture a digital photo. Learning Outcomes: CSTA 1A-CS-01: Select and operate appropriate software to perform tasks (using the camera, choosing device) 1A-CS-02: Identify and describe hardware components (camera, webcam, iPad) 1A-IC-17: Work respectfully and responsibly online (permission, privacy in photography) 1A-IC-18: Keep personal information private & log off appropriately (linked to safe photo taking) [ ISTE 1.1.d Empowered Learner: Choose and use appropriate technology to take photos 1.2.a–d Digital Citizen: Safe, ethical use of digital devices and images (permission, privacy) 1.6.a Creative Communicator: Choose tools/platforms to achieve communication objectives (camera use) UK KS1 NC Alignment Use technology purposefully to create, organise, store, manipulate & retrieve digital content Use technology safely and respectfully, keeping personal information private Recognise common uses of IT beyond school (e.g., cameras in devices)",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning Show the children a selection of Photographs and clipart images (these can be found with the school planning). Ask the children , “What is the difference between the images?”. Both groups have images of children, but the images look different — why is that? Conclude with a camera. Both are useful, but they are created in different children that we can put them images into 2 groups. One group are ‘photographs’ of children and the ones on the right are ‘drawings’ of children. Photographs are images which have been captured with ways. How do they think the photographs have been created? Children should suggest that they have been taken with a camera. (Children may speak about the device used, for example, ‘taken with an iPad’. It is helpful for children to recognise that there is a ‘camera’ inside the iPad that takes the photo.) Discuss with the children their experiences of taking photographs digitally. Show the children the activity sheet ‘ can take/ can not take photos’. Allow them to sort the different devices and why they feel they should be placed and why. Review as a class. You may want to explain that most desktop computers need to have a camera plugged into them (often called a ‘webcam’). Without a webcam, desktop computers do not have a camera, unlike most laptops or tablets. Talk to the children about the importance of asking permission before taking a photo of someone. It’s also good practice to check who is in the background of a photo so you don’t accidentally capture them as well. Everyone has the right to say no to their photo being taken if they do not want it taken. Paired Learning Give out the ‘Photography bingo’ activity sheet. For this activity, children are required to take photos of different things, think about what their photo looks like, and work together to figure out how to take a good photograph using that device. A selfie is a photograph that a person takes of themself. An action shot is a photo taken of a movement, such as jumping or waving. Plenary Photo gallery- children to display their best photo and explain why they think this is the best photo. Discuss how taking a photo and being able to take a photo and knowing how to take a good photo are not always the same thing. Pose the question, “How do you take a good photograph?”. After giving children, the opportunity to share their ideas, build slide 9",
+  "ud": "Support Accessing the camera app Challenge and greater depth. Consider aspects of composition: Why was the photo taken from that angle? IS there a better angle? EAL Reinforcement with key language Evidence of Learning Photos the children have taken to be uploaded to Seesaw Resources iPads Photography bingo sheet Can/ can not take photos activity What is the difference activity",
+  "week": "Week 1"
+ },
+ "u": "photo",
+ "words": [
+  "camera",
+  "device",
+  "photo",
+  "permission"
+ ]
+}

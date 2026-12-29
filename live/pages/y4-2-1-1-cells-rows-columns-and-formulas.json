@@ -1,0 +1,284 @@
+{
+ "act": [
+  {
+   "id": "SfyQ89wwQpU",
+   "title": [
+    "Creating a simple formula in Excel",
+    "Créer une formule simple dans Excel",
+    "Eine einfache Formel in Excel erstellen",
+    "Eng einfach Formel an Excel maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "NxhAayNcXkg",
+   "title": [
+    "Formatting our text in Excel",
+    "Mettre en forme notre texte dans Excel",
+    "Unseren Text in Excel formatieren",
+    "Eisen Text an Excel formatéieren"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "Wcbxd3cexqQ",
+   "title": [
+    "Double-click to space the columns in Excel",
+    "Double-cliquer pour ajuster les colonnes dans Excel",
+    "Doppelklicken, um die Spalten in Excel anzupassen",
+    "Duebelklicken, fir d'Kolonnen an Excel unzepassen"
+   ],
+   "type": "video"
+  },
+  {
+   "cells": {
+    "A1": [
+     "Item",
+     "Objet",
+     "Gegenstand",
+     "Saach"
+    ],
+    "A2": [
+     "Pencils",
+     "Crayons",
+     "Bleistifte",
+     "Bläistëfter"
+    ],
+    "A3": [
+     "Pens",
+     "Stylos",
+     "Stifte",
+     "Bicken"
+    ],
+    "A4": [
+     "Rubbers",
+     "Gommes",
+     "Radiergummis",
+     "Gummien"
+    ],
+    "A5": [
+     "Rulers",
+     "Règles",
+     "Lineale",
+     "Lineallen"
+    ],
+    "A6": [
+     "Total",
+     "Total",
+     "Summe",
+     "Total"
+    ],
+    "B1": [
+     "How many",
+     "Combien",
+     "Wie viele",
+     "Wéi vill"
+    ]
+   },
+   "chart": {
+    "labels": "A2:A5",
+    "title": [
+     "My pencil case",
+     "Ma trousse",
+     "Mein Mäppchen",
+     "Mäi Bläistëftsetui"
+    ],
+    "values": "B2:B5"
+   },
+   "cols": [
+    "A",
+    "B"
+   ],
+   "instr": [
+    "Type how many of each item you have in column B, then add them up in B6.",
+    "Tape combien tu as de chaque objet dans la colonne B, puis additionne-les en B6.",
+    "Tippe in Spalte B, wie viele du von jedem Gegenstand hast, und addiere sie in B6.",
+    "Tipp an der Kolonn B, wéi vill s du vun all Saach hues, a rechen se an B6 zesummen."
+   ],
+   "lock": [
+    "A1",
+    "B1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "rows": 6,
+   "tasks": [
+    {
+     "cell": "B2",
+     "l": [
+      "Type a number in B2",
+      "Tape un nombre en B2",
+      "Tippe eine Zahl in B2",
+      "Tipp eng Zuel an B2"
+     ]
+    },
+    {
+     "cell": "B5",
+     "l": [
+      "Fill in B3, B4 and B5",
+      "Remplis B3, B4 et B5",
+      "Fülle B3, B4 und B5 aus",
+      "Fëll B3, B4 a B5 aus"
+     ]
+    },
+    {
+     "cell": "B6",
+     "formula": true,
+     "l": [
+      "Make B6 a formula that adds B2 to B5",
+      "Mets en B6 une formule qui additionne B2 à B5",
+      "Mache B6 zu einer Formel, die B2 bis B5 addiert",
+      "Maach B6 zu enger Formel, déi B2 bis B5 zesummerechent"
+     ]
+    }
+   ],
+   "title": [
+    "My pencil case",
+    "Ma trousse",
+    "Mein Mäppchen",
+    "Mäi Bläistëftsetui"
+   ],
+   "type": "sheet"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can find a cell by its reference, like B3.",
+   "Je sais trouver une cellule par sa référence, comme B3.",
+   "Ich kann eine Zelle über ihren Bezug finden, z. B. B3.",
+   "Ech kann eng Zell iwwer hire Bezug fannen, z. B. B3."
+  ],
+  [
+   "I can type data into cells.",
+   "Je sais saisir des données dans des cellules.",
+   "Ich kann Daten in Zellen eingeben.",
+   "Ech kann Donnéeën an Zellen aginn."
+  ],
+  [
+   "I can write a formula that adds.",
+   "Je sais écrire une formule qui additionne.",
+   "Ich kann eine Formel schreiben, die addiert.",
+   "Ech kann eng Formel schreiwen, déi zesummerechent."
+  ]
+ ],
+ "goal": [
+  "To understand how a spreadsheet is organised and use a simple formula.",
+  "Comprendre l'organisation d'un tableur et utiliser une formule simple.",
+  "Verstehen, wie eine Tabelle aufgebaut ist, und eine einfache Formel benutzen.",
+  "Verstoen, wéi eng Tabell opgebaut ass, an eng einfach Formel benotzen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Columns go down and have letters. Rows go across and have numbers. Where they meet is a cell, named like B3.",
+   "Les colonnes vont vers le bas et ont des lettres. Les lignes vont de gauche à droite et ont des nombres. Leur croisement est une cellule, comme B3.",
+   "Spalten gehen nach unten und haben Buchstaben. Zeilen gehen quer und haben Zahlen. Wo sie sich treffen, ist eine Zelle, z. B. B3.",
+   "Kolonne ginn erof an hu Buschtawen. Zeile ginn iwwerzwerch an hun Zuelen. Wou se sech treffen, ass eng Zell, z. B. B3."
+  ],
+  [
+   "A formula starts with = . If you change a number, the formula's answer changes too. That's why spreadsheets are so useful!",
+   "Une formule commence par = . Si tu changes un nombre, le résultat change aussi. C'est pour ça que les tableurs sont si utiles !",
+   "Eine Formel beginnt mit = . Wenn du eine Zahl änderst, ändert sich auch das Ergebnis. Deshalb sind Tabellen so nützlich!",
+   "Eng Formel fänkt mat = un. Wann s du eng Zuel ännerst, ännert sech och d'Resultat. Dofir sinn Tabelle sou nëtzlech!"
+  ]
+ ],
+ "n": "2.1.1",
+ "next": {
+  "t": [
+   "Collecting country data",
+   "Collecter des données sur des pays",
+   "Länderdaten sammeln",
+   "Länner-Donnéeë sammelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-2-collecting-country-data/"
+ },
+ "prev": null,
+ "share": [
+  "If I change a number in this cell, what will happen to my total? Why?",
+  "Si je change un nombre dans cette cellule, que devient mon total ? Pourquoi ?",
+  "Wenn ich eine Zahl in dieser Zelle ändere, was passiert mit meiner Summe? Warum?",
+  "Wann ech eng Zuel an dëser Zell änneren, wat geschitt mat menger Zomm? Firwat?"
+ ],
+ "slug": "y4-2-1-1-cells-rows-columns-and-formulas",
+ "std": {
+  "c": [
+   "E4-DAT-DC-09",
+   "E3-DAT-DC-09"
+  ],
+  "d": [
+   "DA2",
+   "DA3"
+  ],
+  "i": [
+   "1.1.d",
+   "1.5.b",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Cells, rows, columns and formulas",
+  "Cellules, lignes, colonnes et formules",
+  "Zellen, Zeilen, Spalten und Formeln",
+  "Zellen, Zeilen, Kolonnen a Formelen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open Excel. Practise moving around cells with the arrow keys and clicking.",
+   "Ouvre Excel. Entraîne-toi à te déplacer dans les cellules avec les flèches et la souris.",
+   "Öffne Excel. Übe, dich mit Pfeiltasten und Maus durch die Zellen zu bewegen.",
+   "Maach Excel op. Üb, dech mat de Feiltasten an der Maus duerch d'Zellen ze beweegen."
+  ],
+  [
+   "Make the pencil-case table in Excel and add a =SUM formula.",
+   "Crée le tableau de la trousse dans Excel et ajoute une formule =SUM.",
+   "Erstelle die Mäppchen-Tabelle in Excel und füge eine =SUM-Formel hinzu.",
+   "Maach d'Bläistëftsetui-Tabell am Excel a setz eng =SUM-Formel derbäi."
+  ],
+  [
+   "Save your spreadsheet in OneDrive.",
+   "Enregistre ton tableur dans OneDrive.",
+   "Speichere deine Tabelle in OneDrive.",
+   "Späicher deng Tabell op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA (Lev 1B)1B-DA-06: Organize and present collected data visually to highlight relationships and support a claim.\n\nISTE1.1.d (Empowered Learner): Understand fundamental concepts of how technology works, demonstrate the ability to choose and use current technologies effectively.\n\nUK Nat. Cur.\"Select, use and combine a variety of software... on a range of digital devices...\"",
+  "kq": " Concept Check: \"If I change the number in this cell, what will happen to my total? Why?\" (Tests understanding of variables and dynamic modelling—CSTA 1B-AP-09).\n Critical Thinking: \"Why are we using a spreadsheet for this list instead of just writing it in a Word document or on paper?\" (Highlights the computational advantage of sorting and calculating).\n",
+  "res": null,
+  "resT": "Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook.",
+  "teach": "Introduction Spreadsheets\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nThe first lesson has quite a bit of reading and showing to the children. This isn’t the most exciting part of this unit but the terms are important and they will need them later so try to run through it all even if its done quickly.\n\nI’ve added some short silent videos (around 12 seconds) which should help demonstrate to you or the children what is needed at each stage.\n\nFollow the OneNote with the children (probably sharing from your screen) and then ask the children to add to their worksheet at you go through the session.\nI don’t mention adding columns or rows or sorting but all of this can also be done if the class has grasped the rest quick enough.\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "1"
+ },
+ "u": "sheets",
+ "words": [
+  "cell",
+  "row",
+  "column",
+  "formula"
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "act": [
+  {
+   "css": "h1 {\n  color: navy\n  font-size: 40px;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>Space</title>\n  <link rel=\"stylesheet\" href=\"styles.css\">\n</head>\n<body>\n  <nav><ul><li><a href=\"index.html\">Home</a></li><li><a href=\"planets.html>Planets</a></li></ul></nav>\n  <main>\n    <h1>Space</h2>\n    <p>The Moon is about 384,000 km away.\n    <img src=\"images/moon.jpg\">\n  </main>\n</body>\n</html>",
+   "instr": [
+    "Five bugs, like the ones a validator finds! Fix them so all goals are ticked.",
+    "Cinq bugs, comme ceux que trouve un validateur ! Corrige-les pour cocher tous les objectifs.",
+    "Fünf Fehler, wie ein Validator sie findet! Behebe sie, bis alle Ziele abgehakt sind.",
+    "Fënnef Feeler, wéi e Validator se fënnt! Verbesser se, bis all d'Ziler ofgehaakt sinn."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "Link the correct file: style.css",
+      "Relie le bon fichier : style.css",
+      "Verknüpfe die richtige Datei: style.css",
+      "Verlink de richtege Fichier: style.css"
+     ],
+     "link": true
+    },
+    {
+     "l": [
+      "Fix the broken quote in the Planets link",
+      "Corrige le guillemet du lien Planets",
+      "Repariere das Anführungszeichen im Planets-Link",
+      "Reparéier d'Gänseféisser am Planets-Link"
+     ],
+     "text": "href=\"planets\\.html\">"
+    },
+    {
+     "l": [
+      "Close h1 with </h1>",
+      "Ferme h1 avec </h1>",
+      "Schließe h1 mit </h1>",
+      "Maach h1 mat </h1> zou"
+     ],
+     "text": "<h1>[^<]*</h1>"
+    },
+    {
+     "l": [
+      "Close the paragraph with </p>",
+      "Ferme le paragraphe avec </p>",
+      "Schließe den Absatz mit </p>",
+      "Maach den Abschnitt mat </p> zou"
+     ],
+     "text": "km away\\.\\s*</p>"
+    },
+    {
+     "css": "color\\s*:\\s*navy\\s*;",
+     "l": [
+      "Add the missing semicolon in the CSS",
+      "Ajoute le point-virgule manquant dans le CSS",
+      "Ergänze das fehlende Semikolon im CSS",
+      "Setz de feelende Semikolon am CSS"
+     ]
+    },
+    {
+     "l": [
+      "Give the image alt text",
+      "Ajoute un texte alternatif à l'image",
+      "Gib dem Bild Alternativtext",
+      "Gëff dem Bild Alternativtext"
+     ],
+     "sel": "img[alt]"
+    }
+   ],
+   "title": [
+    "Debug this page",
+    "Débogue cette page",
+    "Finde die Fehler in dieser Seite",
+    "Fann d'Feeler op dëser Säit"
+   ],
+   "type": "html"
+  },
+  {
+   "items": [
+    [
+     "The validator shows no errors for every page",
+     "Le validateur ne montre aucune erreur pour chaque page",
+     "Der Validator zeigt bei jeder Seite keine Fehler",
+     "De Validator weist bei all Säit keng Feeler"
+    ],
+    [
+     "Every link on every page works",
+     "Chaque lien de chaque page marche",
+     "Jeder Link auf jeder Seite funktioniert",
+     "All Link op all Säit funktionéiert"
+    ],
+    [
+     "Every image appears and has alt text and a credit",
+     "Chaque image s'affiche avec texte alternatif et source",
+     "Jedes Bild erscheint und hat Alternativtext und Quelle",
+     "All Bild erschéngt an huet Alternativtext a Quell"
+    ],
+    [
+     "Every page looks right at phone size",
+     "Chaque page est bien au format téléphone",
+     "Jede Seite sieht in Handygröße richtig aus",
+     "All Säit gesäit an Handygréisst richteg aus"
+    ],
+    [
+     "Every page has a references section",
+     "Chaque page a une section de références",
+     "Jede Seite hat einen Quellenabschnitt",
+     "All Säit huet e Quellenabschnitt"
+    ],
+    [
+     "I read every page aloud and fixed spelling",
+     "J'ai lu chaque page à voix haute et corrigé l'orthographe",
+     "Ich habe jede Seite laut gelesen und die Rechtschreibung verbessert",
+     "Ech hunn all Säit haart gelies an d'Schreifweis verbessert"
+    ]
+   ],
+   "title": [
+    "Website test checklist",
+    "Liste de contrôle du site",
+    "Website-Testcheckliste",
+    "Websäit-Testcheckklëscht"
+   ],
+   "type": "check"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use a validator to find errors in my HTML.",
+   "Je sais utiliser un validateur pour trouver des erreurs dans mon HTML.",
+   "Ich kann mit einem Validator Fehler in meinem HTML finden.",
+   "Ech kann mat engem Validator Feeler a mengem HTML fannen."
+  ],
+  [
+   "I can test every link and page with a checklist.",
+   "Je sais tester chaque lien et chaque page avec une liste de contrôle.",
+   "Ich kann jeden Link und jede Seite mit einer Checkliste testen.",
+   "Ech kann all Link an all Säit mat enger Checklëscht testen."
+  ],
+  [
+   "I can present my site and act on feedback.",
+   "Je sais présenter mon site et tenir compte des retours.",
+   "Ich kann meine Website präsentieren und Rückmeldungen umsetzen.",
+   "Ech kann meng Websäit presentéieren a Feedback ëmsetzen."
+  ]
+ ],
+ "goal": [
+  "To validate my code, test my whole site systematically and present it to an audience.",
+  "Valider mon code, tester tout mon site avec méthode et le présenter à un public.",
+  "Meinen Code validieren, meine ganze Website systematisch testen und einem Publikum präsentieren.",
+  "Mäi Code validéieren, meng ganz Websäit systematesch testen an engem Public presentéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The W3C validator (validator.w3.org) checks your HTML against the rules. Use “Validate by File Upload” or paste your code with “Validate by Direct Input”. Fix the first error first: one mistake can cause several messages.",
+   "Le validateur du W3C (validator.w3.org) vérifie ton HTML selon les règles. Utilise « Validate by File Upload » ou colle ton code avec « Validate by Direct Input ». Corrige la première erreur d'abord : une erreur peut en provoquer plusieurs.",
+   "Der W3C-Validator (validator.w3.org) prüft dein HTML nach den Regeln. Nutze „Validate by File Upload“ oder füge deinen Code bei „Validate by Direct Input“ ein. Behebe zuerst den ersten Fehler: Ein Fehler kann mehrere Meldungen auslösen.",
+   "De W3C-Validator (validator.w3.org) préift däin HTML no de Reegelen. Benotz „Validate by File Upload“ oder pech däi Code bei „Validate by Direct Input“ an. Verbesser fir d'éischt den éischte Feeler: Ee Feeler ka puer Meldungen ausléisen."
+  ],
+  [
+   "Test like a visitor: click every link on every page, check every image appears, look at each page at phone size, and read it aloud to catch spelling mistakes.",
+   "Teste comme un visiteur : clique sur chaque lien de chaque page, vérifie que chaque image s'affiche, regarde chaque page au format téléphone et lis-la à voix haute pour repérer les fautes.",
+   "Teste wie ein Besucher: Klicke jeden Link auf jeder Seite, prüfe, ob jedes Bild erscheint, sieh dir jede Seite in Handygröße an und lies sie laut, um Rechtschreibfehler zu finden.",
+   "Test wéi e Besicher: Klick op all Link op all Säit, préif, ob all Bild erschéngt, kuck all Säit an Handygréisst a lies se haart, fir Schreiffeeler ze fannen."
+  ]
+ ],
+ "n": "2.2.8",
+ "next": {
+  "t": [
+   "A web page with a partner class",
+   "Une page web avec une classe partenaire",
+   "Eine Webseite mit einer Partnerklasse",
+   "Eng Websäit mat enger Partnerklass"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-9-a-page-with-a-partner-class/"
+ },
+ "prev": {
+  "t": [
+   "Accessible pages that work on phones",
+   "Des pages accessibles qui marchent sur téléphone",
+   "Barrierearme Seiten, die auf dem Handy funktionieren",
+   "Accessibel Säiten, déi um Handy funktionéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-7-accessible-and-responsive-pages/"
+ },
+ "share": [
+  "What did the validator or your partner find that you had missed?",
+  "Qu'est-ce que le validateur ou ton partenaire a trouvé que tu avais manqué ?",
+  "Was hat der Validator oder dein Partner gefunden, das du übersehen hattest?",
+  "Wat huet de Validator oder däi Partner fonnt, wat s du iwwersi hues?"
+ ],
+ "slug": "y6-2-2-8-validating-testing-and-presenting",
+ "std": {
+  "c": [
+   "E5-PRO-TR-08",
+   "E3-PRO-PD-05"
+  ],
+  "d": [
+   "AP7",
+   "CA5"
+  ],
+  "i": [
+   "1.4.c",
+   "1.6.d"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Validating, testing and presenting",
+  "Valider, tester et présenter",
+  "Validieren, testen und präsentieren",
+  "Validéieren, testen a presentéieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  {
+   "l": [
+    "Validate each page with the W3C validator (Validate by File Upload).",
+    "Valide chaque page avec le validateur du W3C (Validate by File Upload).",
+    "Validiere jede Seite mit dem W3C-Validator (Validate by File Upload).",
+    "Validéier all Säit mam W3C-Validator (Validate by File Upload)."
+   ],
+   "link": [
+    "W3C Markup Validation Service",
+    "Validateur HTML du W3C",
+    "W3C-Prüfdienst für HTML",
+    "W3C-Préifdéngscht fir HTML"
+   ],
+   "url": "https://validator.w3.org/#validate_by_upload"
+  },
+  [
+   "Work through the test checklist with a partner, then present your website to the class or another class. Give each other a star and a wish, and act on one wish.",
+   "Parcours la liste de contrôle avec un partenaire, puis présente ton site à la classe ou à une autre classe. Échangez une étoile et un souhait, et réalise un souhait.",
+   "Geht die Testcheckliste mit einem Partner durch und präsentiere dann deine Website der Klasse oder einer anderen Klasse. Gebt euch einen Stern und einen Wunsch und setze einen Wunsch um.",
+   "Gitt d'Testcheckklëscht mat engem Partner duerch a presentéier dann deng Websäit der Klass oder enger anerer Klass. Gitt iech e Stär an e Wonsch a setz ee Wonsch ëm."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can validate my code, test my whole site systematically and present it.\n\nSC\nI can use a validator to find errors in my HTML.\nI can test every link and page with a checklist.\nI can present my site and act on feedback.",
+  "kq": "What did the validator find that you missed? Does your site do what your audience needs?",
+  "res": null,
+  "resT": "Lesson page\nW3C Markup Validation Service: https://validator.w3.org/#validate_by_upload\nNotepad and Chrome",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; show the W3C validator with a page that has one missing closing tag.\n10–20 min · Debug this page on the lesson page; explain that one mistake can cause several validator messages, so fix the first one first.\n20–40 min · Pupils validate each page (Validate by File Upload), work through the test checklist with a partner and fix errors.\n40–55 min · Pupils present their websites to the class or another class; star and a wish.\n55–60 min · Plenary: act on one wish and reflect on the whole project.",
+  "ud": "Support: validate the index page only and use the checklist for the rest.\nChallenge: validate the CSS too (jigsaw.w3.org/css-validator) and explain one warning.",
+  "week": "9"
+ },
+ "u": "html",
+ "words": [
+  "debug",
+  "test",
+  "evaluate",
+  "feedback"
+ ]
+}

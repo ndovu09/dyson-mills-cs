@@ -1,0 +1,265 @@
+{
+ "cans": [
+  [
+   "I can make a sprite move with the arrow keys.",
+   "Je sais faire bouger un lutin avec les flèches.",
+   "Ich kann eine Figur mit den Pfeiltasten bewegen.",
+   "Ech kann eng Figur mat de Feiltaste beweegen."
+  ],
+  [
+   "I can use sensing and a variable for lives.",
+   "Je sais utiliser la détection et une variable pour les vies.",
+   "Ich kann Fühlen und eine Variable für Leben benutzen.",
+   "Ech kann Detektioun an eng Variabel fir d'Liewe benotzen."
+  ],
+  [
+   "I can explain hardware and software.",
+   "Je sais expliquer le matériel et le logiciel.",
+   "Ich kann Hardware und Software erklären.",
+   "Ech kann Hardware a Software erklären."
+  ],
+  [
+   "I can test, debug and improve my game.",
+   "Je sais tester, déboguer et améliorer mon jeu.",
+   "Ich kann mein Spiel testen, Fehler finden und es verbessern.",
+   "Ech kann mäi Spill testen, Feeler fannen an et verbesseren."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "Testing and evaluating games",
+   "Tester et évaluer des jeux",
+   "Spiele testen und bewerten",
+   "Spiller testen a bewäerten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-1-2-6-testing-and-evaluating-games/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "A character or object we program",
+     "Un personnage ou objet que l'on programme",
+     "Eine Figur oder ein Objekt, das wir programmieren",
+     "Eng Figur oder en Objet, deen mir programméieren"
+    ],
+    [
+     "The backdrop",
+     "L'arrière-plan",
+     "Das Bühnenbild",
+     "Den Hannergrond"
+    ],
+    [
+     "A save button",
+     "Un bouton d'enregistrement",
+     "Ein Speicherknopf",
+     "E Späicherknäppchen"
+    ]
+   ],
+   "pic": "🐱",
+   "q": [
+    "In Scratch, what is a sprite?",
+    "Dans Scratch, qu'est-ce qu'un lutin ?",
+    "Was ist in Scratch eine Figur (Sprite)?",
+    "Wat ass am Scratch eng Figur (Sprite)?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "x",
+     "x",
+     "x",
+     "x"
+    ],
+    [
+     "y",
+     "y",
+     "y",
+     "y"
+    ]
+   ],
+   "pic": "↔️",
+   "q": [
+    "Which coordinate changes when a sprite moves left or right?",
+    "Quelle coordonnée change quand un lutin va à gauche ou à droite ?",
+    "Welche Koordinate ändert sich, wenn eine Figur nach links oder rechts geht?",
+    "Wéi eng Koordinat ännert sech, wann eng Figur no lénks oder riets geet?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Because its value can change",
+     "Parce que sa valeur peut changer",
+     "Weil sich ihr Wert ändern kann",
+     "Well hire Wäert sech ännere kann"
+    ],
+    [
+     "Because it is a picture",
+     "Parce que c'est une image",
+     "Weil sie ein Bild ist",
+     "Well et e Bild ass"
+    ],
+    [
+     "Because it never changes",
+     "Parce qu'elle ne change jamais",
+     "Weil sie sich nie ändert",
+     "Well se sech ni ännert"
+    ]
+   ],
+   "pic": "❤️",
+   "q": [
+    "Why is “lives” a variable?",
+    "Pourquoi « vies » est-elle une variable ?",
+    "Warum ist „Leben“ eine Variable?",
+    "Firwat ass „Liewen“ eng Variabel?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "It loses a life",
+     "Il perd une vie",
+     "Sie verliert ein Leben",
+     "Se verléiert e Liewen"
+    ],
+    [
+     "It gains a life",
+     "Il gagne une vie",
+     "Sie bekommt ein Leben",
+     "Se kritt e Liewen"
+    ],
+    [
+     "Nothing",
+     "Rien",
+     "Nichts",
+     "Näischt"
+    ]
+   ],
+   "pic": "⬛",
+   "q": [
+    "“If touching black then change lives by -1”. What happens when the sprite hits a black wall?",
+    "« Si touche noir alors ajouter -1 aux vies ». Que se passe-t-il quand le lutin touche un mur noir ?",
+    "„Wenn Farbe Schwarz berührt, dann ändere Leben um -1“. Was passiert, wenn die Figur eine schwarze Wand berührt?",
+    "„Wann Schwaarz beréiert, dann änner d'Liewen ëm -1“. Wat geschitt, wann d'Figur eng schwaarz Mauer beréiert?"
+   ]
+  },
+  {
+   "a": 1,
+   "o": [
+    [
+     "Scratch",
+     "Scratch",
+     "Scratch",
+     "Scratch"
+    ],
+    [
+     "The keyboard",
+     "Le clavier",
+     "Die Tastatur",
+     "D'Tastatur"
+    ],
+    [
+     "A game",
+     "Un jeu",
+     "Ein Spiel",
+     "E Spill"
+    ]
+   ],
+   "pic": "🖱️",
+   "q": [
+    "Which of these is hardware?",
+    "Lequel est du matériel ?",
+    "Was davon ist Hardware?",
+    "Wat dovun ass Hardware?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "Break it into small steps",
+     "Le découper en petites étapes",
+     "Es in kleine Schritte zerlegen",
+     "Et a kleng Schrëtt zerleeën"
+    ],
+    [
+     "Delete the game",
+     "Supprimer le jeu",
+     "Das Spiel löschen",
+     "D'Spill läschen"
+    ],
+    [
+     "Copy a friend's game",
+     "Copier le jeu d'un ami",
+     "Das Spiel eines Freundes kopieren",
+     "D'Spill vun engem Frënd kopéieren"
+    ]
+   ],
+   "pic": "🧩",
+   "q": [
+    "You want a speed boost. What should you do first?",
+    "Tu veux un turbo. Que fais-tu d'abord ?",
+    "Du willst einen Turbo einbauen. Was tust du zuerst?",
+    "Du wëlls en Turbo abauen. Wat méchs du fir d'éischt?"
+   ]
+  }
+ ],
+ "slug": "y3-1-2-maze-game-in-scratch-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E2-PRO-PD-04",
+   "E2-PRO-RD-06",
+   "E2-PRO-TR-07",
+   "E2-SYS-HW-11",
+   "E3-ALG-PS-01",
+   "E3-PRO-PD-04",
+   "E3-PRO-PD-05",
+   "E3-PRO-VD-06",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "AP1",
+   "AP3",
+   "AP5",
+   "AP6",
+   "AP7",
+   "CA1",
+   "CA2",
+   "CA3",
+   "CA4",
+   "CA5",
+   "CS1"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.d",
+   "1.4.a",
+   "1.4.c",
+   "1.5.c",
+   "1.5.d",
+   "1.6.a",
+   "1.7.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS2.6"
+  ]
+ },
+ "tool": {
+  "max": 21,
+  "url": "https://ndovu.org.uk/scratch/"
+ },
+ "u": "scratch"
+}

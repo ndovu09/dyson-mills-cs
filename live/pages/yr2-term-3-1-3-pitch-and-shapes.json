@@ -1,0 +1,230 @@
+{
+ "act": [
+  {
+   "type": "pitchpad"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "high sounds",
+       "aigus",
+       "hoch",
+       "héich"
+      ],
+      [
+       "low sounds",
+       "graves",
+       "tief",
+       "déif"
+      ]
+     ],
+     "pic": "⬆️",
+     "q": [
+      "Lines near the top of the screen make…",
+      "Les traits en haut de l'écran font des sons…",
+      "Linien oben auf dem Bildschirm klingen …",
+      "Linnen uewen um Bildschierm kléngen …"
+     ]
+    },
+    {
+     "a": 1,
+     "o": [
+      [
+       "high",
+       "aiguë",
+       "hoch",
+       "héich"
+      ],
+      [
+       "low",
+       "grave",
+       "tief",
+       "déif"
+      ]
+     ],
+     "pic": "🐘",
+     "q": [
+      "Which pitch sounds more like an elephant?",
+      "Quelle hauteur ressemble le plus à un éléphant ?",
+      "Welche Tonhöhe passt besser zu einem Elefanten?",
+      "Wéi eng Tounhéicht passt besser zu engem Elefant?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "high",
+       "aiguë",
+       "hoch",
+       "héich"
+      ],
+      [
+       "low",
+       "grave",
+       "tief",
+       "déif"
+      ]
+     ],
+     "pic": "🐦",
+     "q": [
+      "Which pitch sounds more like a little bird?",
+      "Quelle hauteur ressemble le plus à un petit oiseau ?",
+      "Welche Tonhöhe passt besser zu einem kleinen Vogel?",
+      "Wéi eng Tounhéicht passt besser zu engem klenge Vull?"
+     ]
+    }
+   ],
+   "title": [
+    "High or low?",
+    "Aigu ou grave ?",
+    "Hoch oder tief?",
+    "Héich oder déif?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "can": [
+  [
+   "I can connect pictures with sounds.",
+   "Je sais associer des images à des sons.",
+   "Ich kann Bilder mit Klängen verbinden.",
+   "Ech kann Biller mat Kläng verbannen."
+  ],
+  [
+   "I can use a computer to experiment with pitch.",
+   "Je sais expérimenter la hauteur des sons avec un ordinateur.",
+   "Ich kann mit dem Computer mit der Tonhöhe experimentieren.",
+   "Ech kann mam Computer mat der Tounhéicht experimentéieren."
+  ],
+  [
+   "I can link an idea to a piece of music.",
+   "Je sais relier une idée à un morceau de musique.",
+   "Ich kann eine Idee mit einem Musikstück verbinden.",
+   "Ech kann eng Iddi mat engem Musekstéck verbannen."
+  ]
+ ],
+ "goal": [
+  "To experiment with sound using a computer.",
+  "Expérimenter avec le son grâce à un ordinateur.",
+  "Mit dem Computer mit Klängen experimentieren.",
+  "Mam Computer mat Kläng experimentéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Neptune, the Mystic is Holst's music for Neptune, named after the Roman god of the sea.",
+   "Neptune, le mystique est la musique de Holst pour Neptune, nommée d'après le dieu romain de la mer.",
+   "Neptun, der Mystiker ist Holsts Musik für Neptun, benannt nach dem römischen Meeresgott.",
+   "Neptun, de Mystiker ass dem Holst seng Musek fir den Neptun, benannt nom réimesche Gott vum Mier."
+  ],
+  [
+   "Pitch is how high or low a sound is.",
+   "La hauteur, c'est le fait qu'un son soit aigu ou grave.",
+   "Die Tonhöhe sagt, wie hoch oder tief ein Ton ist.",
+   "D'Tounhéicht seet, wéi héich oder déif en Toun ass."
+  ],
+  [
+   "In the Music maker's Draw music, lines near the top make high sounds and lines near the bottom make low sounds.",
+   "Dans « Dessine la musique » du Créateur de musique, les traits en haut font des sons aigus et ceux en bas des sons graves.",
+   "Bei „Musik malen“ im Musikmacher klingen Linien oben hoch und Linien unten tief.",
+   "Beim „Musek molen“ am Museksmaacher kléngen Linnen uewen héich a Linnen ënnen déif."
+  ]
+ ],
+ "n": "3.1.3",
+ "next": {
+  "t": [
+   "Notes and tempo",
+   "Notes et tempo",
+   "Töne und Tempo",
+   "Téin an Tempo"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-4-notes-and-tempo/"
+ },
+ "prev": {
+  "t": [
+   "Rhythms and patterns",
+   "Rythmes et motifs",
+   "Rhythmen und Muster",
+   "Rhythmen a Musteren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-2-rhythms-and-patterns/"
+ },
+ "share": [
+  "What shapes and colours did you use for Neptune? Why?",
+  "Quelles formes et couleurs as-tu utilisées pour Neptune ? Pourquoi ?",
+  "Welche Formen und Farben hast du für Neptun benutzt? Warum?",
+  "Wéi eng Formen a Faarwen hues du fir den Neptun benotzt? Firwat?"
+ ],
+ "slug": "yr2-term-3-1-3-pitch-and-shapes",
+ "std": {
+  "c": [
+   "E1-SOC-CE-16"
+  ],
+  "d": [
+   "1-AP3",
+   "1-CS2"
+  ],
+  "i": [
+   "1.6.a",
+   "1.5.b"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.5"
+  ]
+ },
+ "t": [
+  "Pitch and shapes",
+  "Hauteur et formes",
+  "Tonhöhe und Formen",
+  "Tounhéicht a Formen"
+ ],
+ "task": [
+  [
+   "Listen to Neptune and draw shapes and colours that show what you hear.",
+   "Écoute Neptune et dessine des formes et des couleurs qui montrent ce que tu entends.",
+   "Hör Neptun an und male Formen und Farben, die zeigen, was du hörst.",
+   "Lauschter Neptun a mol Formen a Faarwen, déi weisen, wat s du héiers."
+  ],
+  {
+   "l": [
+    "Open Draw music. Draw lines at the top and at the bottom, then circles and triangles. What do you notice?",
+    "Ouvre « Dessine la musique ». Trace des traits en haut et en bas, puis des cercles et des triangles. Que remarques-tu ?",
+    "Öffne „Musik malen“. Zeichne Linien oben und unten, dann Kreise und Dreiecke. Was fällt dir auf?",
+    "Maach „Musek molen“ op. Zeechen Linnen uewen an ënnen, dann Kreesser an Dräiecker. Wat fält dir op?"
+   ],
+   "link": [
+    "Music maker: Draw music",
+    "Créateur de musique : Dessine la musique",
+    "Musikmacher: Musik malen",
+    "Museksmaacher: Musek molen"
+   ],
+   "url": "https://ndovu.org.uk/cs/music-maker/#draw"
+  },
+  [
+   "Make a set of sounds that reminds you of something in space.",
+   "Crée des sons qui te font penser à quelque chose dans l'espace.",
+   "Mach Klänge, die dich an etwas im Weltall erinnern.",
+   "Maach Kläng, déi dech un eppes am Weltall erënneren."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To experiment with sound using a computer Success Criteria: I can connect images with sounds I can use a computer to experiment with pitch I can relate an idea to a piece of music Learning Outcomes: CSTA 1A-AP-09: Model the way programs store and manipulate data by using numbers or other symbols to represent information. (shapes = sounds) 1A-CS-01: Select and operate appropriate software to perform a variety of tasks… (Music maker: Draw music) 1A-AP-12: Develop plans that describe a program’s sequence of events, goals, and expected outcomes. (plan pitch sequence) ISTE 1.6.a Creative Communicator: Choose the appropriate platforms and digital tools for meeting the desired objectives of their creation or communication. 1.4.a Innovative Designer: Know and use a deliberate design process for generating ideas, testing theories, creating innovative artifacts or solving authentic problems. 1.5.b Computational Thinker: Collect data or identify relevant data sets, use digital tools to analyse them, and represent data in various ways… (pitch as visual height) KS1 National Curriculum Use technology purposefully to create, organise, store, manipulate and retrieve digital content Recognise common uses of information technology beyond school",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: Read the information about Neptune, the Mystic (slide 2). Explain that this piece of music was created as if the planet were a person, with a style of music that matches their personality. Ask the children what they think the music will be like and why. Responses might include: Slow and quiet High sharp notes Mysterious Scary Main Learning: Play the first two minutes of Neptune. Give each learner a piece of paper and paint sticks or coloured pencils, ask them to use colours to draw what they hear and how it makes them feel — does the music paint a picture in their mind? To demonstrate this activity, you could draw spiky shapes for loud and high-pitched music or draw a face to represent an emotion. Complete a gallery walk of their musical creations. Individual Activity: Model how to open the Draw music tab in the Music maker. (Use the QR code on the lesson page.) Give children the opportunity to experiment and make their own sounds and see what they can deduce on their own. Guide children to try lines near the top of the screen (high pitch) and near the bottom (low pitch). Tell children to try drawing circles and triangles on their screens. Ask them to describe the sounds the circles and triangles make. Note: Sometimes circles will automatically become faces. Once children have had time to try out different shapes and pitches, show them how to change the instrument using the Tune sound menu above the drawing area. Allow children time to try out different instruments with their music. Ask children to choose an object in space (stars, satellites, comets, etc.) to create their own musical composition about. They will need to combine notes of different pitches using lines and shapes. Refer children back to what they learnt about rhythm in the previous lesson. Plenary: Gallery walk and listen of the difference pieces of music created.",
+  "ud": "Support Limit the workspace by asking them to place: shapes only at the top (high sounds) shapes only at the bottom (low sounds) to help them understand pitch. Encourage children to say simple phrases such as: high sound low sound circle sound triangle sound Greater Depth Encourage children to experiment with combinations of shapes to create more detailed musical patterns: circles mixed with lines triangles at different heights repeating sequences EAL Provide a picture-supported vocabulary sheet with key words: high, low, loud, quiet, shape, circle, line, triangle, space object names Resources PowerPoint iPads QR Code Prompt (if wanted) A4 Paper Paint sticks or coloured pencils",
+  "week": "Week 3"
+ },
+ "u": "music",
+ "words": [
+  "pitch",
+  "notew",
+  "instrumentw"
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "act": [
+  {
+   "css": "body {\n  font-family: Arial, sans-serif;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>The Vikings</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <h1>The Vikings</h1>\n  <a href=\"index.html\">Home</a> <a href=\"ships.html\">Ships</a> <a href=\"gods.html\">Gods</a>\n  <h2>Who were the Vikings?</h2>\n  <p>The Vikings came from Scandinavia.</p>\n  <h2>Where did they go?</h2>\n  <p>They sailed to Britain, Iceland and even North America.</p>\n  <p>Made by a Year 6 pupil. Sources are listed below.</p>\n\n</body>\n</html>",
+   "tasks": [
+    {
+     "l": [
+      "Put the h1 inside a <header>",
+      "Mets le h1 dans un <header>",
+      "Setze die h1 in einen <header>",
+      "Setz d'h1 an en <header>"
+     ],
+     "sel": "header h1"
+    },
+    {
+     "l": [
+      "Put the links inside a <nav>",
+      "Mets les liens dans un <nav>",
+      "Setze die Links in ein <nav>",
+      "Setz d'Linken an en <nav>"
+     ],
+     "min": 3,
+     "sel": "nav a"
+    },
+    {
+     "l": [
+      "Put the content in <main> with two <section>s",
+      "Mets le contenu dans <main> avec deux <section>",
+      "Setze den Inhalt in <main> mit zwei <section>",
+      "Setz den Inhalt an <main> mat zwou <section>"
+     ],
+     "min": 2,
+     "sel": "main section"
+    },
+    {
+     "l": [
+      "Put the credit line in a <footer>",
+      "Mets la ligne de crédit dans un <footer>",
+      "Setze die Quellenzeile in einen <footer>",
+      "Setz d'Quellenzeil an en <footer>"
+     ],
+     "sel": "footer"
+    },
+    {
+     "css": "(header|footer)\\s*\\{[^}]*background",
+     "l": [
+      "Give the header or footer a background colour",
+      "Donne une couleur de fond au header ou au footer",
+      "Gib header oder footer eine Hintergrundfarbe",
+      "Gëff dem header oder footer eng Hannergrondfaarf"
+     ]
+    }
+   ],
+   "title": [
+    "Build a page template",
+    "Crée un modèle de page",
+    "Baue eine Seitenvorlage",
+    "Bau eng Säitevirlag"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can use header, nav, main, section and footer.",
+   "Je sais utiliser header, nav, main, section et footer.",
+   "Ich kann header, nav, main, section und footer benutzen.",
+   "Ech kann header, nav, main, section a footer benotzen."
+  ],
+  [
+   "I can explain why semantic tags help screen readers and search engines.",
+   "Je sais expliquer pourquoi les balises sémantiques aident les lecteurs d'écran et les moteurs de recherche.",
+   "Ich kann erklären, warum semantische Tags Screenreadern und Suchmaschinen helfen.",
+   "Ech kann erklären, firwat semantesch Tags Screenreaderen a Sichmaschinnen hëllefen."
+  ],
+  [
+   "I can make a page template to reuse for every page.",
+   "Je sais créer un modèle de page à réutiliser pour chaque page.",
+   "Ich kann eine Seitenvorlage für alle Seiten erstellen.",
+   "Ech kann eng Säitevirlag fir all Säit maachen."
+  ]
+ ],
+ "goal": [
+  "To structure my pages with semantic HTML tags so people and computers understand them.",
+  "Structurer mes pages avec des balises HTML sémantiques pour que les gens et les ordinateurs les comprennent.",
+  "Meine Seiten mit semantischen HTML-Tags strukturieren, damit Menschen und Computer sie verstehen.",
+  "Meng Säite mat semanteschen HTML-Tags strukturéieren, fir datt Mënschen a Computeren se verstinn."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Semantic tags say what each part of a page is for: <header> (the title and logo), <nav> (the links), <main> (the content that changes on every page), <section> (a part of the content) and <footer> (credits and contact at the bottom).",
+   "Les balises sémantiques disent à quoi sert chaque partie : <header> (titre et logo), <nav> (les liens), <main> (le contenu qui change à chaque page), <section> (une partie du contenu) et <footer> (crédits et contact en bas).",
+   "Semantische Tags sagen, wofür jeder Teil da ist: <header> (Titel und Logo), <nav> (die Links), <main> (der Inhalt, der auf jeder Seite anders ist), <section> (ein Teil des Inhalts) und <footer> (Quellen und Kontakt unten).",
+   "Semantesch Tags soen, fir wat all Deel do ass: <header> (Titel a Logo), <nav> (d'Linken), <main> (den Inhalt, deen op all Säit anescht ass), <section> (en Deel vum Inhalt) an <footer> (Quellen a Kontakt ënnen)."
+  ],
+  [
+   "They don't change how a page looks on their own, but screen readers use them to jump around a page, and search engines use them to understand it.",
+   "Elles ne changent pas l'apparence à elles seules, mais les lecteurs d'écran s'en servent pour se déplacer dans la page et les moteurs de recherche pour la comprendre.",
+   "Sie ändern allein nicht das Aussehen, aber Screenreader springen damit durch die Seite, und Suchmaschinen verstehen sie damit.",
+   "Si änneren eleng net, wéi d'Säit ausgesäit, mee Screenreader sprangen domat duerch d'Säit, a Sichmaschinne verstinn se domat."
+  ]
+ ],
+ "n": "2.2.2",
+ "next": {
+  "t": [
+   "CSS: classes, ids and colour schemes",
+   "CSS : classes, ids et palettes de couleurs",
+   "CSS: Klassen, IDs und Farbschemata",
+   "CSS: Klassen, IDen a Faarfschemaen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-3-css-classes-ids-and-colour-schemes/"
+ },
+ "prev": {
+  "t": [
+   "Plan a website: recap and site map",
+   "Planifier un site : rappel et plan du site",
+   "Eine Website planen: Wiederholung und Sitemap",
+   "Eng Websäit plangen: Widderhuelung a Sitemap"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-1-plan-a-website-recap-and-site-map/"
+ },
+ "share": [
+  "How would a screen reader user benefit from your <nav> and <main>?",
+  "Comment une personne qui utilise un lecteur d'écran profite-t-elle de ton <nav> et de ton <main> ?",
+  "Wie hilft dein <nav> und <main> jemandem, der einen Screenreader benutzt?",
+  "Wéi hëlleft däin <nav> an däin <main> engem, deen e Screenreader benotzt?"
+ ],
+ "slug": "y6-2-2-2-page-structure-header-nav-main-footer",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP3",
+   "CA5"
+  ],
+  "i": [
+   "1.6.a",
+   "1.2.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Page structure: header, nav, main and footer",
+  "Structure de page : header, nav, main et footer",
+  "Seitenstruktur: header, nav, main und footer",
+  "Säitestruktur: header, nav, main a footer"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Rebuild your index page with header, nav, main and footer. Save a copy as template.html: you'll use it for every new page so they all match.",
+   "Refais ta page d'accueil avec header, nav, main et footer. Enregistre une copie en template.html : tu t'en serviras pour chaque nouvelle page.",
+   "Baue deine Startseite mit header, nav, main und footer neu. Speichere eine Kopie als template.html: Du benutzt sie für jede neue Seite, damit alle gleich aussehen.",
+   "Bau deng Startsäit mat header, nav, main a footer nei. Späicher eng Kopie als template.html: Du benotz se fir all nei Säit, fir datt se all zesumme passen."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can structure my pages with semantic HTML tags.\n\nSC\nI can use header, nav, main, section and footer.\nI can explain why semantic tags help screen readers and search engines.\nI can make a page template to reuse for every page.",
+  "kq": "Which parts of a web page are the same on every page, and which change? How does a screen reader know where the main content is?",
+  "res": null,
+  "resT": "Lesson page\nNotepad and Chrome",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; show a real news website and label its header, navigation, main content and footer together.\n10–20 min · Teach: header, nav, main, section, footer; they do not change the look on their own but help screen readers and search engines.\n20–35 min · Build a page template on the lesson page.\n35–55 min · Pupils rebuild their index page with these tags and save a copy as template.html.\n55–60 min · Plenary: how does <nav> and <main> help someone using a screen reader?",
+  "ud": "Support: give the five empty tags in order; pupils move their content into them.\nChallenge: add an <aside> with a fun fact box and style it.",
+  "week": "2"
+ },
+ "u": "html",
+ "words": [
+  "semantic",
+  "tag",
+  "accessibility"
+ ]
+}

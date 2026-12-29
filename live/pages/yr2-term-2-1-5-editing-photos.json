@@ -1,0 +1,171 @@
+{
+ "act": [
+  {
+   "goals": [
+    [
+     "Make it look like an old photo.",
+     "Donne-lui l'air d'une vieille photo.",
+     "Lass es wie ein altes Foto aussehen.",
+     "Looss et ausgesi wéi eng al Foto."
+    ],
+    [
+     "Make it look like night time.",
+     "Donne-lui l'air de la nuit.",
+     "Lass es nach Nacht aussehen.",
+     "Looss et no Nuecht ausgesinn."
+    ],
+    [
+     "Make the colours really bright and happy.",
+     "Rends les couleurs vives et joyeuses.",
+     "Mach die Farben richtig kräftig und fröhlich.",
+     "Maach d'Faarwe richteg kräfteg a frou."
+    ]
+   ],
+   "instr": [
+    "Try the filters and the sliders. Tap “Show the original” to compare.",
+    "Essaie les filtres et les curseurs. Touche « Voir l'original » pour comparer.",
+    "Probiere die Filter und Schieberegler aus. Tippe auf „Original zeigen“ zum Vergleichen.",
+    "Prouf d'Filteren an d'Schiebereegler aus. Tipp op „Original weisen“ fir ze vergläichen."
+   ],
+   "mode": "edit",
+   "scene": "park",
+   "title": [
+    "Photo editor",
+    "Retouche photo",
+    "Foto-Bearbeitung",
+    "Foto-Beaarbechtung"
+   ],
+   "type": "photo"
+  }
+ ],
+ "can": [
+  [
+   "I can recognise that images can be changed.",
+   "Je sais reconnaître que des images peuvent être modifiées.",
+   "Ich weiß, dass Bilder verändert werden können.",
+   "Ech weess, datt Biller verännert kënne ginn."
+  ],
+  [
+   "I can use a tool to get the effect I want.",
+   "Je sais utiliser un outil pour obtenir l'effet voulu.",
+   "Ich kann ein Werkzeug nutzen, um die gewünschte Wirkung zu erzielen.",
+   "Ech kann e Geschir benotzen, fir de gewënschten Effekt ze kréien."
+  ],
+  [
+   "I can explain my choices.",
+   "Je sais expliquer mes choix.",
+   "Ich kann meine Entscheidungen erklären.",
+   "Ech kann meng Entscheedungen erklären."
+  ]
+ ],
+ "goal": [
+  "To use tools to change an image.",
+  "Utiliser des outils pour modifier une image.",
+  "Mit Werkzeugen ein Bild verändern.",
+  "Mat Geschir e Bild änneren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "In the Photos app we can change a photo with filters or with the adjust tools.",
+   "Dans l'appli Photos, on peut modifier une photo avec des filtres ou les outils de réglage.",
+   "In der Fotos-App können wir ein Foto mit Filtern oder Anpassungswerkzeugen verändern.",
+   "An der Fotos-App kënne mir eng Foto mat Filteren oder Upassungsgeschir änneren."
+  ],
+  [
+   "A filter changes the colours of the whole photo in one tap, for example black and white.",
+   "Un filtre change les couleurs de toute la photo d'un coup, par exemple en noir et blanc.",
+   "Ein Filter ändert mit einem Tipp die Farben des ganzen Fotos, zum Beispiel Schwarz-Weiß.",
+   "E Filter ännert mat engem Tipp d'Faarwe vun der ganzer Foto, zum Beispill schwaarz-wäiss."
+  ],
+  [
+   "Think about why you are making each change. What feeling do you want the photo to give?",
+   "Réfléchis à la raison de chaque changement. Quelle impression veux-tu donner ?",
+   "Überlege, warum du etwas änderst. Welches Gefühl soll das Foto geben?",
+   "Iwwerlee, firwat s du eppes änners. Wéi e Gefill soll d'Foto ginn?"
+  ]
+ ],
+ "n": "2.1.5",
+ "next": {
+  "t": [
+   "Is it real?",
+   "Est-ce vrai ?",
+   "Ist das echt?",
+   "Ass dat echt?"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-6-is-it-real/"
+ },
+ "prev": {
+  "t": [
+   "Light and focus",
+   "Lumière et mise au point",
+   "Licht und Fokus",
+   "Liicht a Fokus"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-2-1-4-light-and-focus/"
+ },
+ "share": [
+  "How did your change make the photo feel different?",
+  "Comment ton changement modifie-t-il l'impression donnée par la photo ?",
+  "Wie fühlt sich das Foto durch deine Änderung anders an?",
+  "Wéi wierkt d'Foto duerch deng Ännerung anescht?"
+ ],
+ "slug": "yr2-term-2-1-5-editing-photos",
+ "std": {
+  "c": [
+   "E1-SOC-CE-16"
+  ],
+  "d": [
+   "1-CA1"
+  ],
+  "i": [
+   "1.6.b",
+   "1.6.a"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Editing photos",
+  "Retoucher des photos",
+  "Fotos bearbeiten",
+  "Fotoe beaarbechten"
+ ],
+ "task": [
+  [
+   "Open the Photos app and choose one of your photos from this unit.",
+   "Ouvre l'appli Photos et choisis une de tes photos de cette unité.",
+   "Öffne die Fotos-App und wähle eines deiner Fotos aus dieser Einheit.",
+   "Maach d'Fotos-App op a wiel eng vun denge Fotoen aus dëser Eenheet."
+  ],
+  [
+   "Change it with a filter, the adjust tools, or both.",
+   "Modifie-la avec un filtre, les outils de réglage, ou les deux.",
+   "Verändere es mit einem Filter, den Anpassungswerkzeugen oder beidem.",
+   "Änner se mat engem Filter, dem Upassungsgeschir oder béidem."
+  ],
+  [
+   "Share it in a gallery walk and explain how and why you changed it.",
+   "Montre-la lors d'une exposition et explique comment et pourquoi tu l'as changée.",
+   "Zeig es bei einem Galerierundgang und erkläre, wie und warum du es verändert hast.",
+   "Weis se bei engem Galerieronn an erklär, wéi a firwat s du se geännert hues."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To use tools to change an image. Success Criteria: I can recognise that images can be changed. I can use a tool to achieve a desired effect. I can explain my choices.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Main Learning Show the children a picture that has had a colour filter applied next to the original image. What do you notice? How are these the same? How are these different? What has happened? Using the screen project tool, show the children how to enter photos on the ipad and then open a photo. Then, explain that we can apply different effects to change the photo. Explain there are two sets of tools the ‘filters’ and ‘adjust’. Show the children briefly how to apply these and alter the image. Individual Learning Children to apply their learning so far this term, to then take an image and alter it using the filters and/ or adjust tools within iPhoto. Remind the children to think carefully about how and why they are making changes. Plenary Do a gallery walk of the images and get the children to explain how and why the images have been changed.",
+  "ud": "Support Accessing the camera app Challenge and greater depth. Consider aspects of composition: Why was the photo taken from that angle? IS there a better angle? EAL Reinforcement with key language Evidence of Learning Photos the children have taken to be uploaded to Seesaw Resources iPads",
+  "week": "Week 5 (Week 5 and 6)"
+ },
+ "u": "photo",
+ "words": [
+  "edit",
+  "filter",
+  "colourw",
+  "light"
+ ]
+}

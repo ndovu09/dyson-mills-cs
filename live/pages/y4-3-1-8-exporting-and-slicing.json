@@ -1,0 +1,270 @@
+{
+ "act": [
+  {
+   "hot": null,
+   "intro": [
+    "Your design is ready to send to the 3D printer. In our class the parts are printed at 60% of the original size so they all fit on.",
+    "Ton modèle est prêt pour l'imprimante 3D. Dans notre classe, les pièces sont imprimées à 60 % de la taille d'origine pour qu'elles tiennent toutes.",
+    "Dein Modell ist bereit für den 3D-Drucker. In unserer Klasse werden die Teile mit 60 % der ursprünglichen Größe gedruckt, damit alle draufpassen.",
+    "Däi Modell ass prett fir den 3D-Drécker. An eiser Klass ginn d'Deeler mat 60 % vun der ursprénglecher Gréisst gedréckt, fir datt se all drop passen."
+   ],
+   "steps": [
+    {
+     "img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/07/image-42.png",
+     "l": [
+      "Check every part has your name and that the holes are slightly bigger than the shafts and pegs.",
+      "Vérifie que chaque pièce porte ton prénom et que les trous sont un peu plus grands que les axes et les tiges.",
+      "Prüfe, dass jedes Teil deinen Namen trägt und die Löcher etwas größer als Achsen und Zapfen sind.",
+      "Kontrolléier, datt all Deel däin Numm huet an datt d'Lächer e bësse méi grouss si wéi d'Achsen an d'Zapen."
+     ]
+    },
+    {
+     "img": null,
+     "l": [
+      "Click Export and choose .STL. Your teacher scales the parts to 60% in the slicer and checks the time and filament before printing.",
+      "Clique sur Export et choisis .STL. Ton enseignant met les pièces à 60 % dans le trancheur et vérifie le temps et le filament avant d'imprimer.",
+      "Klicke auf Export und wähle .STL. Deine Lehrkraft skaliert die Teile im Slicer auf 60 % und prüft Zeit und Filament vor dem Drucken.",
+      "Klick op Export a wiel .STL. Deng Léierpersoun skaléiert d'Deeler am Slicer op 60 % a kontrolléiert Zäit a Filament virum Drécken."
+     ]
+    }
+   ],
+   "title": [
+    "Step by step: ready to print",
+    "Étape par étape : prêt à imprimer",
+    "Schritt für Schritt: bereit zum Drucken",
+    "Schrëtt fir Schrëtt: prett fir ze drécken"
+   ],
+   "type": "guide"
+  },
+  {
+   "steps": [
+    {
+     "e": "🧊",
+     "l": [
+      "Design in Tinkercad",
+      "Concevoir dans Tinkercad",
+      "In Tinkercad entwerfen",
+      "Am Tinkercad entwerfen"
+     ]
+    },
+    {
+     "e": "📤",
+     "l": [
+      "Export as STL",
+      "Exporter en STL",
+      "Als STL exportieren",
+      "Als STL exportéieren"
+     ]
+    },
+    {
+     "e": "🍰",
+     "l": [
+      "Slice into layers (G-code)",
+      "Trancher en couches (G-code)",
+      "In Schichten slicen (G-Code)",
+      "An Schichte slicen (G-Code)"
+     ]
+    },
+    {
+     "e": "🖨️",
+     "l": [
+      "The printer builds it layer by layer",
+      "L'imprimante construit couche par couche",
+      "Der Drucker baut Schicht für Schicht",
+      "Den Drécker baut Schicht fir Schicht"
+     ]
+    }
+   ],
+   "title": [
+    "From design to print",
+    "Du modèle à l'impression",
+    "Vom Design zum Druck",
+    "Vum Design bis zum Drock"
+   ],
+   "type": "order"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Infill saves plastic and time",
+       "Le remplissage économise plastique et temps",
+       "Füllung spart Kunststoff und Zeit",
+       "Fëllung spuert Plastik an Zäit"
+      ],
+      [
+       "It ran out of colours",
+       "Il n'a plus de couleurs",
+       "Ihm sind die Farben ausgegangen",
+       "Him sinn d'Faarwen ausgaang"
+      ]
+     ],
+     "pic": "🍯",
+     "q": [
+      "Why doesn't the printer print everything 100% solid?",
+      "Pourquoi l'imprimante n'imprime-t-elle pas tout en plein ?",
+      "Warum druckt der Drucker nicht alles massiv?",
+      "Firwat dréckt den Drécker net alles massiv?"
+     ]
+    }
+   ],
+   "title": [
+    "Slicing",
+    "Tranchage",
+    "Slicen",
+    "Slicen"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can export my design as an STL file.",
+   "Je sais exporter mon modèle en fichier STL.",
+   "Ich kann mein Design als STL-Datei exportieren.",
+   "Ech kann mäin Design als STL-Fichier exportéieren."
+  ],
+  [
+   "I can explain what a slicer does.",
+   "Je sais expliquer ce que fait un trancheur.",
+   "Ich kann erklären, was ein Slicer macht.",
+   "Ech kann erklären, wat e Slicer mécht."
+  ],
+  [
+   "I can explain why prints use infill.",
+   "Je sais expliquer pourquoi les impressions ont un remplissage.",
+   "Ich kann erklären, warum Drucke eine Füllung haben.",
+   "Ech kann erklären, firwat Drécker eng Fëllung hunn."
+  ]
+ ],
+ "goal": [
+  "To understand how a 3D design is turned into instructions for a printer.",
+  "Comprendre comment un modèle 3D devient des instructions pour l'imprimante.",
+  "Verstehen, wie aus einem 3D-Design Anweisungen für einen Drucker werden.",
+  "Verstoen, wéi aus engem 3D-Design Uweisunge fir en Drécker ginn."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The slicer (software) cuts the 3D model into thin 2D layers and writes G-code: step-by-step instructions the printer (hardware) follows.",
+   "Le trancheur (logiciel) découpe le modèle 3D en fines couches 2D et écrit du G-code : des instructions pas à pas que l'imprimante (matériel) suit.",
+   "Der Slicer (Software) schneidet das 3D-Modell in dünne 2D-Schichten und schreibt G-Code: Schritt-für-Schritt-Anweisungen, denen der Drucker (Hardware) folgt.",
+   "De Slicer (Software) schneit dat 3D-Modell an dënn 2D-Schichten a schreift G-Code: Uweisunge Schrëtt fir Schrëtt, déi den Drécker (Hardware) befollegt."
+  ],
+  [
+   "Inside, prints are not 100% solid: a honeycomb infill saves plastic and time but keeps the part strong.",
+   "À l'intérieur, les impressions ne sont pas pleines : un remplissage en nid d'abeille économise du plastique et du temps tout en restant solide.",
+   "Innen sind Drucke nicht ganz massiv: Eine Wabenfüllung spart Kunststoff und Zeit und hält das Teil trotzdem stabil.",
+   "Bannen sinn d'Drécker net ganz massiv: Eng Wuebefëllung spuert Plastik an Zäit an hält den Deel trotzdeem stabil."
+  ]
+ ],
+ "n": "3.1.8",
+ "next": {
+  "t": [
+   "The automaton awakens",
+   "L'automate se réveille",
+   "Der Automat erwacht",
+   "Den Automat erwächt"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-9-the-automaton-awakens/"
+ },
+ "prev": {
+  "t": [
+   "Bringing the machine together",
+   "Assembler la machine",
+   "Die Maschine zusammenbauen",
+   "D'Maschinn zesummebauen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-3-1-7-bringing-the-machine-together/"
+ },
+ "share": [
+  "Why doesn't the 3D printer just print everything as solid plastic?",
+  "Pourquoi l'imprimante 3D n'imprime-t-elle pas tout en plastique plein ?",
+  "Warum druckt der 3D-Drucker nicht alles aus massivem Kunststoff?",
+  "Firwat dréckt den 3D-Drécker net alles aus massivem Plastik?"
+ ],
+ "slug": "y4-3-1-8-exporting-and-slicing",
+ "std": {
+  "c": [
+   "E3-SYS-HW-12",
+   "E2-SYS-HW-11"
+  ],
+  "d": [
+   "CS1",
+   "CS3"
+  ],
+  "i": [
+   "1.5.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "The blueprint: exporting and slicing",
+  "Le plan : exporter et trancher",
+  "Die Blaupause: Exportieren und Slicen",
+  "De Bauplang: Exportéieren a Slicen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing practice: check your hand position.",
+    "Entraînement de frappe : vérifie la position de tes mains.",
+    "Tipp-Übung: Achte auf deine Handhaltung.",
+    "Tipp-Übung: Pass op deng Handhaltung op."
+   ],
+   "link": [
+    "Typing",
+    "Frappe au clavier",
+    "Tippen",
+    "Tippen"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open Tinkercad and log in with your class code and nickname.",
+    "Ouvre Tinkercad et connecte-toi avec le code de ta classe et ton pseudo.",
+    "Öffne Tinkercad und melde dich mit Klassencode und Spitznamen an.",
+    "Maach Tinkercad op a mell dech mam Klassecode an dengem Spëtznumm un."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Do a final visual debug: everything flat on the workplane, nothing floating, parts not overlapping.",
+   "Fais une dernière vérification : tout posé sur le plan de travail, rien ne flotte, pas de chevauchement.",
+   "Mache eine letzte Sichtprüfung: alles flach auf der Arbeitsebene, nichts schwebt, keine Überlappungen.",
+   "Maach eng lescht Kontroll: alles flaach op der Aarbechtsebene, näischt schwieft, keng Iwwerlappungen."
+  ],
+  [
+   "Watch your teacher slice a design in the slicer. Export your parts as STL.",
+   "Regarde ton enseignant trancher un modèle. Exporte tes pièces en STL.",
+   "Sieh zu, wie deine Lehrkraft ein Design slict. Exportiere deine Teile als STL.",
+   "Kuck, wéi däin Enseignant en Design slict. Exportéier deng Deeler als STL."
+  ]
+ ],
+ "tn": {
+  "goal": "ISTE: 1.5.b (Computational Thinker) - Representing data in various ways (translating 3D shapes into 2D sliced G-code).\n\nCSTA: 1B-CS-02 (Computing Systems) - Modeling how software (TinkerCAD/Slicer) and hardware (3D Printer) work together as a system.\nUK NC: Computing (Systems & Networks) - Understanding how cloud-based platforms communicate and export files for local hardware use.",
+  "kq": "Stretch Question 1: The slicing software shows us the \"infill\" (honeycomb pattern) inside the solid shapes. Why doesn't the 3D printer just print everything 100% solid plastic?\n\nStretch Question 2: The slicer turns our 3D model into 2D layers. If we told the slicer to make each 2D layer twice as thick, what would happen to the quality of our print, and what would happen to the printing time?",
+  "res": null,
+  "resT": "Software: Ensure your 3D Slicing software (e.g., Ultimaker Cura or PrusaSlicer) is installed, updated, and tested on the Teacher PC.\nPrinted Resource: Visual prompt cards for the specific group doing the \"Export -> .STL\" workflow on their own.\nDigital Prep: A shared network folder or OneDrive folder set up to receive 20 .STL files.",
+  "teach": "Week 7: The Blueprint (Exporting & Slicing)\nStarter (10 mins): Typing practice at https://ndovu.org.uk/type/.\n\nMiddle (35 mins): Slicing and Hardware. The teacher demonstrates the slicing software (e.g., Cura), showing how the 3D model is cut into 2D layers (G-code) for the printer. Task: Students perform a final visual \"debug\" of their files to ensure they are flat on the build plate, then independently export their final designs as .STL files to a shared class folder.\n\nPlenary (10 mins): Spotlight on File Management. The teacher praises a student (or small group) who correctly double-checked their design for printer readiness, successfully exported the .STL file, and named it clearly without needing teacher intervention.",
+  "ud": "Support: Provide a visual prompt card specifically for the Export -> .STL workflow. The teacher or TA handles importing their files into the Slicer software, allowing the student to just watch the magic of the layers preview.\n\nStretch: Let confident students open the Slicing software (like Cura) themselves. Have them experiment with changing the \"Infill Density\" slider (e.g., from 15% to 30%) and ask them to report back to the class on how it changed the estimated print time.",
+  "week": "7"
+ },
+ "u": "hugo",
+ "words": [
+  "export",
+  "slicer",
+  "printer3d",
+  "hardware",
+  "software"
+ ]
+}

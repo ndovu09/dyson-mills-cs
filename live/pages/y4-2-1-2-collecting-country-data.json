@@ -1,0 +1,272 @@
+{
+ "act": [
+  {
+   "id": "YVuwitBEmn0",
+   "title": [
+    "Adding a bookmark in Chrome",
+    "Ajouter un favori dans Chrome",
+    "Ein Lesezeichen in Chrome hinzufügen",
+    "E Lieszeechen a Chrome derbäisetzen"
+   ],
+   "type": "video"
+  },
+  {
+   "cells": {
+    "A1": [
+     "Country",
+     "Pays",
+     "Land",
+     "Land"
+    ],
+    "A2": [
+     "Luxembourg",
+     "Luxembourg",
+     "Luxemburg",
+     "Lëtzebuerg"
+    ],
+    "A3": [
+     "France",
+     "France",
+     "Frankreich",
+     "Frankräich"
+    ],
+    "A4": [
+     "Germany",
+     "Allemagne",
+     "Deutschland",
+     "Däitschland"
+    ],
+    "A5": [
+     "Belgium",
+     "Belgique",
+     "Belgien",
+     "Belsch"
+    ],
+    "A6": [
+     "Largest",
+     "Le plus grand",
+     "Am größten",
+     "Am gréissten"
+    ],
+    "B1": [
+     "Population (millions)",
+     "Population (millions)",
+     "Bevölkerung (Mio.)",
+     "Bevëlkerung (Mio.)"
+    ]
+   },
+   "cols": [
+    "A",
+    "B"
+   ],
+   "instr": [
+    "Look up the population (in millions) of four countries in the factbook and type them in column B. Then find the largest with =MAX.",
+    "Cherche la population (en millions) de quatre pays dans le factbook et tape-la dans la colonne B. Puis trouve la plus grande avec =MAX.",
+    "Suche die Bevölkerung (in Millionen) von vier Ländern im Factbook und tippe sie in Spalte B. Finde dann mit =MAX die größte.",
+    "Sich d'Bevëlkerung (a Milliounen) vu véier Länner am Factbook an tipp se an d'Kolonn B. Fann dann mat =MAX déi gréisst."
+   ],
+   "lock": [
+    "A1",
+    "B1",
+    "A6"
+   ],
+   "rows": 6,
+   "tasks": [
+    {
+     "cell": "B2",
+     "l": [
+      "Population of Luxembourg in B2",
+      "Population du Luxembourg en B2",
+      "Bevölkerung Luxemburgs in B2",
+      "Bevëlkerung vu Lëtzebuerg an B2"
+     ]
+    },
+    {
+     "cell": "B5",
+     "l": [
+      "Fill in the other three countries",
+      "Remplis les trois autres pays",
+      "Fülle die anderen drei Länder aus",
+      "Fëll déi aner dräi Länner aus"
+     ]
+    },
+    {
+     "cell": "B6",
+     "formula": true,
+     "l": [
+      "B6: =MAX(B2:B5)",
+      "B6 : =MAX(B2:B5)",
+      "B6: =MAX(B2:B5)",
+      "B6: =MAX(B2:B5)"
+     ]
+    }
+   ],
+   "title": [
+    "Our country table",
+    "Notre tableau des pays",
+    "Unsere Ländertabelle",
+    "Eis Länner-Tabell"
+   ],
+   "type": "sheet"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can find data in the world factbook.",
+   "Je sais trouver des données dans le world factbook.",
+   "Ich kann Daten im World Factbook finden.",
+   "Ech kann Donnéeën am World Factbook fannen."
+  ],
+  [
+   "I can organise data in rows and columns.",
+   "Je sais organiser des données en lignes et colonnes.",
+   "Ich kann Daten in Zeilen und Spalten ordnen.",
+   "Ech kann Donnéeën an Zeilen a Kolonnen ordnen."
+  ],
+  [
+   "I can say why the source matters.",
+   "Je sais dire pourquoi la source est importante.",
+   "Ich kann sagen, warum die Quelle wichtig ist.",
+   "Ech kann soen, firwat d'Quell wichteg ass."
+  ]
+ ],
+ "goal": [
+  "To collect data from a reliable source and organise it in a spreadsheet.",
+  "Collecter des données d'une source fiable et les organiser dans un tableur.",
+  "Daten aus einer zuverlässigen Quelle sammeln und in einer Tabelle ordnen.",
+  "Donnéeën aus enger zouverlässeger Quell sammelen an an enger Tabell ordnen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Each row is one country (a record). Each column is one kind of data (a field), like population or area.",
+   "Chaque ligne est un pays (un enregistrement). Chaque colonne est un type de donnée (un champ), comme la population ou la superficie.",
+   "Jede Zeile ist ein Land (ein Datensatz). Jede Spalte ist eine Art von Daten (ein Feld), wie Bevölkerung oder Fläche.",
+   "All Zeil ass e Land (en Datesaz). All Kolonn ass eng Zort Donnéeën (e Feld), wéi Bevëlkerung oder Fläch."
+  ],
+  [
+   "Ask: who made this data, and when? Good data says where it comes from.",
+   "Demande-toi : qui a produit ces données, et quand ? De bonnes données indiquent leur source.",
+   "Frag: Wer hat diese Daten erstellt, und wann? Gute Daten nennen ihre Quelle.",
+   "Fro: Wien huet dës Donnéeë gemaach, a wéini? Gutt Donnéeë soen, wouhier se kommen."
+  ]
+ ],
+ "n": "2.1.2",
+ "next": {
+  "t": [
+   "Making charts",
+   "Créer des graphiques",
+   "Diagramme erstellen",
+   "Grafike maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-3-making-charts/"
+ },
+ "prev": {
+  "t": [
+   "Cells, rows, columns and formulas",
+   "Cellules, lignes, colonnes et formules",
+   "Zellen, Zeilen, Spalten und Formeln",
+   "Zellen, Zeilen, Kolonnen a Formelen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-1-cells-rows-columns-and-formulas/"
+ },
+ "share": [
+  "How do we know the data on this website is accurate? Who made it?",
+  "Comment savoir si les données de ce site sont exactes ? Qui les a produites ?",
+  "Woher wissen wir, dass die Daten auf dieser Website stimmen? Wer hat sie gemacht?",
+  "Wéi wësse mir, ob d'Donnéeën op dëser Websäit stëmmen? Wien huet se gemaach?"
+ ],
+ "slug": "y4-2-1-2-collecting-country-data",
+ "std": {
+  "c": [
+   "E4-DAT-DC-09",
+   "E3-DAT-DC-09"
+  ],
+  "d": [
+   "DA2",
+   "DA6"
+  ],
+  "i": [
+   "1.3.b",
+   "1.5.b"
+  ],
+  "n": [
+   "KS2.6",
+   "KS2.5"
+  ]
+ },
+ "t": [
+  "Collecting country data",
+  "Collecter des données sur des pays",
+  "Länderdaten sammeln",
+  "Länner-Donnéeë sammelen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open the Dyson-Mills world factbook (bookmark it!).",
+    "Ouvre le world factbook Dyson-Mills (ajoute-le aux favoris !).",
+    "Öffne das Dyson-Mills World Factbook (setze ein Lesezeichen!).",
+    "Maach den Dyson-Mills World Factbook op (setz en als Favorit!)."
+   ],
+   "link": [
+    "World factbook",
+    "World Factbook (faits sur les pays)",
+    "World Factbook (Länderfakten)",
+    "World Factbook (Lännerfakten)"
+   ],
+   "url": "https://worldfactbook.ovh/"
+  },
+  [
+   "Before you search, predict: which country has the most people?",
+   "Avant de chercher, prédis : quel pays a le plus d'habitants ?",
+   "Sag vor dem Suchen vorher: Welches Land hat die meisten Einwohner?",
+   "Ier s du sichs, so viraus: Wéi e Land huet déi meescht Awunner?"
+  ],
+  [
+   "Collect your data in Excel: one row per country, one column per type of data.",
+   "Collecte tes données dans Excel : une ligne par pays, une colonne par type de données.",
+   "Sammle deine Daten in Excel: eine Zeile pro Land, eine Spalte pro Datenart.",
+   "Sammel deng Donnéeën am Excel: eng Zeil pro Land, eng Kolonn pro Donnéeënzort."
+  ],
+  [
+   "Save your spreadsheet in OneDrive.",
+   "Enregistre ton tableur dans OneDrive.",
+   "Speichere deine Tabelle in OneDrive.",
+   "Späicher deng Tabell op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "CSTA (Lev 1B)\n1B-DA-06: Organize and present collected data visually to highlight relationships and support a claim. \n1B-AP-09: Create programs [spreadsheets] that use variables to store and modify data.\nISTE 1.3.a (Knowledge Constructor): Use effective research strategies to find resources that support their learning needs.\n1.3.b: Evaluate the accuracy, validity, bias, origin, and relevance of digital content.\nUK Nat. Cur.\"Use search technologies effectively... and be discerning in evaluating digital content.\"",
+  "kq": " Data Integrity: \"How do we know the data on this website is accurate? Who wrote it?\" (Addresses ISTE 1.3.b—evaluating accuracy and bias ).\n Prediction (CSTA 1B-DA-07): \"Before we search, which country do you predict will have the highest population? Why?\" (Encourages hypothesis testing ).\n Efficiency: \"What is the fastest way to copy this data without making a typing mistake?\" (Prompts discussion on copy/paste vs. transcribing and reducing human error).",
+  "res": null,
+  "resT": "Microsoft Excel\n\nICT room\n\nAccess to the DYSON-MILLS worldfactbook.",
+  "teach": "Collecting data for our Spreadsheet.\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nFollow the OneNote and run through how to split the screen and collect data from the DYSON-MILLS world factbook http://worldfactbook.ovh/ , its probably best to work through country by country and if necessary in later lessons reduce or increase the number of countries the children are looking at. Feel free to add additional columns if there is additional details you wish to cover in class.\n\nRigor: Move beyond data entry. Have students estimate the data before finding it (e.g., \"Which country do you think has the highest population?\"). This hits CSTA 1B-DA-07 (Prediction).\n\nData Integrity: Discuss validation. What happens if you type \"Ten\" instead of \"10\" into a cell? (Spreadsheets can't calculate words).\n\nPlenary\n\nUse the screen sharing software to share some success from the children in the class, to build high standards and potentially allow a member of the class to explain something they did well or an obstacle they managed to overcome.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nA lot of this will be based on data collection – they can extend the number of countries to make it more challenging but don’t add additional types of data to collect.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "2"
+ },
+ "u": "sheets",
+ "words": [
+  "data",
+  "datasource",
+  "row",
+  "column"
+ ]
+}

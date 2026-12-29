@@ -1,0 +1,209 @@
+{
+ "act": [
+  {
+   "css": "body {\n  font-family: Arial, sans-serif;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>The Vikings</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <header><h1>The Vikings</h1></header>\n  <main>\n    <section>\n      <p>Welcome to my website about the Vikings.</p>\n    </section>\n    <p>Fact: Vikings used the Sun and stars to navigate.</p>\n    <p>Fact: A longship could carry 60 people.</p>\n    <p>Fact: Vikings played a board game called hnefatafl.</p>\n  </main>\n\n</body>\n</html>",
+   "tasks": [
+    {
+     "l": [
+      "Give all three facts class=\"fact\"",
+      "Donne class=\"fact\" aux trois faits",
+      "Gib allen drei Fakten class=\"fact\"",
+      "Gëff allen dräi Fakten class=\"fact\""
+     ],
+     "min": 3,
+     "sel": ".fact"
+    },
+    {
+     "css": "\\.fact\\s*\\{[^}]*\\}",
+     "l": [
+      "Style .fact in CSS",
+      "Mets en forme .fact en CSS",
+      "Gestalte .fact in CSS",
+      "Gestalt .fact an CSS"
+     ]
+    },
+    {
+     "l": [
+      "Give the welcome section an id",
+      "Donne un id à la section d'accueil",
+      "Gib dem Willkommensabschnitt eine ID",
+      "Gëff der Wëllkommssektioun eng ID"
+     ],
+     "sel": "section[id]"
+    },
+    {
+     "css": "#[A-Za-z][\\w-]*\\s*\\{[^}]*\\}",
+     "l": [
+      "Style the id with # in CSS",
+      "Mets en forme l'id avec # en CSS",
+      "Gestalte die ID mit # in CSS",
+      "Gestalt d'ID mat # an CSS"
+     ]
+    },
+    {
+     "css": "#[0-9a-fA-F]{6}\\b[\\s\\S]*#[0-9a-fA-F]{6}\\b",
+     "l": [
+      "Use at least two hex colours, like #1b4965",
+      "Utilise au moins deux couleurs hexadécimales, comme #1b4965",
+      "Benutze mindestens zwei Hex-Farben, z. B. #1b4965",
+      "Benotz mindestens zwou Hex-Faarwen, wéi #1b4965"
+     ]
+    }
+   ],
+   "title": [
+    "Facts and a special intro",
+    "Des faits et une intro spéciale",
+    "Fakten und ein besonderes Intro",
+    "Fakten an eng speziell Intro"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can style a group of elements with a class.",
+   "Je sais mettre en forme un groupe d'éléments avec une classe.",
+   "Ich kann eine Gruppe von Elementen mit einer Klasse gestalten.",
+   "Ech kann e Grupp vun Elementer mat enger Klass gestalten."
+  ],
+  [
+   "I can style one special element with an id.",
+   "Je sais mettre en forme un élément unique avec un id.",
+   "Ich kann ein besonderes Element mit einer ID gestalten.",
+   "Ech kann ee besonnescht Element mat enger ID gestalten."
+  ],
+  [
+   "I can use hex colours with enough contrast to read easily.",
+   "Je sais utiliser des couleurs hexadécimales avec assez de contraste.",
+   "Ich kann Hex-Farben mit genug Kontrast benutzen.",
+   "Ech kann Hex-Faarwe mat genuch Kontrast benotzen."
+  ]
+ ],
+ "goal": [
+  "To use class and id selectors and choose a readable colour scheme for my site.",
+  "Utiliser les sélecteurs de classe et d'id et choisir une palette de couleurs lisible pour mon site.",
+  "Klassen- und ID-Selektoren benutzen und ein gut lesbares Farbschema für meine Website wählen.",
+  "Klassen- an ID-Selektoren benotzen an e gutt liesbaart Faarfschema fir meng Websäit wielen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A class (.fact) can be used on many elements; an id (#intro) is for one element only. In HTML: <p class=\"fact\"> and <section id=\"intro\">. In CSS: .fact { … } and #intro { … }.",
+   "Une classe (.fact) peut servir à plusieurs éléments ; un id (#intro) à un seul. En HTML : <p class=\"fact\"> et <section id=\"intro\">. En CSS : .fact { … } et #intro { … }.",
+   "Eine Klasse (.fact) kann für viele Elemente gelten, eine ID (#intro) nur für eins. In HTML: <p class=\"fact\"> und <section id=\"intro\">. In CSS: .fact { … } und #intro { … }.",
+   "Eng Klass (.fact) kann op vill Elementer gëllen, eng ID (#intro) just op eent. An HTML: <p class=\"fact\"> an <section id=\"intro\">. An CSS: .fact { … } an #intro { … }."
+  ],
+  [
+   "Hex colours like #1b4965 mix red, green and blue. Pick two or three colours and use them everywhere. Dark text on a light background (or the opposite) has good contrast, so everyone can read it.",
+   "Les couleurs hexadécimales comme #1b4965 mélangent rouge, vert et bleu. Choisis deux ou trois couleurs et utilise-les partout. Un texte foncé sur fond clair (ou l'inverse) a un bon contraste : tout le monde peut le lire.",
+   "Hex-Farben wie #1b4965 mischen Rot, Grün und Blau. Wähle zwei oder drei Farben und benutze sie überall. Dunkler Text auf hellem Hintergrund (oder umgekehrt) hat guten Kontrast, so kann ihn jeder lesen.",
+   "Hex-Faarwe wéi #1b4965 mësche Rout, Gréng a Blo. Wiel zwou oder dräi Faarwen a benotz se iwwerall. Donkelen Text op hellem Hannergrond (oder ëmgedréint) huet e gudde Kontrast, sou kann all Mënsch en liesen."
+  ]
+ ],
+ "n": "2.2.3",
+ "next": {
+  "t": [
+   "The box model and images with credit",
+   "Le modèle de boîte et les images avec la source",
+   "Das Box-Modell und Bilder mit Quellenangabe",
+   "De Box-Modell a Biller mat Quellenugab"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-4-the-box-model-and-images/"
+ },
+ "prev": {
+  "t": [
+   "Page structure: header, nav, main and footer",
+   "Structure de page : header, nav, main et footer",
+   "Seitenstruktur: header, nav, main und footer",
+   "Säitestruktur: header, nav, main a footer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-2-page-structure-header-nav-main-footer/"
+ },
+ "share": [
+  "When would you use a class, and when would you use an id?",
+  "Quand utiliserais-tu une classe, et quand un id ?",
+  "Wann benutzt du eine Klasse und wann eine ID?",
+  "Wéini benotz du eng Klass a wéini eng ID?"
+ ],
+ "slug": "y6-2-2-3-css-classes-ids-and-colour-schemes",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E3-PRO-RD-07"
+  ],
+  "d": [
+   "AP3",
+   "CA3"
+  ],
+  "i": [
+   "1.6.a"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "CSS: classes, ids and colour schemes",
+  "CSS : classes, ids et palettes de couleurs",
+  "CSS: Klassen, IDs und Farbschemata",
+  "CSS: Klassen, IDen a Faarfschemaen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open your .html and .css files in Notepad (right-click > Open with > Notepad), and open index.html in Chrome. Put the two windows side by side.",
+   "Ouvre tes fichiers .html et .css dans le Bloc-notes (clic droit > Ouvrir avec > Bloc-notes) et ouvre index.html dans Chrome. Place les deux fenêtres côte à côte.",
+   "Öffne deine .html- und .css-Dateien im Windows-Editor Notepad (Rechtsklick > Öffnen mit > Editor) und index.html in Chrome. Stelle beide Fenster nebeneinander.",
+   "Maach deng .html- an .css-Fichieren am Notepad op (Rietsklick > Opmaache mat > Editor) an index.html am Chrome. Stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Choose a colour scheme of two or three colours that suit your topic. Add classes for things that repeat (facts, quotes, captions) and an id for one special part.",
+   "Choisis une palette de deux ou trois couleurs adaptée à ton sujet. Ajoute des classes pour ce qui se répète (faits, citations, légendes) et un id pour une partie spéciale.",
+   "Wähle ein Farbschema aus zwei oder drei Farben, das zu deinem Thema passt. Füge Klassen für Wiederkehrendes hinzu (Fakten, Zitate, Bildunterschriften) und eine ID für einen besonderen Teil.",
+   "Wiel e Faarfschema vun zwou oder dräi Faarwen, dat bei däin Thema passt. Setz Klasse fir Saachen, déi widderkommen (Fakten, Zitater, Bildënnerschrëften), an eng ID fir een besonneschen Deel."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can use class and id selectors and choose a readable colour scheme.\n\nSC\nI can style a group of elements with a class.\nI can style one special element with an id.\nI can use hex colours with enough contrast to read easily.",
+  "kq": "When do you use a class and when an id? Why does contrast matter? Which colours suit your topic?",
+  "res": null,
+  "resT": "Lesson page\nNotepad and Chrome\nOptional: a colour contrast checker website",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; show two versions of a page, one with poor contrast. Which is easier to read?\n10–20 min · Teach: .class and #id selectors, hex colours, choosing a scheme of two or three colours, contrast.\n20–35 min · Facts and a special intro on the lesson page.\n35–55 min · Pupils add classes and an id to their own site and apply their colour scheme in style.css.\n55–60 min · Plenary: when would you use a class, and when an id?",
+  "ud": "Support: a list of ready-made hex colour pairs with good contrast.\nChallenge: use a free contrast checker to test their colours and explain the result.",
+  "week": "3"
+ },
+ "u": "html",
+ "words": [
+  "css",
+  "stylesheet",
+  "contrast"
+ ]
+}

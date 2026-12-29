@@ -1,0 +1,279 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "🧒",
+     "id": "p",
+     "l": [
+      "Only people",
+      "Seulement les personnes",
+      "Nur Menschen",
+      "Nëmme Mënschen"
+     ]
+    },
+    {
+     "e": "🤖",
+     "id": "r",
+     "l": [
+      "Robots can be made to do it",
+      "On peut faire faire ça à un robot",
+      "Roboter können es gemacht bekommen",
+      "E Roboter ka gemaach ginn, dat ze maachen"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "p",
+     "e": "😢",
+     "l": [
+      "Feel sad",
+      "Être triste",
+      "Traurig sein",
+      "Traureg sinn"
+     ]
+    },
+    {
+     "bin": "p",
+     "e": "💡",
+     "l": [
+      "Have a new idea of their own",
+      "Avoir une idée bien à soi",
+      "Eine eigene neue Idee haben",
+      "Eng eegen nei Iddi hunn"
+     ]
+    },
+    {
+     "bin": "p",
+     "e": "🤗",
+     "l": [
+      "Love their family",
+      "Aimer sa famille",
+      "Seine Familie lieb haben",
+      "Seng Famill gär hunn"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🗣️",
+     "l": [
+      "Say “Hello!”",
+      "Dire « Bonjour ! »",
+      "„Hallo!“ sagen",
+      "„Moien!“ soen"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🎵",
+     "l": [
+      "Play a song",
+      "Jouer une chanson",
+      "Ein Lied spielen",
+      "E Lidd spillen"
+     ]
+    },
+    {
+     "bin": "r",
+     "e": "🚗",
+     "l": [
+      "Move around the room",
+      "Se déplacer dans la pièce",
+      "Durch den Raum fahren",
+      "Duerch de Sall fueren"
+     ]
+    }
+   ],
+   "title": [
+    "Who can do it?",
+    "Qui sait le faire ?",
+    "Wer kann das?",
+    "Wien kann dat?"
+   ],
+   "type": "sort"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "No, a person made it say that",
+       "Non, une personne lui a fait dire ça",
+       "Nein, ein Mensch hat es ihm beigebracht",
+       "Neen, e Mënsch huet him dat bäibruecht"
+      ],
+      [
+       "Yes, robots have feelings",
+       "Oui, les robots ont des sentiments",
+       "Ja, Roboter haben Gefühle",
+       "Jo, Roboteren hu Gefiller"
+      ]
+     ],
+     "pic": "🤖",
+     "q": [
+      "Dash says “I love you!”. Does Dash really feel love?",
+      "Dash dit « Je t'aime ! ». Est-ce que Dash ressent vraiment de l'amour ?",
+      "Dash sagt „Ich hab dich lieb!“. Fühlt Dash wirklich Liebe?",
+      "Den Dash seet „Ech hunn dech gär!“. Fillt den Dash wierklech Léift?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "No, maybe its battery is empty or its program ended",
+       "Non, sa batterie est peut-être vide ou son programme est fini",
+       "Nein, vielleicht ist der Akku leer oder das Programm zu Ende",
+       "Neen, vläicht ass d'Batterie eidel oder de Programm fäerdeg"
+      ],
+      [
+       "Yes, it needs a nap",
+       "Oui, il a besoin d'une sieste",
+       "Ja, er braucht ein Nickerchen",
+       "Jo, e brauch e Schlëffchen"
+      ]
+     ],
+     "pic": "🔋",
+     "q": [
+      "The robot stops moving. Is it tired?",
+      "Le robot s'arrête. Est-il fatigué ?",
+      "Der Roboter bleibt stehen. Ist er müde?",
+      "De Roboter bleift stoen. Ass e midd?"
+     ]
+    }
+   ],
+   "title": [
+    "Does the robot feel it?",
+    "Le robot le ressent-il ?",
+    "Fühlt der Roboter das?",
+    "Fillt de Roboter dat?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "can": [
+  [
+   "I can name things only people can do.",
+   "Je sais nommer des choses que seules les personnes savent faire.",
+   "Ich kann Dinge nennen, die nur Menschen können.",
+   "Ech kann Saachen nennen, déi nëmme Mënsche kënnen."
+  ],
+  [
+   "I can explain that a robot only does what it was made to do.",
+   "Je sais expliquer qu'un robot fait seulement ce pour quoi il a été fabriqué.",
+   "Ich kann erklären, dass ein Roboter nur tut, wofür er gemacht wurde.",
+   "Ech kann erklären, datt e Roboter nëmmen dat mécht, fir wat e gemaach gouf."
+  ],
+  [
+   "I can say that robots do not have feelings.",
+   "Je sais dire que les robots n'ont pas de sentiments.",
+   "Ich kann sagen, dass Roboter keine Gefühle haben.",
+   "Ech ka soen, datt Roboteren keng Gefiller hunn."
+  ]
+ ],
+ "goal": [
+  "To know that computers can be made to copy what people do, but they do not think or feel.",
+  "Savoir que les ordinateurs peuvent imiter ce que font les gens, mais qu'ils ne pensent pas et ne ressentent rien.",
+  "Wissen, dass Computer nachmachen können, was Menschen tun, aber nicht denken oder fühlen.",
+  "Wëssen, datt Computeren nomaache kënnen, wat Leit maachen, mee net denken oder fillen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "People can make computers and robots that talk, move, play music and even say “I'm happy”.",
+   "Les gens peuvent fabriquer des ordinateurs et des robots qui parlent, bougent, jouent de la musique et disent même « Je suis content ».",
+   "Menschen können Computer und Roboter bauen, die sprechen, sich bewegen, Musik spielen und sogar „Ich bin froh“ sagen.",
+   "Leit kënne Computeren a Roboteren maachen, déi schwätzen, sech beweegen, Musek spillen a souguer „Ech si frou“ soen."
+  ],
+  [
+   "But they do not think or feel. They follow instructions that people wrote. When Dash says “I love you”, a person told it to say that.",
+   "Mais ils ne pensent pas et ne ressentent rien. Ils suivent des instructions écrites par des personnes. Quand Dash dit « Je t'aime », c'est une personne qui lui a dit de le dire.",
+   "Aber sie denken und fühlen nicht. Sie befolgen Anweisungen, die Menschen geschrieben haben. Wenn Dash „Ich hab dich lieb“ sagt, hat ihm ein Mensch das beigebracht.",
+   "Mee si denken a fillen net. Si follegen Instruktiounen, déi Leit geschriwwen hunn. Wann den Dash „Ech hunn dech gär“ seet, huet e Mënsch him gesot, dat ze soen."
+  ]
+ ],
+ "n": "3.3.1",
+ "next": {
+  "t": [
+   "AI all around us",
+   "L'IA tout autour de nous",
+   "KI überall um uns",
+   "KI iwwerall ronderëm eis"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-3-2-ai-all-around-us/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Pictograms",
+   "Évaluation de fin d'unité: Pictogrammes",
+   "Abschlusstest der Einheit: Piktogramme",
+   "Evaluatioun um Enn vun der Eenheet: Piktogrammer"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-2-pictograms-end-of-unit-assessment/"
+ },
+ "share": [
+  "What is one thing you can do that a robot never could?",
+  "Quelle est une chose que tu sais faire et qu'un robot ne pourrait jamais faire ?",
+  "Was kannst du, was ein Roboter nie könnte?",
+  "Wat kanns du, wat e Roboter ni kéint?"
+ ],
+ "slug": "yr2-term-3-3-1-robot-or-person",
+ "std": {
+  "c": [
+   "E1-SOC-HU-15"
+  ],
+  "d": [
+   "1-AI1"
+  ],
+  "i": [
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS1.5"
+  ]
+ },
+ "t": [
+  "Robot or person?",
+  "Robot ou personne ?",
+  "Roboter oder Mensch?",
+  "Roboter oder Mënsch?"
+ ],
+ "task": [
+  [
+   "Robot station: in the Wonder app, make Dash say “I am happy!” when it hears a clap (or use the Speak block for Sphero in Sphero Edu).",
+   "Atelier robot : dans l'appli Wonder, fais dire « Je suis content ! » à Dash quand il entend un clap (ou utilise le bloc Parler pour Sphero dans Sphero Edu).",
+   "Roboterstation: Lass Dash in der Wonder-App „Ich bin froh!“ sagen, wenn er ein Klatschen hört (oder nutze den Sprechen-Block für Sphero in Sphero Edu).",
+   "Roboterstatioun: Looss den Dash an der Wonder-App „Ech si frou!“ soen, wann en e Klatschen héiert (oder benotz de Schwätze-Block fir de Sphero am Sphero Edu)."
+  ],
+  [
+   "Talk with your partner: did Dash really feel happy? How do you know?",
+   "Discute avec ton camarade : Dash était-il vraiment content ? Comment le sais-tu ?",
+   "Sprich mit deinem Partner: War Dash wirklich froh? Woher weißt du das?",
+   "Schwätz mat dengem Partner: War den Dash wierklech frou? Wéi weess du dat?"
+  ],
+  [
+   "Record your answer in Seesaw with the microphone.",
+   "Enregistre ta réponse dans Seesaw avec le micro.",
+   "Nimm deine Antwort in Seesaw mit dem Mikrofon auf.",
+   "Nim deng Äntwert am Seesaw mam Mikro op."
+  ]
+ ],
+ "tn": {
+  "goal": "Added December 2026 by the school with help from Claude (AI); NOT part of Louise Firth's planning. Draft KS1 1-AI1: computers can mimic human behaviour but do not think or feel.",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: 'Robot or person?' – children stand on the robot side or person side of the room as you read statements (feels sad, plays a song, has a new idea, moves around).\n\nMain: sorting activity on the pupil page. Robot station: in small groups, children use the Wonder app to make Dash say 'I am happy!' when it hears a clap (Sphero Edu Speak block also works). Discuss: did Dash feel happy, or did we tell it to say that?\n\nPlenary: one thing you can do that a robot never could. Idea drawn from Day of AI (MIT RAISE) K-2 'Machines all around us'.",
+  "ud": "Adult support at the robot station; more able children program Dash to say different things for different sounds and explain why it is still not feeling.",
+  "week": "Lesson 1 (new, December 2026)"
+ },
+ "u": "ai",
+ "words": [
+  "robot",
+  "ai"
+ ]
+}

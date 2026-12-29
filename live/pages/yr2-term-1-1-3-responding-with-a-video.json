@@ -1,0 +1,293 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "📝",
+     "l": [
+      "Open the activity.",
+      "Ouvre l'activité.",
+      "Öffne die Aktivität.",
+      "Maach d'Aktivitéit op."
+     ]
+    },
+    {
+     "e": "➕",
+     "l": [
+      "Tap to add your response.",
+      "Touche pour ajouter ta réponse.",
+      "Tippe, um deine Antwort hinzuzufügen.",
+      "Tipp, fir deng Äntwert derbäizesetzen."
+     ]
+    },
+    {
+     "e": "🎥",
+     "l": [
+      "Choose the video tool.",
+      "Choisis l'outil vidéo.",
+      "Wähle das Video-Werkzeug.",
+      "Wiel d'Video-Geschir."
+     ]
+    },
+    {
+     "e": "🔴",
+     "l": [
+      "Press the red button and speak.",
+      "Appuie sur le bouton rouge et parle.",
+      "Drück auf den roten Knopf und sprich.",
+      "Dréck op de roude Knäppchen a schwätz."
+     ]
+    },
+    {
+     "e": "⏹️",
+     "l": [
+      "Press it again to stop.",
+      "Appuie encore pour arrêter.",
+      "Drück noch einmal, um zu stoppen.",
+      "Dréck nach eng Kéier, fir ze stoppen."
+     ]
+    },
+    {
+     "e": "✅",
+     "l": [
+      "Tap the green tick to save.",
+      "Touche la coche verte pour enregistrer.",
+      "Tippe auf den grünen Haken, um zu speichern.",
+      "Tipp op de gréngen Haken, fir ze späicheren."
+     ]
+    }
+   ],
+   "title": [
+    "Making a video in Seesaw",
+    "Faire une vidéo dans Seesaw",
+    "Ein Video in Seesaw machen",
+    "E Video am Seesaw maachen"
+   ],
+   "type": "order"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🦖",
+        "l": [
+         "T. rex",
+         "le T. rex",
+         "den T. rex",
+         "den T. rex"
+        ]
+       },
+       {
+        "e": "🦕",
+        "l": [
+         "Diplodocus",
+         "le diplodocus",
+         "den Diplodocus",
+         "den Diplodocus"
+        ]
+       },
+       {
+        "e": "🥚",
+        "l": [
+         "dinosaur eggs",
+         "les œufs de dinosaures",
+         "Dinosaurier-Eier",
+         "Dinosaurierseeër"
+        ]
+       },
+       {
+        "e": "🦴",
+        "l": [
+         "fossils",
+         "les fossiles",
+         "Fossilien",
+         "Fossilien"
+        ]
+       }
+      ],
+      [
+       {
+        "l": [
+         "they are huge",
+         "ils sont énormes",
+         "sie riesig sind",
+         "se risseg sinn"
+        ]
+       },
+       {
+        "l": [
+         "they lived long ago",
+         "ils ont vécu il y a très longtemps",
+         "sie vor langer Zeit lebten",
+         "se viru laanger Zäit gelieft hunn"
+        ]
+       },
+       {
+        "l": [
+         "I like their teeth",
+         "j'aime leurs dents",
+         "ich ihre Zähne mag",
+         "ech hir Zänn gär hunn"
+        ]
+       },
+       {
+        "l": [
+         "they are a mystery",
+         "ils sont mystérieux",
+         "sie ein Rätsel sind",
+         "se e Rätsel sinn"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "I would like to learn about {0} because {1}.",
+      "J'aimerais apprendre des choses sur {0} parce que {1}.",
+      "Ich möchte etwas über {0} lernen, weil {1}.",
+      "Ech géif gär eppes iwwer {0} léieren, well {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Plan what to say",
+    "Prépare ce que tu vas dire",
+    "Plane, was du sagst",
+    "Plang, wat s du sees"
+   ],
+   "type": "build"
+  }
+ ],
+ "can": [
+  [
+   "I can scan a QR code to log in to Seesaw.",
+   "Je sais scanner un QR code pour me connecter à Seesaw.",
+   "Ich kann einen QR-Code scannen, um mich bei Seesaw anzumelden.",
+   "Ech kann e QR-Code scannen, fir mech bei Seesaw unzemellen."
+  ],
+  [
+   "I can find and use the video tool in Seesaw.",
+   "Je sais trouver et utiliser l'outil vidéo dans Seesaw.",
+   "Ich kann das Video-Werkzeug in Seesaw finden und nutzen.",
+   "Ech kann d'Video-Geschir am Seesaw fannen a benotzen."
+  ],
+  [
+   "I can respond to an activity with a video.",
+   "Je sais répondre à une activité avec une vidéo.",
+   "Ich kann auf eine Aktivität mit einem Video antworten.",
+   "Ech kann op eng Aktivitéit mat engem Video äntweren."
+  ]
+ ],
+ "goal": [
+  "To respond to a Seesaw activity by taking a video.",
+  "Répondre à une activité Seesaw en filmant une vidéo.",
+  "Auf eine Seesaw-Aktivität mit einem Video antworten.",
+  "Op eng Seesaw-Aktivitéit mat engem Video äntweren."
+ ],
+ "kind": "lesson",
+ "learn": [
+  [
+   "A photo is one still picture. A video records moving pictures and sound.",
+   "Une photo est une image fixe. Une vidéo enregistre des images qui bougent et du son.",
+   "Ein Foto ist ein stehendes Bild. Ein Video nimmt bewegte Bilder und Ton auf.",
+   "Eng Foto ass e stoend Bild. E Video hëlt beweegt Biller an Toun op."
+  ],
+  [
+   "Press the red button to start recording, and press it again to stop.",
+   "Appuie sur le bouton rouge pour commencer à filmer, puis encore une fois pour arrêter.",
+   "Drück auf den roten Knopf, um die Aufnahme zu starten, und noch einmal, um sie zu stoppen.",
+   "Dréck op de roude Knäppchen, fir d'Opnam ze starten, an nach eng Kéier, fir se ze stoppen."
+  ],
+  [
+   "Hold the iPad still and keep your friend in the middle of the screen.",
+   "Tiens l'iPad immobile et garde ton ami au milieu de l'écran.",
+   "Halte das iPad ruhig und behalte deinen Freund in der Mitte des Bildschirms.",
+   "Hal den iPad roueg a behal däi Frënd an der Mëtt vum Bildschierm."
+  ]
+ ],
+ "n": "1.1.3",
+ "next": {
+  "t": [
+   "Responding with a voice recording",
+   "Répondre avec un enregistrement audio",
+   "Mit einer Sprachaufnahme antworten",
+   "Mat enger Stëmmopnam äntweren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-4-responding-with-a-voice-recording/"
+ },
+ "prev": {
+  "t": [
+   "Responding with a photo",
+   "Répondre avec une photo",
+   "Mit einem Foto antworten",
+   "Mat enger Foto äntweren"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-1-1-2-responding-with-a-photo/"
+ },
+ "share": [
+  "When is a video better than a photo?",
+  "Quand une vidéo est-elle mieux qu'une photo ?",
+  "Wann ist ein Video besser als ein Foto?",
+  "Wéini ass e Video besser wéi eng Foto?"
+ ],
+ "slug": "yr2-term-1-1-3-responding-with-a-video",
+ "std": {
+  "c": [
+   "E1-SYS-HW-11",
+   "E1-SOC-CE-16"
+  ],
+  "d": [
+   "1-CA1",
+   "1-CS3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.d"
+  ],
+  "n": [
+   "KS1.4"
+  ]
+ },
+ "t": [
+  "Responding with a video",
+  "Répondre avec une vidéo",
+  "Mit einem Video antworten",
+  "Mat engem Video äntweren"
+ ],
+ "task": [
+  [
+   "Scan the class QR code and log in to Seesaw.",
+   "Scanne le QR code de la classe et connecte-toi à Seesaw.",
+   "Scanne den QR-Code der Klasse und melde dich bei Seesaw an.",
+   "Scann de QR-Code vun der Klass a mell dech bei Seesaw un."
+  ],
+  [
+   "Find today's activity.",
+   "Trouve l'activité du jour.",
+   "Finde die heutige Aktivität.",
+   "Fann d'Aktivitéit vun haut."
+  ],
+  [
+   "Take a short video of a friend saying: “I would like to learn about…”",
+   "Filme une courte vidéo d'un ami qui dit : « J'aimerais apprendre… »",
+   "Nimm ein kurzes Video von einem Freund auf, der sagt: „Ich möchte etwas lernen über …“",
+   "Film e kuerze Video vun engem Frënd, deen seet: „Ech géif gär eppes léieren iwwer …“"
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To respond to an activity in Seesaw by taking a video. Success Criteria: I can use the camera app to scan a QR code and log in. I can find and use the video function within Seesaw. I can respond to a Seesaw Activity.",
+  "res": null,
+  "seesaw": "https://app.seesaw.me/pages/shared_activity?prompt_id=prompt.89e3634b-9411-49d4-b268-0d95c7e6a152&share_token=x5QIHr-mRqOy1iGptP6lqA",
+  "teach": "Main Learning: Ask the children how we log in to seesaw. Can they remember? Recap this as appropriate. Explain that one of the main ways we record our learning is on seesaw and that sometimes we need to do this by taking a video. Using Apple Airplay or the visualizer, show the children how to access the activities that have been assigned. You could ask on the children to come and demonstrate and be a ‘Tiny Teacher’. Then, model how to take a video by using the video function. It would be a good idea to model with a TA, then the correct language structure of ‘I would like to learn…’ can also be modelled. At this point it is a good idea to show the children how to focus the camera on what they are taking a photo of (although this is not the focus of the lesson.) Individual Activity: Children to take a short video of a friend stating what they want to learn about dinosaurs, ensuring that they are responding to the appropriate activity and that the friend is broadly in the frame.",
+  "ud": "Support The children may need help to access the correct area within Seesaw. Identify children who may need support with fine motor (using index finger) or SMSC support with sharing. Sentence stem on activity. EAL Basic language building e.g iPad, open, app, share, video, activity, seesaw Evidence of Learning Activity on Seesaw has been responded to. Resources iPads Seesaw activity assigned (PDF saved with the school planning)",
+  "week": "Week 4"
+ },
+ "u": "seesaw",
+ "words": [
+  "video",
+  "record",
+  "activity",
+  "seesaw"
+ ]
+}

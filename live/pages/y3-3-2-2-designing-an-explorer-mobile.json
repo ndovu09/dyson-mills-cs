@@ -1,0 +1,301 @@
+{
+ "act": [
+  {
+   "id": "VoSR51335XU",
+   "title": [
+    "Creating bug hotels in Tinkercad",
+    "Créer des hôtels à insectes dans Tinkercad",
+    "Insektenhotels in Tinkercad gestalten",
+    "Insektenhoteller an Tinkercad gestalten"
+   ],
+   "type": "video"
+  },
+  {
+   "bins": [
+    {
+     "e": "🧱",
+     "id": "s",
+     "l": [
+      "Solid",
+      "Plein",
+      "Volumen",
+      "Voll"
+     ]
+    },
+    {
+     "e": "⭕",
+     "id": "h",
+     "l": [
+      "Hole",
+      "Trou",
+      "Bohrung",
+      "Lach"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "s",
+     "e": "🚙",
+     "l": [
+      "the body of the vehicle",
+      "la carrosserie",
+      "die Karosserie",
+      "d'Karosserie"
+     ]
+    },
+    {
+     "bin": "s",
+     "e": "🛞",
+     "l": [
+      "the wheels",
+      "les roues",
+      "die Räder",
+      "d'Rieder"
+     ]
+    },
+    {
+     "bin": "h",
+     "e": "🪟",
+     "l": [
+      "the windows",
+      "les fenêtres",
+      "die Fenster",
+      "d'Fënsteren"
+     ]
+    },
+    {
+     "bin": "h",
+     "e": "🚪",
+     "l": [
+      "a door opening",
+      "l'ouverture d'une porte",
+      "eine Türöffnung",
+      "eng Dieröffnung"
+     ]
+    }
+   ],
+   "title": [
+    "Solid or hole?",
+    "Plein ou trou ?",
+    "Volumen oder Bohrung?",
+    "Voll oder Lach?"
+   ],
+   "type": "sort"
+  },
+  {
+   "frames": [
+    {
+     "slots": [
+      [
+       {
+        "e": "🟦",
+        "l": [
+         "box",
+         "pavé",
+         "Quader",
+         "Quader"
+        ]
+       },
+       {
+        "e": "🔵",
+        "l": [
+         "half sphere",
+         "demi-sphère",
+         "Halbkugel",
+         "Hallefkugel"
+        ]
+       }
+      ],
+      [
+       {
+        "e": "⚫",
+        "l": [
+         "cylinders",
+         "cylindres",
+         "Zylinder",
+         "Zylinneren"
+        ]
+       },
+       {
+        "e": "🍩",
+        "l": [
+         "toruses",
+         "tores",
+         "Ringe (Tori)",
+         "Réng (Tori)"
+        ]
+       }
+      ]
+     ],
+     "text": [
+      "The body will be a {0} and the wheels will be {1}.",
+      "La carrosserie sera un(e) {0} et les roues seront des {1}.",
+      "Die Karosserie wird ein {0} und die Räder werden {1}.",
+      "D'Karosserie gëtt e(n) {0} an d'Rieder ginn {1}."
+     ]
+    }
+   ],
+   "title": [
+    "Plan your explorer mobile",
+    "Planifie ton véhicule",
+    "Plane dein Entdeckerfahrzeug",
+    "Plang däin Entdeckerauto"
+   ],
+   "type": "build"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can plan which shapes I need before I build.",
+   "Je sais prévoir les formes nécessaires avant de construire.",
+   "Ich kann planen, welche Formen ich brauche, bevor ich baue.",
+   "Ech kann plangen, wéi eng Formen ech brauch, ier ech bauen."
+  ],
+  [
+   "I can use holes to cut shapes.",
+   "Je sais utiliser des trous pour découper des formes.",
+   "Ich kann mit Bohrungen Formen ausschneiden.",
+   "Ech kann mat Lächer Formen ausschneiden."
+  ],
+  [
+   "I can credit the author whose ideas I used.",
+   "Je sais citer l'auteur dont j'ai utilisé les idées.",
+   "Ich kann den Autor nennen, dessen Ideen ich benutzt habe.",
+   "Ech kann den Auteur nennen, deem seng Iddien ech benotzt hunn."
+  ]
+ ],
+ "goal": [
+  "To design a vehicle from the story, choosing shapes that fit its parts.",
+  "Concevoir un véhicule de l'histoire en choisissant des formes adaptées.",
+  "Ein Fahrzeug aus der Geschichte entwerfen und passende Formen wählen.",
+  "E Gefier aus der Geschicht entwerfen a passend Forme wielen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A hole shape cuts away from a solid shape when you group them, like making windows or wheel arches.",
+   "Une forme trou creuse une forme pleine quand on les groupe, par exemple pour faire des fenêtres.",
+   "Eine Bohrung schneidet beim Gruppieren aus einer Volumenform heraus, zum Beispiel für Fenster.",
+   "Eng Lach-Form schneit beim Gruppéieren aus enger voller Form eraus, z. B. fir Fënsteren."
+  ],
+  [
+   "The idea comes from Philip Reeve's book, so we say so: “Inspired by Oliver and the Seawigs by Philip Reeve”.",
+   "L'idée vient du livre de Philip Reeve, alors on le dit : « Inspiré d'Oliver and the Seawigs de Philip Reeve ».",
+   "Die Idee stammt aus Philip Reeves Buch, also sagen wir das: „Nach Oliver and the Seawigs von Philip Reeve“.",
+   "D'Iddi kënnt aus dem Philip Reeve sengem Buch, also soe mir dat: „No Oliver and the Seawigs vum Philip Reeve“."
+  ]
+ ],
+ "n": "3.2.2",
+ "next": {
+  "t": [
+   "Designing the Thurlstone",
+   "Concevoir le Thurlstone",
+   "Den Thurlstone gestalten",
+   "Den Thurlstone gestalten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-3-designing-the-thurlstone/"
+ },
+ "prev": {
+  "t": [
+   "Introduction to Tinkercad: a name tag",
+   "Introduction à Tinkercad : un badge",
+   "Einführung in Tinkercad: ein Namensschild",
+   "Aféierung an Tinkercad: en Nummschëld"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-3-2-1-making-a-name-tag/"
+ },
+ "share": [
+  "If this were a real vehicle, which parts would be hardware and which would need software?",
+  "Si c'était un vrai véhicule, quelles parties seraient du matériel et lesquelles auraient besoin d'un logiciel ?",
+  "Wenn das ein echtes Fahrzeug wäre: Welche Teile wären Hardware, welche bräuchten Software?",
+  "Wann dat e richtegt Gefier wier: Wéi eng Deeler wieren Hardware, wéi eng bräichte Software?"
+ ],
+ "slug": "y3-3-2-2-designing-an-explorer-mobile",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E3-SOC-HU-18"
+  ],
+  "d": [
+   "CA2",
+   "CA1"
+  ],
+  "i": [
+   "1.4.a",
+   "1.2.c"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Designing an explorer mobile",
+  "Concevoir un véhicule d'explorateur",
+  "Ein Entdeckerfahrzeug entwerfen",
+  "En Entdeckerauto entwerfen"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up while everyone logs in.",
+    "Échauffement de frappe pendant que tout le monde se connecte.",
+    "Tipp-Aufwärmen, während sich alle anmelden.",
+    "Tipp-Opwiermen, wärend jiddereen sech umellt."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Log in to Tinkercad with your class nickname (never your full name).",
+    "Connecte-toi à Tinkercad avec ton pseudo de classe (jamais ton nom complet).",
+    "Melde dich bei Tinkercad mit deinem Klassen-Spitznamen an (nie mit deinem vollen Namen).",
+    "Mell dech bei Tinkercad mat dengem Klassen-Spëtznumm un (ni mat dengem ganzen Numm)."
+   ],
+   "link": "Tinkercad",
+   "url": "https://www.tinkercad.com/joinclass"
+  },
+  [
+   "Listen to or reread the description of the explorer mobile. List the parts it needs.",
+   "Écoute ou relis la description du véhicule. Liste ses parties.",
+   "Höre oder lies die Beschreibung des Fahrzeugs noch einmal. Schreibe seine Teile auf.",
+   "Lauschter oder lies d'Beschreiwung vum Gefier nach eng Kéier. Schreif seng Deeler op."
+  ],
+  [
+   "Build it, then add “Inspired by Philip Reeve” as text on your design or in your post.",
+   "Construis-le, puis ajoute « Inspiré de Philip Reeve » sur ton modèle ou dans ton message.",
+   "Baue es und füge „Nach Philip Reeve“ als Text zu deinem Design oder Beitrag hinzu.",
+   "Bau et a setz „No Philip Reeve“ als Text op däin Design oder an däi Post."
+  ],
+  [
+   "Share a screenshot of your design with your teacher.",
+   "Partage une capture de ton modèle avec ton enseignant.",
+   "Teile einen Screenshot deines Designs mit deiner Lehrkraft.",
+   "Deel e Screenshot vun dengem Design mat dengem Enseignant."
+  ]
+ ],
+ "tn": {
+  "goal": "UKNC: Design, write and debug programs that accomplish specific goals.\n\nCSTA 1B-CS-02: Model how hardware and software work together to accomplish tasks.\n\nISTE 1.4.a: Use a deliberate design process for generating ideas and creating innovative artifacts.",
+  "kq": " ISTE 1.4.a: Before you start building, which shapes from the library will best represent the parts of a mobile vehicle described in Oliver and the Seawigs? \n CSTA 1B-CS-02: If this were a real vehicle, which parts would be the \"input\" (like a steering wheel) and which would be the \"output\" (like moving wheels)? \n UKNC: How can we \"debug\" our design if the shapes are floating in the air instead of being connected? \n Critical Thinking: How does changing the \"view\" (Top, Front, Side) help you make sure your shapes are actually touching?",
+  "res": null,
+  "resT": "OneNote\nTinkerCAD website\nCopies of ‘Oliver and the Seawigs’ or use of the embedded videos in the OneNote.",
+  "teach": "Design the explorer mobile\n\nStarter:\nBegin the lesson with the typing app (ndovu.org.uk/type) so the children have a focused task whilst the rest login.\n\nMain:\n\nThis lesson basically follows the same format as the last lesson but this time the children will be working on designing an explorer mobile from the story they can use the videos in the OneNote to remind them of the events and descriptions in the story.\n\nInclude a 5-minute discussion about Attribution. Explain that because they are using ideas from an author (Philip Reeve), they should \"give credit\" in their project titles or descriptions.\n\nExplicitly teach Decomposition. Before starting on the computer, ask children to \"break down\" the Thurlstone or Mobile into simple 3D shapes (cubes, spheres, etc.) on paper or in discussion.\n\nPlenary:\n\nUse the sharing software to highlight a success story – this might not be a finished model – it might just be a well designed or connected section.",
+  "ud": "Children will be shown what to do at the start of the session – there is a video in OneNote to support this so the teacher will be able to focus on LA – children should also be encouraged to help each other (not to do it for them).",
+  "week": "2"
+ },
+ "u": "tinkercad",
+ "words": [
+  "hole",
+  "group",
+  "design3d",
+  "copyright"
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "act": [
+  {
+   "goals": [
+    {
+     "id": "repeat",
+     "l": [
+      "A repeating rhythm pattern (both halves the same)",
+      "Un motif rythmique qui se répète (les deux moitiés identiques)",
+      "Ein sich wiederholendes Rhythmusmuster (beide Hälften gleich)",
+      "E Rhythmusmuster, dat sech widderhëlt (béid Hallschente gläich)"
+     ]
+    },
+    {
+     "id": "highlow",
+     "l": [
+      "Notes at different heights: deep booms and high whistles",
+      "Des notes de hauteurs différentes : boums graves et sifflements aigus",
+      "Töne in verschiedenen Höhen: tiefes Knallen und hohes Pfeifen",
+      "Téin a verschiddenen Héichten: déift Knuppen an héicht Päifen"
+     ]
+    },
+    {
+     "id": "tempo",
+     "l": [
+      "A tempo that matches the feeling",
+      "Un tempo qui correspond à l'ambiance",
+      "Ein Tempo, das zum Gefühl passt",
+      "En Tempo, deen zum Gefill passt"
+     ]
+    }
+   ],
+   "pic": "🎆🎇✨",
+   "pitches": 5,
+   "rhythm": 1,
+   "steps": 16,
+   "type": "song"
+  }
+ ],
+ "can": [
+  [
+   "I can create a piece of music that matches a picture.",
+   "Je sais créer un morceau qui correspond à une image.",
+   "Ich kann Musik passend zu einem Bild erschaffen.",
+   "Ech kann Musek passend zu engem Bild maachen."
+  ],
+  [
+   "I can add a sequence of notes to my rhythm.",
+   "Je sais ajouter une suite de notes à mon rythme.",
+   "Ich kann meinem Rhythmus eine Tonfolge hinzufügen.",
+   "Ech kann mengem Rhythmus eng Rei vun Téin derbäisetzen."
+  ],
+  [
+   "I can review and improve my music.",
+   "Je sais revoir et améliorer ma musique.",
+   "Ich kann meine Musik prüfen und verbessern.",
+   "Ech kann meng Musek iwwerpréiwen a verbesseren."
+  ]
+ ],
+ "goal": [
+  "To create music for a purpose, then review and improve it.",
+  "Créer une musique avec un but, puis la revoir et l'améliorer.",
+  "Musik für einen Zweck erschaffen, dann prüfen und verbessern.",
+  "Musek fir en Zweck maachen, dann iwwerpréiwen a verbesseren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Tempo is the speed. Rhythm is the pattern of beats. Sequencing is putting sounds in order.",
+   "Le tempo, c'est la vitesse. Le rythme, c'est le motif des battements. Ordonner les sons, c'est créer une séquence.",
+   "Tempo ist die Geschwindigkeit. Rhythmus ist das Muster der Schläge. Beim Sequenzieren ordnen wir Klänge.",
+   "Tempo ass d'Vitesse. Rhythmus ass d'Muster vun de Schléi. Beim Sequenzéieren uerdne mir Kläng."
+  ],
+  [
+   "Fireworks have deep booms and high whistles. Use notes at different heights.",
+   "Les feux d'artifice font des boums graves et des sifflements aigus. Utilise des notes de hauteurs différentes.",
+   "Feuerwerk hat tiefes Knallen und hohes Pfeifen. Nutze Töne in verschiedenen Höhen.",
+   "Freedefeier huet déift Knuppen an héicht Päifen. Benotz Téin a verschiddenen Héichten."
+  ],
+  [
+   "When you finish, listen again and improve one thing.",
+   "Quand tu as fini, réécoute et améliore une chose.",
+   "Wenn du fertig bist, hör noch einmal hin und verbessere eine Sache.",
+   "Wann s du fäerdeg bass, lauschter nach eng Kéier a verbesser eng Saach."
+  ]
+ ],
+ "n": "3.1.6",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Digital music",
+   "Évaluation de fin d'unité: Musique numérique",
+   "Abschlusstest der Einheit: Digitale Musik",
+   "Evaluatioun um Enn vun der Eenheet: Digital Musek"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-digital-music-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Animal music",
+   "Musique d'animal",
+   "Tiermusik",
+   "Déieremusek"
+  ],
+  "url": "https://ndovu.org.uk/cs/yr2-term-3-1-5-animal-music/"
+ },
+ "share": [
+  "What did you change to make your music better?",
+  "Qu'as-tu changé pour améliorer ta musique ?",
+  "Was hast du geändert, um deine Musik zu verbessern?",
+  "Wat hues du geännert, fir deng Musek ze verbesseren?"
+ ],
+ "slug": "yr2-term-3-1-6-firework-music",
+ "std": {
+  "c": [
+   "E1-PRO-TR-07",
+   "E1-PRO-RD-06"
+  ],
+  "d": [
+   "1-AP3",
+   "1-CA1"
+  ],
+  "i": [
+   "1.4.c",
+   "1.6.d"
+  ],
+  "n": [
+   "KS1.4",
+   "KS1.3"
+  ]
+ },
+ "t": [
+  "Firework music",
+  "Musique de feu d'artifice",
+  "Feuerwerksmusik",
+  "Freedefeiermusek"
+ ],
+ "task": [
+  [
+   "Look at the firework photo. What sounds do you imagine?",
+   "Regarde la photo de feu d'artifice. Quels sons imagines-tu ?",
+   "Sieh dir das Feuerwerksfoto an. Welche Klänge stellst du dir vor?",
+   "Kuck d'Freedefeierfoto. Wéi eng Kläng stells du dir vir?"
+  ],
+  {
+   "l": [
+    "Make your firework music in the song grid using the checklist.",
+    "Crée ta musique de feu d'artifice dans la grille de chanson en suivant la liste.",
+    "Mach deine Feuerwerksmusik im Lieder-Raster mit der Checkliste.",
+    "Maach deng Freedefeiermusek am Liddergitter mat der Checklëscht."
+   ],
+   "link": [
+    "Music maker: Song grid",
+    "Créateur de musique : Grille de chanson",
+    "Musikmacher: Lieder-Raster",
+    "Museksmaacher: Liddergitter"
+   ],
+   "url": "https://ndovu.org.uk/cs/music-maker/#song"
+  },
+  [
+   "Swap with a partner, give feedback, then improve your music.",
+   "Échange avec un camarade, donnez-vous des conseils, puis améliore ta musique.",
+   "Tauscht mit einem Partner, gebt euch Feedback und verbessert eure Musik.",
+   "Tauscht mat engem Partner, gitt iech Feedback a verbessert är Musek."
+  ]
+ ],
+ "tn": {
+  "goal": "Learning Goal: To create music for a purpose Success Criteria: I can create a piece of music that represents a photo. I can add a sequence of notes to my rhythm I can review and improve my music Learning Outcomes: CSTA 1A-AP-15: Using correct terminology, describe steps taken and choices made during the iterative process of program development. (explain choices / improvements) 1A-AP-14: Debug (identify and fix) errors in an algorithm or program… ISTE 1.6.d Creative Communicator: “Publish or present content that customizes the message and medium for their intended audiences.” (sharing final piece) 1.5.d Computational Thinker: “Use algorithmic thinking to develop a sequence of steps to create and test automated solutions.” (sequencing music for playback) 1.4.c Innovative Designer: “Develop, test and refine prototypes as part of a cyclical design process.” (improve composition) KS1 National Curriculum Use technology purposefully to create, organise, store, manipulate and retrieve digital content Understand what algorithms are… and that programs execute by following precise and unambiguous instructions” Use logical reasoning to predict the behaviour of simple programs",
+  "res": null,
+  "seesaw": null,
+  "teach": "Starter: Can the children remember the different features of the song grid? Open the Music maker on the board and choose the Song grid tab. Explain, today we’re going to be musicians and composers. Main Learning: Recap previous learning by briefly reinforcing these terms: Tempo = speed of the music Rhythm = pattern of beats Sequencing = arranging sounds in order to create music Using the song grid on the board, model: How to add a note (tapping a square). How to remove a note (click again). Changing the tempo slider: Slow (reflective, calm) Fast (exciting, energetic) Model changing instruments: Melody instruments (marimba, piano, strings) Rhythm instruments (blocks, kit) Remind children that all these choices affect the mood and feeling of their music. Display the firework photo. Ask children to describe what they hear when they see fireworks. Guide them with questions: Do fireworks make loud or quiet sounds? Do they sound like they’re exploding quickly or slowly? Are the sounds deep booms or high-pitched whistles? Show the checklist on the next slide. Talk through each item so children fully understand what they must include. For example: A clear rhythm pattern A tempo that matches the feeling of fireworks (fast, exciting) Notes at different heights to represent different sounds (deep booms or high whistles) Individual or paired Activity: Allow the children to create a piece of music using the checklist. Stop after 10 minutes and tell the children to look at the checklist- have they included everything? Hwo do they know? How can they improve it? Plenary Gallery walk to listen to all the songs.",
+  "ud": "Support Help children choose one clear idea from the firework picture, such as boom, whizz, or pop, and encourage them to build a simple pattern around that idea. Greater Depth Encourage pupils to create two contrasting sections of music to show different types of fireworks (e.g., quiet build-up → loud explosion). EAL Provide visual vocabulary cards with pictures and words: rhythm 🔁 tempo ⏱️ fast 🐇 slow 🐢 high/low notes 🎵 explosion 💥 Resources PowerPoint iPads QR Code Prompt (if wanted)",
+  "week": "Week 6"
+ },
+ "u": "music",
+ "words": [
+  "rhythm",
+  "tempow",
+  "pitch",
+  "compose"
+ ]
+}

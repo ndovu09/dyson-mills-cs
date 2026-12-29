@@ -1,0 +1,399 @@
+{
+ "act": [
+  {
+   "code": "class Bat:\n    def __init__(self):\n        self.y = 120\n\n    def up(self):\n        if self.y > 0:\n            self.y = self.y - 20\n\n    def down(self):\n        self.y = self.y + 20\n\nbat = Bat()\nfor i in range(10):\n    bat.down()\n    print(\"down:\", bat.y)\n",
+   "instr": [
+    "This Bat only stores its top y (the table is 300 high and the bat is 60 tall). down() lets it fall off the bottom! Add an if so down() only moves while self.y is less than 240, then test up() too.",
+    "Cette Bat ne garde que son y du haut (la table fait 300 de haut et la raquette 60). down() la laisse tomber en bas ! Ajoute un if pour que down() ne bouge que tant que self.y est inférieur à 240, puis teste aussi up().",
+    "Dieser Bat speichert nur sein oberes y (der Tisch ist 300 hoch, der Schläger 60). down() lässt ihn unten herausfallen! Füge ein if hinzu, damit down() sich nur bewegt, solange self.y kleiner als 240 ist, und teste dann auch up().",
+    "Dëse Bat hält just säin ieweschten y (den Dësch ass 300 héich an de Bat 60). down() léisst en ënnen erausfalen! Setz en if derbäi, sou datt down() sech just beweegt, soulaang self.y méi kleng wéi 240 ass, an test dann och up()."
+   ],
+   "tasks": [
+    {
+     "code": "def\\s+down\\(\\s*self\\s*\\)\\s*:\\s*\\n\\s+if\\s+self\\.y\\s*<",
+     "l": [
+      "down() checks self.y with an if",
+      "down() vérifie self.y avec un if",
+      "down() prüft self.y mit einem if",
+      "down() préift self.y mat engem if"
+     ]
+    },
+    {
+     "l": [
+      "The bat stops at 240",
+      "La raquette s'arrête à 240",
+      "Der Schläger stoppt bei 240",
+      "De Bat stoppt bei 240"
+     ],
+     "out": "^(?![\\s\\S]*down: (2[6-9]\\d|[3-9]\\d\\d))[\\s\\S]*down: 240"
+    },
+    {
+     "code": "\\w+\\.up\\(\\)",
+     "l": [
+      "Test up() as well",
+      "Teste aussi up()",
+      "Teste auch up()",
+      "Test och up()"
+     ]
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Il fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "Keep the bat on the table",
+    "Garde la raquette sur la table",
+    "Halte den Schläger auf dem Tisch",
+    "Hal de Bat um Dësch"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "from tkinter import *\n\nWIDTH = 500\nHEIGHT = 300\n\nclass Bat:\n    def __init__(self, canvas, x):\n        self.canvas = canvas\n        self.id = canvas.create_rectangle(x, 120, x + 10, 180, fill=\"white\")\n\n    def up(self, event):\n        if self.canvas.coords(self.id)[1] > 0:\n            self.canvas.move(self.id, 0, -20)\n\n    def down(self, event):\n        if self.canvas.coords(self.id)[3] < HEIGHT:\n            self.canvas.move(self.id, 0, 20)\n\nclass Ball:\n    def __init__(self, canvas):\n        self.canvas = canvas\n        self.id = canvas.create_oval(240, 140, 260, 160, fill=\"yellow\")\n        self.dx = -4\n        self.dy = 3\n\n    def move(self, bat):\n        self.canvas.move(self.id, self.dx, self.dy)\n        left, top, right, bottom = self.canvas.coords(self.id)\n        if top <= 0 or bottom >= HEIGHT:\n            self.dy = -self.dy\n        if right >= WIDTH:\n            self.dx = -self.dx\n        bat_left, bat_top, bat_right, bat_bottom = self.canvas.coords(bat.id)\n        hit_x = left <= bat_right and right >= bat_left\n        hit_y = bottom >= bat_top and top <= bat_bottom\n        if self.dx < 0 and hit_x and hit_y:\n            self.dx = -self.dx\n            return \"hit\"\n        if left <= 0:\n            self.canvas.coords(self.id, 240, 140, 260, 160)\n            return \"miss\"\n        return \"\"\n\nscore = 0\n\ndef game_loop():\n    global score\n    result = ball.move(bat)\n    if result == \"hit\":\n        score = score + 1\n    elif result == \"miss\":\n        score = 0\n    canvas.itemconfig(score_text, text=\"Score: \" + str(score))\n    window.after(20, game_loop)\n\nwindow = Tk()\nwindow.title(\"My Pong\")\ncanvas = Canvas(window, width=WIDTH, height=HEIGHT, bg=\"black\")\ncanvas.pack()\nscore_text = canvas.create_text(WIDTH / 2, 20, text=\"Score: 0\", fill=\"white\", font=(\"Arial\", 16))\nbat = Bat(canvas, 20)\nball = Ball(canvas)\nwindow.bind(\"<Up>\", bat.up)\nwindow.bind(\"<Down>\", bat.down)\ngame_loop()\nwindow.mainloop()\n",
+   "instr": [
+    "Lesson 1: type this as pong.py, run it and play. Then read it with a partner and add a comment above each method saying what it does.",
+    "Leçon 1 : tape ceci sous pong.py, lance-le et joue. Puis relis-le avec un partenaire et ajoute un commentaire au-dessus de chaque méthode pour dire ce qu'elle fait.",
+    "Stunde 1: Tippe das als pong.py ab, starte es und spiele. Lies es dann mit einem Partner und schreibe über jede Methode einen Kommentar, was sie tut.",
+    "Stonn 1: Tipp dat als pong.py of, start et a spill. Lies et dann mat engem Partner a schreif iwwer all Method e Kommentar, wat se mécht."
+   ],
+   "title": [
+    "Pong starter",
+    "Pong de départ",
+    "Pong-Startcode",
+    "Pong-Startcode"
+   ],
+   "type": "code"
+  },
+  {
+   "intro": [
+    "Lesson 2: choose at least two upgrades. Build one, test it, then tick it before you start the next.",
+    "Leçon 2 : choisis au moins deux améliorations. Construis-en une, teste-la, puis coche-la avant de commencer la suivante.",
+    "Stunde 2: Wähle mindestens zwei Verbesserungen. Baue eine, teste sie und hake sie ab, bevor du mit der nächsten beginnst.",
+    "Stonn 2: Wiel op d'mannst zwou Verbesserungen. Bau eng, test se a kräiz se un, ier s du mat där nächster ufänks."
+   ],
+   "parts": [
+    {
+     "e": "⚡",
+     "h": [
+      "Speed up",
+      "Accélérer",
+      "Schneller werden",
+      "Méi séier ginn"
+     ],
+     "hints": [
+      [
+       "In move, when it is a hit, make self.dx a little bigger: self.dx = -self.dx + 1.",
+       "Dans move, en cas de coup, augmente un peu self.dx : self.dx = -self.dx + 1.",
+       "Mach bei einem Treffer in move self.dx etwas größer: self.dx = -self.dx + 1.",
+       "Maach bei engem Treffer am move self.dx e bësse méi grouss: self.dx = -self.dx + 1."
+      ],
+      [
+       "Reset the speed after a miss: self.dx = -4.",
+       "Remets la vitesse après un raté : self.dx = -4.",
+       "Setze die Geschwindigkeit nach einem Fehlschlag zurück: self.dx = -4.",
+       "Setz d'Vitess no engem Feeler zréck: self.dx = -4."
+      ]
+     ],
+     "q": [
+      "How will the game get harder as the score goes up?",
+      "Comment le jeu deviendra-t-il plus difficile quand le score augmente ?",
+      "Wie wird das Spiel schwerer, wenn der Punktestand steigt?",
+      "Wéi gëtt d'Spill méi schwéier, wann de Score klëmmt?"
+     ],
+     "test": [
+      "Does the ball get faster after each hit, and go back to normal after a miss?",
+      "La balle accélère-t-elle après chaque coup, et revient-elle à la normale après un raté ?",
+      "Wird der Ball nach jedem Treffer schneller und nach einem Fehlschlag wieder normal?",
+      "Gëtt de Ball no all Treffer méi séier a no engem Feeler nees normal?"
+     ]
+    },
+    {
+     "e": "❤️",
+     "h": [
+      "Lives",
+      "Vies",
+      "Leben",
+      "Liewen"
+     ],
+     "hints": [
+      [
+       "Make lives = 3 next to score, and take one away on a miss.",
+       "Crée lives = 3 à côté de score, et enlève une vie à chaque raté.",
+       "Lege lives = 3 neben score an und ziehe bei einem Fehlschlag eins ab.",
+       "Maach lives = 3 nieft score a hëll bei engem Feeler eent ewech."
+      ],
+      [
+       "Only call window.after again if lives > 0; otherwise show the message with canvas.create_text.",
+       "N'appelle window.after à nouveau que si lives > 0 ; sinon affiche le message avec canvas.create_text.",
+       "Rufe window.after nur wieder auf, wenn lives > 0 ist; sonst zeige die Meldung mit canvas.create_text.",
+       "Ruff window.after just nees op, wann lives > 0 ass; soss weis de Message mat canvas.create_text."
+      ]
+     ],
+     "q": [
+      "How many lives does the player get, and what happens at zero?",
+      "Combien de vies a le joueur, et que se passe-t-il à zéro ?",
+      "Wie viele Leben hat der Spieler, und was passiert bei null?",
+      "Wéi vill Liewen huet de Spiller, a wat geschitt bei null?"
+     ],
+     "test": [
+      "Miss three times: does the game say GAME OVER and stop?",
+      "Rate trois fois : le jeu affiche-t-il GAME OVER et s'arrête-t-il ?",
+      "Verfehle dreimal: Zeigt das Spiel GAME OVER und hört auf?",
+      "Feel dräimol: weist d'Spill GAME OVER an hält et op?"
+     ]
+    },
+    {
+     "e": "👥",
+     "h": [
+      "Two players",
+      "Deux joueurs",
+      "Zwei Spieler",
+      "Zwee Spiller"
+     ],
+     "hints": [
+      [
+       "Make a second object from the same class: bat2 = Bat(canvas, WIDTH - 30). That is the power of classes!",
+       "Fabrique un deuxième objet avec la même classe : bat2 = Bat(canvas, WIDTH - 30). C'est la force des classes !",
+       "Mach ein zweites Objekt aus derselben Klasse: bat2 = Bat(canvas, WIDTH - 30). Das ist die Stärke von Klassen!",
+       "Maach en zweeten Objet aus der selwechter Klass: bat2 = Bat(canvas, WIDTH - 30). Dat ass d'Stäerkt vu Klassen!"
+      ],
+      [
+       "Bind \"w\" and \"s\" to bat2.up and bat2.down, and check the right-hand bat in move as well.",
+       "Lie \"w\" et \"s\" à bat2.up et bat2.down, et vérifie aussi la raquette de droite dans move.",
+       "Binde \"w\" und \"s\" an bat2.up und bat2.down und prüfe in move auch den rechten Schläger.",
+       "Bann \"w\" an \"s\" un bat2.up a bat2.down a préif am move och de rietse Bat."
+      ]
+     ],
+     "q": [
+      "Where will the second bat go, and which keys will move it?",
+      "Où ira la deuxième raquette, et quelles touches la déplaceront ?",
+      "Wo kommt der zweite Schläger hin, und welche Tasten bewegen ihn?",
+      "Wou kënnt den zweete Bat hin, a wéi eng Taste beweegen en?"
+     ],
+     "test": [
+      "Can both players move at the same time, and does the ball bounce off both bats?",
+      "Les deux joueurs peuvent-ils bouger en même temps, et la balle rebondit-elle sur les deux raquettes ?",
+      "Können sich beide Spieler gleichzeitig bewegen, und prallt der Ball an beiden Schlägern ab?",
+      "Kënne béid Spiller sech gläichzäiteg beweegen, a spréngt de Ball vu béide Bats zréck?"
+     ]
+    },
+    {
+     "e": "🔍",
+     "h": [
+      "Code review",
+      "Relecture du code",
+      "Code-Review",
+      "Code-Review"
+     ],
+     "hints": [
+      [
+       "Check: a comment above each method, clear names, fixed numbers as CAPITALS at the top.",
+       "Vérifie : un commentaire au-dessus de chaque méthode, des noms clairs, les nombres fixes en MAJUSCULES en haut.",
+       "Prüfe: ein Kommentar über jeder Methode, klare Namen, feste Zahlen in GROSSBUCHSTABEN oben.",
+       "Préif: e Kommentar iwwer all Method, kloer Nimm, fix Zuelen a GROUSSBUSCHTAWEN uewen."
+      ],
+      [
+       "Give one \"what went well\" and one \"even better if\".",
+       "Donne un « ce qui a bien marché » et un « encore mieux si ».",
+       "Nenne ein „Was gut lief“ und ein „Noch besser wäre“.",
+       "Nenn eng Saach, déi gutt war, an eng, déi nach besser kéint sinn."
+      ]
+     ],
+     "q": [
+      "Swap with a partner: is the code easy to read and does every feature work?",
+      "Échange avec un partenaire : le code est-il facile à lire et chaque fonctionnalité marche-t-elle ?",
+      "Tausche mit einem Partner: Ist der Code leicht zu lesen, und funktioniert jede Funktion?",
+      "Tausch mat engem Partner: ass de Code einfach ze liesen, a funktionéiert all Funktioun?"
+     ],
+     "test": [
+      "Your partner can explain what each method does from your comments alone.",
+      "Ton partenaire peut expliquer ce que fait chaque méthode grâce à tes seuls commentaires.",
+      "Dein Partner kann allein anhand deiner Kommentare erklären, was jede Methode tut.",
+      "Däi Partner kann eleng duerch deng Kommentaren erklären, wat all Method mécht."
+     ]
+    }
+   ],
+   "title": [
+    "My Pong upgrade plan",
+    "Mon plan d'amélioration de Pong",
+    "Mein Pong-Verbesserungsplan",
+    "Mäi Pong-Verbesserungsplang"
+   ],
+   "type": "plan"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can explain how the Ball, the Bat and the game loop work together.",
+   "Je sais expliquer comment la balle, la raquette et la boucle de jeu fonctionnent ensemble.",
+   "Ich kann erklären, wie Ball, Schläger und Spielschleife zusammenarbeiten.",
+   "Ech kann erklären, wéi de Ball, de Bat an d'Spillschleef zesumme schaffen."
+  ],
+  [
+   "I can detect a collision by comparing coordinates.",
+   "Je sais détecter une collision en comparant des coordonnées.",
+   "Ich kann eine Kollision erkennen, indem ich Koordinaten vergleiche.",
+   "Ech kann eng Kollisioun erkennen, andeems ech Koordinate vergläichen."
+  ],
+  [
+   "I can improve my game, test it and review my code with comments and clear names.",
+   "Je sais améliorer mon jeu, le tester et relire mon code avec des commentaires et des noms clairs.",
+   "Ich kann mein Spiel verbessern, testen und meinen Code mit Kommentaren und klaren Namen überprüfen.",
+   "Ech kann mäi Spill verbesseren, testen a mäi Code mat Kommentaren a kloren Nimm iwwerpréiwen."
+  ]
+ ],
+ "goal": [
+  "To build, test and improve a Pong game made from Ball and Bat classes, and to review my code the way secondary-school programmers do.",
+  "Construire, tester et améliorer un jeu de Pong fait des classes Ball et Bat, et relire mon code comme le font les programmeurs au collège.",
+  "Ein Pong-Spiel aus den Klassen Ball und Bat bauen, testen und verbessern und meinen Code so überprüfen, wie es Programmierer an der weiterführenden Schule tun.",
+  "E Pong-Spill aus de Klassen Ball a Bat bauen, testen a verbesseren, a mäi Code esou iwwerpréiwen, wéi d'Programméierer am Lycée et maachen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Pong is one of the first video games (1972). Our version has two classes. The Bat moves up and down when keys are pressed (its methods are bound to the arrow keys). The Ball moves by itself and bounces. A game loop with after() moves the ball, checks for a hit and updates the score.",
+   "Pong est l'un des premiers jeux vidéo (1972). Notre version a deux classes. La raquette (Bat) monte et descend quand on appuie sur des touches (ses méthodes sont liées aux flèches). La balle (Ball) se déplace toute seule et rebondit. Une boucle de jeu avec after() déplace la balle, vérifie si elle touche et met le score à jour.",
+   "Pong ist eines der ersten Videospiele (1972). Unsere Version hat zwei Klassen. Der Schläger (Bat) bewegt sich hoch und runter, wenn Tasten gedrückt werden (seine Methoden sind an die Pfeiltasten gebunden). Der Ball bewegt sich von selbst und prallt ab. Eine Spielschleife mit after() bewegt den Ball, prüft auf Treffer und aktualisiert den Punktestand.",
+   "Pong ass ee vun den éischte Videospiller (1972). Eis Versioun huet zwou Klassen. De Bat beweegt sech erop an erof, wann een op Taste dréckt (seng Methode sinn un d'Feiltaste gebonnen). De Ball beweegt sech eleng a spréngt zréck. Eng Spillschleef mat after() beweegt de Ball, kuckt, ob en trëfft, an aktualiséiert de Score."
+  ],
+  [
+   "A collision is when two shapes overlap. With canvas.coords() we get each shape's left, top, right and bottom. The ball hits the bat if the ball's left is past the bat's right edge while the ball's top and bottom are within the bat's height. We only count a hit while the ball is moving towards the bat (self.dx < 0), so one hit is not counted many times.",
+   "Une collision, c'est quand deux formes se chevauchent. Avec canvas.coords(), on obtient la gauche, le haut, la droite et le bas de chaque forme. La balle touche la raquette si la gauche de la balle dépasse le bord droit de la raquette alors que le haut et le bas de la balle sont à la hauteur de la raquette. On ne compte un coup que lorsque la balle va vers la raquette (self.dx < 0), pour qu'un seul coup ne soit pas compté plusieurs fois.",
+   "Eine Kollision ist, wenn sich zwei Formen überlappen. Mit canvas.coords() bekommen wir für jede Form links, oben, rechts und unten. Der Ball trifft den Schläger, wenn die linke Seite des Balls über die rechte Kante des Schlägers hinaus ist, während oben und unten des Balls innerhalb der Schlägerhöhe liegen. Wir zählen einen Treffer nur, wenn sich der Ball auf den Schläger zubewegt (self.dx < 0), damit ein Treffer nicht mehrfach zählt.",
+   "Eng Kollisioun ass, wann zwou Formen openee leien. Mat canvas.coords() kréie mir vun all Form lénks, uewen, riets an ënnen. De Ball trëfft de Bat, wann déi lénks Säit vum Ball iwwer déi riets Kant vum Bat eraus ass, während uewen an ënne vum Ball bannent der Héicht vum Bat sinn. Mir zielen en Treffer just, wann de Ball op de Bat zou geet (self.dx < 0), fir datt een Treffer net e puer Mol gezielt gëtt."
+  ],
+  [
+   "Secondary-school programmers review code before they call it finished: comments say why, names say what (bat_top, not t), fixed numbers in CAPITALS at the top (WIDTH = 500) are easy to change, and every feature is tested. Save a new version (pong_v2.py) before each big change.",
+   "Au collège, les programmeurs relisent le code avant de le dire terminé : les commentaires disent pourquoi, les noms disent quoi (bat_top, pas t), les nombres fixes en MAJUSCULES en haut (WIDTH = 500) sont faciles à changer, et chaque fonctionnalité est testée. Enregistre une nouvelle version (pong_v2.py) avant chaque grand changement.",
+   "Programmierer an der weiterführenden Schule überprüfen Code, bevor er fertig ist: Kommentare sagen warum, Namen sagen was (bat_top, nicht t), feste Zahlen in GROSSBUCHSTABEN oben (WIDTH = 500) sind leicht zu ändern, und jede Funktion wird getestet. Speichere vor jeder großen Änderung eine neue Version (pong_v2.py).",
+   "Am Lycée iwwerpréiwen d'Programméierer de Code, ier se soen, en wier fäerdeg: Kommentare soen firwat, Nimm soe wat (bat_top, net t), fix Zuelen a GROUSSBUSCHTAWEN uewen (WIDTH = 500) sinn einfach z'änneren, an all Funktioun gëtt getest. Späicher virun all grousser Ännerung eng nei Versioun (pong_v2.py)."
+  ],
+  [
+   "tkinter windows open on the computer, not on this web page, so build these programs in IDLE. The practice editors on this page run the logic (no windows).",
+   "Les fenêtres tkinter s'ouvrent sur l'ordinateur, pas sur cette page web : construis donc ces programmes dans IDLE. Les éditeurs d'entraînement de cette page exécutent la logique (sans fenêtres).",
+   "tkinter-Fenster öffnen sich am Computer, nicht auf dieser Webseite. Baue diese Programme also in IDLE. Die Übungseditoren auf dieser Seite führen die Logik aus (ohne Fenster).",
+   "tkinter-Fënstere ginn um Computer op, net op dëser Websäit, bau dës Programmer also an IDLE. D'Übungseditoren op dëser Säit lafen d'Logik (ouni Fënsteren)."
+  ]
+ ],
+ "n": "3.2.7",
+ "next": {
+  "t": [
+   "End-of-unit assessment: Python 3: windows, buttons and objects",
+   "Évaluation de fin d'unité: Python 3 : fenêtres, boutons et objets",
+   "Abschlusstest der Einheit: Python 3: Fenster, Knöpfe und Objekte",
+   "Evaluatioun um Enn vun der Eenheet: Python 3: Fënsteren, Knäppercher an Objeten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-python-3-windows-buttons-and-objects-end-of-unit-assessment/"
+ },
+ "prev": {
+  "t": [
+   "Objects on the move: bouncing balls",
+   "Des objets en mouvement : balles rebondissantes",
+   "Objekte in Bewegung: springende Bälle",
+   "Objeten a Beweegung: sprangend Bäll"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-6-objects-on-the-move-bouncing-balls/"
+ },
+ "share": [
+  "Which upgrade are you proudest of? What will you tell your secondary-school computing teacher you can already do in Python?",
+  "De quelle amélioration es-tu le plus fier ? Que diras-tu à ton professeur d'informatique au collège que tu sais déjà faire en Python ?",
+  "Auf welche Verbesserung bist du am stolzesten? Was wirst du deiner Informatiklehrkraft an der weiterführenden Schule erzählen, was du in Python schon kannst?",
+  "Op wéi eng Verbesserung bass du am stäerkste stolz? Wat sees du dengem Informatiksenseignant am Lycée, wat s du am Python scho kanns?"
+ ],
+ "slug": "y6-3-2-7-pong-project-with-classes",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-PRO-TR-08",
+   "E5-ALG-PS-01",
+   "MS-PRO-PD-13"
+  ],
+  "d": [
+   "AP1",
+   "AP3",
+   "AP7"
+  ],
+  "i": [
+   "1.4.a",
+   "1.4.c",
+   "1.5.c"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.3",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Project: Pong with Ball and Bat classes",
+  "Projet : Pong avec les classes Ball et Bat",
+  "Projekt: Pong mit den Klassen Ball und Bat",
+  "Projet: Pong mat de Klassen Ball a Bat"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "Lesson 1: type pong.py, play it, and add a comment above every method. Lesson 2: save a copy as pong_v2.py and build at least two upgrades from your plan, testing each one. Finish with a code review with a partner. More challenge: a menu window with a Start button, a high score, or sound with window.bell().",
+   "Leçon 1 : tape pong.py, joue, et ajoute un commentaire au-dessus de chaque méthode. Leçon 2 : enregistre une copie sous pong_v2.py et construis au moins deux améliorations de ton plan, en testant chacune. Termine par une relecture du code avec un partenaire. Plus difficile : une fenêtre de menu avec un bouton Start, un meilleur score, ou un son avec window.bell().",
+   "Stunde 1: Tippe pong.py ab, spiele es und schreibe über jede Methode einen Kommentar. Stunde 2: Speichere eine Kopie als pong_v2.py und baue mindestens zwei Verbesserungen aus deinem Plan; teste jede. Zum Schluss ein Code-Review mit einem Partner. Mehr Herausforderung: ein Menüfenster mit Start-Knopf, ein Highscore oder ein Ton mit window.bell().",
+   "Stonn 1: Tipp pong.py of, spill et a schreif iwwer all Method e Kommentar. Stonn 2: Späicher eng Kopie als pong_v2.py a bau op d'mannst zwou Verbesserungen aus dengem Plang; test all eenzel. Zum Schluss e Code-Review mat engem Partner. Méi Erausfuerderung: eng Menüfënster mat engem Start-Knäppchen, en Highscore oder en Toun mat window.bell()."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save each version in OneDrive (pong.py, pong_v2.py…) so you can always go back.",
+   "Enregistre chaque version dans OneDrive (pong.py, pong_v2.py…) pour pouvoir toujours revenir en arrière.",
+   "Speichere jede Version in OneDrive (pong.py, pong_v2.py …), damit du immer zurückgehen kannst.",
+   "Späicher all Versioun op OneDrive (pong.py, pong_v2.py …), sou datt s du ëmmer zréckgoe kanns."
+  ]
+ ],
+ "tn": {
+  "goal": "I can build, test and improve a Pong game made from Ball and Bat classes, and review my code the way secondary-school programmers do.\n\nSC\nI can explain how the Ball, the Bat and the game loop work together.\nI can detect a collision by comparing coordinates.\nI can improve my game, test it and review my code with comments and clear names.",
+  "kq": "Which class is responsible for what? How does the program detect a collision? How do we stop one hit being counted twice? What makes code easy for someone else to read?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nThe Pong project is adapted from the school's Yr 6 Term 3 Python OneNote (MyPong with Ball and Bat classes)",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\nLesson 1\n0–10 min · Starter: typing practice; show a clip or screenshot of the original Pong (1972).\n10–20 min · Teach: the Bat and Ball classes, binding keys to methods, collision by comparing coords, the game loop and score.\n20–30 min · \"Keep the bat on the table\" practice editor.\n30–55 min · Pupils type pong.py, play it and add a comment above every method.\n55–60 min · Plenary: which part of the code would you change to make the game harder?\n\nLesson 2\n0–10 min · Starter: pupils choose two upgrades on the lesson page plan and save pong_v2.py.\n10–45 min · Build and test upgrades one at a time (speed up, lives, two players, menu).\n45–57 min · Code review in pairs: comments, names, CAPITAL constants, every feature tested; one \"what went well\" and one \"even better if\".\n57–60 min · Plenary: what can you already do in Python that you will use at secondary school?",
+  "ud": "Support: focus on one upgrade (speed up) and the code review; pair programming with clear driver and navigator roles.\nChallenge: two players with a second Bat object, a Start menu window, a high score or a pause key.",
+  "week": "7 (two lessons) (two lessons)"
+ },
+ "u": "pygui",
+ "words": [
+  "classw",
+  "method",
+  "collision",
+  "test",
+  "comment"
+ ]
+}

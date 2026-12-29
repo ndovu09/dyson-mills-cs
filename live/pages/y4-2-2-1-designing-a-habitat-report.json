@@ -1,0 +1,200 @@
+{
+ "act": [
+  {
+   "steps": [
+    {
+     "e": "🔤",
+     "l": [
+      "Heading text",
+      "Texte du titre",
+      "Überschrift",
+      "Iwwerschrëft"
+     ]
+    },
+    {
+     "e": "🟨",
+     "l": [
+      "Yellow banner shape behind the heading",
+      "Bandeau jaune derrière le titre",
+      "Gelbes Band hinter der Überschrift",
+      "Gielt Band hannert der Iwwerschrëft"
+     ]
+    },
+    {
+     "e": "🖼️",
+     "l": [
+      "Habitat photo",
+      "Photo de l'habitat",
+      "Foto des Lebensraums",
+      "Foto vum Liewensraum"
+     ]
+    },
+    {
+     "e": "⬜",
+     "l": [
+      "Page background",
+      "Fond de page",
+      "Seitenhintergrund",
+      "Säitenhannergrond"
+     ]
+    }
+   ],
+   "title": [
+    "Stack the layers (top first)",
+    "Empile les calques (le dessus d'abord)",
+    "Staple die Ebenen (oben zuerst)",
+    "Stapel d'Ebenen (uewen als éischt)"
+   ],
+   "type": "order"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can add and move text boxes and shapes.",
+   "Je sais ajouter et déplacer des zones de texte et des formes.",
+   "Ich kann Textfelder und Formen einfügen und verschieben.",
+   "Ech kann Textfelder a Formen asetzen a réckelen."
+  ],
+  [
+   "I can bring objects forward or send them backward.",
+   "Je sais avancer ou reculer des objets.",
+   "Ich kann Objekte nach vorne oder hinten bringen.",
+   "Ech kann Objeten no vir oder no hannen bréngen."
+  ],
+  [
+   "I can write facts in my own words.",
+   "Je sais écrire des informations avec mes mots.",
+   "Ich kann Informationen in eigenen Worten schreiben.",
+   "Ech kann Informatiounen a mengen eegene Wierder schreiwen."
+  ]
+ ],
+ "goal": [
+  "To lay out a non-chronological report using text boxes, shapes and layers.",
+  "Mettre en page un documentaire avec des zones de texte, des formes et des calques.",
+  "Einen Sachtext mit Textfeldern, Formen und Ebenen gestalten.",
+  "E Sachtext mat Textfelder, Formen an Ebene gestalten."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Objects sit on layers, like paper cut-outs on top of each other. “Bring forward” and “send backward” change the order.",
+   "Les objets sont sur des calques, comme des papiers découpés empilés. « Avancer » et « reculer » changent l'ordre.",
+   "Objekte liegen auf Ebenen wie übereinandergelegte Papierschnipsel. „Nach vorne“ und „nach hinten“ ändern die Reihenfolge.",
+   "Objete leien op Ebenen wéi openee geluecht Pabeierstécker. „No vir“ an „no hannen“ änneren d'Reiefolleg."
+  ],
+  [
+   "A non-chronological report isn't in time order. It groups facts under headings.",
+   "Un documentaire n'est pas dans l'ordre du temps. Il regroupe les informations sous des titres.",
+   "Ein Sachtext ist nicht zeitlich geordnet. Er ordnet Fakten unter Überschriften.",
+   "E Sachtext ass net zäitlech geuerdent. En ordnet Fakten ënner Iwwerschrëften."
+  ]
+ ],
+ "n": "2.2.1",
+ "next": {
+  "t": [
+   "Introducing Audacity and writing a poem",
+   "Découvrir Audacity et écrire un poème",
+   "Audacity kennenlernen und ein Gedicht schreiben",
+   "Audacity kennen léieren an e Gedicht schreiwen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-2-2-introducing-audacity-and-writing-a-poem/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Spreadsheets, charts and maps",
+   "Évaluation de fin d'unité: Tableurs, graphiques et cartes",
+   "Abschlusstest der Einheit: Tabellen, Diagramme und Karten",
+   "Evaluatioun um Enn vun der Eenheet: Tabellen, Grafiken a Kaarten"
+  ],
+  "url": "https://ndovu.org.uk/cs/y4-2-1-spreadsheets-charts-and-maps-end-of-unit-assessment/"
+ },
+ "share": [
+  "How did layers help you design your page?",
+  "Comment les calques t'ont-ils aidé à créer ta page ?",
+  "Wie haben dir Ebenen beim Gestalten geholfen?",
+  "Wéi hunn d'Ebenen dir beim Gestalten gehollef?"
+ ],
+ "slug": "y4-2-2-1-designing-a-habitat-report",
+ "std": {
+  "c": [
+   "E3-PRO-PD-05",
+   "E3-SYS-HW-12"
+  ],
+  "d": [
+   "CA1",
+   "CA2",
+   "CA3"
+  ],
+  "i": [
+   "1.6.a",
+   "1.6.b",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Designing a habitat report",
+  "Créer un documentaire sur les habitats",
+  "Einen Sachtext über Lebensräume gestalten",
+  "E Sachtext iwwer Liewensraim gestalten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up with the typing app (ndovu.org.uk/type).",
+    "Échauffement de frappe avec l'appli de frappe (ndovu.org.uk/type).",
+    "Tipp-Aufwärmen mit der Tipp-App (ndovu.org.uk/type).",
+    "Tipp-Opwiermen mat der Tipp-App (ndovu.org.uk/type)."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Research habitats on National Geographic Kids.",
+    "Fais des recherches sur les habitats sur National Geographic Kids.",
+    "Recherchiere Lebensräume bei National Geographic Kids.",
+    "Recherchéier Liewensraim op National Geographic Kids."
+   ],
+   "link": "National Geographic Kids",
+   "url": "https://kids.nationalgeographic.com/nature/habitats"
+  },
+  [
+   "In Word, make your report with at least three text boxes, a shape behind a heading and a picture.",
+   "Dans Word, crée ton documentaire avec au moins trois zones de texte, une forme derrière un titre et une image.",
+   "Erstelle in Word deinen Sachtext mit mindestens drei Textfeldern, einer Form hinter einer Überschrift und einem Bild.",
+   "Maach am Word däi Sachtext mat mindestens dräi Textfelder, enger Form hannert enger Iwwerschrëft an engem Bild."
+  ],
+  [
+   "Save your work in OneDrive.",
+   "Enregistre ton travail dans OneDrive.",
+   "Speichere deine Arbeit in OneDrive.",
+   "Späicher deng Aarbecht op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "IB-IC-21 Use public domain or creative commons media, and refrain from copying or using material created by others without permission.\n1.4.a. Know and use a deliberate design process for generating ideas, testing theories, creating innovative artifacts or solving authentic problems.\n1.4.b. Select and use digital tools to plan and manage a design process that considers design constraints and calculated risks.\n1.4.c. Develop, test and refine prototypes as part of a cyclical design process\n1.6.a. Choose the appropriate platforms and digital tools for meeting the desired objectives of their creation or communication.\n1.6.b. Create original works or responsibly repurpose or remix digital resources into new creations.",
+  "kq": "",
+  "res": null,
+  "resT": "Computers and OneNote the kids.nationalgeographic website",
+  "teach": "Creating a non-chronological text in word.\n\nStarter:\n\nStart with the typing app (ndovu.org.uk/type) to continue to develop the childrens typing skills.\n\nMain:\n\nExplain to the children they will be making a non-chronological text this week about habitats. They can use the website https://kids.nationalgeographic.com/nature/habitats\nFor the information on this topic. The big focus should be on layout, use of text boxes and shapes and moving boxes forwards and backwards as layers. This is explained on the OneNote page.\n\nPlenary:\n\nShow case some examples of the non-chronological work created by the children using the screen sharing software. This can be returned to after audacity if the children have time, it doesn’t need to be completed this lesson.",
+  "ud": "HA:\n\nThese children should be mostly able to work independently through the tasks – challenging themselves and testing for mistakes as they go.\n\nLA:\n\nMost teacher focus will be needed here to encourage and support children whose feel like they have barriers to learning. Try to avoid touching their computer if possible and instead get them to work through the issue with you.",
+  "week": "1"
+ },
+ "u": "audio",
+ "words": [
+  "layer",
+  "research",
+  "copyright"
+ ]
+}

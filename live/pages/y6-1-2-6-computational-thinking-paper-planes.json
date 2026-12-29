@@ -1,0 +1,210 @@
+{
+ "act": [
+  {
+   "bins": [
+    {
+     "e": "⬅️",
+     "id": "i",
+     "l": [
+      "Input",
+      "Entrée",
+      "Eingabe",
+      "Input"
+     ]
+    },
+    {
+     "e": "⚙️",
+     "id": "p",
+     "l": [
+      "Process",
+      "Traitement",
+      "Verarbeitung",
+      "Veraarbechtung"
+     ]
+    },
+    {
+     "e": "➡️",
+     "id": "o",
+     "l": [
+      "Output",
+      "Sortie",
+      "Ausgabe",
+      "Output"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "i",
+     "e": "🌬️",
+     "l": [
+      "A wind sensor",
+      "Un capteur de vent",
+      "Ein Windsensor",
+      "E Wandsensor"
+     ]
+    },
+    {
+     "bin": "i",
+     "e": "📐",
+     "l": [
+      "A tilt sensor",
+      "Un capteur d'inclinaison",
+      "Ein Neigungssensor",
+      "E Neigungssensor"
+     ]
+    },
+    {
+     "bin": "p",
+     "e": "🧠",
+     "l": [
+      "The chip decides how to correct the flight",
+      "La puce décide comment corriger le vol",
+      "Der Chip entscheidet, wie der Flug korrigiert wird",
+      "De Chip decidéiert, wéi de Fluch korrigéiert gëtt"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🪽",
+     "l": [
+      "The flaps move",
+      "Les volets bougent",
+      "Die Klappen bewegen sich",
+      "D'Klappe beweege sech"
+     ]
+    }
+   ],
+   "title": [
+    "Input, process or output on a smart plane?",
+    "Entrée, traitement ou sortie sur un avion intelligent ?",
+    "Eingabe, Verarbeitung oder Ausgabe beim smarten Flieger?",
+    "Input, Veraarbechtung oder Output beim intelligente Fliger?"
+   ],
+   "type": "sort"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can apply decomposition and abstraction to a design problem.",
+   "Je sais appliquer décomposition et abstraction à un problème de conception.",
+   "Ich kann Zerlegung und Abstraktion auf ein Designproblem anwenden.",
+   "Ech kann Zerleeung an Abstraktioun op en Designproblem uwenden."
+  ],
+  [
+   "I can describe how a computer could improve a paper plane.",
+   "Je sais décrire comment un ordinateur pourrait améliorer un avion en papier.",
+   "Ich kann beschreiben, wie ein Computer einen Papierflieger verbessern könnte.",
+   "Ech kann beschreiwen, wéi e Computer e Pabeierfliger verbessere kéint."
+  ],
+  [
+   "I can present a prototype and its algorithm.",
+   "Je sais présenter un prototype et son algorithme.",
+   "Ich kann einen Prototyp und seinen Algorithmus präsentieren.",
+   "Ech kann e Prototyp a säin Algorithmus presentéieren."
+  ]
+ ],
+ "goal": [
+  "To use the steps of computational thinking to design a prototype and algorithm.",
+  "Utiliser les étapes de la pensée informatique pour concevoir un prototype et un algorithme.",
+  "Mit den Schritten des informatischen Denkens einen Prototyp und Algorithmus entwerfen.",
+  "Mat de Schrëtt vum informateschen Denken e Prototyp an en Algorithmus entwerfen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "A “computerised” paper plane could use inputs (sensors for wind or tilt), processing (a tiny computer) and outputs (moving flaps). That's how real drones work!",
+   "Un avion en papier « informatisé » pourrait utiliser des entrées (capteurs de vent ou d'inclinaison), un traitement (un petit ordinateur) et des sorties (volets mobiles). C'est ainsi que fonctionnent les drones !",
+   "Ein „computergesteuerter“ Papierflieger könnte Eingaben (Wind- oder Neigungssensoren), Verarbeitung (ein winziger Computer) und Ausgaben (bewegliche Klappen) nutzen. So funktionieren echte Drohnen!",
+   "E „computeriséierte“ Pabeierfliger kéint Inputen (Wand- oder Neigungssensoren), Veraarbechtung (e klenge Computer) an Outputen (beweeglech Klappen) benotzen. Esou funktionéiere richteg Dronen!"
+  ]
+ ],
+ "n": "1.2.6",
+ "next": {
+  "t": [
+   "micro:bit challenges",
+   "Défis micro:bit",
+   "micro:bit-Herausforderungen",
+   "micro:bit-Challengen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-7-microbit-challenges/"
+ },
+ "prev": {
+  "t": [
+   "What is computational thinking?",
+   "Qu'est-ce que la pensée informatique ?",
+   "Was ist informatisches Denken?",
+   "Wat ass informatescht Denken?"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-1-2-5-what-is-computational-thinking/"
+ },
+ "share": [
+  "Which part of computational thinking helped your team most?",
+  "Quelle partie de la pensée informatique a le plus aidé ton équipe ?",
+  "Welcher Teil des informatischen Denkens hat deinem Team am meisten geholfen?",
+  "Wéi een Deel vum informateschen Denken huet ärem Team am meeschte gehollef?"
+ ],
+ "slug": "y6-1-2-6-computational-thinking-paper-planes",
+ "std": {
+  "c": [
+   "E5-SYS-HW-12",
+   "E5-ALG-PS-01"
+  ],
+  "d": [
+   "CS3",
+   "AP1"
+  ],
+  "i": [
+   "1.4.a",
+   "1.5.c"
+  ],
+  "n": [
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Computational thinking 2: better paper planes",
+  "Pensée informatique 2 : de meilleurs avions en papier",
+  "Informatisches Denken 2: bessere Papierflieger",
+  "Informatescht Denken 2: besser Pabeierfliger"
+ ],
+ "task": [
+  [
+   "Recap the four parts of computational thinking.",
+   "Revois les quatre parties de la pensée informatique.",
+   "Wiederhole die vier Teile des informatischen Denkens.",
+   "Widderhuel déi véier Deeler vum informateschen Denken."
+  ],
+  [
+   "Design a better paper plane with a computer inside: draw your prototype and write its algorithm.",
+   "Conçois un meilleur avion en papier avec un ordinateur dedans : dessine ton prototype et écris son algorithme.",
+   "Entwirf einen besseren Papierflieger mit Computer: Zeichne den Prototyp und schreibe den Algorithmus.",
+   "Entwerf e bessere Pabeierfliger mat engem Computer dran: Mol de Prototyp a schreif säin Algorithmus."
+  ],
+  [
+   "Present it to the class.",
+   "Présente-le à la classe.",
+   "Präsentiere ihn der Klasse.",
+   "Presentéier en der Klass."
+  ]
+ ],
+ "tn": {
+  "goal": "1B-CS-01 - Describe how internal and external parts of computing devices function to form a system.\n1B-CS-02 - Model how computer hardware and software work together as a system to accomplish tasks\n1B-CS-03 - Determine potential solutions to solve simple hardware and software problems using common troubleshooting strategies.\n1B-AP-08 - Compare and refine multiple algorithms for the same task and determine which is the most appropriate\n1B-AP-09 - Create programs that use variables to store and modify data.\n1B-AP-10 - Create programs that include sequences, events, loops, and conditionals.\n1B-AP-11 - Decompose (break down) problems into smaller, manageable subproblems to facilitate the program development process.\n1B-AP-12 - Modify, remix, or incorporate portions of an existing program into one's own work, to develop something new or add more advanced features.\n1B-AP-15 - Test and debug (identify and fix errors) a program or algorithm to ensure it runs as intended.\n1B-AP-17 - Describe choices made during program development using code comments, presentations, and demonstrations.\n1.2. Digital Citizen Students recognize the responsibilities and opportunities for\ncontributing to their digital communities. \nStudents:\n1.2.a. Manage their digital identity and understand the lasting impact of their online behaviors on themselves and others and make safe, legal and ethical decisions in the digital world.\n1.2.b. Demonstrate empathetic, inclusive interactions online and use technology to responsibly contribute to their communities.\n1.2.c. Safeguard their well-being by being intentional about what they do online and how much time they spend online.\n1.2.d. Take action to protect their digital privacy on devices and manage their personal data and security while online.",
+  "kq": "",
+  "res": null,
+  "resT": "Lesson plan, lesson guide and worksheets, large sheets of paper, various crafting materials (e.g. card, pens, glue, sticky tape).",
+  "teach": "Offline lesson – Computational thinking lesson 2\n\nLearning objectives\nTo develop a deeper understanding of computational thinking concepts\nTo understand the steps in computational thinking\nTo develop and present a prototype and algorithm for a computerised paper aeroplane \n\nLesson summary approx 60 minutes\nComputational thinking recap (5 minutes)\n‘Computational’ thinking (10 minutes) \nDesigning better paper aeroplanes with computers (10 minutes)\nCreating a prototype (20 minutes)\nPresenting prototypes (10 minutes)\nReview & wrap up (5 minutes)\n\n1. Introduction: Computational Thinking recap (5 minutes)\nRecap last lesson’s learning using slides 3 to 8. \n\n2. ‘Computational’ Thinking (10 minutes)\nHighlight to students that the skills they have been using can be applied in many different fields and subjects of study. \nHave a quick challenge quiz to get teams to come up with one way they use each concepts in different subjects (slide 9) and briefly discuss examples (slide 10).\nInvite students to share how computational thinking is different from these general skills they use in other subjects and remind them that computational thinking is looking at a problem in a way that a computer can help us to solve it (slide 11). \n\n3. Designing better paper aeroplanes with computers (10 minutes)\nExplain that they are going to use computational thinking to consider how computers could help to create a giant aeroplane that is ‘better’ (slide 12). \nDiscuss what ‘Better’ could mean. E.g. it flies for a longer time or further, it can be directed or is more controllable - they can choose their own interpretation. \nGive out large pieces of paper to teams and invite them to brainstorm and share their ideas. Encourage students to be creative using the examples on slide 12 if you wish as a starting point. \n\n4. Creating a prototype (20 minutes)\nGive out large pieces of paper and some basic crafting materials to students and explain that you would like them to create a paper prototype of their idea to present to the class (slides 13 & 14). Encourage creativity in how they create and present their prototype and algorithm. \n\n5. Presenting prototypes (10 minutes)\nAsk each team to present their prototype and algorithm to the class, prompting them to consider how they used their computational thinking skills and inviting peer feedback. \n\n6. Wrap up (5 minutes)\nReview the learning objectives if you wish on slide 15 and invite students to create an ‘exit ticket’ for the lesson using the questions on slide 16.\n \nExtension ideas:\nYou could ask students to write a one page explanation of what computational thinking is and how they used it in the creation of their prototype. \nTeams could create questions (increasing in difficulty) to create a class Computational Thinking quiz.",
+  "ud": "Support:\nStudents can focus on one aspect of computational thinking in the first activity; e.g. just thinking about where they use instructions (algorithms).\nThey may need additional support and examples for coming up with ideas in the prototyping task, though there are no right and wrong ideas, so encourage creativity to build confidence. \n\nStretch & challenge: \nStudents can be asked to think of more challenging examples in the first activity; e.g. further examples of abstraction. \nEncourage students to strive for more detail in their algorithm and prototype. \nChallenge students to consider and discuss potential problems with their prototype and how they could be approached. \n\nOpportunities for assessment: \nInformal observation and assessment of students’ responses during team activities \nObservations made during the prototype creation challenge.",
+  "week": "3 (Offline lesson"
+ },
+ "u": "microbit",
+ "words": [
+  "computational",
+  "prototype",
+  "hardware",
+  "input",
+  "output"
+ ]
+}

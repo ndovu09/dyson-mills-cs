@@ -1,0 +1,597 @@
+{
+ "act": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "It changes x. Up is y: use “change y by -1” (on the micro:bit, minus goes up).",
+       "Il change x. Monter, c'est y : utilise « changer y de -1 » (sur le micro:bit, moins fait monter).",
+       "Er ändert x. Nach oben ist y: Nimm „ändere y um -1“ (beim micro:bit geht minus nach oben).",
+       "En ännert x. Erop ass y: Huel „änner y ëm -1“ (beim micro:bit geet minus erop)."
+      ],
+      [
+       "It should be “change y by 1”.",
+       "Il faut « changer y de 1 ».",
+       "Es muss „ändere y um 1“ heißen.",
+       "Et muss „änner y ëm 1“ sinn."
+      ],
+      [
+       "Button B should move the bird up.",
+       "Le bouton B devrait faire monter l'oiseau.",
+       "Knopf B sollte den Vogel nach oben bewegen.",
+       "Knäppchen B sollt de Vull erop beweegen."
+      ]
+     ],
+     "pic": "🐦",
+     "q": [
+      "“When I press A, my bird moves sideways instead of up.” Which block is wrong?",
+      "« Quand j'appuie sur A, mon oiseau va sur le côté au lieu de monter. » Quel bloc est faux ?",
+      "„Wenn ich A drücke, bewegt sich mein Vogel zur Seite statt nach oben.“ Welcher Block ist falsch?",
+      "„Wann ech op A drécken, beweegt mäi Vull sech op d'Säit amplaz erop.“ Wéi ee Block ass falsch?"
+     ]
+    }
+   ],
+   "title": [
+    "Debug challenge",
+    "Défi débogage",
+    "Fehlersuche-Challenge",
+    "Feeler-Challenge"
+   ],
+   "type": "quiz"
+  },
+  {
+   "intro": [
+    "There are no step-by-step instructions today: you are the game designers! Work through the parts in order. Talk with your partner, write your idea, build it, then test it before you move on. Stuck? Open one hint at a time. (Block names are from MakeCode in English.)",
+    "Aujourd'hui, pas d'instructions pas à pas : c'est vous, les concepteurs du jeu ! Suivez les parties dans l'ordre. Parle avec ton partenaire, écris votre idée, construisez-la, puis testez-la avant de continuer. Bloqués ? Ouvrez un indice à la fois. (Les noms des blocs viennent de MakeCode en anglais.)",
+    "Heute gibt es keine Schritt-für-Schritt-Anleitung: Ihr seid die Spieleentwickler! Arbeitet die Teile der Reihe nach durch. Sprich mit deinem Partner, schreibt eure Idee auf, baut sie und testet sie, bevor ihr weitermacht. Ihr kommt nicht weiter? Öffnet einen Tipp nach dem anderen. (Die Blocknamen stammen aus MakeCode auf Englisch.)",
+    "Haut gëtt et keng Schrëtt-fir-Schrëtt-Uleedung: Dir sidd d'Spilldesigner! Schafft d'Deeler an der Reiefolleg duerch. Schwätz mat dengem Partner, schreift är Iddi op, baut se an test se, ier dir weidermaacht. Dir kommt net weider? Maacht een Tipp nom aneren op. (D'Blocknimm sinn aus MakeCode op Englesch.)"
+   ],
+   "more": {
+    "id": "1GFisnnjFlQ",
+    "noLink": true,
+    "note": [
+     "Video in English (about 25 minutes) from First Code Academy. It only loads when you press play and stops at the end without suggesting other videos.",
+     "Vidéo en anglais (environ 25 minutes) de First Code Academy. Elle ne se charge que quand tu appuies sur lecture et s'arrête à la fin sans proposer d'autres vidéos.",
+     "Video auf Englisch (etwa 25 Minuten) von First Code Academy. Es lädt erst, wenn du auf Abspielen drückst, und hört am Ende auf, ohne andere Videos vorzuschlagen.",
+     "Video op Englesch (ongeféier 25 Minutten) vu First Code Academy. E lued eréischt, wann s du op Ofspillen drécks, an hält um Enn op, ouni aner Videoen virzeschloen."
+    ],
+    "title": [
+     "Crashy Bird: watch the whole build",
+     "Crashy Bird : regarder toute la construction",
+     "Crashy Bird: den ganzen Bau ansehen",
+     "Crashy Bird: de ganze Bau kucken"
+    ]
+   },
+   "parts": [
+    {
+     "e": "🐦",
+     "h": [
+      "The bird",
+      "L'oiseau",
+      "Der Vogel",
+      "De Vull"
+     ],
+     "hints": [
+      [
+       "Nothing can move until the bird exists, so the bird comes first. The walls will come from the right, so start the bird on the left, in the middle so it can go up or down.",
+       "Rien ne peut bouger tant que l'oiseau n'existe pas : il vient donc en premier. Les murs arriveront par la droite, alors place l'oiseau à gauche, au milieu pour qu'il puisse monter ou descendre.",
+       "Nichts kann sich bewegen, bevor der Vogel existiert, also kommt er zuerst. Die Wände kommen von rechts, also startet der Vogel links, in der Mitte, damit er hoch oder runter kann.",
+       "Näischt kann sech beweegen, ier de Vull existéiert, also kënnt hien als éischt. D'Maueren komme vu riets, also fänkt de Vull lénks un, an der Mëtt, fir datt e kann erop oder erof."
+      ],
+      [
+       "In “on start”, use the Game drawer: “set bird to create sprite at x: 0 y: 2”.",
+       "Dans « on start », utilise le tiroir Game : « set bird to create sprite at x: 0 y: 2 ».",
+       "Benutze in „on start“ die Schublade Game: „set bird to create sprite at x: 0 y: 2“.",
+       "Benotz an „on start“ den Tirang Game: „set bird to create sprite at x: 0 y: 2“."
+      ]
+     ],
+     "q": [
+      "What should happen first, when the game starts? Where on the 5 × 5 grid should the bird begin, and why there?",
+      "Que doit-il se passer en premier, au début du jeu ? Où l'oiseau doit-il commencer sur la grille 5 × 5, et pourquoi là ?",
+      "Was soll zuerst passieren, wenn das Spiel startet? Wo auf dem 5 × 5-Raster soll der Vogel anfangen, und warum dort?",
+      "Wat soll fir d'éischt geschéien, wann d'Spill ufänkt? Wou um 5 × 5-Gitter soll de Vull ufänken, a firwat do?"
+     ],
+     "test": [
+      "Download it: is there one LED lit on the left edge, in the middle row?",
+      "Télécharge : y a-t-il une LED allumée au bord gauche, dans la rangée du milieu ?",
+      "Lade es herunter: Leuchtet eine LED am linken Rand in der mittleren Reihe?",
+      "Lued et erof: Brennt eng LED um lénke Rand an der mëttelster Rei?"
+     ]
+    },
+    {
+     "e": "🔘",
+     "h": [
+      "The controls",
+      "Les commandes",
+      "Die Steuerung",
+      "D'Steierung"
+     ],
+     "hints": [
+      [
+       "The bird only moves up and down; the walls do the moving across. So we need two controls: one for up, one for down. Remember: y counts DOWN from the top, so “up” means y gets smaller.",
+       "L'oiseau monte et descend seulement ; ce sont les murs qui avancent. Il nous faut donc deux commandes : une pour monter, une pour descendre. Attention : y compte VERS LE BAS depuis le haut, donc « monter » veut dire que y diminue.",
+       "Der Vogel bewegt sich nur hoch und runter; die Wände wandern quer. Also brauchen wir zwei Steuerungen: eine für hoch, eine für runter. Denk dran: y zählt von oben NACH UNTEN, also heißt „hoch“, dass y kleiner wird.",
+       "De Vull beweegt sech nëmmen erop an erof; d'Maueren plënneren laanscht. Also brauche mir zwou Steierungen: eng fir erop, eng fir erof. Denk drun: y zielt vun uewen NO ËNNEN, also heescht „erop“, datt y méi kleng gëtt."
+      ],
+      [
+       "“on button A pressed” → “bird change y by -1”. “on button B pressed” → “bird change y by 1”.",
+       "« on button A pressed » → « bird change y by -1 ». « on button B pressed » → « bird change y by 1 ».",
+       "„on button A pressed“ → „bird change y by -1“. „on button B pressed“ → „bird change y by 1“.",
+       "„on button A pressed“ → „bird change y by -1“. „on button B pressed“ → „bird change y by 1“."
+      ]
+     ],
+     "q": [
+      "Which controls will we need to get over or under the walls? What should button A do? And button B? Does the bird need to move left or right?",
+      "De quelles commandes aurons-nous besoin pour passer au-dessus ou en dessous des murs ? Que doit faire le bouton A ? Et le bouton B ? L'oiseau doit-il aller à gauche ou à droite ?",
+      "Welche Steuerung brauchen wir, um über oder unter den Wänden durchzukommen? Was soll Knopf A tun? Und Knopf B? Muss sich der Vogel nach links oder rechts bewegen?",
+      "Wéi eng Steierung brauche mir, fir iwwer oder ënner d'Maueren duerchzekommen? Wat soll de Knäppchen A maachen? An de Knäppchen B? Muss de Vull no lénks oder no riets?"
+     ],
+     "test": [
+      "Press A and B many times. Does the bird go up and down? What happens at the top and bottom edges?",
+      "Appuie plusieurs fois sur A et B. L'oiseau monte-t-il et descend-il ? Que se passe-t-il en haut et en bas ?",
+      "Drück oft auf A und B. Geht der Vogel hoch und runter? Was passiert am oberen und unteren Rand?",
+      "Dréck dacks op A a B. Geet de Vull erop an erof? Wat geschitt um ieweschten an ënneschte Rand?"
+     ]
+    },
+    {
+     "e": "🧱",
+     "h": [
+      "The walls",
+      "Les murs",
+      "Die Wände",
+      "D'Maueren"
+     ],
+     "hints": [
+      [
+       "A wall is a column of lit LEDs at x 4 with one empty space: the gap. Choose the gap’s row at random so the game is different every time.",
+       "Un mur est une colonne de LED allumées à x 4 avec une place vide : le trou. Choisis la rangée du trou au hasard pour que le jeu change à chaque fois.",
+       "Eine Wand ist eine Spalte leuchtender LEDs bei x 4 mit einem freien Platz: der Lücke. Wähle die Reihe der Lücke zufällig, damit das Spiel jedes Mal anders ist.",
+       "Eng Mauer ass eng Kolonn vu brennenden LEDen bei x 4 mat enger fräier Plaz: dem Lach. Wiel d'Rei vum Lach zoufälleg, sou datt d'Spill all Kéier anescht ass."
+      ],
+      [
+       "Make a list called obstacles. Set gap to “pick random 0 to 4”. Then “for index from 0 to 4”: if index ≠ gap, add “create sprite at x: 4 y: index” to obstacles.",
+       "Crée une liste « obstacles ». Mets « gap » à « pick random 0 to 4 ». Puis « for index from 0 to 4 » : si index ≠ gap, ajoute « create sprite at x: 4 y: index » à obstacles.",
+       "Erstelle eine Liste „obstacles“. Setze gap auf „pick random 0 to 4“. Dann „for index from 0 to 4“: Wenn index ≠ gap, füge „create sprite at x: 4 y: index“ zu obstacles hinzu.",
+       "Maach eng Lëscht „obstacles“. Setz gap op „pick random 0 to 4“. Dann „for index from 0 to 4“: Wann index ≠ gap, dobäisetzen „create sprite at x: 4 y: index“ an obstacles."
+      ]
+     ],
+     "q": [
+      "What does a wall look like on 25 LEDs? Where does the gap go? Where do walls start and which way do they move?",
+      "À quoi ressemble un mur sur 25 LED ? Où se trouve le trou ? D'où partent les murs et dans quel sens vont-ils ?",
+      "Wie sieht eine Wand auf 25 LEDs aus? Wo ist die Lücke? Wo starten die Wände und in welche Richtung bewegen sie sich?",
+      "Wéi gesäit eng Mauer op 25 LEDen aus? Wou ass d'Lach? Wou fänken d'Maueren un a wéi eng Richtung plënneren se?"
+     ],
+     "test": [
+      "Does a wall appear on the right with one gap? Is the gap in a different place each time?",
+      "Un mur apparaît-il à droite avec un trou ? Le trou change-t-il de place à chaque fois ?",
+      "Erscheint rechts eine Wand mit einer Lücke? Ist die Lücke jedes Mal woanders?",
+      "Erschéngt riets eng Mauer mat engem Lach? Ass d'Lach all Kéier anerwäerts?"
+     ]
+    },
+    {
+     "e": "🔁",
+     "h": [
+      "The game loop",
+      "La boucle du jeu",
+      "Die Spielschleife",
+      "D'Spillschleef"
+     ],
+     "hints": [
+      [
+       "Every tick: move each wall one step left, remove walls that leave the screen, sometimes make a new wall, check for a crash, then wait a moment.",
+       "À chaque tour : avance chaque mur d'un pas vers la gauche, supprime ceux qui sortent de l'écran, crée parfois un nouveau mur, vérifie s'il y a collision, puis attends un peu.",
+       "Bei jedem Takt: jede Wand einen Schritt nach links bewegen, Wände löschen, die den Bildschirm verlassen, manchmal eine neue Wand bauen, auf Zusammenstoß prüfen, dann kurz warten.",
+       "Bei all Takt: all Mauer ee Schrëtt no lénks beweegen, Maueren läschen, déi den Ecran verloossen, heiansdo eng nei Mauer maachen, op e Crash kucken, dann e bëssen waarden."
+      ],
+      [
+       "In “forever”: “for element value of obstacles” → “value change x by -1”; “pause (ms) 1000”. Use a ticks variable: make a new wall when ticks is a multiple of 3.",
+       "Dans « forever » : « for element value of obstacles » → « value change x by -1 » ; « pause (ms) 1000 ». Utilise une variable ticks : crée un nouveau mur quand ticks est un multiple de 3.",
+       "In „forever“: „for element value of obstacles“ → „value change x by -1“; „pause (ms) 1000“. Nutze eine Variable ticks: Baue eine neue Wand, wenn ticks ein Vielfaches von 3 ist.",
+       "An „forever“: „for element value of obstacles“ → „value change x by -1“; „pause (ms) 1000“. Benotz eng Variabel ticks: Maach eng nei Mauer, wann ticks e Villfacht vun 3 ass."
+      ]
+     ],
+     "q": [
+      "What has to happen again and again while the game is running? In what order?",
+      "Qu'est-ce qui doit se répéter pendant que le jeu tourne ? Dans quel ordre ?",
+      "Was muss immer wieder passieren, solange das Spiel läuft? In welcher Reihenfolge?",
+      "Wat muss ëmmer erëm geschéien, soulaang d'Spill leeft? An wéi enger Reiefolleg?"
+     ],
+     "test": [
+      "Do the walls slide to the left, disappear at the edge and keep coming?",
+      "Les murs glissent-ils vers la gauche, disparaissent-ils au bord et en revient-il d'autres ?",
+      "Gleiten die Wände nach links, verschwinden am Rand und kommen immer neue?",
+      "Rutschen d'Maueren no lénks, verschwannen um Rand a kommen ëmmer nei?"
+     ]
+    },
+    {
+     "e": "💥",
+     "h": [
+      "The crash",
+      "La collision",
+      "Der Zusammenstoß",
+      "De Crash"
+     ],
+     "hints": [
+      [
+       "A crash means a wall LED is in exactly the same place as the bird: same x AND same y.",
+       "Une collision, c'est quand une LED de mur est exactement à la même place que l'oiseau : même x ET même y.",
+       "Ein Zusammenstoß heißt: Eine Wand-LED ist genau an derselben Stelle wie der Vogel, gleiches x UND gleiches y.",
+       "E Crash heescht: Eng Maueren-LED ass genee op der selwechter Plaz wéi de Vull, selwecht x AN selwecht y."
+      ],
+      [
+       "In the loop: “if value x = bird x and value y = bird y then game over”. (Or try “is bird touching value?”.)",
+       "Dans la boucle : « if value x = bird x and value y = bird y then game over ». (Ou essaie « is bird touching value? ».)",
+       "In der Schleife: „if value x = bird x and value y = bird y then game over“. (Oder probiere „is bird touching value?“.)",
+       "An der Schleef: „if value x = bird x and value y = bird y then game over“. (Oder probéier „is bird touching value?“.)"
+      ]
+     ],
+     "q": [
+      "How can the micro:bit tell that the bird hit a wall? What should happen then?",
+      "Comment le micro:bit peut-il savoir que l'oiseau a touché un mur ? Que doit-il se passer alors ?",
+      "Woran erkennt der micro:bit, dass der Vogel eine Wand getroffen hat? Was soll dann passieren?",
+      "Wéi kann de micro:bit erkennen, datt de Vull eng Mauer getraff huet? Wat soll dann geschéien?"
+     ],
+     "test": [
+      "Fly into a wall on purpose. Does the game end? Fly through a gap. Does it keep going?",
+      "Vole exprès dans un mur. Le jeu s'arrête-t-il ? Passe par un trou. Le jeu continue-t-il ?",
+      "Flieg absichtlich gegen eine Wand. Endet das Spiel? Flieg durch eine Lücke. Geht es weiter?",
+      "Fléi mat Absicht géint eng Mauer. Hält d'Spill op? Fléi duerch e Lach. Geet et weider?"
+     ]
+    },
+    {
+     "e": "⭐",
+     "h": [
+      "Challenge: score and speed",
+      "Défi : score et vitesse",
+      "Herausforderung: Punkte und Tempo",
+      "Challenge: Punkten an Tempo"
+     ],
+     "hints": [
+      [
+       "Give a point each time a wall gets past the bird. Make the pause a little shorter as the score grows.",
+       "Donne un point chaque fois qu'un mur dépasse l'oiseau. Raccourcis un peu la pause quand le score augmente.",
+       "Gib einen Punkt, wenn eine Wand am Vogel vorbei ist. Mach die Pause etwas kürzer, je höher die Punktzahl wird.",
+       "Gëff e Punkt, all Kéier wann eng Mauer laanscht de Vull ass. Maach d'Paus e bësse méi kuerz, wat de Score méi héich gëtt."
+      ],
+      [
+       "When you delete a wall at x 0, use “change score by 1”. Try “pause (ms) 1000 − score × 50” (but never less than 200).",
+       "Quand tu supprimes un mur à x 0, utilise « change score by 1 ». Essaie « pause (ms) 1000 − score × 50 » (mais jamais moins de 200).",
+       "Wenn du eine Wand bei x 0 löschst, nutze „change score by 1“. Probiere „pause (ms) 1000 − score × 50“ (aber nie weniger als 200).",
+       "Wann s du eng Mauer bei x 0 läschs, benotz „change score by 1“. Probéier „pause (ms) 1000 − score × 50“ (mee ni manner wéi 200)."
+      ]
+     ],
+     "q": [
+      "How could the game keep a score? How could it get harder the longer you play?",
+      "Comment le jeu pourrait-il compter des points ? Comment pourrait-il devenir plus difficile au fil du temps ?",
+      "Wie könnte das Spiel Punkte zählen? Wie könnte es schwerer werden, je länger man spielt?",
+      "Wéi kéint d'Spill Punkten zielen? Wéi kéint et méi schwéier ginn, wat méi laang ee spillt?"
+     ],
+     "test": [
+      "Play three games. Does the score go up? Does it really get faster?",
+      "Joue trois parties. Le score augmente-t-il ? Le jeu va-t-il vraiment plus vite ?",
+      "Spiel drei Runden. Steigt die Punktzahl? Wird es wirklich schneller?",
+      "Spill dräi Ronnen. Klëmmt de Score? Gëtt et wierklech méi séier?"
+     ]
+    }
+   ],
+   "title": [
+    "Our Crashy Bird game plan",
+    "Notre plan de jeu Crashy Bird",
+    "Unser Crashy-Bird-Spielplan",
+    "Eise Crashy-Bird-Spillplang"
+   ],
+   "type": "plan"
+  },
+  {
+   "steps": [
+    {
+     "e": "🐦",
+     "l": [
+      "Make the bird sprite at x 0, y 2",
+      "Créer le lutin oiseau à x 0, y 2",
+      "Vogel-Figur bei x 0, y 2 erstellen",
+      "Vull-Figur bei x 0, y 2 erstellen"
+     ]
+    },
+    {
+     "e": "🔘",
+     "l": [
+      "Button A moves the bird up, button B moves it down",
+      "A fait monter l'oiseau, B le fait descendre",
+      "Knopf A bewegt den Vogel hoch, B runter",
+      "Knäppchen A beweegt de Vull erop, B erof"
+     ]
+    },
+    {
+     "e": "🧱",
+     "l": [
+      "Make walls with a gap that move left",
+      "Créer des murs avec un trou qui vont vers la gauche",
+      "Wände mit Lücke erstellen, die nach links wandern",
+      "Maueren mat engem Lach maachen, déi no lénks plënneren"
+     ]
+    },
+    {
+     "e": "💥",
+     "l": [
+      "If the bird touches a wall: game over",
+      "Si l'oiseau touche un mur : fin de partie",
+      "Wenn der Vogel eine Wand berührt: Spiel vorbei",
+      "Wann de Vull eng Mauer beréiert: Spill eriwwer"
+     ]
+    }
+   ],
+   "title": [
+    "Decompose Crashy Bird",
+    "Décompose Crashy Bird",
+    "Zerlege Crashy Bird",
+    "Zerleeë Crashy Bird"
+   ],
+   "type": "order"
+  },
+  {
+   "actions": [
+    "leds",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "a",
+    "b"
+   ],
+   "goals": [
+    {
+     "id": "leds",
+     "l": [
+      "Draw and show your own LED picture",
+      "Dessine et affiche ton dessin de LED",
+      "Zeichne und zeige dein eigenes LED-Bild",
+      "Mol a weis däin eegent LED-Bild"
+     ]
+    },
+    {
+     "id": "startIcon",
+     "l": [
+      "Show it on start",
+      "L'afficher au démarrage",
+      "Es beim Start zeigen",
+      "Et beim Start weisen"
+     ]
+    }
+   ],
+   "instr": [
+    "Use the LED editor to put the bird at x 0, y 2 (left edge, middle row) and show it when the game starts.",
+    "Utilise l'éditeur de LED pour placer l'oiseau à x 0, y 2 (bord gauche, rangée du milieu) et l'afficher au démarrage.",
+    "Setze den Vogel mit dem LED-Editor auf x 0, y 2 (linker Rand, mittlere Reihe) und zeige ihn beim Start.",
+    "Setz de Vull mam LED-Editor op x 0, y 2 (lénke Rand, mëttelst Rei) a weis en beim Start."
+   ],
+   "title": [
+    "Draw the bird",
+    "Dessine l'oiseau",
+    "Zeichne den Vogel",
+    "Mol de Vull"
+   ],
+   "type": "microbit"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "x 2, y 2",
+       "x 2, y 2",
+       "x 2, y 2",
+       "x 2, y 2"
+      ],
+      [
+       "x 0, y 0",
+       "x 0, y 0",
+       "x 0, y 0",
+       "x 0, y 0"
+      ],
+      [
+       "x 5, y 5",
+       "x 5, y 5",
+       "x 5, y 5",
+       "x 5, y 5"
+      ]
+     ],
+     "pic": "📍",
+     "q": [
+      "Which LED is in the very centre?",
+      "Quelle LED est au centre ?",
+      "Welche LED ist genau in der Mitte?",
+      "Wéi eng LED ass genee an der Mëtt?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "y 1",
+       "y 1",
+       "y 1",
+       "y 1"
+      ],
+      [
+       "y 3",
+       "y 3",
+       "y 3",
+       "y 3"
+      ]
+     ],
+     "pic": "⬆️",
+     "q": [
+      "The bird is at y 2. It moves up one LED. Where is it now?",
+      "L'oiseau est à y 2. Il monte d'une LED. Où est-il ?",
+      "Der Vogel ist bei y 2. Er geht eine LED nach oben. Wo ist er jetzt?",
+      "De Vull ass bei y 2. E geet eng LED erop. Wou ass en elo?"
+     ]
+    }
+   ],
+   "title": [
+    "Coordinates",
+    "Coordonnées",
+    "Koordinaten",
+    "Koordinaten"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can decompose a game into smaller parts.",
+   "Je sais décomposer un jeu en petites parties.",
+   "Ich kann ein Spiel in kleinere Teile zerlegen.",
+   "Ech kann e Spill a méi kleng Deeler zerleeën."
+  ],
+  [
+   "I can find an LED using x and y.",
+   "Je sais trouver une LED avec x et y.",
+   "Ich kann eine LED mit x und y finden.",
+   "Ech kann eng LED mat x an y fannen."
+  ],
+  [
+   "I can explain why the bird moves when I press A.",
+   "Je sais expliquer pourquoi l'oiseau bouge quand j'appuie sur A.",
+   "Ich kann erklären, warum sich der Vogel bewegt, wenn ich A drücke.",
+   "Ech kann erklären, firwat de Vull sech beweegt, wann ech op A drécken."
+  ]
+ ],
+ "goal": [
+  "To break a game into parts and use coordinates to move a sprite on the LEDs.",
+  "Découper un jeu en parties et utiliser des coordonnées pour déplacer un lutin sur les LED.",
+  "Ein Spiel in Teile zerlegen und mit Koordinaten eine Figur auf den LEDs bewegen.",
+  "E Spill an Deeler zerleeën a mat Koordinaten eng Figur op den LEDe beweegen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Crashy Bird has a bird, walls and a game-over screen. We build one part at a time: the bird first!",
+   "Crashy Bird a un oiseau, des murs et un écran de fin. On construit une partie à la fois : d'abord l'oiseau !",
+   "Crashy Bird hat einen Vogel, Wände und einen Game-over-Bildschirm. Wir bauen ein Teil nach dem anderen: zuerst den Vogel!",
+   "Crashy Bird huet e Vull, Maueren an e Game-over-Bildschierm. Mir bauen een Deel nom aneren: fir d'éischt de Vull!"
+  ],
+  [
+   "Each LED has coordinates: x counts across from 0 to 4, and y counts down from 0 to 4.",
+   "Chaque LED a des coordonnées : x compte de 0 à 4 vers la droite, y de 0 à 4 vers le bas.",
+   "Jede LED hat Koordinaten: x zählt von 0 bis 4 nach rechts, y von 0 bis 4 nach unten.",
+   "All LED huet Koordinaten: x zielt vun 0 bis 4 no riets, y vun 0 bis 4 no ënnen."
+  ]
+ ],
+ "n": "2.1.4",
+ "next": {
+  "t": [
+   "Hot Potato: a timer variable",
+   "Patate chaude : une variable minuteur",
+   "Heiße Kartoffel: eine Timer-Variable",
+   "Waarm Gromper: eng Timer-Variabel"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-5-hot-potato/"
+ },
+ "prev": {
+  "t": [
+   "Remixing: make a dice game",
+   "Remixer : créer un jeu de dé",
+   "Remixen: ein Würfelspiel machen",
+   "Remixen: e Wierfelspill maachen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-3-remixing-a-dice-game/"
+ },
+ "share": [
+  "This game has a bird, a wall and a game-over screen. Which part should we build first, and why?",
+  "Ce jeu a un oiseau, un mur et un écran de fin. Quelle partie construire d'abord, et pourquoi ?",
+  "Dieses Spiel hat einen Vogel, eine Wand und einen Game-over-Bildschirm. Was bauen wir zuerst und warum?",
+  "Dëst Spill huet e Vull, eng Mauer an e Game-over-Bildschierm. Wat baue mir fir d'éischt a firwat?"
+ ],
+ "slug": "y3-2-1-4-crashy-bird",
+ "std": {
+  "c": [
+   "E2-ALG-PS-01",
+   "E3-ALG-PS-01",
+   "E2-PRO-RD-06"
+  ],
+  "d": [
+   "AP1",
+   "AP2"
+  ],
+  "i": [
+   "1.5.c"
+  ],
+  "n": [
+   "KS2.3",
+   "KS2.1"
+  ]
+ },
+ "t": [
+  "Crashy Bird: decomposition and coordinates",
+  "Crashy Bird : décomposition et coordonnées",
+  "Crashy Bird: Zerlegung und Koordinaten",
+  "Crashy Bird: Zerleeung a Koordinaten"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  {
+   "l": [
+    "Open micro:bit classroom, join your teacher's session and follow this week's instructions.",
+    "Ouvre micro:bit classroom, rejoins la session de ton enseignant et suis les consignes de la semaine.",
+    "Öffne micro:bit classroom, tritt der Sitzung deiner Lehrkraft bei und folge den Anweisungen dieser Woche.",
+    "Maach micro:bit classroom op, mell dech bei der Sessioun vun dengem Enseignant un a folleg den Uweisunge vun dëser Woch."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Build Crashy Bird one part at a time. Test after each part.",
+   "Construis Crashy Bird une partie à la fois. Teste après chaque partie.",
+   "Baue Crashy Bird Teil für Teil. Teste nach jedem Teil.",
+   "Bau Crashy Bird Deel fir Deel. Test no all Deel."
+  ],
+  [
+   "Download your code to a real micro:bit and test it. Does it do what you predicted?",
+   "Télécharge ton code sur un vrai micro:bit et teste-le. Fait-il ce que tu avais prévu ?",
+   "Lade deinen Code auf einen echten micro:bit und teste ihn. Tut er, was du vorhergesagt hast?",
+   "Lued däi Code op e richtege micro:bit an test en. Mécht en dat, wat s du virausgesot hues?"
+  ]
+ ],
+ "tn": {
+  "goal": "UK National Curriculum (KS2): \"Use logical reasoning to explain how some simple algorithms work.\" (Explaining why the bird moves when button A is pressed).\nCSTA Standards:\n1B-AP-11: Decompose (break down) problems into smaller, manageable subproblems. (Breaking the game into: Player movement, Obstacle movement, Game Over logic).\n1B-AP-10: Create programs that include loops (Game loop).\n🌐 ISTE Standards:\n1.6.b (Creative Communicator): Create original works or responsibly repurpose or remix digital resources.",
+  "kq": "Starter: \"This game has a bird, a wall, and a game over screen. Which part should we build first?\" (Decomposition - breaking the problem down).\nMain Activity: \"How does the computer know exactly where the bird is? What are the two numbers (coordinates) we need?\"\nDeepening Understanding: \"Why do we need a 'Forever' loop for the obstacle moving? What would happen if we used 'On Start' instead?\"\nPlenary: \"If the bird moves too fast, what number do we need to change to slow it down?\" (Debugging/Refining).",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room",
+  "teach": "Creating our second complex program – Crashy Bird\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nRecap last lesson and open micro: bit classroom. Using the instructions in the OneNote create the ‘Crashy Bird’ game.\n\nThey need to code it using micro: bit classroom and you may wish to occasionally freeze the screen and look at an individual childs success or challenges to allow greater discussion about the program and what the micro: bit is doing.\n\nAt the end of the session save the micro: bit classroom file somewhere so it can be opened again next session – this can also provide evidence of the work completed by the children.\n\nChildren may complete this quickly – in this care they should be encouraged to work through the exercises to extend their understanding of this project.\n\nPlenary\n\nRecap the learning (possibly showing off a working piece of code or two). Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them. The OneNote notes may help some.\n\nHA \n\nEncourage them to work independently and use the materials for greater independence.\n\nChallenge\nHow can you improve the game? What bits of coding can you add to make it more interesting?",
+  "week": "4"
+ },
+ "u": "microbit",
+ "words": [
+  "decompose",
+  "coordinates",
+  "led",
+  "sprite"
+ ]
+}

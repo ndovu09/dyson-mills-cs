@@ -1,0 +1,348 @@
+{
+ "act": [
+  {
+   "id": "Wuza5WXiMkc",
+   "title": [
+    "Introducing the BBC micro:bit (BBC Make It Digital)",
+    "Découvrir le BBC micro:bit (BBC Make It Digital)",
+    "Den BBC micro:bit kennenlernen (BBC Make It Digital)",
+    "De BBC micro:bit kenneléieren (BBC Make It Digital)"
+   ],
+   "type": "video"
+  },
+  {
+   "id": "Xqr8kSHNGjo",
+   "title": [
+    "Connecting the micro:bit and downloading your file",
+    "Brancher le micro:bit et télécharger ton fichier",
+    "Den micro:bit anschließen und deine Datei herunterladen",
+    "De micro:bit uschléissen an däi Fichier eroflueden"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "The show-icon block is inside “on button B pressed”: move it into “on button A pressed”.",
+       "Le bloc « montrer l'icône » est dans « lorsque le bouton B est pressé » : déplace-le dans « lorsque le bouton A est pressé ».",
+       "Der Block „Symbol zeigen“ steckt in „wenn Knopf B gedrückt“: Schieb ihn in „wenn Knopf A gedrückt“.",
+       "De Block „Symbol weisen“ stécht an „wann Knäppchen B gedréckt“: Réck en an „wann Knäppchen A gedréckt“."
+      ],
+      [
+       "Button A is broken, so press it harder.",
+       "Le bouton A est cassé, alors appuie plus fort.",
+       "Knopf A ist kaputt, also drück fester.",
+       "Knäppchen A ass futti, also dréck méi fest."
+      ],
+      [
+       "Add another “on start” block.",
+       "Ajoute un autre bloc « au démarrage ».",
+       "Füge noch einen Block „beim Start“ hinzu.",
+       "Setz nach e Block „beim Start“ derbäi."
+      ]
+     ],
+     "pic": "🐞",
+     "q": [
+      "“I want a smiley face when I press A, but it only appears when I press B.” What is the bug?",
+      "« Je veux un smiley quand j'appuie sur A, mais il n'apparaît que quand j'appuie sur B. » Quel est le bug ?",
+      "„Ich will ein Smiley, wenn ich A drücke, aber es erscheint nur bei B.“ Was ist der Fehler?",
+      "„Ech wëll e Smiley, wann ech op A drécken, mee et erschéngt nëmme bei B.“ Wat ass de Feeler?"
+     ]
+    }
+   ],
+   "title": [
+    "Debug challenge",
+    "Défi débogage",
+    "Fehlersuche-Challenge",
+    "Feeler-Challenge"
+   ],
+   "type": "quiz"
+  },
+  {
+   "bins": [
+    {
+     "e": "⬅️",
+     "id": "i",
+     "l": [
+      "Input",
+      "Entrée",
+      "Eingabe",
+      "Input"
+     ]
+    },
+    {
+     "e": "➡️",
+     "id": "o",
+     "l": [
+      "Output",
+      "Sortie",
+      "Ausgabe",
+      "Output"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "bin": "i",
+     "e": "🔘",
+     "l": [
+      "buttons A and B",
+      "boutons A et B",
+      "Knöpfe A und B",
+      "Knäppercher A a B"
+     ]
+    },
+    {
+     "bin": "i",
+     "e": "🫨",
+     "l": [
+      "motion sensor (shake)",
+      "capteur de mouvement (secousse)",
+      "Bewegungssensor (Schütteln)",
+      "Beweegungssensor (Rëselen)"
+     ]
+    },
+    {
+     "bin": "i",
+     "e": "🌡️",
+     "l": [
+      "temperature sensor",
+      "capteur de température",
+      "Temperatursensor",
+      "Temperatursensor"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "💡",
+     "l": [
+      "LED lights",
+      "lumières LED",
+      "LED-Lichter",
+      "LED-Luuchten"
+     ]
+    },
+    {
+     "bin": "o",
+     "e": "🎧",
+     "l": [
+      "headphones (sound)",
+      "casque (son)",
+      "Kopfhörer (Ton)",
+      "Kopfhörer (Toun)"
+     ]
+    }
+   ],
+   "title": [
+    "Input or output?",
+    "Entrée ou sortie ?",
+    "Eingabe oder Ausgabe?",
+    "Input oder Output?"
+   ],
+   "type": "sort"
+  },
+  {
+   "actions": [
+    "icon",
+    "num",
+    "clear"
+   ],
+   "events": [
+    "start",
+    "a",
+    "b"
+   ],
+   "goals": [
+    {
+     "id": "startIcon",
+     "l": [
+      "Show an icon on start",
+      "Afficher une icône au démarrage",
+      "Beim Start ein Symbol zeigen",
+      "Beim Start e Symbol weisen"
+     ]
+    },
+    {
+     "id": "aIcon",
+     "l": [
+      "Button A shows an icon",
+      "Le bouton A affiche une icône",
+      "Knopf A zeigt ein Symbol",
+      "Knäppchen A weist e Symbol"
+     ]
+    },
+    {
+     "id": "bIcon",
+     "l": [
+      "Button B shows a different picture",
+      "Le bouton B affiche une autre image",
+      "Knopf B zeigt ein anderes Bild",
+      "Knäppchen B weist en anert Bild"
+     ]
+    },
+    {
+     "id": "tested",
+     "l": [
+      "Test both buttons in the simulator",
+      "Teste les deux boutons dans le simulateur",
+      "Teste beide Knöpfe im Simulator",
+      "Test béid Knäppercher am Simulator"
+     ]
+    }
+   ],
+   "type": "microbit"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can name some inputs and outputs on the micro:bit.",
+   "Je sais nommer des entrées et sorties du micro:bit.",
+   "Ich kann einige Eingaben und Ausgaben des micro:bit nennen.",
+   "Ech kann e puer Inputen an Outpute vum micro:bit nennen."
+  ],
+  [
+   "I can say how it is like and unlike a desktop computer.",
+   "Je sais dire en quoi il ressemble et ne ressemble pas à un ordinateur de bureau.",
+   "Ich kann sagen, wie er einem PC ähnelt und wie nicht.",
+   "Ech kann soen, wéi en engem PC gläicht a wéi net."
+  ],
+  [
+   "I can program a button to show an icon.",
+   "Je sais programmer un bouton pour afficher une icône.",
+   "Ich kann einen Knopf programmieren, der ein Symbol zeigt.",
+   "Ech kann e Knäppchen programméieren, deen e Symbol weist."
+  ]
+ ],
+ "goal": [
+  "To explore the micro:bit's parts and write a first program.",
+  "Explorer les parties du micro:bit et écrire un premier programme.",
+  "Die Teile des micro:bit erkunden und ein erstes Programm schreiben.",
+  "D'Deeler vum micro:bit entdecken an en éischte Programm schreiwen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "The micro:bit is a real computer: it has a processor, memory, inputs (buttons, sensors) and outputs (25 LEDs, and sound through headphones).",
+   "Le micro:bit est un vrai ordinateur : processeur, mémoire, entrées (boutons, capteurs) et sorties (25 LED, et du son avec un casque).",
+   "Der micro:bit ist ein echter Computer: Er hat einen Prozessor, Speicher, Eingaben (Knöpfe, Sensoren) und Ausgaben (25 LEDs und Ton über Kopfhörer).",
+   "De micro:bit ass e richtege Computer: E Prozessor, Späicher, Inputen (Knäppercher, Sensoren) an Outputen (25 LEDen, an Toun iwwer Kopfhörer)."
+  ],
+  [
+   "Unlike a desktop computer, it has no keyboard, mouse or big screen. We write code on a computer, then download it to the micro:bit.",
+   "Contrairement à un ordinateur de bureau, il n'a ni clavier, ni souris, ni grand écran. On code sur un ordinateur puis on télécharge sur le micro:bit.",
+   "Anders als ein PC hat er keine Tastatur, keine Maus und keinen großen Bildschirm. Wir schreiben den Code am Computer und laden ihn dann auf den micro:bit.",
+   "Anescht wéi e PC huet en keng Tastatur, keng Maus a kee grousse Bildschierm. Mir schreiwen de Code um Computer a lueden en dann op de micro:bit."
+  ]
+ ],
+ "n": "2.1.1",
+ "next": {
+  "t": [
+   "Rock, Paper, Scissors",
+   "Pierre, feuille, ciseaux",
+   "Schere, Stein, Papier",
+   "Steen, Pabeier, Schéier"
+  ],
+  "url": "https://ndovu.org.uk/cs/y3-2-1-2-rock-paper-scissors/"
+ },
+ "prev": null,
+ "share": [
+  "If we press button A, that is an input. What is the output we see?",
+  "Appuyer sur A est une entrée. Quelle est la sortie que nous voyons ?",
+  "Knopf A drücken ist eine Eingabe. Welche Ausgabe sehen wir?",
+  "Op A drécken ass en Input. Wéi en Output gesi mir?"
+ ],
+ "slug": "y3-2-1-1-meet-the-microbit",
+ "std": {
+  "c": [
+   "E2-SYS-HW-11",
+   "E2-PRO-PD-04"
+  ],
+  "d": [
+   "CS1",
+   "CS2",
+   "CS3"
+  ],
+  "i": [
+   "1.1.d",
+   "1.5.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "Meet the micro:bit",
+  "Découvrir le micro:bit",
+  "Den micro:bit kennenlernen",
+  "De micro:bit kennen léieren"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up for 5 minutes.",
+    "Échauffement de frappe pendant 5 minutes.",
+    "5 Minuten Tipp-Aufwärmen.",
+    "5 Minutten Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Watch the opening video and discuss: how is the micro:bit like your computer? How is it different?",
+   "Regarde la vidéo d'ouverture et discute : en quoi le micro:bit ressemble-t-il à ton ordinateur ? En quoi est-il différent ?",
+   "Sieh dir das Einführungsvideo an und besprich: Wie ähnelt der micro:bit deinem Computer? Was ist anders?",
+   "Kuck de Video an diskutéier: Wéi gläicht de micro:bit dengem Computer? Wat ass anescht?"
+  ],
+  {
+   "l": [
+    "Open micro:bit classroom, join your teacher's session and follow this week's instructions.",
+    "Ouvre micro:bit classroom, rejoins la session de ton enseignant et suis les consignes de la semaine.",
+    "Öffne micro:bit classroom, tritt der Sitzung deiner Lehrkraft bei und folge den Anweisungen dieser Woche.",
+    "Maach micro:bit classroom op, mell dech bei der Sessioun vun dengem Enseignant un a folleg den Uweisunge vun dëser Woch."
+   ],
+   "link": [
+    "micro:bit classroom",
+    "micro:bit classroom (classe micro:bit)",
+    "micro:bit classroom (micro:bit-Klassenraum)",
+    "micro:bit classroom (micro:bit-Klassesall)"
+   ],
+   "url": "https://classroom.microbit.org/"
+  },
+  [
+   "Download your code to a real micro:bit and test it. Does it do what you predicted?",
+   "Télécharge ton code sur un vrai micro:bit et teste-le. Fait-il ce que tu avais prévu ?",
+   "Lade deinen Code auf einen echten micro:bit und teste ihn. Tut er, was du vorhergesagt hast?",
+   "Lued däi Code op e richtege micro:bit an test en. Mécht en dat, wat s du virausgesot hues?"
+  ]
+ ],
+ "tn": {
+  "goal": "UK National Curriculum (KS2): \"Design, write and debug programs that accomplish specific goals, including controlling or simulating physical systems.\"\nCSTA Standards:\n1B-CS-02: Model how computer hardware and software work together as a system to accomplish tasks. \n1B-CS-01: Describe how internal and external parts of computing devices function to form a system.\n🌐 ISTE Standards:\n1.1.d (Empowered Learner): Understand fundamental concepts of how technology works.",
+  "kq": "Starter: \"How is this Micro:bit different from the desktop computer you usually use? How is it the same?\" (Prompt for: It has a brain/processor, but no keyboard/mouse).\nMain Activity: \"If we press Button A, that is an Input. What is the Output we see?\"\nDeepening Understanding: \"Can you trace the path of information? Where does it enter the device, and where does it come out?\" Plenary: \"If the lights didn't turn on when you pressed the button, what is the first thing you would check?\" (Simple Troubleshooting/Debugging) .",
+  "res": null,
+  "resT": "Micro: Bit classroom\n\nHeadphones (hung on the back of the desktop computers)\n\nSupport materials \n(Class Notebook / Content Library / 3. Micro: Bit)\n\nICT Room",
+  "teach": "Introduction the BBC Micro: Bit, Micro: Bit classroom and creating a simple program.\n\nStarter:\n\nBegin the lesson by getting all children to log in and open the typing web app (ndovu.org.uk/type) for 5 minutes. They don’t need to login and can go back to the level they were on last time, by clicking on that level and then continue. \n\nWhen all children are logged in give them 5 minutes to type and then freeze the screens to introduce the main session.\n\nMain:\n\nIn this session the children will be learning about the BBC Micro: Bit, its parts and what it does. Start in the Class Notebook by looking at the \n\nSections. These include an opening video about the Micro: Bit and then some questions for them to discuss as a pair / group to consider what hardware this device has.\n\nTeachers can use the image on the screen or hand out the physical micro: bits for the children to handle.\n\nAfter a few minutes stop and go through the answers together, what have the children been able to work out about the micro: bit.\n\nNow open classroom micro: bit and share a session with the children, ask the children to join the session. Demonstrate a simple piece of coding as shown in ‘connecting your micro: bit’.\n\nAsk the children to replicate it and then see if they can download it to their micro: bits – instructions for this are at the bottom of the same page and can be watched as a class or individually by children.\n\nIf time allows allow children to experiment with this, producing some different short bits of code and downloading it to the micro: bit to test.\n\nPlenary\n\nRecap the learning, what is the micro: bit – how do we use it. Take care to pack the micro: bit, lead and (unused) battery pack into the boxes ready for the next class.",
+  "ud": "LA \n\nThis will be the main focus of the teacher, you will likely need to work individually with them.\n\nHA \n\nChallenge them when they have completed the basic code to produce their own. Can they use their learning from code.org and Scratch to produce their own outputs on the micro: bit.\n\nChallenge\nFocus on quality of work, supporting others.",
+  "week": "1"
+ },
+ "u": "microbit",
+ "words": [
+  "microbit",
+  "input",
+  "output",
+  "led",
+  "hardware"
+ ]
+}

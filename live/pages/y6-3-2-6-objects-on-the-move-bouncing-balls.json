@@ -1,0 +1,336 @@
+{
+ "act": [
+  {
+   "code": "class Ball:\n    def __init__(self, x, speed):\n        self.x = x\n        self.speed = speed\n\n    def move(self):\n        self.x = self.x + self.speed\n        if self.x >= 400 or self.x <= 0:\n            self.speed = -self.speed\n\nball = Ball(200, 50)\nfor tick in range(10):\n    ball.move()\n    print(\"tick\", tick, \"x =\", ball.x)\n",
+   "instr": [
+    "This Ball only moves left and right between 0 and 400. Run it and watch x bounce. Then make a second ball with a different speed and move both balls inside the loop.",
+    "Cette Ball ne bouge que de gauche à droite entre 0 et 400. Lance-le et regarde x rebondir. Puis fabrique une deuxième balle avec une autre vitesse et déplace les deux balles dans la boucle.",
+    "Dieser Ball bewegt sich nur zwischen 0 und 400 nach links und rechts. Starte es und sieh zu, wie x abprallt. Mach dann einen zweiten Ball mit anderer Geschwindigkeit und bewege beide Bälle in der Schleife.",
+    "Dëse Ball beweegt sech just tëscht 0 an 400 no lénks a riets. Start et a kuck, wéi x zréckspréngt. Maach dann en zweete Ball mat enger anerer Vitess a beweeg béid Bäll an der Schleef."
+   ],
+   "tasks": [
+    {
+     "code": "=\\s*Ball\\([^\\n]*\\)[\\s\\S]*=\\s*Ball\\(",
+     "l": [
+      "Make a second Ball object",
+      "Fabrique un deuxième objet Ball",
+      "Mach ein zweites Ball-Objekt",
+      "Maach en zweet Ball-Objet"
+     ]
+    },
+    {
+     "code": "for[^\\n]*:\\s*\\n(\\s+[^\\n]*\\n)*?\\s+\\w+\\.move\\(\\)\\s*\\n(\\s+[^\\n]*\\n)*?\\s+\\w+\\.move\\(\\)",
+     "l": [
+      "Move both balls inside the loop",
+      "Déplace les deux balles dans la boucle",
+      "Bewege beide Bälle in der Schleife",
+      "Beweeg béid Bäll an der Schleef"
+     ]
+    },
+    {
+     "l": [
+      "It runs with no errors",
+      "Il fonctionne sans erreur",
+      "Es läuft ohne Fehler",
+      "Et leeft ouni Feeler"
+     ],
+     "noerr": true
+    }
+   ],
+   "title": [
+    "A ball on a line",
+    "Une balle sur une ligne",
+    "Ein Ball auf einer Linie",
+    "E Ball op enger Linn"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "from tkinter import *\nimport random\n\nclass Ball:\n    def __init__(self, canvas, colour):\n        self.canvas = canvas\n        self.dx = random.choice([-4, -3, 3, 4])\n        self.dy = random.choice([-4, -3, 3, 4])\n        self.id = canvas.create_oval(185, 135, 215, 165, fill=colour)\n\n    def move(self):\n        self.canvas.move(self.id, self.dx, self.dy)\n        left, top, right, bottom = self.canvas.coords(self.id)\n        if left <= 0 or right >= 400:\n            self.dx = -self.dx\n        if top <= 0 or bottom >= 300:\n            self.dy = -self.dy\n\ndef animate():\n    for ball in balls:\n        ball.move()\n    window.after(20, animate)\n\nwindow = Tk()\nwindow.title(\"Bouncing balls\")\ncanvas = Canvas(window, width=400, height=300, bg=\"white\")\ncanvas.pack()\n\nballs = [Ball(canvas, \"red\"), Ball(canvas, \"blue\")]\nanimate()\nwindow.mainloop()\n",
+   "instr": [
+    "Type it as bouncing.py in IDLE and run it. Read each method and say what it does before you add more balls.",
+    "Tape-le sous bouncing.py dans IDLE et lance-le. Lis chaque méthode et dis ce qu'elle fait avant d'ajouter d'autres balles.",
+    "Tippe es als bouncing.py in IDLE ab und starte es. Lies jede Methode und sag, was sie tut, bevor du weitere Bälle hinzufügst.",
+    "Tipp et als bouncing.py an IDLE of a start et. Lies all Method a so, wat se mécht, ier s du méi Bäll derbäisetz."
+   ],
+   "title": [
+    "Bouncing balls",
+    "Balles rebondissantes",
+    "Springende Bälle",
+    "Sprangend Bäll"
+   ],
+   "type": "code"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "Calls animate again after 20 milliseconds",
+       "Rappelle animate après 20 millisecondes",
+       "Ruft animate nach 20 Millisekunden wieder auf",
+       "Rifft animate no 20 Millisekonnen nach eng Kéier op"
+      ],
+      [
+       "Moves the ball 20 pixels",
+       "Déplace la balle de 20 pixels",
+       "Bewegt den Ball um 20 Pixel",
+       "Beweegt de Ball ëm 20 Pixel"
+      ],
+      [
+       "Stops the program after 20 seconds",
+       "Arrête le programme après 20 secondes",
+       "Stoppt das Programm nach 20 Sekunden",
+       "Stoppt de Programm no 20 Sekonnen"
+      ]
+     ],
+     "pic": "⏱️",
+     "q": [
+      "What does window.after(20, animate) do?",
+      "Que fait window.after(20, animate) ?",
+      "Was macht window.after(20, animate)?",
+      "Wat mécht window.after(20, animate)?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "−4, so it moves left",
+       "−4, donc elle part à gauche",
+       "−4, also bewegt er sich nach links",
+       "−4, also beweegt e sech no lénks"
+      ],
+      [
+       "0, so it stops",
+       "0, donc elle s'arrête",
+       "0, also bleibt er stehen",
+       "0, also bleift e stoen"
+      ],
+      [
+       "8, so it goes faster",
+       "8, donc elle accélère",
+       "8, also wird er schneller",
+       "8, also gëtt e méi séier"
+      ]
+     ],
+     "pic": "↔️",
+     "q": [
+      "A ball has self.dx = 4 and hits the right edge. What does self.dx = -self.dx make it?",
+      "Une balle a self.dx = 4 et touche le bord droit. Que devient self.dx avec self.dx = -self.dx ?",
+      "Ein Ball hat self.dx = 4 und trifft den rechten Rand. Was wird self.dx durch self.dx = -self.dx?",
+      "E Ball huet self.dx = 4 a trëfft déi riets Kant. Wat gëtt self.dx duerch self.dx = -self.dx?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "A for loop that appends Ball(canvas, colour) to the balls list 20 times",
+       "Une boucle for qui ajoute Ball(canvas, colour) à la liste balls 20 fois",
+       "Eine for-Schleife, die 20-mal Ball(canvas, colour) an die Liste balls anhängt",
+       "Eng for-Schleef, déi 20 Mol Ball(canvas, colour) un d'Lëscht balls uhänkt"
+      ],
+      [
+       "Copy the Ball class 20 times",
+       "Copier la classe Ball 20 fois",
+       "Die Klasse Ball 20-mal kopieren",
+       "D'Klass Ball 20 Mol kopéieren"
+      ],
+      [
+       "Write 20 different move functions",
+       "Écrire 20 fonctions move différentes",
+       "20 verschiedene move-Funktionen schreiben",
+       "20 verschidde move-Funktioune schreiwen"
+      ]
+     ],
+     "pic": "🎈",
+     "q": [
+      "You want 20 balls. What is the best way?",
+      "Tu veux 20 balles. Quelle est la meilleure méthode ?",
+      "Du willst 20 Bälle. Was ist der beste Weg?",
+      "Du wëlls 20 Bäll. Wat ass dee beschte Wee?"
+     ]
+    }
+   ],
+   "title": [
+    "How does it move?",
+    "Comment ça bouge ?",
+    "Wie bewegt es sich?",
+    "Wéi beweegt et sech?"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can give each ball its own position and speed as attributes.",
+   "Je sais donner à chaque balle sa propre position et sa vitesse comme attributs.",
+   "Ich kann jedem Ball seine eigene Position und Geschwindigkeit als Attribute geben.",
+   "Ech kann all Ball seng eege Positioun a Vitess als Attributter ginn."
+  ],
+  [
+   "I can write a move method that bounces the ball off the edges.",
+   "Je sais écrire une méthode move qui fait rebondir la balle sur les bords.",
+   "Ich kann eine Methode move schreiben, die den Ball an den Rändern abprallen lässt.",
+   "Ech kann eng Method move schreiwen, déi de Ball u de Kante sprange léisst."
+  ],
+  [
+   "I can use window.after() to make a loop that animates many objects.",
+   "Je sais utiliser window.after() pour faire une boucle qui anime beaucoup d'objets.",
+   "Ich kann mit window.after() eine Schleife bauen, die viele Objekte animiert.",
+   "Ech kann mat window.after() eng Schleef bauen, déi vill Objeten animéiert."
+  ]
+ ],
+ "goal": [
+  "To animate objects on a canvas with a Ball class, a move method and a game loop that uses after().",
+  "Animer des objets sur un canevas avec une classe Ball, une méthode move et une boucle de jeu qui utilise after().",
+  "Objekte auf einer Zeichenfläche mit einer Klasse Ball, einer Methode move und einer Spielschleife mit after() animieren.",
+  "Objeten op enger Zeechefläch mat enger Klass Ball, enger Method move an enger Spillschleef mat after() animéieren."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Animation is many small moves, very fast. canvas.move(shape, dx, dy) moves a shape a little. window.after(20, animate) says \"call animate again in 20 milliseconds\", so animate keeps calling itself about 50 times a second while the window stays responsive. (A while True loop would freeze the window.)",
+   "Une animation, c'est beaucoup de petits déplacements, très vite. canvas.move(shape, dx, dy) déplace un peu une forme. window.after(20, animate) dit « rappelle animate dans 20 millisecondes », donc animate se rappelle environ 50 fois par seconde et la fenêtre reste réactive. (Une boucle while True bloquerait la fenêtre.)",
+   "Animation sind viele kleine Bewegungen, sehr schnell. canvas.move(shape, dx, dy) bewegt eine Form ein Stück. window.after(20, animate) heißt „rufe animate in 20 Millisekunden wieder auf“, also ruft sich animate etwa 50-mal pro Sekunde selbst auf, und das Fenster reagiert weiter. (Eine while-True-Schleife würde das Fenster einfrieren.)",
+   "Animatioun si vill kleng Beweegungen, ganz séier. canvas.move(shape, dx, dy) beweegt eng Form e bëssen. window.after(20, animate) heescht „ruff animate an 20 Millisekonnen nach eng Kéier op“, also rifft animate sech ongeféier 50 Mol pro Sekonn selwer op, an d'Fënster reagéiert weider. (Eng while-True-Schleef géif d'Fënster afréieren.)"
+  ],
+  [
+   "Each Ball object keeps its own speed in self.dx and self.dy. Its move method moves its shape, asks the canvas where it is now with canvas.coords(), and flips the speed if it hits an edge: self.dx = -self.dx.",
+   "Chaque objet Ball garde sa propre vitesse dans self.dx et self.dy. Sa méthode move déplace sa forme, demande au canevas où elle se trouve avec canvas.coords(), et inverse la vitesse si elle touche un bord : self.dx = -self.dx.",
+   "Jedes Ball-Objekt speichert seine eigene Geschwindigkeit in self.dx und self.dy. Seine Methode move bewegt seine Form, fragt die Zeichenfläche mit canvas.coords(), wo sie jetzt ist, und dreht die Geschwindigkeit um, wenn sie einen Rand trifft: self.dx = -self.dx.",
+   "All Ball-Objet hält seng eege Vitess an self.dx an self.dy. Seng Method move beweegt seng Form, freet d'Zeechefläch mat canvas.coords(), wou se elo ass, an dréint d'Vitess ëm, wann se eng Kant trëfft: self.dx = -self.dx."
+  ],
+  [
+   "This is where classes shine: the code for one ball is written once, but balls = [Ball(canvas, \"red\"), Ball(canvas, \"blue\")] makes as many as you like, and a for loop moves them all.",
+   "C'est là que les classes brillent : le code d'une balle est écrit une seule fois, mais balls = [Ball(canvas, \"red\"), Ball(canvas, \"blue\")] en fabrique autant que tu veux, et une boucle for les déplace toutes.",
+   "Hier glänzen Klassen: Der Code für einen Ball wird nur einmal geschrieben, aber balls = [Ball(canvas, \"red\"), Ball(canvas, \"blue\")] macht so viele, wie du willst, und eine for-Schleife bewegt sie alle.",
+   "Hei weisen d'Klassen, wat se kënnen: de Code fir ee Ball gëtt eemol geschriwwen, mee balls = [Ball(canvas, \"red\"), Ball(canvas, \"blue\")] mécht der esou vill, wéi s du wëlls, an eng for-Schleef beweegt se all."
+  ],
+  [
+   "tkinter windows open on the computer, not on this web page, so build these programs in IDLE. The practice editors on this page run the logic (no windows).",
+   "Les fenêtres tkinter s'ouvrent sur l'ordinateur, pas sur cette page web : construis donc ces programmes dans IDLE. Les éditeurs d'entraînement de cette page exécutent la logique (sans fenêtres).",
+   "tkinter-Fenster öffnen sich am Computer, nicht auf dieser Webseite. Baue diese Programme also in IDLE. Die Übungseditoren auf dieser Seite führen die Logik aus (ohne Fenster).",
+   "tkinter-Fënstere ginn um Computer op, net op dëser Websäit, bau dës Programmer also an IDLE. D'Übungseditoren op dëser Säit lafen d'Logik (ouni Fënsteren)."
+  ]
+ ],
+ "n": "3.2.6",
+ "next": {
+  "t": [
+   "Project: Pong with Ball and Bat classes",
+   "Projet : Pong avec les classes Ball et Bat",
+   "Projekt: Pong mit den Klassen Ball und Bat",
+   "Projet: Pong mat de Klassen Ball a Bat"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-7-pong-project-with-classes/"
+ },
+ "prev": {
+  "t": [
+   "Objects and classes",
+   "Objets et classes",
+   "Objekte und Klassen",
+   "Objeten a Klassen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-2-5-objects-and-classes/"
+ },
+ "share": [
+  "How many lines did you change to go from 2 balls to 20? What does that tell you about classes?",
+  "Combien de lignes as-tu changées pour passer de 2 à 20 balles ? Qu'est-ce que cela t'apprend sur les classes ?",
+  "Wie viele Zeilen hast du geändert, um von 2 auf 20 Bälle zu kommen? Was sagt dir das über Klassen?",
+  "Wéi vill Zeilen hues du geännert, fir vun 2 op 20 Bäll ze kommen? Wat seet dir dat iwwer Klassen?"
+ ],
+ "slug": "y6-3-2-6-objects-on-the-move-bouncing-balls",
+ "std": {
+  "c": [
+   "E5-PRO-VD-06",
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04"
+  ],
+  "d": [
+   "AP3",
+   "AP4"
+  ],
+  "i": [
+   "1.5.c",
+   "1.6.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Objects on the move: bouncing balls",
+  "Des objets en mouvement : balles rebondissantes",
+  "Objekte in Bewegung: springende Bälle",
+  "Objeten a Beweegung: sprangend Bäll"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "Build bouncing.py and test it. Then use a for loop to add more balls (for i in range(10): balls.append(Ball(canvas, \"green\"))). Pick a random colour for each ball from a list. More challenge: make a ball change colour each time it bounces with self.canvas.itemconfig(self.id, fill=\"orange\"), or give the Ball class a size parameter.",
+   "Construis bouncing.py et teste-le. Puis utilise une boucle for pour ajouter des balles (for i in range(10): balls.append(Ball(canvas, \"green\"))). Choisis une couleur au hasard pour chaque balle dans une liste. Plus difficile : fais changer la balle de couleur à chaque rebond avec self.canvas.itemconfig(self.id, fill=\"orange\"), ou donne un paramètre size à la classe Ball.",
+   "Baue bouncing.py und teste es. Füge dann mit einer for-Schleife mehr Bälle hinzu (for i in range(10): balls.append(Ball(canvas, \"green\"))). Wähle für jeden Ball eine Zufallsfarbe aus einer Liste. Mehr Herausforderung: Lass einen Ball bei jedem Abprallen die Farbe wechseln mit self.canvas.itemconfig(self.id, fill=\"orange\"), oder gib der Klasse Ball einen Parameter size.",
+   "Bau bouncing.py an test et. Setz dann mat enger for-Schleef méi Bäll derbäi (for i in range(10): balls.append(Ball(canvas, \"green\"))). Wiel fir all Ball eng zoufälleg Faarf aus enger Lëscht. Méi Erausfuerderung: Looss e Ball bei all Sprong d'Faarf wiesselen mat self.canvas.itemconfig(self.id, fill=\"orange\"), oder gëff der Klass Ball e Parameter size."
+  ],
+  [
+   "Build a little, test a little: type a few lines, press F5, and only carry on when it works.",
+   "Construis un peu, teste un peu : tape quelques lignes, appuie sur F5 et continue seulement quand ça marche.",
+   "Ein bisschen bauen, ein bisschen testen: Tippe ein paar Zeilen, drücke F5 und mach erst weiter, wenn es funktioniert.",
+   "E bësse bauen, e bësse testen: Tipp e puer Zeilen, dréck op F5 a maach eréischt weider, wann et funktionéiert."
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "I can animate objects on a canvas with a Ball class, a move method and a game loop that uses after().\n\nSC\nI can give each ball its own position and speed as attributes.\nI can write a move method that bounces the ball off the edges.\nI can use window.after() to make a loop that animates many objects.",
+  "kq": "How does animation work? Why does after() keep the window responsive when while True would freeze it? How does a ball know it has hit the edge? Why is a class useful when we want 20 balls?",
+  "res": null,
+  "resT": "Lesson page\nIDLE",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a flip-book or slowed-down animation to show many small moves.\n10–20 min · Teach: canvas.move, canvas.coords, bouncing by reversing dx or dy, window.after for a game loop, and a list of Ball objects.\n20–30 min · \"A ball on a line\" practice editor (second ball) and the movement quiz.\n30–52 min · Pupils build bouncing.py, then add more balls with a loop and random colours.\n52–60 min · Plenary: how many lines changed to go from 2 balls to 20? Link to why big programs use classes.",
+  "ud": "Support: start with one ball and get it bouncing before adding the list.\nChallenge: change colour on each bounce with itemconfig, a size parameter, or balls that speed up over time.",
+  "week": "6"
+ },
+ "u": "pygui",
+ "words": [
+  "objectw",
+  "method",
+  "animation",
+  "loop"
+ ]
+}

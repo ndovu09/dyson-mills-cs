@@ -1,0 +1,264 @@
+{
+ "act": [
+  {
+   "cells": {
+    "A1": [
+     "Village",
+     "Village",
+     "Dorf",
+     "Duerf"
+    ],
+    "A2": "Ashby",
+    "A3": "Brockley",
+    "A4": "Cranford",
+    "A5": "Dunmow",
+    "B1": [
+     "Households",
+     "Foyers",
+     "Haushalte",
+     "Stéit"
+    ],
+    "B2": "24",
+    "B3": "15",
+    "B5": "9",
+    "C1": [
+     "Ploughs",
+     "Charrues",
+     "Pflüge",
+     "Plou"
+    ],
+    "C2": "6",
+    "C3": "4",
+    "C5": "2"
+   },
+   "cols": [
+    "A",
+    "B",
+    "C"
+   ],
+   "instr": [
+    "(example figures for practice) Fill in the missing households and ploughs for Cranford: 32 households, 9 ploughs.",
+    "(chiffres d'exemple pour s'entraîner) Complète les foyers et charrues de Cranford : 32 foyers, 9 charrues.",
+    "(Beispielzahlen zum Üben) Trage Haushalte und Pflüge für Cranford ein: 32 Haushalte, 9 Pflüge.",
+    "(Beispillzuelen fir ze üben) Fëll d'Stéit an d'Plou fir Cranford aus: 32 Stéit, 9 Plou."
+   ],
+   "lock": [
+    "A1",
+    "B1",
+    "C1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "rows": 5,
+   "tasks": [
+    {
+     "cell": "B4",
+     "expect": 32,
+     "l": [
+      "B4: 32 households",
+      "B4 : 32 foyers",
+      "B4: 32 Haushalte",
+      "B4: 32 Stéit"
+     ]
+    },
+    {
+     "cell": "C4",
+     "expect": 9,
+     "l": [
+      "C4: 9 ploughs",
+      "C4 : 9 charrues",
+      "C4: 9 Pflüge",
+      "C4: 9 Plou"
+     ]
+    }
+   ],
+   "title": [
+    "Enter village data",
+    "Saisis les données des villages",
+    "Dorfdaten eingeben",
+    "Duerfdonnéeën aginn"
+   ],
+   "type": "sheet"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "C3",
+       "C3",
+       "C3",
+       "C3"
+      ],
+      [
+       "B3",
+       "B3",
+       "B3",
+       "B3"
+      ],
+      [
+       "A3",
+       "A3",
+       "A3",
+       "A3"
+      ]
+     ],
+     "pic": "▦",
+     "q": [
+      "In the table, which cell holds Brockley's ploughs?",
+      "Dans le tableau, quelle cellule contient les charrues de Brockley ?",
+      "Welche Zelle enthält Brockleys Pflüge?",
+      "Wéi eng Zell huet de Plou vu Brockley?"
+     ]
+    }
+   ],
+   "title": [
+    "Find the cell",
+    "Trouve la cellule",
+    "Finde die Zelle",
+    "Fann d'Zell"
+   ],
+   "type": "quiz"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can identify rows, columns and cells.",
+   "Je sais repérer lignes, colonnes et cellules.",
+   "Ich kann Zeilen, Spalten und Zellen erkennen.",
+   "Ech kann Zeilen, Kolonnen an Zellen erkennen."
+  ],
+  [
+   "I can enter numbers and text labels accurately.",
+   "Je sais saisir des nombres et des étiquettes avec précision.",
+   "Ich kann Zahlen und Beschriftungen genau eingeben.",
+   "Ech kann Zuelen a Beschrëftunge genee aginn."
+  ],
+  [
+   "I can explain why the Domesday data was collected.",
+   "Je sais expliquer pourquoi les données du Domesday ont été collectées.",
+   "Ich kann erklären, warum die Domesday-Daten gesammelt wurden.",
+   "Ech kann erklären, firwat d'Domesday-Donnéeë gesammelt goufen."
+  ]
+ ],
+ "goal": [
+  "To understand what data is and how spreadsheets organise information.",
+  "Comprendre ce que sont les données et comment un tableur organise l'information.",
+  "Verstehen, was Daten sind und wie Tabellen Informationen ordnen.",
+  "Verstoen, wat Donnéeë sinn a wéi Tabellen Informatiounen uerdnen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "In 1085–86, William the Conqueror had England surveyed: who held the land, how many people, ploughs and animals there were, and what it was worth. The result is the Domesday Book.",
+   "En 1085–86, Guillaume le Conquérant fit recenser l'Angleterre : qui tenait les terres, combien de gens, de charrues et d'animaux, et leur valeur. Le résultat est le Domesday Book.",
+   "1085–86 ließ Wilhelm der Eroberer England erfassen: wer das Land hielt, wie viele Menschen, Pflüge und Tiere es gab und was es wert war. Das Ergebnis ist das Domesday Book.",
+   "1085–86 huet de Wilhelm den Eruewerer England erfaasse gelooss: wien d'Land hat, wéi vill Leit, Plou an Déieren et gouf a wat et wäert war. D'Resultat ass den Domesday Book."
+  ],
+  [
+   "A spreadsheet stores data in a grid of cells. Each row can be one record (a village) and each column one field (households, ploughs…).",
+   "Un tableur range les données dans une grille de cellules. Chaque ligne peut être un enregistrement (un village) et chaque colonne un champ (foyers, charrues…).",
+   "Eine Tabelle speichert Daten in einem Zellraster. Jede Zeile kann ein Datensatz (ein Dorf) sein und jede Spalte ein Feld (Haushalte, Pflüge…).",
+   "Eng Tabell späichert Donnéeën an engem Gitter vun Zellen. All Zeil kann en Datesaz (en Duerf) sinn an all Kolonn e Feld (Stéit, Plou…)."
+  ]
+ ],
+ "n": "2.1.1",
+ "next": {
+  "t": [
+   "Formatting and structuring data",
+   "Mettre en forme et structurer les données",
+   "Daten formatieren und strukturieren",
+   "Donnéeë formatéieren a strukturéieren"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-2-formatting-data/"
+ },
+ "prev": null,
+ "share": [
+  "What kinds of data are collected about us today, and why?",
+  "Quelles données collecte-t-on sur nous aujourd'hui, et pourquoi ?",
+  "Welche Daten werden heute über uns gesammelt und warum?",
+  "Wéi eng Donnéeë ginn haut iwwer eis gesammelt a firwat?"
+ ],
+ "slug": "y6-2-1-1-what-is-data",
+ "std": {
+  "c": [
+   "E4-DAT-DC-09",
+   "E4-DAT-IM-11"
+  ],
+  "d": [
+   "DA2",
+   "DA1"
+  ],
+  "i": [
+   "1.5.b",
+   "1.1.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.6"
+  ]
+ },
+ "t": [
+  "What is data? The Domesday Book",
+  "Qu'est-ce que les données ? Le Domesday Book",
+  "Was sind Daten? Das Domesday Book",
+  "Wat sinn Donnéeën? Den Domesday Book"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up.",
+    "Échauffement de frappe.",
+    "Tipp-Aufwärmen.",
+    "Tipp-Opwiermen."
+   ],
+   "link": [
+    "Typing app (ndovu.org.uk/type)",
+    "Application de frappe (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)",
+    "Tipp-App (ndovu.org.uk/type)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open this lesson in the Class Notebook and Excel.",
+   "Ouvre ce cours dans le bloc-notes et dans Excel.",
+   "Öffne diese Stunde im Kursnotizbuch und in Excel.",
+   "Maach dës Stonn am Klassennotizbuch an am Excel op."
+  ],
+  [
+   "Discuss why William collected this data. Then make the table from page 2 of the worksheet.",
+   "Discutez pourquoi Guillaume a collecté ces données. Puis crée le tableau de la page 2 de la fiche.",
+   "Besprecht, warum Wilhelm diese Daten sammelte. Erstelle dann die Tabelle von Seite 2 des Arbeitsblatts.",
+   "Schwätzt doriwwer, firwat de Wilhelm dës Donnéeë gesammelt huet. Maach dann d'Tabell vun der Säit 2 vum Aarbechtsblat."
+  ],
+  [
+   "Save your workbook in OneDrive.",
+   "Enregistre ton classeur dans OneDrive.",
+   "Speichere deine Arbeitsmappe in OneDrive.",
+   "Späicher deng Aarbechtsmapp op OneDrive."
+  ]
+ ],
+ "tn": {
+  "goal": "Lesson 1\nLG: To understand what data is and how spreadsheets organise information.\nSuccess Criteria:\n• Identify rows, columns and cells\n• Enter labels and numbers accurately",
+  "kq": "",
+  "res": null,
+  "resT": "Resources: Excel / Google Sheets, Domesday Book images",
+  "teach": "Lessons on class notebook\n\nStarter: Introduce the Domesday Book and discuss why William the Conqueror collected data.\nMain: What is a spreadsheet? \nWhat are they used for? \nWhat can they do? \nShow the children how to move around a spreadsheet and how to enter numbers and text labels. \nAsk the class to identify the contents of particular cells. \nAsk the children to produce a table showing the data as on page 2 of worksheet \nCell Number to type in \nD7 2 \nG15 16 \nA22 7 \nT55 32 \nB24 22 \nAsk children to format the data in the table. \n \n\nTeacher models spreadsheet layout and demonstrates entering labels and numbers. Pupils identify specific cells.\nPlenary: Discuss how spreadsheets organise information more effectively than handwritten tables.",
+  "ud": "Scaffolded spreadsheet template and visual guides provided.\nChallenge: Add an extra column (e.g. tax owed) and apply formatting.",
+  "week": "Lesson 1 LG:"
+ },
+ "u": "sheets",
+ "words": [
+  "data",
+  "cell",
+  "row",
+  "column"
+ ]
+}

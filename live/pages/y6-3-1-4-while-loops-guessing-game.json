@@ -1,0 +1,252 @@
+{
+ "act": [
+  {
+   "id": "j6JCWpTGn8Q",
+   "title": [
+    "Creating basic while loops in Python IDLE",
+    "Créer des boucles while simples dans Python IDLE",
+    "Einfache while-Schleifen in Python IDLE erstellen",
+    "Einfach while-Schleifen am Python IDLE maachen"
+   ],
+   "type": "video"
+  },
+  {
+   "code": "import random\nsecret = random.randint(1, 20)\ntries = 0\nguess = int(input(\"Guess a number from 1 to 20: \"))\ntries = tries + 1\nif guess == secret:\n    print(\"Got it in\", tries, \"tries!\")\n",
+   "instr": [
+    "The computer picks 1 to 20. Add a while loop so the player keeps guessing until they're right, with too high / too low clues and a count of tries.",
+    "L'ordinateur choisit entre 1 et 20. Ajoute une boucle while pour que le joueur devine jusqu'à trouver, avec des indices trop grand / trop petit et le nombre d'essais.",
+    "Der Computer wählt 1 bis 20. Füge eine while-Schleife hinzu, damit der Spieler rät, bis er richtig liegt, mit Hinweisen zu hoch / zu niedrig und Zählung der Versuche.",
+    "De Computer wielt 1 bis 20. Setz eng while-Schleef derbäi, fir datt de Spiller rifft, bis et richteg ass, mat Hiweiser ze héich / ze déif an enger Zuel vu Versich."
+   ],
+   "tasks": [
+    {
+     "code": "while\\s+guess\\s*!=\\s*secret|while\\s+True",
+     "l": [
+      "Use while guess != secret (or while True with break)",
+      "Utilise while guess != secret (ou while True avec break)",
+      "Benutze while guess != secret (oder while True mit break)",
+      "Benotz while guess != secret (oder while True mat break)"
+     ]
+    },
+    {
+     "code": "[Tt]oo high[\\s\\S]*[Tt]oo low|[Tt]oo low[\\s\\S]*[Tt]oo high",
+     "l": [
+      "Give too high and too low clues",
+      "Donne des indices trop grand et trop petit",
+      "Gib Hinweise zu hoch und zu niedrig",
+      "Gëff Hiweiser ze héich an ze déif"
+     ]
+    },
+    {
+     "l": [
+      "Play until you win",
+      "Joue jusqu'à gagner",
+      "Spiele, bis du gewinnst",
+      "Spill, bis s du gewënns"
+     ],
+     "out": "Got it in \\d+ tries"
+    }
+   ],
+   "title": [
+    "Guess my number",
+    "Devine mon nombre",
+    "Errate meine Zahl",
+    "Rot meng Zuel"
+   ],
+   "type": "python"
+  },
+  {
+   "code": "text = input(\"How old are you? \")\n\nage = int(text)\nprint(\"In 10 years you will be\", age + 10)\n",
+   "instr": [
+    "Last lesson the program stopped after one bad answer. Now use while so it keeps asking until the user types a number.",
+    "La dernière fois, le programme s'arrêtait après une mauvaise réponse. Maintenant utilise while pour redemander jusqu'à ce que l'utilisateur tape un nombre.",
+    "Letztes Mal hörte das Programm nach einer falschen Eingabe auf. Benutze jetzt while, damit es weiterfragt, bis eine Zahl eingegeben wird.",
+    "Déi lescht Kéier huet de Programm no enger falscher Agab opgehalen. Benotz elo while, fir datt en weiderfreet, bis eng Zuel getippt gëtt."
+   ],
+   "tasks": [
+    {
+     "code": "while\\s+not\\s+text\\.isdigit\\(\\)",
+     "l": [
+      "Use while not text.isdigit():",
+      "Utilise while not text.isdigit():",
+      "Benutze while not text.isdigit():",
+      "Benotz while not text.isdigit():"
+     ]
+    },
+    {
+     "l": [
+      "Type a word first, then a number",
+      "Tape d'abord un mot, puis un nombre",
+      "Tippe zuerst ein Wort, dann eine Zahl",
+      "Tipp fir d'éischt e Wuert, dann eng Zuel"
+     ],
+     "out": "How old are you\\? \\D[\\s\\S]*In 10 years"
+    }
+   ],
+   "title": [
+    "Keep asking until it's valid",
+    "Redemande jusqu'à ce que ce soit valide",
+    "Frag weiter, bis es gültig ist",
+    "Fro weider, bis et gëlteg ass"
+   ],
+   "type": "python"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can write a while loop with a condition.",
+   "Je sais écrire une boucle while avec une condition.",
+   "Ich kann eine while-Schleife mit Bedingung schreiben.",
+   "Ech kann eng while-Schleef mat Konditioun schreiwen."
+  ],
+  [
+   "I can make sure my loop stops (no infinite loop).",
+   "Je sais m'assurer que ma boucle s'arrête (pas de boucle infinie).",
+   "Ich kann dafür sorgen, dass meine Schleife endet (keine Endlosschleife).",
+   "Ech kann dofir suergen, datt meng Schleef ophält (keng Endlosschleef)."
+  ],
+  [
+   "I can explain when to use while instead of for.",
+   "Je sais expliquer quand utiliser while plutôt que for.",
+   "Ich kann erklären, wann man while statt for benutzt.",
+   "Ech kann erklären, wéini een while amplaz for benotzt."
+  ]
+ ],
+ "goal": [
+  "To use a while loop that repeats until something happens, and to build a number guessing game.",
+  "Utiliser une boucle while qui se répète jusqu'à ce qu'il se passe quelque chose, et créer un jeu où l'on devine un nombre.",
+  "Eine while-Schleife benutzen, die wiederholt, bis etwas passiert, und ein Zahlenratespiel bauen.",
+  "Eng while-Schleef benotzen, déi widderhëlt, bis eppes geschitt, an e Zuele-Rotespill bauen."
+ ],
+ "goalbox": 0,
+ "kind": "lesson",
+ "learn": [
+  [
+   "while condition: repeats as long as the condition is True. It is condition-controlled: use it when you don't know how many times you need, like guesses in a game.",
+   "while condition: se répète tant que la condition est True. C'est une boucle conditionnelle : utilise-la quand tu ne sais pas combien de fois il faut, comme les essais d'un jeu.",
+   "while Bedingung: wiederholt, solange die Bedingung True ist. Sie ist bedingungsgesteuert: Nimm sie, wenn du nicht weißt, wie oft es nötig ist, wie bei Rateversuchen.",
+   "while Konditioun: widderhëlt, soulaang d'Konditioun True ass. Si ass konditiounsgesteiert: Huel se, wann s du net weess, wéi dacks et néideg ass, wéi bei Rotversich."
+  ],
+  [
+   "Something inside the loop must change the condition, or it never stops (an infinite loop). break stops a loop straight away.",
+   "Quelque chose dans la boucle doit changer la condition, sinon elle ne s'arrête jamais (boucle infinie). break arrête une boucle tout de suite.",
+   "Etwas in der Schleife muss die Bedingung ändern, sonst hört sie nie auf (Endlosschleife). break beendet eine Schleife sofort.",
+   "Eppes an der Schleef muss d'Konditioun änneren, soss hält se ni op (Endlosschleef). break stoppt eng Schleef direkt."
+  ]
+ ],
+ "n": "3.1.4",
+ "next": {
+  "t": [
+   "Lists: Magic 8 Ball 2.0",
+   "Les listes : Magic 8 Ball 2.0",
+   "Listen: Magic 8 Ball 2.0",
+   "Lëschten: Magic 8 Ball 2.0"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-5-lists-magic-8-ball-2/"
+ },
+ "prev": {
+  "t": [
+   "Count-controlled loops: for and range",
+   "Boucles à compteur : for et range",
+   "Zählschleifen: for und range",
+   "Zielschleefen: for a range"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-3-1-3-for-loops-and-range/"
+ },
+ "share": [
+  "Why is a while loop better than a for loop for the guessing game?",
+  "Pourquoi une boucle while convient-elle mieux qu'une boucle for pour le jeu de devinettes ?",
+  "Warum passt eine while-Schleife beim Ratespiel besser als eine for-Schleife?",
+  "Firwat passt eng while-Schleef beim Rotespill besser wéi eng for-Schleef?"
+ ],
+ "slug": "y6-3-1-4-while-loops-guessing-game",
+ "std": {
+  "c": [
+   "E5-PRO-PD-04",
+   "E5-PRO-VD-06",
+   "E5-PRO-TR-08"
+  ],
+  "d": [
+   "AP4",
+   "AP5"
+  ],
+  "i": [
+   "1.5.d",
+   "1.4.d"
+  ],
+  "n": [
+   "KS2.2",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Condition-controlled loops: while and a guessing game",
+  "Boucles conditionnelles : while et un jeu de devinettes",
+  "Bedingte Schleifen: while und ein Ratespiel",
+  "Konditiounsschleefen: while an e Rotespill"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: Python needs exact typing!",
+    "Échauffement de frappe : Python demande une frappe exacte !",
+    "Tipp-Aufwärmen: Python braucht genaues Tippen!",
+    "Tipp-Opwiermen: Python brauch genee Tippen!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Open IDLE on the computer. The Shell window (>>>) opens first.",
+   "Ouvre IDLE sur l'ordinateur. La fenêtre Shell (>>>) s'ouvre en premier.",
+   "Öffne IDLE am Computer. Zuerst öffnet sich das Shell-Fenster (>>>).",
+   "Maach IDLE um Computer op. Fir d'éischt geet d'Shell-Fënster (>>>) op."
+  ],
+  [
+   "🐚 Shell window (interactive): type n = 1, then while n < 50: and (4 spaces) n = n * 2, then an empty line. Type n: why did the loop stop there?",
+   "🐚 Fenêtre Shell (interactive) : tape n = 1, puis while n < 50: et (4 espaces) n = n * 2, puis une ligne vide. Tape n : pourquoi la boucle s'est-elle arrêtée là ?",
+   "🐚 Shell-Fenster (interaktiv): tippe n = 1, dann while n < 50: und (4 Leerzeichen) n = n * 2, dann eine leere Zeile. Tippe n: Warum hat die Schleife dort aufgehört?",
+   "🐚 Shell-Fënster (interaktiv): tipp n = 1, dann while n < 50: an (4 Espacen) n = n * 2, dann eng eidel Zeil. Tipp n: Firwat huet d'Schleef do opgehalen?"
+  ],
+  [
+   "📄 File window (non-interactive): choose File > New File. Write your program there and save it in OneDrive as a .py file with a clear name, then press F5 to run it. Fix any red error and run it again.",
+   "📄 Fenêtre fichier (non interactive) : choisis File > New File. Écris ton programme, enregistre-le dans OneDrive en .py avec un nom clair, puis appuie sur F5 pour le lancer. Corrige les erreurs en rouge et relance-le.",
+   "📄 Datei-Fenster (nicht interaktiv): Wähle File > New File. Schreibe dort dein Programm, speichere es als .py-Datei mit klarem Namen in OneDrive und drücke F5, um es zu starten. Behebe rote Fehler und starte es neu.",
+   "📄 Fichier-Fënster (net interaktiv): Wiel File > New File. Schreif do däi Programm, späicher en als .py-Fichier mat engem däitlechen Numm op OneDrive an dréck op F5, fir en ze starten. Verbesser rout Feeler a start en nach eng Kéier."
+  ],
+  [
+   "Build the guessing game in a file. Extension: give the player only 6 tries, or let them choose easy (1 to 20) or hard (1 to 100).",
+   "Construis le jeu de devinettes dans un fichier. Extension : donne seulement 6 essais, ou laisse choisir facile (1 à 20) ou difficile (1 à 100).",
+   "Baue das Ratespiel in einer Datei. Erweiterung: nur 6 Versuche, oder wähle leicht (1 bis 20) oder schwer (1 bis 100).",
+   "Bau d'Rotespill an engem Fichier. Erweiderung: just 6 Versich, oder wiel einfach (1 bis 20) oder schwéier (1 bis 100)."
+  ],
+  [
+   "Save your .py file in OneDrive with a clear name, for example quiz.py.",
+   "Enregistre ton fichier .py dans OneDrive avec un nom clair, par exemple quiz.py.",
+   "Speichere deine .py-Datei mit klarem Namen in OneDrive, zum Beispiel quiz.py.",
+   "Späicher däi .py-Fichier mat engem däitlechen Numm op OneDrive, zum Beispill quiz.py."
+  ]
+ ],
+ "tn": {
+  "goal": "P6.1 I can plan a program by decomposing the problem into parts and solving them separately.\n\nSC\nI can write a while loop with a condition.\nI can make sure my loop stops (no infinite loop).\nI can explain when to use while instead of for.",
+  "kq": "How does the loop know when to stop? What would make it run forever? When is while better than for?",
+  "res": null,
+  "resT": "Lesson page\nIDLE\nVideo: Creating basic while loops in Python IDLE",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then play Guess my number as a class (teacher thinks of 1 to 20, pupils guess, teacher says higher or lower).\n10–20 min · Teach: condition-controlled loops (while), changing the condition inside the loop, infinite loops and break. This builds on the while loops in the school's original Python plan.\n20–25 min · Shell practice: the doubling loop.\n25–50 min · Guess my number on the lesson page, then Keep asking until it's valid (a validation loop). Pupils build the guessing game in IDLE.\n50–60 min · Plenary: why is while better than for for the guessing game?",
+  "ud": "Support: start with the clues already written; pupils add only the while line and the tries counter.\nChallenge: limit the player to 6 tries, or add easy (1 to 20) and hard (1 to 100) modes.",
+  "week": "4"
+ },
+ "u": "python",
+ "words": [
+  "loop",
+  "iteration",
+  "random",
+  "validation"
+ ]
+}

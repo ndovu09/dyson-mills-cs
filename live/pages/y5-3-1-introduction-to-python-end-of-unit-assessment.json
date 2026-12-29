@@ -1,0 +1,249 @@
+{
+ "cans": [
+  [
+   "I can use the Shell for maths and print text in a program.",
+   "Je sais utiliser le Shell pour calculer et afficher du texte dans un programme.",
+   "Ich kann die Shell zum Rechnen benutzen und in einem Programm Text ausgeben.",
+   "Ech kann d'Shell fir ze rechne benotzen an an engem Programm Text weisen."
+  ],
+  [
+   "I can read an error message and fix my code.",
+   "Je sais lire un message d'erreur et corriger mon code.",
+   "Ich kann eine Fehlermeldung lesen und meinen Code reparieren.",
+   "Ech kann eng Feelermeldung liesen a mäi Code verbesseren."
+  ],
+  [
+   "I can use variables and input.",
+   "Je sais utiliser des variables et input.",
+   "Ich kann Variablen und input benutzen.",
+   "Ech kann Variabelen an input benotzen."
+  ],
+  [
+   "I can draw shapes and patterns with turtle, loops and subroutines.",
+   "Je sais dessiner des formes et des motifs avec turtle, des boucles et des sous-programmes.",
+   "Ich kann mit turtle, Schleifen und Unterprogrammen Formen und Muster zeichnen.",
+   "Ech kann mat turtle, Schleefen an Ënnerprogrammer Formen a Musteren zeechnen."
+  ],
+  [
+   "I can use input and if, elif and else to let the user choose.",
+   "Je sais utiliser input et if, elif et else pour laisser l'utilisateur choisir.",
+   "Ich kann mit input und if, elif und else den Nutzer wählen lassen.",
+   "Ech kann mat input an if, elif an else de Benotzer wiele loossen."
+  ]
+ ],
+ "kind": "assess",
+ "next": null,
+ "prev": {
+  "t": [
+   "Subroutines, choices and random colours",
+   "Sous-programmes, choix et couleurs au hasard",
+   "Unterprogramme, Entscheidungen und Zufallsfarben",
+   "Ënnerprogrammer, Choixen a Zoufallsfaarwen"
+  ],
+  "url": "https://ndovu.org.uk/cs/y5-3-1-6-subroutines-choices-and-random-colours/"
+ },
+ "qs": [
+  {
+   "a": 0,
+   "o": [
+    [
+     "3",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "3.5",
+     "3.5",
+     "3.5",
+     "3.5"
+    ],
+    [
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   ],
+   "pic": "🐚",
+   "q": [
+    "You type 7 // 2 in the Shell. What is the answer?",
+    "Tu tapes 7 // 2 dans le Shell. Quelle est la réponse ?",
+    "Du tippst 7 // 2 in die Shell. Was ist die Antwort?",
+    "Du tipps 7 // 2 an d'Shell. Wat ass d'Äntwert?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "print(\"Hello\")",
+     "print(\"Hello\")",
+     "print(\"Hello\")",
+     "print(\"Hello\")"
+    ],
+    [
+     "print(Hello)",
+     "print(Hello)",
+     "print(Hello)",
+     "print(Hello)"
+    ],
+    [
+     "Print \"Hello\"",
+     "Print \"Hello\"",
+     "Print \"Hello\"",
+     "Print \"Hello\""
+    ]
+   ],
+   "pic": "🖨️",
+   "q": [
+    "Which line prints Hello?",
+    "Quelle ligne affiche Hello ?",
+    "Welche Zeile gibt Hello aus?",
+    "Wéi eng Zeil weist Hello?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "That every ( has a matching )",
+     "Que chaque ( a sa )",
+     "Dass zu jeder ( eine ) gehört",
+     "Datt all ( seng ) huet"
+    ],
+    [
+     "That the computer is plugged in",
+     "Que l'ordinateur est branché",
+     "Dass der Computer eingesteckt ist",
+     "Datt de Computer ugeschloss ass"
+    ]
+   ],
+   "pic": "🐞",
+   "q": [
+    "Python says: SyntaxError: '(' was never closed. What should you check?",
+    "Python dit : SyntaxError: '(' was never closed. Que dois-tu vérifier ?",
+    "Python meldet: SyntaxError: '(' was never closed. Was prüfst du?",
+    "Python seet: SyntaxError: '(' was never closed. Wat préifs du?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "60°",
+     "60°",
+     "60°",
+     "60°"
+    ],
+    [
+     "6°",
+     "6°",
+     "6°",
+     "6°"
+    ],
+    [
+     "90°",
+     "90°",
+     "90°",
+     "90°"
+    ]
+   ],
+   "pic": "🐢",
+   "q": [
+    "To draw a hexagon (6 sides), how far does the turtle turn each time?",
+    "Pour dessiner un hexagone (6 côtés), de combien la tortue tourne-t-elle à chaque fois ?",
+    "Um ein Sechseck (6 Seiten) zu zeichnen: Um wie viel dreht sich die Schildkröte jedes Mal?",
+    "Fir e Sechseck (6 Säiten) ze zeechnen: Ëm wéi vill dréit d'Schildkröt sech all Kéier?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "input gives text; use int(input(…)) to get a number",
+     "input donne du texte ; utilise int(input(…)) pour avoir un nombre",
+     "input liefert Text; mit int(input(…)) bekommst du eine Zahl",
+     "input gëtt Text; mat int(input(…)) kriss du eng Zuel"
+    ],
+    [
+     "1 is too small",
+     "1 est trop petit",
+     "1 ist zu klein",
+     "1 ass ze kleng"
+    ]
+   ],
+   "pic": "⌨️",
+   "q": [
+    "age = input(\"Age? \") and then age + 1 gives an error. Why?",
+    "age = input(\"Age? \") puis age + 1 donne une erreur. Pourquoi ?",
+    "age = input(\"Age? \") und dann age + 1 ergibt einen Fehler. Warum?",
+    "age = input(\"Age? \") an dann age + 1 gëtt e Feeler. Firwat?"
+   ]
+  },
+  {
+   "a": 0,
+   "o": [
+    [
+     "if answer == \"Paris\":",
+     "if answer == \"Paris\":",
+     "if answer == \"Paris\":",
+     "if answer == \"Paris\":"
+    ],
+    [
+     "if answer = \"Paris\":",
+     "if answer = \"Paris\":",
+     "if answer = \"Paris\":",
+     "if answer = \"Paris\":"
+    ],
+    [
+     "if answer == \"Paris\"",
+     "if answer == \"Paris\"",
+     "if answer == \"Paris\"",
+     "if answer == \"Paris\""
+    ]
+   ],
+   "pic": "🔀",
+   "q": [
+    "Which line checks if the answer is Paris?",
+    "Quelle ligne vérifie si la réponse est Paris ?",
+    "Welche Zeile prüft, ob die Antwort Paris ist?",
+    "Wéi eng Zeil préift, ob d'Äntwert Paris ass?"
+   ]
+  }
+ ],
+ "slug": "y5-3-1-introduction-to-python-end-of-unit-assessment",
+ "std": {
+  "c": [
+   "E3-PRO-RD-07",
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04",
+   "E5-PRO-TR-08",
+   "E5-PRO-VD-06"
+  ],
+  "d": [
+   "AP1",
+   "AP3",
+   "AP4",
+   "AP5",
+   "AP6",
+   "AP7"
+  ],
+  "i": [
+   "1.1.a",
+   "1.1.b",
+   "1.1.c",
+   "1.1.d",
+   "1.4.a",
+   "1.5.c",
+   "1.5.d"
+  ],
+  "n": [
+   "KS2.1",
+   "KS2.2",
+   "KS2.3",
+   "KS3.3"
+  ]
+ },
+ "u": "python"
+}

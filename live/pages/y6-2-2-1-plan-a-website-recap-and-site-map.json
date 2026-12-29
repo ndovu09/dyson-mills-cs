@@ -1,0 +1,370 @@
+{
+ "act": [
+  {
+   "id": "Ii7-J3BXtYA",
+   "title": [
+    "Creating a basic site using HTML (Year 5 recap)",
+    "Créer un site simple en HTML (révision de Year 5)",
+    "Eine einfache Website mit HTML erstellen (Wiederholung Year 5)",
+    "Eng einfach Websäit mat HTML maachen (Widderhuelung Year 5)"
+   ],
+   "type": "video"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "o": [
+      [
+       "<h1>",
+       "<h1>",
+       "<h1>",
+       "<h1>"
+      ],
+      [
+       "<h6>",
+       "<h6>",
+       "<h6>",
+       "<h6>"
+      ],
+      [
+       "<head>",
+       "<head>",
+       "<head>",
+       "<head>"
+      ]
+     ],
+     "pic": "🔤",
+     "q": [
+      "Which tag makes the biggest heading?",
+      "Quelle balise fait le plus grand titre ?",
+      "Welches Tag macht die größte Überschrift?",
+      "Wéi en Tag mécht déi gréisst Iwwerschrëft?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "<link rel=\"stylesheet\" href=\"style.css\">",
+       "<link rel=\"stylesheet\" href=\"style.css\">",
+       "<link rel=\"stylesheet\" href=\"style.css\">",
+       "<link rel=\"stylesheet\" href=\"style.css\">"
+      ],
+      [
+       "<a href=\"style.css\">",
+       "<a href=\"style.css\">",
+       "<a href=\"style.css\">",
+       "<a href=\"style.css\">"
+      ]
+     ],
+     "pic": "🔗",
+     "q": [
+      "Which line links a style sheet?",
+      "Quelle ligne relie une feuille de style ?",
+      "Welche Zeile verknüpft ein Stylesheet?",
+      "Wéi eng Zeil verlinkt e Stylesheet?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "Describing an image for people who can't see it",
+       "Décrire une image pour ceux qui ne la voient pas",
+       "Ein Bild für Menschen beschreiben, die es nicht sehen",
+       "E Bild fir Leit beschreiwen, déi et net gesinn"
+      ],
+      [
+       "Making the image bigger",
+       "Agrandir l'image",
+       "Das Bild größer machen",
+       "D'Bild méi grouss maachen"
+      ]
+     ],
+     "pic": "🖼️",
+     "q": [
+      "What is alt text for?",
+      "À quoi sert le texte alternatif ?",
+      "Wofür ist Alternativtext?",
+      "Fir wat ass Alternativtext?"
+     ]
+    },
+    {
+     "a": 0,
+     "o": [
+      [
+       "<ul> and <li>",
+       "<ul> et <li>",
+       "<ul> und <li>",
+       "<ul> an <li>"
+      ],
+      [
+       "<ol> and <p>",
+       "<ol> et <p>",
+       "<ol> und <p>",
+       "<ol> an <p>"
+      ]
+     ],
+     "pic": "📋",
+     "q": [
+      "Which tags make a bulleted list?",
+      "Quelles balises font une liste à puces ?",
+      "Welche Tags machen eine Aufzählung?",
+      "Wéi eng Tags maachen eng Lëscht mat Punkten?"
+     ]
+    }
+   ],
+   "title": [
+    "Year 5 recap",
+    "Rappel de Year 5",
+    "Wiederholung aus Year 5",
+    "Widderhuelung vum Year 5"
+   ],
+   "type": "quiz"
+  },
+  {
+   "css": "body {\n  font-family: Arial, sans-serif;\n}\n",
+   "files": [
+    "html",
+    "css"
+   ],
+   "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>My website</title>\n</head>\n<body>\n\n</body>\n</html>",
+   "instr": [
+    "Without looking at your Year 5 notes, turn this into the home page of your new site.",
+    "Sans regarder tes notes de Year 5, transforme ceci en page d'accueil de ton nouveau site.",
+    "Mach daraus ohne deine Notizen aus Year 5 die Startseite deiner neuen Website.",
+    "Maach doraus ouni deng Notize vum Year 5 d'Startsäit vun denger neier Websäit."
+   ],
+   "tasks": [
+    {
+     "l": [
+      "A real title",
+      "Un vrai titre",
+      "Ein echter Titel",
+      "E richtegen Titel"
+     ],
+     "text": "<title>(?!\\s*My website\\s*<)[^<]+</title>"
+    },
+    {
+     "l": [
+      "An h1 with your topic",
+      "Un h1 avec ton sujet",
+      "Eine h1 mit deinem Thema",
+      "Eng h1 mat dengem Thema"
+     ],
+     "sel": "h1"
+    },
+    {
+     "l": [
+      "Two paragraphs introducing the site",
+      "Deux paragraphes de présentation",
+      "Zwei einleitende Absätze",
+      "Zwee Abschnitter, déi d'Säit virstellen"
+     ],
+     "min": 2,
+     "sel": "p"
+    },
+    {
+     "l": [
+      "A list of the pages your site will have",
+      "Une liste des pages de ton site",
+      "Eine Liste der Seiten deiner Website",
+      "Eng Lëscht vun de Säite vun denger Websäit"
+     ],
+     "min": 3,
+     "sel": "ul li, ol li"
+    },
+    {
+     "l": [
+      "Link style.css",
+      "Relie style.css",
+      "Verknüpfe style.css",
+      "Verlink style.css"
+     ],
+     "link": true
+    },
+    {
+     "css": "h1\\s*\\{[^}]*color\\s*:",
+     "l": [
+      "Give the h1 a colour in CSS",
+      "Donne une couleur au h1 en CSS",
+      "Gib der h1 in CSS eine Farbe",
+      "Gëff der h1 an CSS eng Faarf"
+     ]
+    }
+   ],
+   "title": [
+    "Rebuild an index page from memory",
+    "Refais une page d'accueil de mémoire",
+    "Baue eine Startseite aus dem Gedächtnis",
+    "Bau eng Startsäit aus dem Gedächtnis"
+   ],
+   "type": "html"
+  }
+ ],
+ "added": 0,
+ "can": [
+  [
+   "I can build a page with headings, paragraphs, a list and a linked style sheet without help.",
+   "Je sais créer seul une page avec titres, paragraphes, liste et feuille de style liée.",
+   "Ich kann ohne Hilfe eine Seite mit Überschriften, Absätzen, Liste und verknüpftem Stylesheet bauen.",
+   "Ech kann ouni Hëllef eng Säit mat Iwwerschrëften, Abschnitter, Lëscht a verlinktem Stylesheet bauen."
+  ],
+  [
+   "I can draw a site map showing my pages and how they link.",
+   "Je sais dessiner un plan du site qui montre mes pages et leurs liens.",
+   "Ich kann eine Sitemap zeichnen, die meine Seiten und ihre Links zeigt.",
+   "Ech kann eng Sitemap zeechnen, déi meng Säiten a hir Linke weist."
+  ],
+  [
+   "I can choose a topic and an audience for my site.",
+   "Je sais choisir un sujet et un public pour mon site.",
+   "Ich kann ein Thema und ein Publikum für meine Website wählen.",
+   "Ech kann en Thema an e Public fir meng Websäit wielen."
+  ]
+ ],
+ "goal": [
+  "To recap my Year 5 HTML and CSS and plan a multi-page website with a site map.",
+  "Revoir mon HTML et CSS de Year 5 et planifier un site de plusieurs pages avec un plan du site.",
+  "Mein HTML und CSS aus Year 5 wiederholen und eine Website mit mehreren Seiten mit einer Sitemap planen.",
+  "Mäin HTML an CSS vum Year 5 widderhuelen an eng Websäit mat e puer Säite mat enger Sitemap plangen."
+ ],
+ "goalbox": 1,
+ "kind": "lesson",
+ "learn": [
+  [
+   "Remember from Year 5: <h1>–<h3> for headings, <p> for paragraphs, <ul>/<ol> with <li> for lists, <img src alt> for pictures, <a href> for links, and one style.css linked in the <head>.",
+   "Souviens-toi de la Year 5 : <h1>–<h3> pour les titres, <p> pour les paragraphes, <ul>/<ol> avec <li> pour les listes, <img src alt> pour les images, <a href> pour les liens et un style.css relié dans le <head>.",
+   "Aus Year 5: <h1>–<h3> für Überschriften, <p> für Absätze, <ul>/<ol> mit <li> für Listen, <img src alt> für Bilder, <a href> für Links und eine style.css, die im <head> verknüpft ist.",
+   "Aus dem Year 5: <h1>–<h3> fir Iwwerschrëften, <p> fir Abschnitter, <ul>/<ol> mat <li> fir Lëschten, <img src alt> fir Biller, <a href> fir Linken an eng style.css, déi am <head> verlinkt ass."
+  ],
+  [
+   "A site map is a plan of your website: a box for each page (Home, then topic pages) with lines showing the links. Professional web designers always plan before they code.",
+   "Un plan du site est un schéma de ton site : une boîte par page (Accueil, puis les pages du sujet) avec des traits pour les liens. Les vrais concepteurs web planifient toujours avant de coder.",
+   "Eine Sitemap ist ein Plan deiner Website: ein Kasten für jede Seite (Start, dann Themenseiten) mit Linien für die Links. Profi-Webdesigner planen immer, bevor sie programmieren.",
+   "Eng Sitemap ass e Plang vun denger Websäit: eng Këscht fir all Säit (Start, dann d'Themesäiten) mat Linnen fir d'Linken. Professionell Webdesigner plangen ëmmer, ier se programméieren."
+  ],
+  [
+   "We write HTML in Notepad and look at it in Chrome. The first time you save, choose File > Save as, set “Save as type” to All files, type a name ending in .html (for example index.html) and save it in your site folder in OneDrive. Style sheets are saved the same way, ending in .css.",
+   "On écrit le HTML dans le Bloc-notes et on le regarde dans Chrome. La première fois, choisis Fichier > Enregistrer sous, mets « Type » sur Tous les fichiers, tape un nom qui finit par .html (par exemple index.html) et enregistre-le dans le dossier de ton site sur OneDrive. Les feuilles de style s'enregistrent de la même façon, avec .css.",
+   "Wir schreiben HTML im Editor (Notepad) und sehen es uns in Chrome an. Beim ersten Speichern wählst du Datei > Speichern unter, stellst „Dateityp“ auf Alle Dateien, tippst einen Namen mit .html am Ende (zum Beispiel index.html) und speicherst ihn im Ordner deiner Website in OneDrive. Stylesheets speicherst du genauso, mit .css am Ende.",
+   "Mir schreiwen HTML am Notepad a kucken et am Chrome. Fir d'éischt Kéier wiels du Fichier > Späicheren ënner, setz „Typ“ op All Fichieren, tipp en Numm, deen op .html ophält (zum Beispill index.html), a späicher en am Dossier vun denger Websäit op OneDrive. Stylesheets späichers du d'selwecht, mat .css um Enn."
+  ]
+ ],
+ "n": "2.2.1",
+ "next": {
+  "t": [
+   "Page structure: header, nav, main and footer",
+   "Structure de page : header, nav, main et footer",
+   "Seitenstruktur: header, nav, main und footer",
+   "Säitestruktur: header, nav, main a footer"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-2-2-page-structure-header-nav-main-footer/"
+ },
+ "prev": {
+  "t": [
+   "End-of-unit assessment: Data and spreadsheets: the Domesday Book",
+   "Évaluation de fin d'unité: Données et tableurs : le Domesday Book",
+   "Abschlusstest der Einheit: Daten und Tabellen: das Domesday Book",
+   "Evaluatioun um Enn vun der Eenheet: Donnéeën an Tabellen: den Domesday Book"
+  ],
+  "url": "https://ndovu.org.uk/cs/y6-2-1-data-and-spreadsheets-the-domesday-book-end-of-unit-assessment/"
+ },
+ "share": [
+  "Who is your site for, and how will that change what you write?",
+  "Pour qui est ton site, et qu'est-ce que ça change à ce que tu écris ?",
+  "Für wen ist deine Website, und wie verändert das, was du schreibst?",
+  "Fir wien ass deng Websäit, a wat ännert dat un deem, wat s du schreifs?"
+ ],
+ "slug": "y6-2-2-1-plan-a-website-recap-and-site-map",
+ "std": {
+  "c": [
+   "E5-ALG-PS-01",
+   "E5-PRO-PD-04"
+  ],
+  "d": [
+   "AP3",
+   "CA2"
+  ],
+  "i": [
+   "1.4.a",
+   "1.6.d",
+   "1.1.a",
+   "1.1.b"
+  ],
+  "n": [
+   "KS2.1",
+   "KS3.3"
+  ]
+ },
+ "t": [
+  "Plan a website: recap and site map",
+  "Planifier un site : rappel et plan du site",
+  "Eine Website planen: Wiederholung und Sitemap",
+  "Eng Websäit plangen: Widderhuelung a Sitemap"
+ ],
+ "task": [
+  {
+   "l": [
+    "Typing warm-up: accurate typing means fewer bugs!",
+    "Échauffement de frappe : taper juste, c'est moins de bugs !",
+    "Tipp-Aufwärmen: Genaues Tippen heißt weniger Fehler!",
+    "Tipp-Opwiermen: Genee tippen heescht manner Feeler!"
+   ],
+   "link": [
+    "Ndovu Typing",
+    "Ndovu Typing (frappe au clavier)",
+    "Ndovu Typing (Tippen)",
+    "Ndovu Typing (Tippen)"
+   ],
+   "url": "https://ndovu.org.uk/type/"
+  },
+  [
+   "Choose a science or humanities topic and an audience (for example, Year 3 pupils or visitors to a museum).",
+   "Choisis un sujet de sciences ou de sciences humaines et un public (par exemple des élèves de Year 3 ou des visiteurs d'un musée).",
+   "Wähle ein Sach- oder Geschichtsthema und ein Publikum (zum Beispiel Kinder aus Year 3 oder Museumsbesucher).",
+   "Wiel en Thema aus de Wëssenschaften oder der Geschicht an e Public (zum Beispill Kanner aus dem Year 3 oder Muséesbesicher)."
+  ],
+  [
+   "Open Notepad (Start, then type Notepad) and Chrome, and put the two windows side by side.",
+   "Ouvre le Bloc-notes (Démarrer, puis tape Bloc-notes) et Chrome, et place les deux fenêtres côte à côte.",
+   "Öffne den Editor Notepad (Start, dann Editor tippen) und Chrome und stelle beide Fenster nebeneinander.",
+   "Maach den Notepad (Start, dann Notepad tippen) an de Chrome op a stell déi zwou Fënsteren niewentenee."
+  ],
+  [
+   "Draw a site map on paper: a Home box and three or four topic pages, with lines for the links. Note what each page will say.",
+   "Dessine un plan du site sur papier : une boîte Accueil et trois ou quatre pages de sujet, avec des traits pour les liens. Note ce que dira chaque page.",
+   "Zeichne eine Sitemap auf Papier: einen Kasten Start und drei oder vier Themenseiten mit Linien für die Links. Notiere, was auf jeder Seite stehen soll.",
+   "Zeechen eng Sitemap op Pabeier: eng Këscht Start an dräi oder véier Themesäiten, mat Linnen fir d'Linken. Notéier, wat op all Säit soll stoen."
+  ],
+  [
+   "Make a folder for your site in OneDrive and save index.html and style.css in it.",
+   "Crée un dossier pour ton site dans OneDrive et enregistre index.html et style.css dedans.",
+   "Erstelle in OneDrive einen Ordner für deine Website und speichere index.html und style.css darin.",
+   "Maach op OneDrive en Dossier fir deng Websäit a späicher index.html a style.css do dran."
+  ],
+  [
+   "In Notepad press Ctrl+S to save, then in Chrome press F5 to refresh and see your changes.",
+   "Dans le Bloc-notes, appuie sur Ctrl+S pour enregistrer, puis dans Chrome sur F5 pour actualiser et voir tes changements.",
+   "Drücke im Editor Strg+S zum Speichern und dann in Chrome F5 zum Neuladen, um die Änderungen zu sehen.",
+   "Dréck am Notepad op Ctrl+S fir ze späicheren, an dann am Chrome op F5 fir nei ze lueden an d'Ännerungen ze gesinn."
+  ]
+ ],
+ "tn": {
+  "goal": "I can recap my Year 5 HTML and CSS and plan a multi-page website with a site map.\n\nSC\nI can build a page with headings, paragraphs, a list and a linked style sheet without help.\nI can draw a site map showing my pages and how they link.\nI can choose a topic and an audience for my site.",
+  "kq": "What can you remember from Year 5 without looking? Who is your website for? What pages will it need?",
+  "res": null,
+  "resT": "Lesson page\nNotepad and Chrome\nOneDrive site folder\nSite-map template (paper)\nVideo (recap): Creating a basic site using HTML",
+  "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: log on and typing practice at ndovu.org.uk/type.\n10–20 min · Recap quiz on the lesson page; show a professional site map and explain that web designers plan before they code.\n20–35 min · Pupils rebuild an index page from memory on the lesson page, then in Notepad, saving index.html and style.css in a new site folder in OneDrive (see the Year 5 unit for how to save with All files).\n35–55 min · Pupils choose a science or humanities topic and an audience and draw a site map on paper: Home plus three or four topic pages, with what each page will say.\n55–60 min · Plenary: who is your site for, and how will that change what you write?",
+  "ud": "Support: let pupils use their Year 5 index page as the starting point; give a site-map template.\nChallenge: plan a second level (a page that links to two sub-pages).",
+  "week": "1"
+ },
+ "u": "html",
+ "words": [
+  "html",
+  "css",
+  "website",
+  "stylesheet"
+ ]
+}
