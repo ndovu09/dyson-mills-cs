@@ -1,0 +1,61 @@
+{
+ "overview": [],
+ "lessons": [
+  {
+   "label": "1",
+   "goal": "I can build a window with a label and a button using tkinter, and explain how an event-driven program waits for the user.\n\nSC\nI can make a window with Tk(), give it a title and start it with mainloop().\nI can add a Label and a Button and place them with pack().\nI can connect a button to my own function with command=.",
+   "kq": "What is a GUI? What is an event? Why is there no () after the function name in command=?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice at ndovu.org.uk/type; then show three apps and ask pupils to name the widgets (buttons, boxes, labels).\n10–20 min · Teach: from tkinter import *, Tk(), title, Label, Button, pack(), mainloop(). Live-code hello_app.py and deliberately write command=say_hello() to show the function running once and the button doing nothing.\n20–30 min · Widget matching, Parsons puzzle and event quiz on the lesson page.\n30–52 min · Pupils type hello_app.py, then build clicker.py (count, global, config) and add a Reset button.\n52–60 min · Plenary: compare an event-driven program with one that uses input().",
+   "ud": "Support: start from hello_app.py and only change the text and colours; pair with a confident typist.\nChallenge: a −1 button that never goes below 0, or a second label that says \"Wow!\" when the count reaches 10.",
+   "res": "Lesson page\nIDLE (tkinter comes with Python on Windows; check it opens a window on the school computers before the unit)\nTeacher preview from the school's Yr 6 Term 3 Python OneNote: Learn Tkinter in 20 Minutes (YouTube: _lSNIrR1nZU), for teachers to watch before the unit"
+  },
+  {
+   "label": "2",
+   "goal": "I can draw shapes and text on a tkinter canvas by working out their coordinates.\n\nSC\nI can explain that canvas coordinates start at the top left and y gets bigger going down.\nI can draw rectangles, ovals, lines and text with create_ methods.\nI can use a for loop to draw a row of shapes.",
+   "kq": "Where is (0, 0) on a canvas? How is that different from the turtle? Which two corners describe a rectangle or oval?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a squared-paper grid on the board with (0, 0) at the top left; pupils plot three points.\n10–20 min · Teach: Canvas, create_rectangle, create_oval, create_line, create_polygon, create_text, fill=. Contrast with turtle coordinates (centre, y up).\n20–30 min · \"Where will it be?\" quiz and turtle-or-canvas matching on the lesson page.\n30–52 min · Pupils build my_canvas.py, add three items, then draw the flag of Luxembourg in flag.py.\n52–60 min · Plenary: predict-then-run: change one number and ask the class where the shape will move.",
+   "ud": "Support: give a printed 400 × 300 grid to plan shapes before typing.\nChallenge: a row of circles with a for loop, then a grid with a nested loop; a chessboard with alternating colours.",
+   "res": "Lesson page\nIDLE\nSquared paper or a printed 400 × 300 grid"
+  },
+  {
+   "label": "3",
+   "goal": "I can make a program react to key presses by binding keys to functions, and use variables to remember where the pen is.\n\nSC\nI can bind a key to a function with window.bind().\nI can use global variables to keep track of the pen's x and y.\nI can avoid repeating code by writing one move function with parameters.",
+   "kq": "What does bind do? Why does a key function need an event parameter? Why write one move(dx, dy) function instead of four drawing functions?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; if you have one, show a real Etch-a-Sketch toy (or a picture) and ask how it works.\n10–20 min · Teach: window.bind(\"<Up>\", up), def up(event):, global x, y, and one move(dx, dy) function (decomposition and avoiding repetition).\n20–30 min · \"Follow the pen\" practice editor (add the down move) and the Parsons puzzle.\n30–52 min · Pupils build sketch.py, then add colour keys.\n52–60 min · Plenary: show a few drawings; ask how the program remembers where the pen is.",
+   "ud": "Support: build the program in stages: up and right first, test, then add down and left.\nChallenge: stop the pen leaving the canvas, a space bar to lift and lower the pen, or keys to change the step size.",
+   "res": "Lesson page\nIDLE\nOptional: an Etch-a-Sketch toy or picture (the project idea comes from the school's Yr 6 Term 3 Python OneNote)"
+  },
+  {
+   "label": "4",
+   "goal": "I can read what the user types in an Entry box, turn it into a number, and use try and except so my calculator copes with mistakes.\n\nSC\nI can get text from an Entry box with get() and change it into a number with float().\nI can keep the calculation in its own function, separate from the window.\nI can use try and except, and an if, so bad input or dividing by zero does not crash the program.",
+   "kq": "What type of data does get() give us? What is an exception? Why test the calculate function before building the window? What makes a good set of tests?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then ask pupils to try to \"break\" a calculator on the board (divide by zero, type a word).\n10–20 min · Teach: Entry, get(), float(), separating the logic (calculate) from the interface, try/except ValueError, checking for zero with if.\n20–30 min · Pupils finish calculate in the practice editor until all goals tick, then the error quiz.\n30–52 min · Pupils build calculator.py in IDLE and test it with normal numbers, decimals, 0, an empty box and a word, recording one bug and its fix.\n52–60 min · Plenary: which test found a bug? Introduce the words normal, boundary and erroneous test data.",
+   "ud": "Support: give the finished calculate function and focus on building and testing the window.\nChallenge: a squared button, a Clear button with delete(0, END), rounding with round(), or a percentage button.",
+   "res": "Lesson page\nIDLE\nA simple test table (input, expected, actual, pass?)"
+  },
+  {
+   "label": "5",
+   "goal": "I can write a class with __init__, attributes and methods, and make several objects from it.\n\nSC\nI can explain the difference between a class (the factory) and an object (one thing it makes).\nI can use __init__ and self to give each object its own attributes.\nI can write a method and call it with the dot: rex.feed().",
+   "kq": "What is the difference between a class and an object? What does self mean? What is an attribute, and what is a method? Where have we already used objects this unit?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a \"cookie cutter and cookies\" or \"factory and toys\" discussion: one design, many separate things.\n10–22 min · Teach: class, __init__, self, attributes and methods with the Pet class. Point out that Button(...) and window.title() were objects and methods all along.\n22–35 min · OOP words matching, the Pet factory practice editor (second pet, play method) and the predict-the-output quiz.\n35–55 min · Pupils plan their own class on paper (name, attributes, methods), then write it in IDLE with three objects and test every method.\n55–60 min · Plenary: pupils explain class versus object to a partner without using the word \"thing\".",
+   "ud": "Support: a class planning frame (class name / attributes / methods) and the Pet class as a model to adapt.\nChallenge: methods with parameters, objects kept in a list and updated with a for loop, or a __str__ method in IDLE.",
+   "res": "Lesson page\nIDLE\nClass planning frame (the school's Yr 6 Term 3 Python OneNote has a class planning sheet)"
+  },
+  {
+   "label": "6",
+   "goal": "I can animate objects on a canvas with a Ball class, a move method and a game loop that uses after().\n\nSC\nI can give each ball its own position and speed as attributes.\nI can write a move method that bounces the ball off the edges.\nI can use window.after() to make a loop that animates many objects.",
+   "kq": "How does animation work? Why does after() keep the window responsive when while True would freeze it? How does a ball know it has hit the edge? Why is a class useful when we want 20 balls?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then a flip-book or slowed-down animation to show many small moves.\n10–20 min · Teach: canvas.move, canvas.coords, bouncing by reversing dx or dy, window.after for a game loop, and a list of Ball objects.\n20–30 min · \"A ball on a line\" practice editor (second ball) and the movement quiz.\n30–52 min · Pupils build bouncing.py, then add more balls with a loop and random colours.\n52–60 min · Plenary: how many lines changed to go from 2 balls to 20? Link to why big programs use classes.",
+   "ud": "Support: start with one ball and get it bouncing before adding the list.\nChallenge: change colour on each bounce with itemconfig, a size parameter, or balls that speed up over time.",
+   "res": "Lesson page\nIDLE"
+  },
+  {
+   "label": "7 (two lessons)",
+   "goal": "I can build, test and improve a Pong game made from Ball and Bat classes, and review my code the way secondary-school programmers do.\n\nSC\nI can explain how the Ball, the Bat and the game loop work together.\nI can detect a collision by comparing coordinates.\nI can improve my game, test it and review my code with comments and clear names.",
+   "kq": "Which class is responsible for what? How does the program detect a collision? How do we stop one hit being counted twice? What makes code easy for someone else to read?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\nLesson 1\n0–10 min · Starter: typing practice; show a clip or screenshot of the original Pong (1972).\n10–20 min · Teach: the Bat and Ball classes, binding keys to methods, collision by comparing coords, the game loop and score.\n20–30 min · \"Keep the bat on the table\" practice editor.\n30–55 min · Pupils type pong.py, play it and add a comment above every method.\n55–60 min · Plenary: which part of the code would you change to make the game harder?\n\nLesson 2\n0–10 min · Starter: pupils choose two upgrades on the lesson page plan and save pong_v2.py.\n10–45 min · Build and test upgrades one at a time (speed up, lives, two players, menu).\n45–57 min · Code review in pairs: comments, names, CAPITAL constants, every feature tested; one \"what went well\" and one \"even better if\".\n57–60 min · Plenary: what can you already do in Python that you will use at secondary school?",
+   "ud": "Support: focus on one upgrade (speed up) and the code review; pair programming with clear driver and navigator roles.\nChallenge: two players with a second Bat object, a Start menu window, a high score or a pause key.",
+   "res": "Lesson page\nIDLE\nThe Pong project is adapted from the school's Yr 6 Term 3 Python OneNote (MyPong with Ball and Bat classes)"
+  }
+ ]
+}

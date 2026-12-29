@@ -1,0 +1,31 @@
+{
+ "notes": {
+  "packets": "<strong>Team game: Packet relay (about 20 min).</strong> Groups of 3–4 on separate computers: sender, router A, router B (or one person for both routers) and receiver. Everyone types the same team code and chooses the same language; sit so nobody can see the other screens. Round 1 numbered packets (one gets lost), round 2 no numbers, round 3 checksums (one packet is damaged). Use the reflection questions on the page in the plenary.",
+  "robot": "<strong>Team game: Programmer and robot (about 15 min).</strong> Pairs on two iPads, sitting back to back; both tap the same 3 pictures as their code. The programmer sees the treasure and reads out the arrows; the robot taps them and presses GO. Swap roles and press “Next board” together. Rounds: straight lines, turns, obstacles.",
+  "spies": "<strong>Team game: Spies and eavesdroppers (about 20 min).</strong> Groups of 3–5: Spy A and Spy B agree a key in private; Spy A reads the scrambled message aloud; Spy B decodes it while the eavesdroppers try to crack it. Round 1 one-number key (the computer can try all 25), round 2 two-number key (625 pairs). Swap teams each round.",
+  "trainai": "<strong>Team game: Train the class AI (about 25 min).</strong> Whole class, one class code: four data teams label pictures (several computers can share a team number), the model builder (teacher on the board) types the team codes, trains and tests. Round 1 fair data, round 2 data from one beach (the AI learns colour instead of the real clue), round 3 a secret “sloppy” team: untick teams one at a time to find the bad data.",
+  "census": "<strong>Team game: The Domesday census (about 25 min).</strong> Teams of 4: three surveyors read their notes to the clerk, who types the village record. Round 1 everyone records their own way (words, hides and acres: the totals fail); round 2 agree the data rules first (digits only, land in acres) and the totals match.",
+  "news": "<strong>Team game: The newsroom (about 20 min).</strong> Teams of 4: editor, fact-checker, source-checker and image-checker (in a team of 3 one person checks source and image). Each checker sees one clue per story; the editor publishes, holds or calls it fake. Eight stories, including two phishing tricks.",
+  "plan_crashy": "<strong>Game plan, not instructions.</strong> The pupil page has no step-by-step build. Pairs work through six parts in order (bird, controls, walls, game loop, crash, challenge: score and speed), answer the guiding question for each part, build it and test it before moving on. Hints open one at a time: the first gives the idea, the second names the MakeCode blocks. Ask pairs to show you their written idea before they open a hint; the challenge part stretches more able pupils. Below the plan is an <em>I need more help</em> button that reveals a full step-by-step build video (First Code Academy, English, about 25 minutes; it only loads when pressed and stops at the end with no suggested videos). Encourage pupils to try the hints first, and to pause the video after each part and build it themselves rather than copying the whole game."
+ },
+ "map": {
+  "2": {
+   "1.2.7": "robot"
+  },
+  "4": {
+   "1.15": "trainai"
+  },
+  "5": {
+   "1.1.5": "spies",
+   "1.2.2": "packets"
+  },
+  "6": {
+   "1.1.4": "news",
+   "2.1.2": "census",
+   "2.1.7": "trainai"
+  },
+  "3": {
+   "2.1.4": "plan_crashy"
+  }
+ }
+}

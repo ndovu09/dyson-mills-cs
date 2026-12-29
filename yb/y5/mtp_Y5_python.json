@@ -1,0 +1,53 @@
+{
+ "overview": [],
+ "lessons": [
+  {
+   "label": "1",
+   "goal": "I can use the Python Shell for maths and print text in a program.\n\nSC\nI can do maths in the Shell with + - * / // and %.\nI can print text with print().\nI can explain the difference between the interactive Shell and a saved file.",
+   "kq": "How is typing code different from dragging blocks? What does each maths sign do? Why do we save programs in a file?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: log on and typing practice at ndovu.org.uk/type (Python needs accurate typing).\n10–20 min · Teach: what Python is and who uses it; open IDLE together and show the Shell (>>>). Model 12 * 7, 7 / 2, 7 // 2 and 7 % 2 and ask pupils to predict before you press Enter.\n20–30 min · Pupils try the Shell practice on the lesson page, then in IDLE.\n30–50 min · Model File > New File, a print line, saving as a .py file in OneDrive and running with F5. Pupils write a program that prints three lines about themselves and one calculation.\n50–60 min · Plenary: show two pupils' programs on the board. How is typing code different from blocks?",
+   "ud": "Support: a printed card of the maths signs; pair a confident typist with a pupil who types slowly.\nChallenge: work out the number of minutes in a week with one calculation, then the seconds in a year.",
+   "res": "Lesson page\nIDLE (Python 3)\nOneDrive folder for .py files\nVideos: Introducing Python and basic maths functions; Introducing the non-interactive window"
+  },
+  {
+   "label": "2",
+   "goal": "I can format printed text and use error messages to fix my code.\n\nSC\nI can use \\n for a new line and \\t for a tab.\nI can read an error message to find the line and the problem.\nI can fix missing brackets and quote marks.",
+   "kq": "What is a string? What does a backslash do inside a string? Where does an error message tell us to look?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice, then show a program with one missing quote mark. What will happen?\n10–20 min · Teach: strings, escape characters (\\n, \\t), and how to read an error message from the bottom (type of error, line number). Errors are normal: celebrate the first bug found.\n20–30 min · Shell practice on the lesson page and in IDLE.\n30–45 min · Bug hunt: pupils fix the three bugs in the lesson page program one at a time, running after each fix (build a little, test a little).\n45–55 min · Pupils make a name card program in a file with tabs, put in one deliberate bug and swap with a partner to find it.\n55–60 min · Plenary: which error message was most helpful?",
+   "ud": "Support: a checklist for bugs (every ( has a ), every \" has a partner, spelling of print).\nChallenge: print a small table of three friends and their favourite foods, lined up with \\t.",
+   "res": "Lesson page\nIDLE\nVideo: Python: using functions and escape sequences"
+  },
+  {
+   "label": "3",
+   "goal": "I can store data in variables, use them in calculations and explain my code with comments.\n\nSC\nI can create a variable and give it a value.\nI can use two variables in a calculation.\nI can write comments with #.",
+   "kq": "What does = mean in Python? Why is score a better name than s? Who are comments for?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; then hold up a labelled box: a variable is a named box for data.\n10–20 min · Teach: sweets = 20 and children = 4; = means store, not equals; good names and underscores; comments with #.\n20–30 min · Shell practice: create variables, type a name to see its value, share the sweets with // and %.\n30–50 min · Pupils complete Share the sweets and the Party planner on the lesson page, then write the sweets program in a file with comments and change the values to test it.\n50–60 min · Plenary: why store numbers in variables instead of typing them into every calculation?\n\nChallenge (from the school's Python plan): every car needs 4 winter tyres. Pupils use variables and comments to work out how many tyres the teachers in the school need this winter.",
+   "ud": "Support: a partly written program with the variable names already in place.\nChallenge: the winter tyres problem; then add a variable for the price of one tyre and work out the total cost.",
+   "res": "Lesson page\nIDLE\nVideo: Using comments and variables in Python IDLE"
+  },
+  {
+   "label": "4",
+   "goal": "I can give a turtle commands in Python and use a loop to draw regular polygons.\n\nSC\nI can use turtle commands to draw lines and turn.\nI can use a loop to repeat code instead of copying it.\nI can work out the turn for a regular polygon: 360 ÷ number of sides.",
+   "kq": "Why does the turtle turn 72° for a pentagon? What is the same about every regular polygon program?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; a pupil walks a square in the classroom while the class gives commands (forward 3 steps, turn right 90).\n10–20 min · Teach: import turtle in the Shell, fd, rt, lt, pu and pd (video: Using Python Turtle to make basic shapes). Pupils try to draw the outline of a car or house.\n20–30 min · Teach: File > New File; the square with a while loop and a counter, then the same loop with for i in range(4) (video: Using Python turtle to make regular polygons).\n30–50 min · Pupils match shapes to turns on the lesson page, then make the pentagon, hexagon, octagon and decagon in shape.py by changing only the numbers, taking a screenshot of each for their Word document in OneDrive.\n50–60 min · Plenary: why is the turn always 360 ÷ sides? Why is a loop better than copying lines?",
+   "ud": "Support: start from the square on the lesson page and change one number at a time; use the shape and turn table.\nChallenge: draw a five-pointed star (turn 144°) or a circle made of 36 short lines.",
+   "res": "Lesson page (Shell, editor and turtle window)\nIDLE\nWord document in OneDrive for screenshots\nVideos: Using Python Turtle to make basic shapes; Using Python turtle to make regular polygons"
+  },
+  {
+   "label": "5",
+   "goal": "I can repeat shapes with nested loops, change them with variables, and let the user choose with input.\n\nSC\nI can put a loop inside a loop to repeat a shape.\nI can change a variable each time round a loop to make a pattern grow.\nI can ask for a number with int(input()) and use it in my drawing.",
+   "kq": "What does the inner loop do and what does the outer loop do? Why do we need int() around input()?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; predict how many lines a loop of 3 inside a loop of 4 draws.\n10–20 min · Teach: nested loops with two triangles in a row; penup, forward and pendown between shapes (video: Making repeating shapes with Python turtle).\n20–30 min · Teach: a variable that grows (n = 10, n = n + 10); then sides = int(input(...)) and turtle.right(360 / sides) (video: Using variables and input to create shapes in Python turtle).\n30–50 min · Pupils make the row of four squares, the growing squares and the shape that asks for sides and colour, with a screenshot of each.\n50–60 min · Plenary: show the most interesting pattern; why does a colour not need int()?",
+   "ud": "Support: change the numbers in the lesson-page programs before writing your own.\nChallenge: draw 20 shapes, each with one more side than the last, in only a few lines.",
+   "res": "Lesson page (editor and turtle window)\nIDLE\nVideos: Making repeating shapes with Python turtle; Using variables and input to create shapes in Python turtle"
+  },
+  {
+   "label": "6 (one or two lessons)",
+   "goal": "I can define my own subroutines, let the user choose a shape with if, elif and else, and use random to pick colours.\n\nSC\nI can define a subroutine with def and call it by its name.\nI can use if, elif and else to draw the shape the user asks for.\nI can use random.randint and return to make a function that picks a colour.",
+   "kq": "Why do programmers break big programs into subroutines? What happens if the user asks for a shape the program does not know?",
+   "teach": "Approximate timings (60 min lesson; adjust to your class):\n0–10 min · Starter: typing practice; act out a subroutine: 'square' means walk a square, then call it twice.\n10–20 min · Teach: def square(): and calling it; a shape menu with input, if, elif and else (video: Selection: if and elif statements in Python IDLE).\n20–30 min · Teach: import random, random.randint and a getcolour() function that returns a colour; fill with begin_fill and end_fill (video: Using random to create colour choices in Python turtle). Show that the same pattern makes a Magic 8 Ball.\n30–50 min · Pupils build a shape menu with five shapes, then nextshape and a 10 × 10 grid of squares with random colours.\n50–60 min · Plenary: gallery walk of designs; which subroutine names made the code easiest to read?\n\nIf you use a second lesson: finish the 10 × 10 grid, add random fill colours, and offer the text quiz (input, if/else and a score) as a challenge.",
+   "ud": "Support: start from the shape menu on the lesson page and add one shape at a time.\nChallenge: make the grid with random sizes or random numbers of sides; write a text quiz with a score.",
+   "res": "Lesson page (editor and turtle window)\nIDLE\nVideos: Using random to create colour choices in Python turtle; Selection: if and elif statements in Python IDLE"
+  }
+ ]
+}

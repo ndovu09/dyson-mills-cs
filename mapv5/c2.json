@@ -1,0 +1,266 @@
+{
+ "en-1280": {
+  "lang": "en",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 lessons",
+   "26 units in Years 2–6, plus STEM Racing and extras",
+   "63 CSTA 2026 standards addressed",
+   "13 / 13 KS1 and KS2 statements addressed (England, 2014)",
+   "49 / 56 draft KS1 and KS2 statements addressed (England, 2028)",
+   "25 / 28 ISTE indicators addressed"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2recognise when and when not to use ",
+   "1-AI1be aware that computers can be desi",
+   "1-AI2identify common uses of AI technolo",
+   "1-AI3understand that AI technology uses ",
+   "1-AI4make plausible suggestions about th",
+   "1-AI5make predictions about the reliabil",
+   "1-AI6understand that information produce",
+   "SOC-HIHistory of Computing",
+   "1.1.aLearning Goals",
+   "1.1.bCustomized Learning Environments",
+   "1.7.dLocal and Global Issues"
+  ],
+  "errs": []
+ },
+ "en-390": {
+  "lang": "en",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 lessons",
+   "26 units in Years 2–6, plus STEM Racing and extras",
+   "63 CSTA 2026 standards addressed",
+   "13 / 13 KS1 and KS2 statements addressed (England, 2014)",
+   "49 / 56 draft KS1 and KS2 statements addressed (England, 2028)",
+   "25 / 28 ISTE indicators addressed"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2recognise when and when not to use ",
+   "1-AI1be aware that computers can be desi",
+   "1-AI2identify common uses of AI technolo",
+   "1-AI3understand that AI technology uses ",
+   "1-AI4make plausible suggestions about th",
+   "1-AI5make predictions about the reliabil",
+   "1-AI6understand that information produce",
+   "SOC-HIHistory of Computing",
+   "1.1.aLearning Goals",
+   "1.1.bCustomized Learning Environments",
+   "1.7.dLocal and Global Issues"
+  ],
+  "errs": []
+ },
+ "fr-1280": {
+  "lang": "fr",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 leçons",
+   "26 unités de la Year 2 à la Year 6, plus STEM Racing et extras",
+   "63 standards CSTA 2026 abordés",
+   "13 / 13 objectifs KS1 et KS2 abordés (Angleterre, 2014)",
+   "49 / 56 objectifs KS1 et KS2 du projet abordés (Angleterre, 2028)",
+   "25 / 28 indicateurs ISTE abordés"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2savoir quand utiliser ou ne pas uti",
+   "1-AI1savoir que des ordinateurs peuvent ",
+   "1-AI2reconnaître des usages courants de ",
+   "1-AI3comprendre que l'IA utilise des rég",
+   "1-AI4proposer quel type de données il fa",
+   "1-AI5prédire la fiabilité d'un classific",
+   "1-AI6comprendre que les informations pro",
+   "SOC-HIHistoire de l'informatique",
+   "1.1.aObjectifs d'apprentissage",
+   "1.1.bEnvironnements d'apprentissage pers",
+   "1.7.dEnjeux locaux et mondiaux"
+  ],
+  "errs": []
+ },
+ "fr-390": {
+  "lang": "fr",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 leçons",
+   "26 unités de la Year 2 à la Year 6, plus STEM Racing et extras",
+   "63 standards CSTA 2026 abordés",
+   "13 / 13 objectifs KS1 et KS2 abordés (Angleterre, 2014)",
+   "49 / 56 objectifs KS1 et KS2 du projet abordés (Angleterre, 2028)",
+   "25 / 28 indicateurs ISTE abordés"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2savoir quand utiliser ou ne pas uti",
+   "1-AI1savoir que des ordinateurs peuvent ",
+   "1-AI2reconnaître des usages courants de ",
+   "1-AI3comprendre que l'IA utilise des rég",
+   "1-AI4proposer quel type de données il fa",
+   "1-AI5prédire la fiabilité d'un classific",
+   "1-AI6comprendre que les informations pro",
+   "SOC-HIHistoire de l'informatique",
+   "1.1.aObjectifs d'apprentissage",
+   "1.1.bEnvironnements d'apprentissage pers",
+   "1.7.dEnjeux locaux et mondiaux"
+  ],
+  "errs": []
+ },
+ "de-1280": {
+  "lang": "de",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 Unterrichtsstunden",
+   "26 Einheiten in Year 2–6, dazu STEM Racing und Extras",
+   "63 CSTA-Standards 2026 abgedeckt",
+   "13 / 13 KS1- und KS2-Ziele abgedeckt (England, 2014)",
+   "49 / 56 KS1- und KS2-Ziele des Entwurfs abgedeckt (England, 2028)",
+   "25 / 28 ISTE-Indikatoren abgedeckt"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2erkennen, wann man digitale Technol",
+   "1-AI1wissen, dass Computer menschliches ",
+   "1-AI2gängige Anwendungen von KI im Allta",
+   "1-AI3verstehen, dass KI Muster in Daten ",
+   "1-AI4sinnvolle Vorschläge machen, welche",
+   "1-AI5anhand der Trainingsdaten vorhersag",
+   "1-AI6verstehen, dass von KI erzeugte Inf",
+   "SOC-HIGeschichte der Informatik",
+   "1.1.aLernziele",
+   "1.1.bIndividuelle Lernumgebungen",
+   "1.7.dLokale und globale Themen"
+  ],
+  "errs": []
+ },
+ "de-390": {
+  "lang": "de",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 Unterrichtsstunden",
+   "26 Einheiten in Year 2–6, dazu STEM Racing und Extras",
+   "63 CSTA-Standards 2026 abgedeckt",
+   "13 / 13 KS1- und KS2-Ziele abgedeckt (England, 2014)",
+   "49 / 56 KS1- und KS2-Ziele des Entwurfs abgedeckt (England, 2028)",
+   "25 / 28 ISTE-Indikatoren abgedeckt"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2erkennen, wann man digitale Technol",
+   "1-AI1wissen, dass Computer menschliches ",
+   "1-AI2gängige Anwendungen von KI im Allta",
+   "1-AI3verstehen, dass KI Muster in Daten ",
+   "1-AI4sinnvolle Vorschläge machen, welche",
+   "1-AI5anhand der Trainingsdaten vorhersag",
+   "1-AI6verstehen, dass von KI erzeugte Inf",
+   "SOC-HIGeschichte der Informatik",
+   "1.1.aLernziele",
+   "1.1.bIndividuelle Lernumgebungen",
+   "1.7.dLokale und globale Themen"
+  ],
+  "errs": []
+ },
+ "lb-1280": {
+  "lang": "lb",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 Coursen",
+   "26 Eenheeten an Year 2–6, plus STEM Racing an Extraen",
+   "63 CSTA-Standarden 2026 ofgedeckt",
+   "13 / 13 KS1- a KS2-Ziler ofgedeckt (England, 2014)",
+   "49 / 56 KS1- a KS2-Ziler vum Entworf ofgedeckt (England, 2028)",
+   "25 / 28 ISTE-Indikatoren ofgedeckt"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2erkennen, wéini een digital Technol",
+   "1-AI1wëssen, datt Computere mënschlecht ",
+   "1-AI2gängeg Uwendunge vu KI am Alldag er",
+   "1-AI3verstoen, datt KI Musteren an Donné",
+   "1-AI4sënnvoll Virschléi maachen, wéi eng",
+   "1-AI5anhand vun den Trainingsdonnéeë vir",
+   "1-AI6verstoen, datt Informatiounen, déi ",
+   "SOC-HIGeschicht vun der Informatik",
+   "1.1.aLéierziler",
+   "1.1.bIndividuellt Léierëmfeld",
+   "1.7.dLokal a global Themen"
+  ],
+  "errs": []
+ },
+ "lb-390": {
+  "lang": "lb",
+  "html": "en",
+  "rows": 168,
+  "chips": 1269,
+  "broken": [],
+  "empties": [],
+  "overflow": false,
+  "stats": [
+   "168 Coursen",
+   "26 Eenheeten an Year 2–6, plus STEM Racing an Extraen",
+   "63 CSTA-Standarden 2026 ofgedeckt",
+   "13 / 13 KS1- a KS2-Ziler ofgedeckt (England, 2014)",
+   "49 / 56 KS1- a KS2-Ziler vum Entworf ofgedeckt (England, 2028)",
+   "25 / 28 ISTE-Indikatoren ofgedeckt"
+  ],
+  "ngaps": 11,
+  "gaps": [
+   "1-DL2erkennen, wéini een digital Technol",
+   "1-AI1wëssen, datt Computere mënschlecht ",
+   "1-AI2gängeg Uwendunge vu KI am Alldag er",
+   "1-AI3verstoen, datt KI Musteren an Donné",
+   "1-AI4sënnvoll Virschléi maachen, wéi eng",
+   "1-AI5anhand vun den Trainingsdonnéeë vir",
+   "1-AI6verstoen, datt Informatiounen, déi ",
+   "SOC-HIGeschicht vun der Informatik",
+   "1.1.aLéierziler",
+   "1.1.bIndividuellt Léierëmfeld",
+   "1.7.dLokal a global Themen"
+  ],
+  "errs": []
+ },
+ "interact": {
+  "y5": 24,
+  "microbit": 14,
+  "code": 10,
+  "nores": "No lessons match this search.",
+  "csta_visible_after_uncheck": false,
+  "de_h1": "Lehrplanübersicht Informatik"
+ }
+}

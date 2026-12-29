@@ -1,0 +1,18 @@
+# build output and packages
+out/
+out*/
+pkg/
+pkgs/
+node_modules/
+__pycache__/
+# school originals (OneNote/PowerPoint/Word) never go in this repository
+src/
+*.pptx
+*.docx
+*.one
+# backups made while editing
+*.pre*
+*.bak*
+# never commit secrets
+.env
+*.key

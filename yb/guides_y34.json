@@ -1,0 +1,323 @@
+{
+"koduSave": {
+"title": [
+"Step by step: saving your world",
+"Étape par étape : enregistrer ton monde",
+"Schritt für Schritt: deine Welt speichern",
+"Schrëtt fir Schrëtt: deng Welt späicheren"
+],
+"intro": [
+"Save your world before the end of the lesson so you can carry on next time.",
+"Enregistre ton monde avant la fin de la leçon pour pouvoir continuer la prochaine fois.",
+"Speichere deine Welt vor dem Ende der Stunde, damit du nächstes Mal weitermachen kannst.",
+"Späicher deng Welt virum Enn vum Cours, fir datt s du déi nächst Kéier weiderfuere kanns."
+],
+"steps": [
+{
+"l": [
+"Press Esc to open the Home Menu.",
+"Appuie sur Échap pour ouvrir le menu d'accueil (Home Menu).",
+"Drücke Esc, um das Hauptmenü (Home Menu) zu öffnen.",
+"Dréck op Esc, fir den Haaptmenü (Home Menu) opzemaachen."
+]
+},
+{
+"l": [
+"Choose Save my world.",
+"Choisis Save my world (enregistrer mon monde).",
+"Wähle Save my world (meine Welt speichern).",
+"Wiel Save my world (meng Welt späicheren)."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-save-world.webp"
+},
+{
+"l": [
+"Give your world a name with your initials and the lesson number, for example AB world 1, then press Save.",
+"Donne à ton monde un nom avec tes initiales et le numéro de la leçon, par exemple AB monde 1, puis clique sur Save.",
+"Gib deiner Welt einen Namen mit deinen Initialen und der Stundennummer, zum Beispiel AB Welt 1, und klicke dann auf Save.",
+"Gëff denger Welt en Numm mat denge Initialen an der Nummer vum Cours, zum Beispill AB Welt 1, a klick dann op Save."
+]
+}
+]
+},
+"koduApples": {
+"title": [
+"Step by step: a Kodu that eats apples",
+"Étape par étape : un Kodu qui mange des pommes",
+"Schritt für Schritt: ein Kodu, der Äpfel frisst",
+"Schrëtt fir Schrëtt: e Kodu, deen Äppel ësst"
+],
+"intro": [
+"Program Kodu to find the apples and eat them. Each rule is WHEN something happens, DO something.",
+"Programme Kodu pour qu'il trouve les pommes et les mange. Chaque règle dit QUAND (WHEN) quelque chose arrive, FAIS (DO) quelque chose.",
+"Programmiere Kodu so, dass er die Äpfel findet und frisst. Jede Regel heißt: WENN (WHEN) etwas passiert, MACHE (DO) etwas.",
+"Programméier de Kodu, fir datt en d'Äppel fënnt an ësst. All Reegel heescht: WANN (WHEN) eppes geschitt, MAACH (DO) eppes."
+],
+"steps": [
+{
+"l": [
+"Right-click Kodu and choose Program.",
+"Fais un clic droit sur Kodu et choisis Program.",
+"Klicke mit der rechten Maustaste auf Kodu und wähle Program.",
+"Klick mat der rietser Maustast op de Kodu a wiel Program."
+]
+},
+{
+"l": [
+"Rule 1: WHEN see apple, DO move toward it.",
+"Règle 1 : WHEN see apple (quand il voit une pomme), DO move toward it (il avance vers elle).",
+"Regel 1: WHEN see apple (wenn er einen Apfel sieht), DO move toward it (bewegt er sich darauf zu).",
+"Reegel 1: WHEN see apple (wann en en Apel gesäit), DO move toward it (beweegt e sech dohinner)."
+]
+},
+{
+"l": [
+"Rule 2: WHEN bumped apple, DO eat it.",
+"Règle 2 : WHEN bumped apple (quand il touche une pomme), DO eat it (il la mange).",
+"Regel 2: WHEN bumped apple (wenn er einen Apfel berührt), DO eat it (frisst er ihn).",
+"Reegel 2: WHEN bumped apple (wann en en Apel beréiert), DO eat it (ësst en en)."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-apple-code.webp"
+},
+{
+"l": [
+"Press Esc to play and test: does Kodu find and eat every apple?",
+"Appuie sur Échap pour jouer et tester : Kodu trouve-t-il et mange-t-il toutes les pommes ?",
+"Drücke Esc, um zu spielen und zu testen: Findet und frisst Kodu jeden Apfel?",
+"Dréck op Esc, fir ze spillen an ze testen: Fënnt an ësst de Kodu all Apel?"
+]
+}
+]
+},
+"koduHealth": {
+"title": [
+"Step by step: health and game over",
+"Étape par étape : la santé et la fin de partie",
+"Schritt für Schritt: Gesundheit und Spielende",
+"Schrëtt fir Schrëtt: Gesondheet a Spillenn"
+],
+"intro": [
+"Here is a whole game program. Read it rule by rule, then build your own version.",
+"Voici le programme d'un jeu entier. Lis-le règle par règle, puis construis ta propre version.",
+"Hier ist das Programm für ein ganzes Spiel. Lies es Regel für Regel und baue dann deine eigene Version.",
+"Hei ass de Programm fir e ganzt Spill. Liess e Reegel fir Reegel a bau dann deng eege Versioun."
+],
+"steps": [
+{
+"l": [
+"Rules 1 and 2: Kodu moves toward the apples and eats them.",
+"Règles 1 et 2 : Kodu avance vers les pommes et les mange.",
+"Regeln 1 und 2: Kodu bewegt sich zu den Äpfeln und frisst sie.",
+"Reegelen 1 an 2: De Kodu beweegt sech bei d'Äppel an ësst se."
+]
+},
+{
+"l": [
+"Rule 3: WHEN bumped octopus, DO damage me 5 points. The octopus takes away Kodu's health.",
+"Règle 3 : WHEN bumped octopus, DO damage me 5 points. La pieuvre enlève de la santé à Kodu.",
+"Regel 3: WHEN bumped octopus, DO damage me 5 points. Der Krake nimmt Kodu Gesundheit weg.",
+"Reegel 3: WHEN bumped octopus, DO damage me 5 points. De Kraken hëlt dem Kodu Gesondheet ewech."
+]
+},
+{
+"l": [
+"Rule 4: WHEN health <= 0 points, DO boom me. When the health runs out, the game is over.",
+"Règle 4 : WHEN health <= 0 points, DO boom me. Quand il n'y a plus de santé, la partie est finie.",
+"Regel 4: WHEN health <= 0 points, DO boom me. Wenn die Gesundheit aufgebraucht ist, ist das Spiel vorbei.",
+"Reegel 4: WHEN health <= 0 points, DO boom me. Wann d'Gesondheet op ass, ass d'Spill eriwwer."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-full-program.webp"
+},
+{
+"l": [
+"Test it: how many bumps from the octopus does it take before Kodu goes boom?",
+"Teste : combien de fois la pieuvre doit-elle toucher Kodu avant qu'il explose ?",
+"Teste es: Wie oft muss der Krake Kodu berühren, bis er explodiert?",
+"Test et: Wéi dacks muss de Kraken de Kodu beréieren, bis en explodéiert?"
+]
+}
+]
+},
+"koduPrint": {
+"title": [
+"Step by step: printing your Kodu code",
+"Étape par étape : imprimer ton code Kodu",
+"Schritt für Schritt: deinen Kodu-Code drucken",
+"Schrëtt fir Schrëtt: däi Kodu-Code drécken"
+],
+"intro": [
+"Print your code so you can explain how your game works when you share it.",
+"Imprime ton code pour pouvoir expliquer comment ton jeu fonctionne quand tu le partages.",
+"Drucke deinen Code, damit du beim Teilen erklären kannst, wie dein Spiel funktioniert.",
+"Dréck däi Code, fir datt s du beim Deelen erkläre kanns, wéi däi Spill funktionéiert."
+],
+"steps": [
+{
+"l": [
+"Press Esc to open the Home Menu.",
+"Appuie sur Échap pour ouvrir le menu d'accueil (Home Menu).",
+"Drücke Esc, um das Hauptmenü (Home Menu) zu öffnen.",
+"Dréck op Esc, fir den Haaptmenü (Home Menu) opzemaachen."
+]
+},
+{
+"l": [
+"Choose Print kode for level.",
+"Choisis Print kode for level.",
+"Wähle Print kode for level.",
+"Wiel Print kode for level."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/kodu-print-kode.webp"
+},
+{
+"l": [
+"Kodu opens your code as text. Ask your teacher before you print it.",
+"Kodu ouvre ton code sous forme de texte. Demande à ton enseignant avant de l'imprimer.",
+"Kodu öffnet deinen Code als Text. Frage deine Lehrkraft, bevor du ihn druckst.",
+"De Kodu mécht däi Code als Text op. Fro deng Léierpersoun, ier s du en dréckst."
+]
+}
+]
+},
+"mbRps": {
+"title": [
+"Step by step: Rock, Paper, Scissors in MakeCode",
+"Étape par étape : Pierre-feuille-ciseaux dans MakeCode",
+"Schritt für Schritt: Schere, Stein, Papier in MakeCode",
+"Schrëtt fir Schrëtt: Steen, Pabeier, Schéier am MakeCode"
+],
+"intro": [
+"Build the program a little at a time and test it in the simulator after each step.",
+"Construis le programme petit à petit et teste-le dans le simulateur après chaque étape.",
+"Baue das Programm Stück für Stück und teste es nach jedem Schritt im Simulator.",
+"Bau de Programm Stéck fir Stéck an test en no all Schrëtt am Simulator."
+],
+"steps": [
+{
+"l": [
+"From Input, drag in on shake. From Variables, make a variable called hand and set hand to pick random 1 to 3.",
+"Dans Entrées (Input), fais glisser lorsque secoué (on shake). Dans Variables, crée une variable hand et mets hand à choisir au hasard de 1 à 3.",
+"Ziehe aus Eingabe (Input) wenn geschüttelt (on shake). Lege unter Variablen eine Variable hand an und setze hand auf Zufallszahl von 1 bis 3.",
+"Zéi aus Input wann gerëselt (on shake). Maach ënner Variablen eng Variabel hand a setz hand op eng Zoufallszuel vun 1 bis 3."
+]
+},
+{
+"l": [
+"From Logic, add if hand = 1 then. Inside it, put show leds and draw your first picture.",
+"Dans Logique, ajoute si hand = 1 alors. À l'intérieur, mets montrer LEDs (show leds) et dessine ta première image.",
+"Füge aus Logik wenn hand = 1 dann hinzu. Setze show leds hinein und zeichne dein erstes Bild.",
+"Setz aus Logik wann hand = 1 dann derbäi. Setz show leds dran a molt däi éischt Bild."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/microbit-rps-start.webp"
+},
+{
+"l": [
+"Press + at the bottom of the if block to add else, and draw a second picture there. Press + again to add else if hand = 2, so all three pictures can appear.",
+"Clique sur + en bas du bloc si pour ajouter sinon (else) et dessines-y une deuxième image. Clique encore sur + pour ajouter sinon si hand = 2, afin que les trois images puissent apparaître.",
+"Klicke unten am wenn-Block auf +, um sonst (else) hinzuzufügen, und zeichne dort ein zweites Bild. Klicke noch einmal auf +, um sonst wenn hand = 2 hinzuzufügen, damit alle drei Bilder erscheinen können.",
+"Klick ënnen um wann-Block op +, fir soss (else) derbäizesetzen, a molt do en zweet Bild. Klick nach eng Kéier op +, fir soss wann hand = 2 derbäizesetzen, sou datt all dräi Biller kënnen erschéngen."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/microbit-rps-full.webp"
+},
+{
+"l": [
+"Shake the simulator several times. Do you see all three pictures?",
+"Secoue le simulateur plusieurs fois. Vois-tu les trois images ?",
+"Schüttle den Simulator mehrmals. Siehst du alle drei Bilder?",
+"Rësel de Simulator e puer Mol. Gesäis du all dräi Biller?"
+]
+}
+]
+},
+"mbPotato": {
+"title": [
+"Extension: a random Hot Potato",
+"Pour aller plus loin : une patate chaude au hasard",
+"Erweiterung: eine zufällige heiße Kartoffel",
+"Erweiderung: eng zoufälleg waarm Gromper"
+],
+"intro": [
+"In this version nobody knows when the potato will go off!",
+"Dans cette version, personne ne sait quand la patate va exploser !",
+"In dieser Version weiß niemand, wann die Kartoffel losgeht!",
+"An dëser Versioun weess keen, wéini d'Gromper lassgeet!"
+],
+"steps": [
+{
+"l": [
+"On button A pressed: set timer to pick random 5 to 15, then show a potato icon.",
+"Lorsque le bouton A est pressé : mets timer à choisir au hasard de 5 à 15, puis montre une icône de patate.",
+"Wenn Knopf A gedrückt: setze timer auf Zufallszahl von 5 bis 15 und zeige dann ein Kartoffel-Symbol.",
+"Wann Knäppchen A gedréckt: setz timer op eng Zoufallszuel vu 5 bis 15 a weis dann e Gromper-Symbol."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/microbit-hot-potato.webp"
+},
+{
+"l": [
+"Add while timer > 0. Inside it: change timer by -1, then pause 1000 ms (one second).",
+"Ajoute tant que timer > 0. À l'intérieur : modifie timer de -1, puis pause 1000 ms (une seconde).",
+"Füge solange timer > 0 hinzu. Darin: ändere timer um -1 und dann pausiere 1000 ms (eine Sekunde).",
+"Setz soulaang timer > 0 derbäi. Dobannen: änner timer ëm -1 an dann paus 1000 ms (eng Sekonn)."
+]
+},
+{
+"l": [
+"After the loop, show a boom icon: whoever is holding the micro:bit is out.",
+"Après la boucle, montre une icône d'explosion : la personne qui tient le micro:bit est éliminée.",
+"Zeige nach der Schleife ein Explosions-Symbol: Wer den micro:bit hält, ist raus.",
+"Weis no der Schleef en Explosiouns-Symbol: Deen, deen de micro:bit hält, ass eraus."
+]
+}
+]
+},
+"xlMap": {
+"title": [
+"Step by step: a map chart in Excel",
+"Étape par étape : un graphique en carte dans Excel",
+"Schritt für Schritt: ein Kartendiagramm in Excel",
+"Schrëtt fir Schrëtt: e Kaartendiagramm an Excel"
+],
+"intro": [
+"A map chart colours each country by its data. To draw the map, Excel sends the country names and numbers in your chart to Microsoft's Bing map service over the internet. That is why we only put country facts in the table: never names or anything about people.",
+"Un graphique en carte colorie chaque pays selon ses données. Pour dessiner la carte, Excel envoie les noms des pays et les nombres de ton graphique au service de cartes Bing de Microsoft, par Internet. C'est pourquoi on ne met que des informations sur les pays dans le tableau : jamais de noms ni d'informations sur des personnes.",
+"Ein Kartendiagramm färbt jedes Land nach seinen Daten ein. Um die Karte zu zeichnen, schickt Excel die Ländernamen und Zahlen aus deinem Diagramm über das Internet an den Kartendienst Bing von Microsoft. Deshalb tragen wir nur Fakten über Länder in die Tabelle ein: niemals Namen oder Angaben über Menschen.",
+"E Kaartendiagramm fierft all Land no sengen Donnéeën. Fir d'Kaart ze molen, schéckt Excel d'Nimm vun de Länner an d'Zuelen aus dengem Diagramm iwwer den Internet un de Kaartendéngscht Bing vu Microsoft. Dofir schreiwe mir just Fakten iwwer Länner an d'Tabell: ni Nimm oder Informatiounen iwwer Leit."
+],
+"steps": [
+{
+"l": [
+"Make a table with a Country column and a number column, for example Population. Write the country names in full.",
+"Fais un tableau avec une colonne Pays et une colonne de nombres, par exemple la population. Écris les noms des pays en entier.",
+"Erstelle eine Tabelle mit einer Spalte Land und einer Zahlenspalte, zum Beispiel Einwohner. Schreibe die Ländernamen ganz aus.",
+"Maach eng Tabell mat enger Kolonn Land an enger Kolonn mat Zuelen, zum Beispill d'Awunner. Schreif d'Nimm vun de Länner ganz aus."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/excel-country-table.webp"
+},
+{
+"l": [
+"Select the Country column and the Population column, including the headings.",
+"Sélectionne la colonne Pays et la colonne Population, avec les titres.",
+"Markiere die Spalte Land und die Spalte Einwohner, mit den Überschriften.",
+"Markéier d'Kolonn Land an d'Kolonn Awunner, mat den Iwwerschrëften."
+]
+},
+{
+"l": [
+"Choose Insert > Maps > Filled Map. Excel colours each country: the darker the colour, the bigger the number.",
+"Choisis Insert > Maps > Filled Map (en français : Insertion > Cartes). Excel colorie chaque pays : plus la couleur est foncée, plus le nombre est grand.",
+"Wähle Insert > Maps > Filled Map (auf Deutsch: Einfügen > Karten). Excel färbt jedes Land: Je dunkler die Farbe, desto größer die Zahl.",
+"Wiel Insert > Maps > Filled Map. Excel fierft all Land: Wat d'Faarf méi däischter ass, wat d'Zuel méi grouss ass."
+],
+"img": "https://ndovu.org.uk/cs/wp-content/uploads/2026/12/excel-map-chart.webp"
+},
+{
+"l": [
+"Add a chart title and check the legend. Which country has the most people?",
+"Ajoute un titre et vérifie la légende. Quel pays a le plus d'habitants ?",
+"Füge einen Diagrammtitel hinzu und prüfe die Legende. Welches Land hat die meisten Einwohner?",
+"Setz en Titel derbäi a kontrolléier d'Legend. Wéi engt Land huet déi meescht Awunner?"
+]
+}
+]
+}
+}
