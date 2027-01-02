@@ -48,7 +48,9 @@ if(OVR&&OVR.prev)UNITS.forEach(u=>{u.aseq.prev=OVR.prev;});
 /* Validation */
 const errs=[];const seen={};
 const existing=new Set((CFG.existingSlugs||[]));
-[HUBSLUG].concat(UNITS.map(u=>u.unitSlug),UNITS.map(u=>u.planSlug),UNITS.map(u=>u.assessSlug),ALL.map(l=>l.fullSlug)).forEach(s=>{if(seen[s])errs.push("dup slug "+s);seen[s]=1;if(existing.has(s))errs.push("clashes with existing page "+s);});
+/* pages rebuilt at their live address (Jan 2027) may reuse it */
+const KEPT=new Set();UNITS.forEach(u=>{if(u.live)Object.values(u.live).forEach(v=>KEPT.add(v));u.lessons.forEach(l=>{if(l.live)KEPT.add(l.live);});});
+[HUBSLUG].concat(UNITS.map(u=>u.unitSlug),UNITS.map(u=>u.planSlug),UNITS.map(u=>u.assessSlug),ALL.map(l=>l.fullSlug)).forEach(s=>{if(seen[s])errs.push("dup slug "+s);seen[s]=1;if(existing.has(s)&&!KEPT.has(s))errs.push("clashes with existing page "+s);});
 function walk(o,p){if(Array.isArray(o)){if(o.length&&o.every(x=>typeof x==="string")){if(o.length!==4&&!/cmds|cards|given|bgs|stickers|tools|words|events|actions|cols|lock|files|\.v$|sol/.test(p))errs.push("lang array len "+o.length+" at "+p+": "+o[0]);return;}o.forEach((x,i)=>walk(x,p+"["+i+"]"));}else if(o&&typeof o==="object"){for(const k in o)if(k!=="sol"&&k!=="values")walk(o[k],p+"."+k);}}
 ALL.forEach(l=>{["c","n","d","i"].forEach(k=>(l.std[k]||[]).forEach(cd=>{const d={c:CSTA,n:NC,d:DRAFT,i:ISTE}[k];if(!d[cd])errs.push(l.n+" missing "+k+":"+cd);}));
  (l.words||[]).forEach(w=>{if(!G[w])errs.push(l.n+" missing word "+w);});

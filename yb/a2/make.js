@@ -6,7 +6,7 @@ const D=(()=>{const s=fs.readFileSync((process.env.DMCS_ROOT?process.env.DMCS_RO
 const SPEC={
  3:{file:"u2_scratch.js",old:"y3b",pick:["1.2.5","1.2.6"]},
  4:{file:"u1_esafety.js",old:"y4b",rebuilt:"l2_live.js",pick:["1.2.6","1.2.8","1.2.9","1.2.10","1.2.12","1.2.1","1.2.2","1.2.3"]},
- 5:{file:"u2_internet.js",old:"y5b",pick:["g1","1.2.3","1.2.4","g2","1.2.5","1.2.7","1.2.8","1.2.9","1.2.10","1.2.11","1.2.12"]},
+ 5:{file:"u2_internet.js",old:"y5b",rebuilt:"l2_live.js",pick:["g1","1.2.3","1.2.4","g2","1.2.5","1.2.7","1.2.8","1.2.9","1.2.10","1.2.11","1.2.12"]},
  6:{file:"u2_microbit.js",old:"y6b",pick:["1.2.2","1.2.3","1.2.6","1.2.7","1.2.8","1.2.9","1.2.10","1.2.11","1.2.1"]}};
 function deepReplace(o,from,to){if(typeof o==="string")return o.split(from).join(to);if(Array.isArray(o))return o.map(x=>deepReplace(x,from,to));if(o&&typeof o==="object"){const r={};for(const k in o)r[k]=deepReplace(o[k],from,to);return r;}return o;}
 module.exports=function(Y){

@@ -30,3 +30,10 @@ James's request (2 Jan 2027): rebuild every English-only lesson in the lesson fo
 - Teacher notes come from the live pages (`yb/yN/mtp_live_*.json`, made by `tools/legacy_notes.py`), including the December "teachers must discuss" notes.
 - Scratch feedback tool (ndovu.org.uk/scratch) added as an optional step to the Y4 Chickbot and app-prototype lessons (and Y6 Scratch poetry, to do).
 - Next: Y5 Autumn 1 + 1.2.1–1.2.2, Y6 Autumn 1 + 1.2.1–1.2.4, extras, AI usage, staff tables; then deploy (James signs in) and update the map numbers for Y4 Autumn 1 (1.11–1.15 → 1.1.1–1.1.5).
+
+## STEM Racing 1.2 trigger switch (James, 2 Jan 2027, 12:01–12:04)
+
+- Check the design in detail, with references to people who have built similar one-button USB keyboards.
+- 3D-printable case: a prototype STL that pupils can download and adjust (plus the editable model), wires and USB parts, and a downloadable shopping list so people can order and build it.
+- Shopping list: EU suppliers (Gotronic, Kubii, SmallCab) **and AliExpress as a cheap option, but never link AliExpress: give only the product names to search for.**
+- Found: the live code's `buttonPin = 0` is GPIO0 (= D6) on the XIAO RP2040; D0 is GPIO26. Use `D0` (works on XIAO RP2040 and SAMD21).
