@@ -8,3 +8,4 @@
 6. Never replace live pages, change plugins or site settings, or delete anything permanently without James's explicit yes.
 7. Maintenance: when lessons, planning or the map change, also update /cs/course-resources/, /cs/external-sites-and-privacy/ and /cs/pshe-and-deij/ and their "last checked" date.
 8. Year 3 and up use computers; micro:bits are V1; computer webcams are disabled (film on iPads); Year 3 keeps Tinkercad.
+9. **In house first (James, 2 January 2027; central rule for everything on ndovu.org.uk).** Nothing shares data with external services unless it is necessary for the operation of the site. When we can do something in house, we do it in house. Opening a page contacts no other company; a video or Scratch project from elsewhere loads only after a press; every outside service is listed in the site's privacy policy (ndovu.org.uk/soundbrief/privacy.html, section 4.2).
