@@ -1,10 +1,10 @@
 /* Dyson-Fereday Education channel videos (youtube.com/@dysonferedayeducation), matched to lessons, 28 Dec 2026.
    Key: year-lesson number. Each video: [id, English title]. Videos are in English. */
 const V={
- "3-1.2.1":[["rOpVQVT-cY8","Creating a sprite for our maze game"],["_vg6opAj7lQ","Installing Scratch 3 from Teams (only if it is not installed yet)"]],
+ "3-1.2.1":[["rOpVQVT-cY8","Creating a sprite for our maze game"]],
  "3-1.2.2":[["EFbnOqbNZUA","Creating a maze background for our Scratch 3 maze"],["EQqT8lpptg8","Making our sprite move in our Scratch 3 maze"]],
- "3-1.2.3":[["8Uo_R12BpjQ","Teaching our sprite to sense objects in our maze"],["22mgboR2U9E","Creating lives for our sprite"],["lR9rDb1yZu8","Creating a finishing point for our sprite"]],
- "3-1.2.4":[["xnyFYiK2rSY","How Computers Work: Hardware and Software (Code.org)"],["2yzPcpsJWhA","Adding obstacles to our Scratch maze"]],
+ "3-1.2.3":[["8Uo_R12BpjQ","Teaching our sprite to sense objects in our maze"],["22mgboR2U9E","Creating lives for our sprite"]],
+ "3-1.2.4":[["lR9rDb1yZu8","Creating a finishing point for our sprite"],["2yzPcpsJWhA","Adding obstacles to our Scratch maze"]],
  "3-1.2.5":[["Wpz2FvlXkiQ","Creating a Scratch Maze, Part Three: improving the game"]],
  "3-2.1.1":[["Wuza5WXiMkc","Introducing the BBC micro:bit (BBC Make It Digital)"],["Xqr8kSHNGjo","Connecting the micro:bit and downloading your file"]],
  "3-2.1.2":[["UT35ODxvmS0","The micro:bit accelerometer"]],

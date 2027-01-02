@@ -35,8 +35,8 @@ const MTP={};for(const k in CFG.mtp)MTP[k]=JSON.parse(noTeams(fs.readFileSync(CF
 const Y=CFG.YEAR,HUBSLUG=CFG.hubSlug;
 const TITLE=n=>ENV.TITLES==="yr"?"Yr"+Y+" Term "+n:"Year "+Y+" "+n;
 /* URLs */
-UNITS.forEach(u=>{u.url=BASE+u.unitSlug+"/";u.planSlug=u.unitSlug+"-teacher-planning";u.plan=BASE+u.planSlug+"/";u.assessSlug=u.unitSlug+"-end-of-unit-assessment";u.assessUrl=BASE+u.assessSlug+"/";
- u.lessons.forEach(l=>{if(l.stub)return;l.fullSlug="y"+CFG.YEAR+"-"+l.n.replace(/\./g,"-")+"-"+l.slug;l.url=BASE+l.fullSlug+"/";});});
+UNITS.forEach(u=>{u.url=BASE+u.unitSlug+"/";u.planSlug=u.unitSlug+"-teacher-planning";u.plan=BASE+u.planSlug+"/";u.assessSlug=u.unitSlug+"-end-of-unit-assessment";u.assessUrl=BASE+u.assessSlug+"/";if(u.live){if(u.live.unit)u.url=BASE+u.live.unit+"/";if(u.live.plan){u.planSlug=u.live.plan;u.plan=BASE+u.live.plan+"/";}if(u.live.assess){u.assessSlug=u.live.assess;u.assessUrl=BASE+u.live.assess+"/";}}
+ u.lessons.forEach(l=>{if(l.stub)return;l.fullSlug="y"+CFG.YEAR+"-"+l.n.replace(/\./g,"-")+"-"+l.slug;l.url=BASE+l.fullSlug+"/";if(l.live)l.url=BASE+l.live+"/";});});
 const ALL=[];UNITS.forEach(u=>u.lessons.forEach(l=>{if(!l.stub)ALL.push(l);}));
 /* ISTE 1.1.a/1.1.b: the first new lesson of each unit carries the unit goal box */
 UNITS.forEach(u=>{const l=u.lessons.find(x=>!x.stub);if(!l)return;l.goalbox=1;l.std=Object.assign({},l.std);l.std.i=(l.std.i||[]).slice();["1.1.a","1.1.b"].forEach(c=>{if(l.std.i.indexOf(c)<0)l.std.i.push(c);});});

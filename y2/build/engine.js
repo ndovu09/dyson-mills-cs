@@ -72,7 +72,8 @@ WID.quiz=function(c,st){
   if(q.pic)body.appendChild(q.pic.indexOf("scene:")===0?sceneEl(q.pic.slice(6)):el("div",{"class":"qpic","aria-hidden":"true"},q.pic));
   var qp=el("p",null,"<b>"+esc(t(q.q))+"</b> ");var sb=sayBtn(function(){return t(q.q)+" "+q.o.map(t).join(", ");});if(sb)qp.appendChild(sb);body.appendChild(qp);
   var opts=el("div",{"class":"qopts"});var fb=feedback();var done=st.ans[st.q]!=null;
-  q.o.forEach(function(o,i){var b=el("button",{type:"button","class":"btn"},esc(t(o)));if(done){if(i===q.a)b.classList.add("right");else if(i===st.ans[st.q])b.classList.add("wrong");b.disabled=true;}
+  var ord=q.o.map(function(_,i){return i;});if(!c.keep&&!q.keep){var hs=0,qs=String(t(q.q)||"")+st.q;for(var hi=0;hi!==qs.length;hi++){hs=(hs*31+qs.charCodeAt(hi))>>>0;}for(var oi=ord.length-1;oi>0;oi--){hs=(hs*1103515245+12345)>>>0;var oj=hs%(oi+1);var tmp=ord[oi];ord[oi]=ord[oj];ord[oj]=tmp;}}
+  ord.forEach(function(i){var o=q.o[i];var b=el("button",{type:"button","class":"btn"},esc(t(o)));if(done){if(i===q.a)b.classList.add("right");else if(i===st.ans[st.q])b.classList.add("wrong");b.disabled=true;}
    b.addEventListener("click",function(){if(st.ans[st.q]!=null)return;st.ans[st.q]=i;if(i===q.a){st.score++;yay();}else oops();draw();if(c.onAnswer)c.onAnswer();});opts.appendChild(b);});
   body.appendChild(opts);body.appendChild(fb);
   if(done){setFb(fb,st.ans[st.q]===q.a,(st.ans[st.q]===q.a?U("right"):U("notQuite"))+(q.why?" "+t(q.why):""));var nx=el("button",{type:"button","class":"btn pri"},esc(U("next")));nx.addEventListener("click",function(){st.q++;draw();});body.appendChild(nx);}
@@ -172,7 +173,7 @@ WID.beebot=function(c,st){
  function drawGrid(){gridWrap.innerHTML="";var g=el("div",{"class":"grid",style:"grid-template-columns:repeat("+c.w+",auto)"});var goal=ch().goal;
   for(var y=0;y!==c.h;y++)for(var x=0;x!==c.w;x++){var cl="cell";var p=placeAt(x,y),o=obsAt(x,y);if(goal&&goal[0]===x&&goal[1]===y)cl+=" goal";if(o)cl+=" obs";if(path[x+","+y])cl+=" path";if(pred&&pred[0]===x&&pred[1]===y)cl+=" pred";
    var cell=el("div",{"class":cl,"data-x":x,"data-y":y});var lab="";if(o)lab=(o.e||"")+(o.l?"<small>"+esc(t(o.l))+"</small>":"");else if(p)lab=(p.e||"")+(p.l?"<small>"+esc(t(p.l))+"</small>":"");else if(goal&&goal[0]===x&&goal[1]===y)lab="⭐";cell.innerHTML=lab;
-   if(bot.x===x&&bot.y===y){cell.appendChild(el("span",{"class":"bot","style":"transform:rotate("+(bot.d*90)+"deg)","aria-label":U("robot")},"🐝"));}
+   if(bot.x===x&&bot.y===y){cell.appendChild(el("span",{"class":"bot","style":"transform:rotate("+(bot.d*90)+"deg)","aria-label":U("robot")},c.bot||"🐝"));}
    if(ch().mode==="predict")cell.addEventListener("click",(function(xx,yy){return function(){if(running)return;pred=[xx,yy];drawGrid();setFb(fb,null,U("predictSet"));goBtn.disabled=false;};})(x,y));
    g.appendChild(cell);}
   gridWrap.appendChild(g);}
